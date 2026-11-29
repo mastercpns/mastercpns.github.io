@@ -1,13 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 135" width="500" height="135">
-<rect x="0" y="0" width="500" height="135" fill="white"/>
-<rect x="22" y="30" width="56" height="56" fill="#16324f"/>
-<text x="50" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">A</text>
-<rect x="118" y="38" width="64" height="40" fill="#16324f"/>
-<text x="150" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">B</text>
-<polygon points="250.0,26.0 277.7,74.0 222.3,74.0" fill="#16324f"/>
-<text x="250" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">C</text>
-<polygon points="318,78 382,78 370,38 330,38" fill="#16324f"/>
-<text x="350" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">D</text>
-<polygon points="450.0,26.0 482.0,58.0 450.0,90.0 418.0,58.0" fill="#16324f"/>
-<text x="450" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">E</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 370" width="500" height="370">
+<rect x="0" y="0" width="500" height="370" fill="white"/>
+<polygon points="105.0,34.0 136.2,88.0 73.8,88.0" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="105" cy="70" r="9" fill="white" stroke="#16324f" stroke-width="2"/>
+<line x1="175" y1="70" x2="271" y2="70" stroke="#16324f" stroke-width="4"/><polygon points="285,70 269,61 269,79" fill="#16324f"/>
+<polygon points="385.0,34.0 419.2,58.9 406.2,99.1 363.8,99.1 350.8,58.9" fill="#16324f" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="385" cy="70" r="9" fill="white"/>
+<polygon points="105.0,144.0 141.0,180.0 105.0,216.0 69.0,180.0" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="105" cy="180" r="9" fill="white" stroke="#16324f" stroke-width="2"/>
+<line x1="175" y1="180" x2="271" y2="180" stroke="#16324f" stroke-width="4"/><polygon points="285,180 269,171 269,189" fill="#16324f"/>
+<rect x="353" y="148" width="64" height="64" fill="none" stroke="#16324f" stroke-width="3" stroke-dasharray="8 6" rx="6"/><text x="385" y="195" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#16324f" text-anchor="middle">?</text>
+<polygon points="50.0,277.0 74.2,291.0 74.2,319.0 50.0,333.0 25.8,319.0 25.8,291.0" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="305" r="8" fill="white" stroke="#16324f" stroke-width="2"/>
+<text x="50" y="355" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">A</text>
+<polygon points="150.0,277.0 174.2,291.0 174.2,319.0 150.0,333.0 125.8,319.0 125.8,291.0" fill="#16324f" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="150" cy="305" r="8" fill="white"/>
+<text x="150" y="355" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">B</text>
+<polygon points="250.0,277.0 276.6,296.3 266.5,327.7 233.5,327.7 223.4,296.3" fill="#16324f" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="250" cy="305" r="8" fill="white"/>
+<text x="250" y="355" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">C</text>
+<polygon points="350.0,277.0 374.2,291.0 374.2,319.0 350.0,333.0 325.8,319.0 325.8,291.0" fill="#16324f" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><polygon points="350.0,295.0 358.7,310.0 341.3,310.0" fill="white"/>
+<text x="350" y="355" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">D</text>
+<polygon points="450.0,277.0 471.9,287.5 477.3,311.2 462.1,330.2 437.9,330.2 422.7,311.2 428.1,287.5" fill="#16324f" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="450" cy="305" r="8" fill="white"/>
+<text x="450" y="355" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">E</text>
 </svg>
