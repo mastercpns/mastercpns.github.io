@@ -4,13 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Master CPNS</title>
-<meta name="theme-color" content="#12395b">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Master CPNS">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,7 +12,7 @@
     <img class="logo" src="logo.png" alt="Logo Latihan TIU">
     <div class="title">
       <h1>Master CPNS</h1>
-      <p id="subtitle">Tes Intelegensi Umum &middot; SKD 2026 &middot; by Ardico Rianto</p>
+      <p id="subtitle">SKD CPNS 2026/2027 &middot; by Ardico Rianto</p>
     </div>
     <div class="timer hidden" id="timer">30:00</div>
   </header>
@@ -32,11 +25,12 @@
           <img class="logo-big" src="logo.png" alt="Logo Master CPNS">
           <h2>Master CPNS</h2>
           <p class="auth-by">by Ardico Rianto</p>
-          <p class="auth-sub">Latihan soal SKD CPNS 2026 &middot; 1.080 soal &middot; 21 sub-materi</p>
+          <p class="auth-sub">Latihan soal SKD CPNS 2026/2027 &middot; 1.080 soal &middot; 21 sub-materi</p>
         </div>
         <div class="auth-tabs">
           <button type="button" id="auth-tab-login" class="on">Masuk</button>
           <button type="button" id="auth-tab-register">Daftar</button>
+          <button type="button" id="auth-tab-trial">Coba Gratis</button>
         </div>
 
         <!-- Tab Masuk -->
@@ -58,7 +52,7 @@
               <li>Isi email dan password (minimal 6 karakter) di bawah ini.</li>
               <li>Bayar <b>Rp59.000</b> dengan memindai kode QRIS di bawah &mdash; masukkan nominal secara manual sesuai harga.</li>
               <li>Unggah foto bukti transfer, lalu ketuk <b>&ldquo;Saya Sudah Bayar&rdquo;</b>.</li>
-              <li>Tunggu konfirmasi maks. 10 menit, lalu ketuk <b>&ldquo;Daftar&rdquo;</b> dan mulai belajar.</li>
+              <li>Tunggu konfirmasi sekitar 1 menit, lalu ketuk <b>&ldquo;Daftar&rdquo;</b> dan mulai belajar.</li>
             </ol>
             <p class="auth-note">Punya kode redeem? Masukkan di kolom Kode Promo sebelum membayar.</p>
           </div>
@@ -74,7 +68,7 @@
             <input class="auth-input" type="text" id="reg-promo" placeholder="Masukkan kode redeem" autocapitalize="characters" autocomplete="off">
             <button class="btn secondary auth-promo-btn" type="button" id="btn-promo">Pakai Kode</button>
           </div>
-          <div class="auth-price" id="reg-price"><s>Rp99.000</s> <b>Rp59.000</b></div>
+          <div class="auth-price" id="reg-price"><s>Rp99.000</s> <b>Rp59.000</b> <small>untuk selamanya</small></div>
           <div class="auth-msg" id="reg-msg" style="display:none"></div>
 
           <div class="auth-pay" id="reg-pay">
@@ -102,18 +96,23 @@
             <button class="btn ghost auth-btn" type="button" id="btn-check-pay">Cek Status Pembayaran</button>
           </div>
 
-          <!-- Trial gratis 1 hari: tombol TERPISAH dari Daftar & SELALU AKTIF
-               (tidak menunggu status bayar). Memakai email + password yang
-               sudah diisi di form Daftar di atas. -->
-          <div class="auth-trial" id="reg-trial">
-            <p class="auth-trial-title">Belum yakin? Coba dulu gratis.</p>
-            <p class="auth-note">Trial gratis 1 hari &mdash; akses penuh semua jalur (TIU, TWK, TKP), level, bos, materi, dan Simulasi SKD. Pakai email &amp; password yang sudah kamu isi di atas. Satu trial per email dan satu trial per perangkat. Setelah 1 hari, bayar Rp59.000 untuk lanjut; progresmu tetap tersimpan.</p>
-            <button class="btn secondary auth-btn" type="button" id="btn-trial">Coba Gratis 1 Hari</button>
-          </div>
-
           <div style="height:12px"></div>
           <button class="btn auth-btn" type="button" id="btn-register" disabled>Daftar</button>
-          <p class="auth-note" id="reg-register-note">Selesaikan pembayaran dulu, lalu tunggu konfirmasi maks. 10 menit.</p>
+          <p class="auth-note" id="reg-register-note">Selesaikan pembayaran dulu, lalu tunggu konfirmasi sekitar 1 menit.</p>
+        </div>
+
+        <!-- Tab Coba Gratis (trial 1 hari, tanpa bayar) -->
+        <div id="auth-panel-trial" style="display:none">
+          <p class="auth-trial-title">Coba Gratis 1 Hari</p>
+          <p class="auth-note">Akses penuh semua jalur (TIU, TWK, TKP), level, bos, materi, Simulasi SKD, dan TRY OUT Nasional selama 1 hari. Isi email dan password di bawah ini, lalu ketuk &ldquo;Coba Gratis 1 Hari&rdquo;. Satu trial per email dan satu trial per perangkat. Setelah 1 hari, bayar Rp59.000 untuk selamanya; progresmu tetap tersimpan.</p>
+          <label class="auth-label" for="trial-email">Email</label>
+          <input class="auth-input" type="email" id="trial-email" placeholder="nama@gmail.com" autocomplete="email" inputmode="email">
+          <label class="auth-label" for="trial-password">Password (min. 6 karakter)</label>
+          <input class="auth-input" type="password" id="trial-password" placeholder="Password" autocomplete="new-password">
+          <label class="auth-label" for="trial-password2">Konfirmasi Password</label>
+          <input class="auth-input" type="password" id="trial-password2" placeholder="Ulangi password" autocomplete="new-password">
+          <div class="auth-msg" id="trial-msg" style="display:none"></div>
+          <button class="btn secondary auth-btn" type="button" id="btn-trial-start">Coba Gratis 1 Hari</button>
         </div>
       </div>
     </section>
@@ -160,7 +159,7 @@
             <input class="auth-input" type="text" id="lock-promo" placeholder="Masukkan kode redeem" autocapitalize="characters" autocomplete="off">
             <button class="btn secondary auth-promo-btn" type="button" id="btn-lock-promo">Pakai Kode</button>
           </div>
-          <div class="auth-price" id="lock-price"><s>Rp99.000</s> <b>Rp59.000</b></div>
+          <div class="auth-price" id="lock-price"><s>Rp99.000</s> <b>Rp59.000</b> <small>untuk selamanya</small></div>
           <div id="lock-pay-qr">
             <img class="auth-qr" src="qris.png" alt="Kode QR pembayaran QRIS">
             <p class="auth-qr-cap">Atas Nama: Rianto</p>
@@ -186,9 +185,14 @@
     <!-- ============ BERANDA ============ -->
     <section class="screen active" id="screen-home">
       <div class="hero">
+        <button class="avatar-btn" id="btn-avatar" type="button" aria-label="Buka Profil">
+          <img id="avatar-img" alt="" style="display:none">
+          <span id="avatar-initial">?</span>
+        </button>
         <img class="logo-big" src="logo.png" alt="Logo Master CPNS">
         <h2>Master CPNS</h2>
-        <p>Latihan soal SKD CPNS 2026 &mdash; TIU, TWK, dan TKP &mdash; seperti ujian CAT yang asli.</p>
+        <p class="muted kisi-chip">Materi dan soal berdasarkan kisi-kisi terbaru KemenPANRB (KepmenPANRB 674/2026).</p>
+        <p>Latihan soal SKD CPNS 2026/2027 &mdash; TIU, TWK, dan TKP &mdash; sesuai standar SKD, belajar santai sampai siap ujian.</p>
         <p class="muted">by Ardico Rianto</p>
         <p class="title-badge" id="title-badge" style="display:none"></p>
         <div class="trial-banner" id="trial-banner" style="display:none">
@@ -196,11 +200,43 @@
           <button class="btn secondary trial-banner-btn" type="button" id="btn-trial-banner-pay">Bayar Sekarang</button>
         </div>
       </div>
-      <div class="card">
+      <div class="card welcome-card">
         <h2>Selamat Datang di Master CPNS</h2>
         <p>Selamat Datang di Master CPNS. Di sini Anda belajar lewat tingkatan. Satu tingkat berisi 30 soal dari satu sub-materi. Kerjakan sampai nilai Anda 100 &mdash; baru tingkat berikutnya terbuka. Soal yang salah bisa diperbaiki dari layar hasil ujian, sampai semuanya benar. Jika Anda menyelesaikan semua tingkatan dalam soal TIU, TWK, dan TKP, Anda akan melawan lima bos dari masing-masing soal TIU, TWK, dan TKP. Kalau Anda berhasil mengalahkan ketiganya sampai bos level lima, Anda akan mendapatkan gelar Master CPNS. Ada tiga cakupan: TIU, TWK, dan TKP. Masing-masing punya tingkat dan bos sendiri. Waktu tiap soal 1 menit.</p>
       </div>
-      <p class="note">Aplikasi berjalan sepenuhnya offline. TIU/TWK: jawaban benar &times; 5. TKP: tiap jawaban dinilai 1&ndash;5 sesuai pilihan (maks 225 untuk simulasi CAT 45 soal, passing grade 166; bos TKP lulus hanya dengan nilai sempurna 150). Master CPNS &mdash; by Ardico Rianto.</p>
+      <p class="note">Jawaban benar TIU dan TWK bernilai 5, tiap jawaban TKP bernilai 1&ndash;5. Passing grade terbaru 2026: TWK 65, TIU 80, TKP 166.</p>
+    </section>
+
+    <!-- ============ PROFIL ============ -->
+    <section class="screen" id="screen-profile">
+      <button class="btn btn-back" id="btn-profile-back" type="button">&lsaquo; Kembali ke Beranda</button>
+      <div class="card profile-card">
+        <button class="avatar-btn avatar-big" id="btn-profile-avatar" type="button" aria-label="Ubah foto profil">
+          <img id="profile-avatar-img" alt="" style="display:none">
+          <span id="profile-avatar-initial">?</span>
+        </button>
+        <p class="muted profile-hint">Ketuk foto untuk mengubah</p>
+        <h2 id="profile-name">Profil</h2>
+        <p class="muted" id="profile-email"></p>
+        <label class="auth-label" for="profile-display-name">Nama tampilan</label>
+        <input class="auth-input" type="text" id="profile-display-name" maxlength="30" placeholder="Nama tampilan">
+        <button class="btn" type="button" id="btn-profile-save-name">Simpan Nama</button>
+        <p class="muted" id="profile-name-msg" style="display:none"></p>
+        <button class="btn ghost" type="button" id="btn-profile-change-pass" style="margin-top:12px">Ganti Kata Sandi</button>
+      </div>
+      <div class="card">
+        <h2>Pengingat Belajar</h2>
+        <label class="reminder-row"><input type="checkbox" id="profile-reminder-on"> Aktifkan pengingat belajar</label>
+        <label class="auth-label" for="profile-reminder-time">Jam pengingat</label>
+        <input class="auth-input" type="time" id="profile-reminder-time" value="19:00">
+        <p class="muted">Pengingat tersimpan di perangkat ini dan berlaku di dalam aplikasi &mdash; bukan notifikasi sistem.</p>
+      </div>
+      <div class="card">
+        <h2>Gelar yang Didapatkan</h2>
+        <p class="muted" id="profile-titles-empty" style="display:none">Belum ada gelar. Kalahkan bos dengan nilai sempurna untuk meraih gelar.</p>
+        <ul class="title-list" id="profile-titles"></ul>
+      </div>
+      <input type="file" id="profile-file" accept="image/*" class="hidden">
     </section>
 
     <!-- ============ PANDUAN ============ -->
@@ -225,10 +261,48 @@
           <span class="mc-text"><b>Materi TKP</b><small>Tes Karakteristik Pribadi — 6 sub-materi</small></span>
           <span class="mc-arrow">&rsaquo;</span>
         </button>
+        <button class="menu-card" id="btn-guide-trick" type="button">
+          <span class="mc-ico">&#9889;</span>
+          <span class="mc-text"><b>Trik Cepat</b><small>Rangkuman trik TIU, TWK, dan TKP dalam bentuk infografis</small></span>
+          <span class="mc-arrow">&rsaquo;</span>
+        </button>
+      </div>
+      <div id="guide-sub" class="hidden">
+        <button class="btn btn-back" id="guide-sub-back" type="button">&lsaquo; Kembali ke Materi</button>
+        <div class="card">
+          <h2 id="guide-sub-title">Materi TIU</h2>
+          <p class="muted" id="guide-sub-desc"></p>
+        </div>
+        <div id="guide-sub-list"></div>
       </div>
       <div id="guide-view" class="hidden">
-        <button class="btn back" id="guide-back">&lsaquo; Kembali ke Materi Pembelajaran</button>
+        <button class="btn btn-back" id="guide-back">&lsaquo; Kembali ke Daftar Sub-Materi</button>
         <div class="card guide" id="guide-content"></div>
+      </div>
+      <div id="guide-trick" class="hidden">
+        <button class="btn btn-back" id="guide-trick-back" type="button">&lsaquo; Kembali ke Materi</button>
+        <div class="card">
+          <h2>Trik Cepat</h2>
+          <p class="muted">Rangkuman trik umum per jalur — TIU, TWK, dan TKP — dalam bentuk infografis. Tabel trik yang sama juga tetap ada di tiap sub-materi. Pilih satu jalur untuk membuka triknya.</p>
+        </div>
+        <div id="guide-trick-list"></div>
+      </div>
+      <div id="guide-trick-view" class="hidden">
+        <button class="btn btn-back" id="guide-trick-view-back" type="button">&lsaquo; Kembali ke Trik Cepat</button>
+        <div class="card guide" id="guide-trick-content"></div>
+      </div>
+      <div id="trick-viewer" class="hidden" role="dialog" aria-label="Perbesar infografis Trik Cepat">
+        <div class="trick-viewer-bar">
+          <button id="trick-viewer-zoom-out" class="trick-viewer-btn" type="button" aria-label="Perkecil">&minus;</button>
+          <span id="trick-viewer-scale" class="trick-viewer-scale">100%</span>
+          <button id="trick-viewer-zoom-in" class="trick-viewer-btn" type="button" aria-label="Perbesar">+</button>
+          <button id="trick-viewer-reset" class="trick-viewer-btn trick-viewer-reset" type="button">1x</button>
+          <button id="trick-viewer-close" class="trick-viewer-btn trick-viewer-close" type="button" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="trick-viewer-stage" id="trick-viewer-stage">
+          <img id="trick-viewer-img" src="" alt="">
+        </div>
+        <p class="trick-viewer-hint">Geser dengan satu jari &bull; Cubit dua jari untuk zoom &bull; Ketuk dua kali untuk perbesar/kecilkan</p>
       </div>
     </section>
 
@@ -239,8 +313,8 @@
         <img class="logo-big" src="logo.png" alt="Logo Master CPNS">
         <h2>Master CPNS</h2>
         <p class="muted">by Ardico Rianto</p>
-        <p class="muted">Versi 2.7 Web</p>
-        <p>Aplikasi latihan soal SKD CPNS 2026: TIU, TWK, dan TKP. Materi belajar per jenis soal, ujian level sampai nilai 100, dan level BOS bertingkat; gelar bertingkat untuk nilai sempurna di tiap bos.</p>
+        <p class="muted">Versi 2.8</p>
+        <p>Aplikasi latihan soal SKD CPNS 2026/2027: TIU, TWK, dan TKP. Materi belajar per jenis soal, ujian level sampai nilai 100, dan level BOS bertingkat; gelar bertingkat untuk nilai sempurna di tiap bos.</p>
         <p class="muted">Aplikasi berjalan sepenuhnya offline. TIU/TWK: jawaban benar &times; 5. TKP: tiap jawaban dinilai 1&ndash;5 sesuai pilihan.</p>
         <p class="muted" id="about-email"></p>
         <button class="btn danger-ghost" type="button" id="btn-logout">Keluar</button>
@@ -253,7 +327,7 @@
         <h2>Ujian</h2>
         <p class="muted">Kerjakan satu tingkat sampai nilai 100 (semua soal benar). Tingkat berikutnya baru terbuka setelah yang sebelumnya lulus 100. Baca materi dulu, baru latihan.</p>
         <p class="muted" id="mastery-progress"></p>
-        <button class="btn ghost" id="btn-mastery-track-back" style="display:none" type="button">&lsaquo; Kembali ke Pilihan Jalur</button>
+        <button class="btn btn-back" id="btn-mastery-track-back" style="display:none" type="button">&lsaquo; Kembali ke Pilihan Jalur</button>
       </div>
       <div id="mastery-list"></div>
     </section>
@@ -263,7 +337,7 @@
       <div id="mastery-detail-content"></div>
       <button class="btn" id="btn-start-mastery">Mulai Latihan Sub-Materi Ini</button>
       <div style="height:12px"></div>
-      <button class="btn ghost" id="btn-mastery-back">Kembali ke Ujian</button>
+      <button class="btn btn-back" id="btn-mastery-back">Kembali ke Ujian</button>
     </section>
 
     <!-- ============ SOAL YANG SALAH ============ -->
@@ -275,7 +349,7 @@
       </div>
       <div id="wrongbank-list"></div>
       <div style="height:12px"></div>
-      <button class="btn ghost" id="btn-wrongbank-back">Kembali ke Ujian</button>
+      <button class="btn btn-back" id="btn-wrongbank-back">Kembali ke Ujian</button>
     </section>
 
     <!-- ============ RIWAYAT LATIHAN ============ -->
@@ -286,7 +360,7 @@
       </div>
       <div id="riwayat-list"></div>
       <div style="height:12px"></div>
-      <button class="btn ghost" id="btn-riwayat-back">Kembali ke Ujian</button>
+      <button class="btn btn-back" id="btn-riwayat-back">Kembali ke Ujian</button>
     </section>
 
     <!-- ============ LATIHAN / HASIL ============ -->
@@ -295,15 +369,15 @@
       <div id="exam-intro">
         <div class="card">
           <h2 id="exam-intro-title">BOS 1 &mdash; Tingkat 1</h2>
-          <p id="exam-intro-desc">30 soal baru dari semua sub-materi &middot; waktu 30 menit.<br>
-          TIU/TWK: benar = 5 poin &middot; salah/kosong = 0. TKP: tiap jawaban dinilai 1&ndash;5 sesuai pilihan. Gelar bos hanya untuk nilai sempurna 150 (30/30).</p>
+          <p id="exam-intro-desc">Soal baru dari semua sub-materi &middot; waktu 30 menit.<br>
+          TIU/TWK: benar = 5 poin &middot; salah/kosong = 0. TKP: tiap jawaban dinilai 1&ndash;5 sesuai pilihan. Gelar bos hanya untuk nilai sempurna.</p>
           <p class="muted" style="margin-top:8px">Jawaban bisa diubah selama waktu masih berjalan. Kalau waktu habis, jawaban otomatis dikumpulkan dan dinilai.</p>
         </div>
-        <button class="btn" id="btn-begin">Mulai BOS 1 &mdash; 30 Soal Baru</button>
+        <button class="btn" id="btn-begin">Mulai BOS 1 &mdash; Soal Baru</button>
         <div style="height:12px"></div>
         <button class="btn ghost" id="btn-resume" style="display:none">Lanjutkan Simulasi</button>
         <div style="height:12px"></div>
-        <button class="btn ghost" id="btn-exam-intro-back" type="button">Kembali ke Ujian</button>
+        <button class="btn btn-back" id="btn-exam-intro-back" type="button">Kembali ke Ujian</button>
       </div>
 
       <!-- Soal -->
@@ -312,7 +386,7 @@
           <button class="grid-toggle" id="btn-exam-back" type="button" style="display:none">&lsaquo; Kembali</button>
           <div>
             <div class="qpos" id="qpos">Soal 1 dari 30</div>
-            <div class="qcat" id="qcat">Verbal &middot; Analogi Kata</div>
+            <div class="qcat" id="qcat">Verbal &middot; Silogisme</div>
           </div>
           <button class="grid-toggle" id="btn-grid">Grid Nomor</button>
         </div>
@@ -349,7 +423,7 @@
         <div style="height:12px"></div>
         <p class="muted" id="skd-submit-note" style="display:none"></p>
         <div style="height:12px"></div>
-        <button class="btn ghost" id="btn-back-home">Kembali ke Beranda</button>
+        <button class="btn btn-back" id="btn-back-home">Kembali ke Beranda</button>
       </div>
     </section>
 
@@ -366,7 +440,27 @@
       <div style="height:12px"></div>
       <button class="btn secondary" id="btn-ranking-refresh">Muat Ulang Ranking</button>
       <div style="height:12px"></div>
-      <button class="btn ghost" id="btn-ranking-back">Kembali</button>
+      <button class="btn btn-back" id="btn-ranking-back">Kembali</button>
+    </section>
+
+    <!-- ============ RANKING TRY OUT (Fase 1: mode lokal/jujur) ============ -->
+    <!-- Terpisah dari Ranking SKD: layar, id, dan fungsi sendiri. Fase 1
+         TIDAK memanggil endpoint server apa pun — hanya menampilkan skor
+         terbaik Try Out milik sendiri + teks "peringkat nasional segera
+         hadir". Tidak ada daftar peserta / angka peringkat palsu. -->
+    <section class="screen" id="screen-ranking-tryout">
+      <div class="card">
+        <h2>Ranking Try Out</h2>
+        <p class="muted">Peringkat nasional peserta Try Out Nasional (110 soal).</p>
+        <p class="muted">Peringkat nasional segera hadir &mdash; saat ini hanya skor terbaikmu yang tersimpan di perangkat ini.</p>
+        <p class="muted" id="ranking-tryout-total"></p>
+        <p class="muted" id="ranking-tryout-note" style="display:none"></p>
+      </div>
+      <div id="ranking-tryout-list"></div>
+      <div style="height:12px"></div>
+      <button class="btn secondary" id="btn-ranking-tryout-refresh">Muat Ulang Ranking</button>
+      <div style="height:12px"></div>
+      <button class="btn btn-back" id="btn-ranking-tryout-back">Kembali</button>
     </section>
 
     <!-- ============ PERAYAAN GELAR ============ -->
@@ -381,7 +475,7 @@
       </div>
       <button class="btn" id="btn-cel-result">Lihat Hasil Lengkap</button>
       <div style="height:12px"></div>
-      <button class="btn ghost" id="btn-cel-jalur">Kembali ke Ujian</button>
+      <button class="btn btn-back" id="btn-cel-jalur">Kembali ke Ujian</button>
     </section>
 
   </main>
@@ -405,6 +499,7 @@
 <script src="twk-questions.js"></script>
 <script src="tkp-questions.js"></script>
 <script src="skd-questions.js"></script>
+<script src="tryout-questions.js"></script>
 <script src="materi.js"></script>
 <script src="materi-twk-tkp.js"></script>
 <script src="app.js"></script>

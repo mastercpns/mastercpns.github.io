@@ -1,9 +1,13 @@
-// Data soal Simulasi SKD Gabungan CPNS 2026 — 110 soal BARU (bukan bank lama).
+// Data soal Simulasi SKD Gabungan CPNS 2026 — 110 soal (106 soal BARU +
+// 4 soal pengganti dari bank level TIU — 4 soal di luar kisi-kisi Kepmen
+// 674/2026 dihapus 2026-11-30 dan diganti soal se-cakupan yang ada di
+// kisi-kisi; lihat REMOVAL-6-TIPE-DI-LUAR-KISI.md).
 // Urutan sesuai ujian asli: TWK 30 soal (nomor simulasi 1-30), TIU 35 soal
 // (31-65), TKP 45 soal (66-110); waktu 100 menit.
 // Penilaian: TWK/TIU benar x 5 (maks 150/175; PG 65/80); TKP jumlah skor
 // opsi 1-5 (maks 225; PG 166); total maks 550. Soal figural TIU (10)
-// memakai SVG di figural-images/SKD-F01..F10.
+// memakai SVG di figural-images/ (SKD-F01..F08 + B5-26 + B5-29;
+// SKD-F09/F10 tidak terpakai lagi sejak penghapusan 2026-11-30).
 // FIELD id = NOMOR SIMULASI 1..110 (unik di seluruh set — jawaban sesi
 // simulasi dikunci oleh id ini). Nomor asli per cakupan ada di secNo,
 // cakupan ada di sec ('TWK'/'TIU'/'TKP').
@@ -779,41 +783,45 @@
     image: null,
     boss: null
   },
+  // Pengganti SKD-TIU-11 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
+// Pengganti dari bank level: B5-01 (Silogisme: Semua + Sebagian, Verbal).
   {
     id: 41,
     code: "SKD-TIU-11",
     sec: "TIU",
     secNo: 11,
     cat: "Verbal",
-    type: "Analogi kata",
-    q: "ARSITEK : GEDUNG = … : …",
+    type: "Silogisme: Semua + Sebagian",
+    q: "Premis 1: Semua arsitek adalah perancang. Premis 2: Sebagian perancang bekerja di konsultan. Premis 3: Semua yang bekerja di konsultan mengikuti sertifikasi. Premis 4: Sebagian pemegang sertifikasi mendapat proyek besar. Kesimpulan yang paling tepat adalah…",
     options: [
-      "Nelayan : Laut",
-      "Pilot : Pesawat",
-      "Petani : Sawah",
-      "Koki : Dapur",
-      "Komponis : Simfoni",
+      "Sebagian arsitek bekerja di konsultan",
+      "Semua pemegang sertifikasi adalah perancang",
+      "Semua arsitek mengikuti sertifikasi",
+      "Sebagian perancang mengikuti sertifikasi",
+      "Semua arsitek mendapat proyek besar",
     ],
-    k: "E",
+    k: "D",
     image: null,
     boss: null
   },
+  // Pengganti SKD-TIU-12 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
+// Pengganti dari bank level: B5-06 (Penalaran induktif, Verbal).
   {
     id: 42,
     code: "SKD-TIU-12",
     sec: "TIU",
     secNo: 12,
     cat: "Verbal",
-    type: "Analogi kata",
-    q: "ULAT : KUPU-KUPU = … : …",
+    type: "Penalaran induktif",
+    q: "Sebuah survei pada 300 pemilik mobil listrik menemukan mereka rata-rata menempuh jarak lebih jauh per hari daripada pemilik mobil bensin. Seorang analis menyimpulkan mobil listrik membuat orang lebih sering bepergian. Pernyataan manakah yang PALING melemahkan kesimpulan analis?",
     options: [
-      "Telur : Ayam",
-      "Semen : Beton",
-      "Biji : Pohon",
-      "Anak : Dewasa",
-      "Berudu : Katak",
+      "Mobil listrik lebih murah biaya operasionalnya",
+      "Survei dilakukan di kota besar saja",
+      "Sebagian pemilik mobil listrik juga memiliki mobil bensin",
+      "Pemilik mobil listrik umumnya tinggal di pinggiran kota yang jauh dari pusat aktivitas",
+      "Mobil listrik semakin populer",
     ],
-    k: "E",
+    k: "D",
     image: null,
     boss: null
   },
@@ -1216,42 +1224,46 @@
     image: "figural-images/SKD-F08.svg",
     boss: null
   },
+  // Pengganti SKD-TIU-34 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
+// Pengganti dari bank level: B5-26 (Analogi gambar, Figural).
   {
     id: 64,
     code: "SKD-TIU-34",
     sec: "TIU",
     secNo: 34,
     cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Amati lima bangun pada gambar di bawah ini. Empat di antaranya mengikuti satu aturan yang sama, sedangkan satu bangun melanggar aturan itu. Bangun manakah yang tidak mengikuti aturan keempat bangun lainnya?",
+    type: "Analogi gambar",
+    q: "Perhatikan gambar berikut. Pada pasangan pertama, jumlah sisi bertambah dua, jumlah titik menjadi setengahnya, dan warnanya dibalik (putih menjadi hitam). Bangun manakah yang melengkapi pasangan kedua?",
     options: [
-      "Segi enam memuat 6 bulatan kecil",
-      "Segi empat memuat 4 bulatan kecil",
-      "Segi empat memuat 3 bulatan kecil",
-      "Segitiga memuat 3 bulatan kecil",
-      "Segi lima memuat 5 bulatan kecil",
+      "Segi lima hitam dengan 4 titik",
+      "Segi lima hitam dengan 8 titik",
+      "Segi enam hitam dengan 4 titik",
+      "Segi lima putih dengan 4 titik",
+      "Segi empat hitam dengan 4 titik",
     ],
-    k: "C",
-    image: "figural-images/SKD-F09.svg",
+    k: "A",
+    image: "figural-images/B5-26.svg",
     boss: null
   },
+  // Pengganti SKD-TIU-35 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
+// Pengganti dari bank level: B5-29 (Penalaran matriks, Figural).
   {
     id: 65,
     code: "SKD-TIU-35",
     sec: "TIU",
     secNo: 35,
     cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Lima lingkaran pada gambar tampak hampir sama, tetapi satu di antaranya tidak mengikuti pola keempat lingkaran lainnya. Lingkaran manakah yang menyimpang?",
+    type: "Penalaran matriks",
+    q: "Perhatikan matriks 3x3 pada gambar. Gambar manakah yang tepat untuk kotak kosong di sudut kanan bawah?",
     options: [
-      "Lingkaran pertama dari kiri",
-      "Lingkaran keempat dari kiri",
-      "Lingkaran kedua dari kiri",
-      "Lingkaran kelima dari kiri",
-      "Lingkaran ketiga dari kiri",
+      "5 segitiga",
+      "6 segitiga",
+      "6 lingkaran",
+      "6 segi empat",
+      "4 segitiga",
     ],
-    k: "D",
-    image: "figural-images/SKD-F10.svg",
+    k: "B",
+    image: "figural-images/B5-29.svg",
     boss: null
   },
   {

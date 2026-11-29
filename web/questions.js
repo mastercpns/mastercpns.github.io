@@ -1,10 +1,15 @@
-// Data soal TIU CPNS 2026 — 450 soal (bank final v5: 300 level + 150 soal bos B1-B5).
+// Data soal TIU CPNS 2026 — 450 soal (300 level + 150 soal bos B1-B5).
+// 51 soal dari 6 subtype di luar kisi-kisi KepmenPANRB 674/2026 dihapus
+// 2026-11-30 — daftar keenam subtype ada di REMOVAL-6-TIPE-DI-LUAR-KISI.md.
+// 2026-11-30: 51 soal baru (id 451–501) ditambahkan sebagai pengganti —
+// lihat BACKFILL-51-SOAL-BARU.md. TIU kembali 450 soal (300 level + 150 bos).
+// Soal figural kini 125 (sempat 120 setelah penghapusan 2026-11-30).
 // Soal figural (125) memakai stem singkat dari JSON yang merujuk ke gambar SVG di
 // figural-images/. 25 soal lama tersisa (LAMA-04..27, LAMA-30) cocok dengan v1
 // berdasarkan code/orig_no (opsi/kunci/cat sama seperti v1).
-// Tiap sub-materi tepat 30 soal; Analogi kata & Ketidaksamaan non-bos (legacy)
-// sudah dihapus — kedua jenis itu kini hanya ada di soal bos B1-B5.
-// Tiap bos = 30 soal BARU (field boss = 1..5, code B1-01..B5-30; 7 figural bergambar per bos).
+// Setiap sub-materi tepat 30 soal (kembali setelah backfill 2026-11-30).
+// Skor maks level = 150.
+// Tiap bos = 30 soal BARU (field boss = 1..5); 7 figural bergambar per bos.
 // CATATAN: kunci jawaban ("k") tersimpan di data ini supaya penilaian bisa jalan
 // sepenuhnya offline, tetapi TIDAK PERNAH ditampilkan di UI mana pun.
 (function (root, factory) {
@@ -1748,108 +1753,6 @@
     boss: null
   },
   {
-    id: 103,
-    code: "V11-01",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Seorang kepala desa berpendapat: \"Pembangunan jalan desa menyebabkan harga tanah di desa itu naik.\" Pernyataan berikut yang PALING MEMPERKUAT pendapat tersebut adalah…",
-    options: [
-      "Harga tanah di desa tetangga yang tidak dibangun jalan baru tetap sama selama periode yang sama",
-      "Jalan desa itu dibangun dengan dana dari pemerintah pusat",
-      "Harga bahan bangunan naik pada tahun yang sama",
-      "Banyak warga desa menjual tanahnya setelah jalan desa dibangun",
-      "Harga tanah naik juga di kota besar yang jalannya sudah lama dibangun"
-    ],
-    k: "A",
-    image: null,
-    boss: null
-  },
-  {
-    id: 104,
-    code: "V11-02",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Seorang ahli gizi berpendapat: \"Minum segelas air putih sebelum makan menyebabkan seseorang makan lebih sedikit.\" Pernyataan berikut yang PALING MEMPERKUAT pendapat tersebut adalah…",
-    options: [
-      "Air putih baik untuk kesehatan ginjal",
-      "Banyak orang minum air putih setiap hari",
-      "Harga air mineral naik pada tahun ini",
-      "Sebagian orang tidak suka minum air sebelum makan",
-      "Dalam sebuah penelitian, kelompok yang minum air sebelum makan menghabiskan rata-rata 20% lebih sedikit makanan daripada kelompok sejenis yang tidak minum air"
-    ],
-    k: "E",
-    image: null,
-    boss: null
-  },
-  {
-    id: 105,
-    code: "V11-03",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Seorang manajer berpendapat: \"Pelatihan daring meningkatkan keterampilan karyawan.\" Pernyataan berikut yang PALING MEMPERKUAT pendapat tersebut adalah…",
-    options: [
-      "Banyak perusahaan kini memakai pelatihan daring",
-      "Pelatihan daring bisa diikuti dari rumah",
-      "Karyawan yang tidak ikut pelatihan meminta diikutkan pada tahun depan",
-      "Pelatihan daring lebih murah daripada pelatihan tatap muka",
-      "Karyawan yang mengikuti pelatihan daring nilai keterampilannya naik, sedangkan karyawan sejenis yang tidak mengikuti pelatihannya tetap sama"
-    ],
-    k: "E",
-    image: null,
-    boss: null
-  },
-  {
-    id: 106,
-    code: "V11-04",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Seorang kepala sekolah berpendapat: \"Larangan membawa ponsel ke sekolah menyebabkan nilai siswa naik.\" Pernyataan berikut yang PALING MEMPERLEMAH pendapat tersebut adalah…",
-    options: [
-      "Siswa yang melanggar larangan mendapat teguran dari guru",
-      "Ponsel bisa mengganggu konsentrasi belajar siswa",
-      "Nilai siswa juga naik di sekolah lain yang tidak melarang ponsel",
-      "Larangan itu berlaku untuk semua kelas di sekolah tersebut",
-      "Orang tua siswa mendukung larangan membawa ponsel"
-    ],
-    k: "C",
-    image: null,
-    boss: null
-  },
-  {
-    id: 107,
-    code: "V11-05",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Seorang petani berpendapat: \"Pemberian pupuk organik menyebabkan hasil panen jagung meningkat.\" Pernyataan berikut yang PALING MEMPERLEMAH pendapat tersebut adalah…",
-    options: [
-      "Petani yang memakai pupuk organik merasa puas dengan hasil panennya",
-      "Lahan yang tidak diberi pupuk organik hasil panennya meningkat sama besar pada musim yang sama karena curah hujan yang baik",
-      "Pupuk organik dibuat dari sisa tanaman dan kotoran hewan",
-      "Pupuk organik lebih ramah lingkungan daripada pupuk kimia",
-      "Harga jagung naik pada musim panen tahun ini"
-    ],
-    k: "B",
-    image: null,
-    boss: null
-  },
-  {
-    id: 108,
-    code: "V11-06",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Seorang orang tua berpendapat: \"Membaca dongeng sebelum tidur menyebabkan anak tidur lebih nyenyak.\" Pernyataan berikut yang PALING MEMPERLEMAH pendapat tersebut adalah…",
-    options: [
-      "Anak yang mendengarkan dongeng mengenal lebih banyak kosakata baru",
-      "Banyak orang tua suka membacakan dongeng untuk anaknya",
-      "Anak yang tidak dibacakan dongeng juga tidur sama nyenyaknya setelah jam tidur mereka diatur lebih teratur",
-      "Dongeng yang dibacakan berisi pesan moral yang baik",
-      "Anak yang dibacakan dongeng tertidur lebih cepat daripada anak yang tidak dibacakan"
-    ],
-    k: "C",
-    image: null,
-    boss: null
-  },
-  {
     id: 109,
     code: "N1-01",
     cat: "Numerik",
@@ -3210,108 +3113,6 @@
     boss: null
   },
   {
-    id: 189,
-    code: "N9-01",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapa umur Dina sekarang? (1) Lima tahun lalu umur Dina 17 tahun. (2) Umur Dina sekarang 3 tahun lebih tua daripada umur adiknya yang sekarang 19 tahun.",
-    options: [
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup."
-    ],
-    k: "B",
-    image: null,
-    boss: null
-  },
-  {
-    id: 190,
-    code: "N9-02",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapa harga 1 kg mangga? (1) Harga 4 kg mangga adalah Rp72.000. (2) Harga mangga lebih mahal daripada harga apel.",
-    options: [
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup."
-    ],
-    k: "D",
-    image: null,
-    boss: null
-  },
-  {
-    id: 191,
-    code: "N9-03",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapa banyak siswa di kelas itu? (1) Jumlah siswa laki-laki 3 orang lebih banyak daripada siswa perempuan. (2) Jumlah siswa perempuan 14 orang dan jumlah siswa laki-laki 17 orang.",
-    options: [
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup."
-    ],
-    k: "C",
-    image: null,
-    boss: null
-  },
-  {
-    id: 192,
-    code: "N9-04",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapa nilai x? (1) x + y = 34. (2) x − y = 10.",
-    options: [
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup."
-    ],
-    k: "C",
-    image: null,
-    boss: null
-  },
-  {
-    id: 193,
-    code: "N9-05",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapa kecepatan rata-rata sebuah bus? (1) Bus itu berangkat pukul 07.00. (2) Bus itu tiba di kota tujuan pukul 11.00.",
-    options: [
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup."
-    ],
-    k: "D",
-    image: null,
-    boss: null
-  },
-  {
-    id: 194,
-    code: "N9-06",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapa sisa tabungan Sari? (1) Sari menabung Rp60.000 per minggu selama 10 minggu. (2) Sari memakai 1/4 tabungannya untuk membeli sepatu.",
-    options: [
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup."
-    ],
-    k: "E",
-    image: null,
-    boss: null
-  },
-  {
     id: 195,
     code: "N10-01",
     cat: "Numerik",
@@ -3393,91 +3194,6 @@
       "25"
     ],
     k: "E",
-    image: null,
-    boss: null
-  },
-  {
-    id: 200,
-    code: "N11-01",
-    cat: "Numerik",
-    type: "Mencari hasil yang sama",
-    q: "Manakah pasangan berikut yang kedua nilainya SAMA?",
-    options: [
-      "20% × 420 dan 4,2 ÷ 0,05",
-      "30% × 300 dan 4,4 ÷ 0,05",
-      "40% × 210 dan 8,6 ÷ 0,1",
-      "22% × 300 dan 6,7 ÷ 0,1",
-      "35% × 240 dan 4,1 ÷ 0,05"
-    ],
-    k: "A",
-    image: null,
-    boss: null
-  },
-  {
-    id: 201,
-    code: "N11-02",
-    cat: "Numerik",
-    type: "Mencari hasil yang sama",
-    q: "Pada pasangan manakah kedua nilainya sama besar?",
-    options: [
-      "30% × 320 dan 9,7 ÷ 0,1",
-      "24% × 400 dan 4,8 ÷ 0,05",
-      "18% × 500 dan 9,1 ÷ 0,1",
-      "45% × 200 dan 4,4 ÷ 0,05",
-      "60% × 160 dan 19,4 ÷ 0,2"
-    ],
-    k: "B",
-    image: null,
-    boss: null
-  },
-  {
-    id: 202,
-    code: "N11-03",
-    cat: "Numerik",
-    type: "Mencari hasil yang sama",
-    q: "Di antara pasangan-pasangan berikut, pasangan manakah yang kedua sisinya bernilai sama besar?",
-    options: [
-      "25% × 480 dan 6,0 ÷ 0,05",
-      "36% × 250 dan 9,1 ÷ 0,1",
-      "48% × 250 dan 5,9 ÷ 0,05",
-      "28% × 400 dan 11,1 ÷ 0,1",
-      "55% × 200 dan 5,6 ÷ 0,05"
-    ],
-    k: "A",
-    image: null,
-    boss: null
-  },
-  {
-    id: 203,
-    code: "N11-04",
-    cat: "Numerik",
-    type: "Mencari hasil yang sama",
-    q: "Pasangan manakah yang kedua nilainya SAMA?",
-    options: [
-      "30% × 250 dan 7,6 ÷ 0,1",
-      "15% × 500 dan 3,7 ÷ 0,05",
-      "50% × 150 dan 3,75 ÷ 0,05",
-      "20% × 375 dan 14,8 ÷ 0,2",
-      "60% × 125 dan 7,4 ÷ 0,1"
-    ],
-    k: "C",
-    image: null,
-    boss: null
-  },
-  {
-    id: 204,
-    code: "N11-05",
-    cat: "Numerik",
-    type: "Mencari hasil yang sama",
-    q: "Manakah pasangan berikut yang kedua nilainya sama besar?",
-    options: [
-      "40% × 375 dan 15,1 ÷ 0,1",
-      "30% × 500 dan 7,4 ÷ 0,05",
-      "25% × 600 dan 30,2 ÷ 0,2",
-      "60% × 250 dan 7,5 ÷ 0,05",
-      "12% × 1250 dan 14,9 ÷ 0,1"
-    ],
-    k: "D",
     image: null,
     boss: null
   },
@@ -3618,57 +3334,6 @@
     boss: null
   },
   {
-    id: 213,
-    code: "N14-01",
-    cat: "Numerik",
-    type: "Deret huruf",
-    q: "Perhatikan deret huruf: B, E, H, K, … (A=1, B=2, …, Z=26) Huruf berikutnya adalah…",
-    options: [
-      "L",
-      "M",
-      "O",
-      "K",
-      "N"
-    ],
-    k: "E",
-    image: null,
-    boss: null
-  },
-  {
-    id: 214,
-    code: "N14-02",
-    cat: "Numerik",
-    type: "Deret huruf",
-    q: "Perhatikan deret huruf: D, G, K, N, … (A=1, B=2, …, Z=26) Huruf berikutnya adalah…",
-    options: [
-      "R",
-      "U",
-      "Q",
-      "S",
-      "T"
-    ],
-    k: "A",
-    image: null,
-    boss: null
-  },
-  {
-    id: 215,
-    code: "N14-03",
-    cat: "Numerik",
-    type: "Deret huruf",
-    q: "Perhatikan deret huruf: Z, X, V, T, … (A=1, B=2, …, Z=26) Huruf berikutnya adalah…",
-    options: [
-      "Q",
-      "T",
-      "R",
-      "P",
-      "S"
-    ],
-    k: "C",
-    image: null,
-    boss: null
-  },
-  {
     id: 216,
     code: "F1-01",
     cat: "Figural",
@@ -3707,7 +3372,7 @@
     code: "F1-03",
     cat: "Figural",
     type: "Serial",
-    q: "Perhatikan deret huruf pada gambar. Huruf apakah yang muncul berikutnya?",
+    q: "Perhatikan rangkaian huruf pada gambar. Huruf apakah yang muncul berikutnya?",
     options: [
       "H",
       "E",
@@ -4064,7 +3729,7 @@
     code: "F1-24",
     cat: "Figural",
     type: "Serial",
-    q: "Perhatikan deret huruf pada gambar berikut. Huruf apakah yang muncul berikutnya?",
+    q: "Perhatikan rangkaian huruf pada gambar berikut. Huruf apakah yang muncul berikutnya?",
     options: [
       "J",
       "H",
@@ -4081,7 +3746,7 @@
     code: "F1-25",
     cat: "Figural",
     type: "Serial",
-    q: "Deret huruf pada gambar melompat dua huruf setiap langkah. Huruf berikutnya adalah huruf apa?",
+    q: "Rangkaian huruf pada gambar melompat dua huruf setiap langkah. Huruf berikutnya adalah huruf apa?",
     options: [
       "H",
       "J",
@@ -4132,7 +3797,7 @@
     code: "F1-28",
     cat: "Figural",
     type: "Serial",
-    q: "Deret huruf pada gambar berjalan mundur dari akhir alfabet. Huruf berikutnya adalah huruf apa?",
+    q: "Rangkaian huruf pada gambar berjalan mundur dari akhir alfabet. Huruf berikutnya adalah huruf apa?",
     options: [
       "T",
       "W",
@@ -5148,40 +4813,6 @@
     boss: 2
   },
   {
-    id: 303,
-    code: "B2-03",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Nelayan : Jala = Petani : …",
-    options: [
-      "Pupuk",
-      "Traktor",
-      "Sawah",
-      "Cangkul",
-      "Padi"
-    ],
-    k: "D",
-    image: null,
-    boss: 2
-  },
-  {
-    id: 304,
-    code: "B2-04",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Panas : Berkeringat = Dingin : …",
-    options: [
-      "Selimut",
-      "Menggigil",
-      "Jaket",
-      "Demam",
-      "Salju"
-    ],
-    k: "B",
-    image: null,
-    boss: 2
-  },
-  {
     id: 305,
     code: "B2-05",
     cat: "Verbal",
@@ -5244,40 +4875,6 @@
       "Rabu",
       "Kamis",
       "Tidak dapat ditentukan"
-    ],
-    k: "A",
-    image: null,
-    boss: 2
-  },
-  {
-    id: 309,
-    code: "B2-09",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Pemerintah Kota X berencana membangun jalur sepeda untuk mengurangi kemacetan. Pernyataan manakah yang PALING menguatkan rencana tersebut?",
-    options: [
-      "Kota Y yang membangun jalur sepeda mengalami penurunan kemacetan 18% dalam setahun",
-      "Banyak warga Kota X memiliki sepeda",
-      "Jalur sepeda membutuhkan biaya perawatan",
-      "Beberapa warga lebih suka berjalan kaki",
-      "Kota X sudah memiliki banyak jalan raya"
-    ],
-    k: "A",
-    image: null,
-    boss: 2
-  },
-  {
-    id: 310,
-    code: "B2-10",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Minum kopi setiap pagi meningkatkan produktivitas kerja. Pernyataan manakah yang PALING melemahkan klaim tersebut?",
-    options: [
-      "Penelitian terkontrol menunjukkan produktivitas peminum kopi sama dengan bukan peminum kopi",
-      "Kopi mengandung kafein",
-      "Sebagian pekerja minum kopi dua kali sehari",
-      "Harga kopi naik tahun ini",
-      "Kopi dinikmati banyak orang"
     ],
     k: "A",
     image: null,
@@ -5471,23 +5068,6 @@
     boss: 2
   },
   {
-    id: 322,
-    code: "B2-22",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapakah nilai x? (1) 3x + 8 = 29. (2) x adalah bilangan genap.",
-    options: [
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup."
-    ],
-    k: "A",
-    image: null,
-    boss: 2
-  },
-  {
     id: 323,
     code: "B2-23",
     cat: "Numerik",
@@ -5535,40 +5115,6 @@
       "Tidak dapat ditentukan"
     ],
     k: "B",
-    image: null,
-    boss: 3
-  },
-  {
-    id: 326,
-    code: "B3-03",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Novel : Bab = Gedung : …",
-    options: [
-      "Atap",
-      "Lantai",
-      "Pintu",
-      "Jendela",
-      "Tangga"
-    ],
-    k: "B",
-    image: null,
-    boss: 3
-  },
-  {
-    id: 327,
-    code: "B3-04",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Jarum : Menjahit = Kuas : …",
-    options: [
-      "Warna",
-      "Cat",
-      "Kanvas",
-      "Melukis",
-      "Gambar"
-    ],
-    k: "D",
     image: null,
     boss: 3
   },
@@ -5637,40 +5183,6 @@
       "T"
     ],
     k: "B",
-    image: null,
-    boss: 3
-  },
-  {
-    id: 332,
-    code: "B3-09",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Larangan kantong plastik sekali pakai akan mengurangi sampah di laut. Pernyataan manakah yang PALING menguatkan argumen ini?",
-    options: [
-      "Banyak toko sudah menyediakan kantong kain",
-      "Sampah di laut juga berasal dari kapal",
-      "Harga kantong kain lebih mahal",
-      "Kota yang melarang kantong plastik mencatat penurunan sampah plastik di pantai sebesar 32% dalam dua tahun",
-      "Kantong plastik sulit terurai"
-    ],
-    k: "D",
-    image: null,
-    boss: 3
-  },
-  {
-    id: 333,
-    code: "B3-10",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Belajar kelompok selalu lebih efektif daripada belajar sendiri. Pernyataan manakah yang PALING melemahkan klaim tersebut?",
-    options: [
-      "Sebagian siswa justru lebih fokus saat belajar sendiri dan nilainya lebih tinggi",
-      "Belajar kelompok membutuhkan ruang",
-      "Beberapa siswa suka berdiskusi",
-      "Belajar sendiri membutuhkan disiplin",
-      "Kelompok belajar populer di kampus"
-    ],
-    k: "A",
     image: null,
     boss: 3
   },
@@ -5879,23 +5391,6 @@
     boss: 3
   },
   {
-    id: 346,
-    code: "B3-23",
-    cat: "Numerik",
-    type: "Mencari hasil yang sama",
-    q: "Manakah yang hasilnya sama dengan 2.880?",
-    options: [
-      "120 × 24",
-      "96 × 25",
-      "144 × 18",
-      "160 × 16",
-      "180 × 14"
-    ],
-    k: "A",
-    image: null,
-    boss: 3
-  },
-  {
     id: 347,
     code: "B4-01",
     cat: "Verbal",
@@ -5926,40 +5421,6 @@
       "Tidak dapat disimpulkan apakah Budi berolahraga teratur"
     ],
     k: "E",
-    image: null,
-    boss: 4
-  },
-  {
-    id: 349,
-    code: "B4-03",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Termometer : Suhu = Barometer : …",
-    options: [
-      "Kelembapan",
-      "Kecepatan angin",
-      "Tekanan udara",
-      "Curah hujan",
-      "Ketinggian"
-    ],
-    k: "C",
-    image: null,
-    boss: 4
-  },
-  {
-    id: 350,
-    code: "B4-04",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Jantung : Memompa darah = Ginjal : …",
-    options: [
-      "Menghasilkan urine",
-      "Menyimpan darah",
-      "Menyaring darah",
-      "Mengalirkan darah",
-      "Membersihkan paru-paru"
-    ],
-    k: "C",
     image: null,
     boss: 4
   },
@@ -6028,40 +5489,6 @@
       "Q"
     ],
     k: "E",
-    image: null,
-    boss: 4
-  },
-  {
-    id: 355,
-    code: "B4-09",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Sebuah kota melarang kendaraan bermotor di pusat kota pada akhir pekan dan mencatat penurunan polusi udara 15%. Wali kota mengklaim larangan itu yang menyebabkan penurunan polusi. Pernyataan manakah yang PALING menguatkan klaim wali kota?",
-    options: [
-      "Pada akhir pekan yang sama, kota tetangga tanpa larangan tidak mengalami penurunan polusi",
-      "Banyak warga mendukung larangan itu",
-      "Polusi udara berbahaya bagi kesehatan",
-      "Larangan itu mengurangi kemacetan",
-      "Warga kota sudah lama mengeluh soal polusi"
-    ],
-    k: "A",
-    image: null,
-    boss: 4
-  },
-  {
-    id: 356,
-    code: "B4-10",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Penelitian menemukan siswa yang membawa bekal dari rumah mendapat nilai lebih tinggi. Peneliti menyimpulkan bekal dari rumah menyebabkan nilai lebih tinggi. Pernyataan manakah yang PALING melemahkan kesimpulan ini?",
-    options: [
-      "Siswa yang membawa bekal umumnya berasal dari keluarga yang lebih memperhatikan pendidikan anaknya",
-      "Bekal dari rumah lebih sehat",
-      "Sebagian siswa tidak membawa bekal",
-      "Nilai siswa diukur tiap semester",
-      "Bekal dari rumah lebih murah"
-    ],
-    k: "A",
     image: null,
     boss: 4
   },
@@ -6145,23 +5572,6 @@
       "32",
       "144",
       "72"
-    ],
-    k: "E",
-    image: null,
-    boss: 4
-  },
-  {
-    id: 362,
-    code: "B4-16",
-    cat: "Numerik",
-    type: "Deret huruf",
-    q: "Perhatikan deret huruf: A, Z, C, X, E, V, G, … (A=1, B=2, …, Z=26) Huruf berikutnya adalah…",
-    options: [
-      "U",
-      "H",
-      "I",
-      "S",
-      "T"
     ],
     k: "E",
     image: null,
@@ -6270,23 +5680,6 @@
     boss: 4
   },
   {
-    id: 369,
-    code: "B4-23",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapakah luas sebuah persegi panjang? (1) Kelilingnya 56 cm. (2) Panjangnya 4 cm lebih dari lebarnya.",
-    options: [
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup."
-    ],
-    k: "D",
-    image: null,
-    boss: 4
-  },
-  {
     id: 370,
     code: "B5-01",
     cat: "Verbal",
@@ -6317,40 +5710,6 @@
       "Skor kredit Doni baik"
     ],
     k: "C",
-    image: null,
-    boss: 5
-  },
-  {
-    id: 372,
-    code: "B5-03",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Kalimat : Kata = Paragraf : …",
-    options: [
-      "Kata",
-      "Huruf",
-      "Bab",
-      "Teks",
-      "Kalimat"
-    ],
-    k: "E",
-    image: null,
-    boss: 5
-  },
-  {
-    id: 373,
-    code: "B5-04",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Panas : Memuai = Dingin : …",
-    options: [
-      "Membeku",
-      "Mengembun",
-      "Mengeras",
-      "Mengering",
-      "Menyusut"
-    ],
-    k: "E",
     image: null,
     boss: 5
   },
@@ -6419,40 +5778,6 @@
       "E"
     ],
     k: "D",
-    image: null,
-    boss: 5
-  },
-  {
-    id: 378,
-    code: "B5-09",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Sebuah perusahaan mengganti lampu kantor dengan lampu yang lebih terang dan produktivitas karyawan naik. Manajer mengklaim lampu yang lebih terang meningkatkan produktivitas. Pernyataan manakah yang PALING menguatkan klaim manajer?",
-    options: [
-      "Lampu baru lebih hemat listrik",
-      "Karyawan senang dengan suasana kantor baru",
-      "Produktivitas diukur setiap bulan",
-      "Karyawan yang bekerja di ruangan dengan lampu paling terang menunjukkan kenaikan produktivitas terbesar",
-      "Perusahaan itu sudah lama berdiri"
-    ],
-    k: "D",
-    image: null,
-    boss: 5
-  },
-  {
-    id: 379,
-    code: "B5-10",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Sebuah studi menemukan orang yang minum teh hijau setiap hari memiliki risiko penyakit jantung lebih rendah. Peneliti menyimpulkan teh hijau melindungi jantung. Pernyataan manakah yang PALING melemahkan kesimpulan peneliti?",
-    options: [
-      "Peminum teh hijau dalam studi itu juga lebih sering berolahraga dan makan sayur",
-      "Teh hijau mengandung antioksidan",
-      "Studi itu dilakukan selama lima tahun",
-      "Sebagian peserta tidak minum teh setiap hari",
-      "Teh hijau populer di Asia"
-    ],
-    k: "A",
     image: null,
     boss: 5
   },
@@ -6555,23 +5880,6 @@
       "481"
     ],
     k: "A",
-    image: null,
-    boss: 5
-  },
-  {
-    id: 386,
-    code: "B5-17",
-    cat: "Numerik",
-    type: "Deret huruf",
-    q: "Perhatikan deret huruf: A, C, F, J, O, … (A=1, B=2, …, Z=26) Huruf berikutnya adalah…",
-    options: [
-      "S",
-      "T",
-      "U",
-      "V",
-      "W"
-    ],
-    k: "C",
     image: null,
     boss: 5
   },
@@ -6746,23 +6054,6 @@
     boss: 2
   },
   {
-    id: 397,
-    code: "B2-28",
-    cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Amati kelima bangun pada gambar. Bangun manakah yang tidak sama dengan keempat bangun lainnya?",
-    options: [
-      "Gambar A",
-      "Gambar B",
-      "Gambar C",
-      "Gambar D",
-      "Gambar E"
-    ],
-    k: "C",
-    image: "figural-images/B2-28.svg",
-    boss: 2
-  },
-  {
     id: 398,
     code: "B2-29",
     cat: "Figural",
@@ -6862,23 +6153,6 @@
     ],
     k: "B",
     image: "figural-images/B3-27.svg",
-    boss: 3
-  },
-  {
-    id: 404,
-    code: "B3-28",
-    cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Kelima bangun pada gambar berikut hampir semuanya memiliki sifat yang sama. Bangun manakah yang berbeda?",
-    options: [
-      "Gambar A",
-      "Gambar B",
-      "Gambar C",
-      "Gambar D",
-      "Gambar E"
-    ],
-    k: "E",
-    image: "figural-images/B3-28.svg",
     boss: 3
   },
   {
@@ -6984,23 +6258,6 @@
     boss: 4
   },
   {
-    id: 411,
-    code: "B4-28",
-    cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Perhatikan kelima bangun pada gambar berikut. Pada empat bangun, bangun dalam memiliki sisi lebih sedikit daripada bangun luar. Bangun manakah yang berbeda dari yang lain?",
-    options: [
-      "Gambar A",
-      "Gambar B",
-      "Gambar C",
-      "Gambar D",
-      "Gambar E"
-    ],
-    k: "D",
-    image: "figural-images/B4-28.svg",
-    boss: 4
-  },
-  {
     id: 412,
     code: "B4-29",
     cat: "Figural",
@@ -7103,23 +6360,6 @@
     boss: 5
   },
   {
-    id: 418,
-    code: "B5-28",
-    cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Perhatikan kelima bangun pada gambar berikut. Pada empat bangun, jumlah titik di dalam sama dengan jumlah sisi dikurangi satu. Bangun manakah yang berbeda dari yang lain?",
-    options: [
-      "Gambar A",
-      "Gambar B",
-      "Gambar C",
-      "Gambar D",
-      "Gambar E"
-    ],
-    k: "E",
-    image: "figural-images/B5-28.svg",
-    boss: 5
-  },
-  {
     id: 419,
     code: "B5-29",
     cat: "Figural",
@@ -7188,40 +6428,6 @@
     boss: 1
   },
   {
-    id: 423,
-    code: "B1-03",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Sapu : Menyapu = Pel : …",
-    options: [
-      "Air",
-      "Lantai",
-      "Mengepel",
-      "Ember",
-      "Kain"
-    ],
-    k: "C",
-    image: null,
-    boss: 1
-  },
-  {
-    id: 424,
-    code: "B1-04",
-    cat: "Verbal",
-    type: "Analogi kata",
-    q: "Es : Dingin = Api : …",
-    options: [
-      "Kayu",
-      "Asap",
-      "Merah",
-      "Panas",
-      "Bara"
-    ],
-    k: "D",
-    image: null,
-    boss: 1
-  },
-  {
     id: 425,
     code: "B1-05",
     cat: "Verbal",
@@ -7286,40 +6492,6 @@
       "Kamis"
     ],
     k: "C",
-    image: null,
-    boss: 1
-  },
-  {
-    id: 429,
-    code: "B1-09",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Sekolah X berencana menambah jam olahraga untuk meningkatkan kebugaran siswa. Pernyataan manakah yang PALING menguatkan rencana tersebut?",
-    options: [
-      "Banyak siswa Sekolah X menyukai olahraga",
-      "Jam olahraga membutuhkan lapangan yang luas",
-      "Sebagian siswa lebih suka bermain gim",
-      "Sekolah Y yang menambah jam olahraga mencatat kebugaran siswanya meningkat dalam satu semester",
-      "Sekolah X sudah memiliki banyak kegiatan"
-    ],
-    k: "D",
-    image: null,
-    boss: 1
-  },
-  {
-    id: 430,
-    code: "B1-10",
-    cat: "Verbal",
-    type: "Penguat/pelemah argumen",
-    q: "Minum air putih yang cukup membuat tubuh tetap sehat. Pernyataan manakah yang PALING melemahkan klaim tersebut?",
-    options: [
-      "Air putih mudah didapat",
-      "Sebagian orang minum air putih tiga kali sehari",
-      "Air putih tidak mengandung gula",
-      "Banyak orang menyukai air putih",
-      "Penelitian menunjukkan orang yang minum cukup air putih sama sehatnya dengan orang yang kurang minum air putih"
-    ],
-    k: "E",
     image: null,
     boss: 1
   },
@@ -7511,23 +6683,6 @@
     boss: 1
   },
   {
-    id: 442,
-    code: "B1-22",
-    cat: "Numerik",
-    type: "Kecukupan data",
-    q: "Berapakah nilai x? (1) 2x + 6 = 18. (2) x lebih besar dari 5.",
-    options: [
-      "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.",
-      "Pernyataan (2) SAJA cukup, sedangkan pernyataan (1) SAJA tidak cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup, sedangkan SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (1) dan (2) TIDAK cukup."
-    ],
-    k: "B",
-    image: null,
-    boss: 1
-  },
-  {
     id: 443,
     code: "B1-23",
     cat: "Numerik",
@@ -7613,23 +6768,6 @@
     boss: 1
   },
   {
-    id: 448,
-    code: "B1-28",
-    cat: "Figural",
-    type: "Ketidaksamaan",
-    q: "Perhatikan kelima bangun berikut. Empat bangun memiliki jumlah sisi yang sama. Bangun manakah yang berbeda dari yang lain?",
-    options: [
-      "Gambar A",
-      "Gambar B",
-      "Gambar C",
-      "Gambar D",
-      "Gambar E"
-    ],
-    k: "C",
-    image: "figural-images/B1-28.svg",
-    boss: 1
-  },
-  {
     id: 449,
     code: "B1-29",
     cat: "Figural",
@@ -7662,6 +6800,873 @@
     k: "E",
     image: "figural-images/B1-30.svg",
     boss: 1
+  },
+  {
+    id: 451,
+    code: "V10-23",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Sebuah perusahaan bus antar kota melayani jalur satu arah antar stasiun P, Q, R, S, T, dan U. Jalur yang tersedia: (1) P ke Q dan P ke R. (2) Q ke R dan Q ke S. (3) R ke S dan R ke T. (4) S ke T dan S ke U. (5) T ke U. (6) Setiap rute dari P ke U tidak boleh melewati satu stasiun lebih dari satu kali. Banyak rute dari P ke U yang melewati tepat tiga stasiun lain adalah…",
+    options: [
+      "2 rute",
+      "3 rute",
+      "4 rute",
+      "5 rute",
+      "6 rute"
+    ],
+    k: "C",
+    image: null,
+    boss: null
+  },
+  {
+    id: 452,
+    code: "V10-24",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Delapan anak — Andi, Budi, Citra, Dewi, Eko, Fajar, Gita, dan Hana — duduk melingkar menghadap ke tengah pada kursi bernomor 1 sampai 8 searah jarum jam. Syaratnya: (1) Andi duduk di kursi nomor 1. (2) Eko duduk berhadapan dengan Andi. (3) Budi duduk di kursi tepat setelah Andi searah jarum jam. (4) Citra duduk di antara Budi dan Dewi. (5) Fajar duduk tepat di sebelah Eko. (6) Hana duduk berhadapan dengan Dewi. (7) Gita duduk di antara Fajar dan Hana. Siapa yang duduk berhadapan dengan Budi?",
+    options: [
+      "Citra",
+      "Dewi",
+      "Eko",
+      "Fajar",
+      "Gita"
+    ],
+    k: "D",
+    image: null,
+    boss: null
+  },
+  {
+    id: 453,
+    code: "V10-25",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Delapan orang — Budi, Citra, Dewi, Eko, Fajar, Gita, Hana, dan Indra — duduk mengelilingi meja persegi panjang: tiga kursi di sisi utara, tiga kursi di sisi selatan, satu kursi di ujung timur, dan satu kursi di ujung barat. Syaratnya: (1) Fajar duduk di ujung timur. (2) Gita duduk di sisi utara, tepat di tengah. (3) Budi berhadapan dengan Citra. (4) Dewi duduk di sebelah Hana. (5) Eko tidak duduk di sebelah Fajar. (6) Dewi tidak duduk di tengah sisi selatan. (7) Hana duduk di sisi selatan. (8) Indra duduk di ujung barat. (9) Budi duduk di sisi utara. Siapa yang duduk berhadapan dengan Gita?",
+    options: [
+      "Budi",
+      "Citra",
+      "Dewi",
+      "Eko",
+      "Hana"
+    ],
+    k: "E",
+    image: null,
+    boss: null
+  },
+  {
+    id: 454,
+    code: "V10-26",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Sebuah agen perjalanan menawarkan lima paket wisata. Paket A: Bali, naik pesawat, 3 hari, termasuk hotel, Rp2.500.000, berangkat Sabtu. Paket B: Yogyakarta, naik kereta, 2 hari, tanpa hotel, Rp1.200.000, berangkat Minggu. Paket C: Bandung, naik bus, 3 hari, termasuk hotel, Rp1.800.000, berangkat Sabtu. Paket D: Lombok, naik pesawat, 4 hari, termasuk hotel, Rp3.000.000, berangkat Sabtu. Paket E: Malang, naik kereta, 3 hari, termasuk hotel, Rp1.500.000, berangkat Sabtu. Rudi ingin paket dengan syarat: (1) tidak naik pesawat, (2) tepat 3 hari, (3) termasuk hotel, (4) harga di bawah Rp1.700.000, (5) berangkat hari Sabtu. Paket yang memenuhi semua syarat Rudi adalah…",
+    options: [
+      "Paket A — Bali",
+      "Paket B — Yogyakarta",
+      "Paket C — Bandung",
+      "Paket D — Lombok",
+      "Paket E — Malang"
+    ],
+    k: "E",
+    image: null,
+    boss: null
+  },
+  {
+    id: 455,
+    code: "V10-27",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Sebuah perusahaan bus antar kota melayani jalur satu arah antar stasiun P, Q, R, S, T, dan U. Jalur yang tersedia: (1) P ke Q dan P ke R. (2) Q ke R. (3) R ke S. (4) S ke T dan S ke U. (5) T ke U. (6) Jalur S ke T sedang ditutup untuk perbaikan sehingga tidak dapat dilewati. (7) Setiap rute dari P ke U tidak boleh melewati satu stasiun lebih dari satu kali. Stasiun mana saja yang dilewati oleh SEMUA rute dari P ke U?",
+    options: [
+      "Q saja",
+      "R saja",
+      "S saja",
+      "T saja",
+      "R dan S"
+    ],
+    k: "E",
+    image: null,
+    boss: null
+  },
+  {
+    id: 456,
+    code: "V10-28",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Tujuh anak — Andi, Budi, Citra, Dewi, Eko, Fajar, dan Gita — duduk berurutan dari kiri ke kanan pada posisi 1 sampai 7. Syaratnya: (1) Andi duduk di ujung kiri. (2) Gita duduk di ujung kanan. (3) Budi duduk bersebelahan dengan Citra. (4) Dewi duduk di tengah (posisi 4). (5) Eko duduk di sebelah kanan Fajar. (6) Fajar duduk di sebelah Dewi. (7) Budi tidak duduk di posisi 2. Siapa yang duduk di posisi 5 dari kiri?",
+    options: [
+      "Budi",
+      "Citra",
+      "Eko",
+      "Fajar",
+      "Gita"
+    ],
+    k: "D",
+    image: null,
+    boss: null
+  },
+  {
+    id: 457,
+    code: "N1-23",
+    cat: "Numerik",
+    type: "Berhitung (selisih kuadrat, pecahan istimewa, persen/diskon)",
+    q: "Sebuah televisi seharga Rp640.000 diberi diskon 25%, lalu diskon 20% dari harga setelah diskon pertama, lalu diskon 10% lagi dari harga setelah diskon kedua. Setelah itu, harga tersebut dikenai pajak 10%. Berapa harga akhir televisi itu?",
+    options: [
+      "Rp316.800",
+      "Rp345.600",
+      "Rp380.160",
+      "Rp422.400",
+      "Rp288.000"
+    ],
+    k: "C",
+    image: null,
+    boss: null
+  },
+  {
+    id: 458,
+    code: "N1-24",
+    cat: "Numerik",
+    type: "Berhitung (selisih kuadrat, pecahan istimewa, persen/diskon)",
+    q: "Hasil dari 4.827² − 4.826 × 4.828 adalah…",
+    options: [
+      "0",
+      "1",
+      "2",
+      "4.827",
+      "9.653"
+    ],
+    k: "B",
+    image: null,
+    boss: null
+  },
+  {
+    id: 459,
+    code: "N1-25",
+    cat: "Numerik",
+    type: "Berhitung (selisih kuadrat, pecahan istimewa, persen/diskon)",
+    q: "Hasil dari (4 1/2 − 2 2/3) × 6/5 + 3/4 ÷ 1/8 adalah…",
+    options: [
+      "2,2",
+      "7,3",
+      "8,2",
+      "9,4",
+      "2,37"
+    ],
+    k: "C",
+    image: null,
+    boss: null
+  },
+  {
+    id: 460,
+    code: "N1-26",
+    cat: "Numerik",
+    type: "Berhitung (selisih kuadrat, pecahan istimewa, persen/diskon)",
+    q: "Hasil dari 3.645 × 3.643 − 3.644² + 5 adalah…",
+    options: [
+      "3",
+      "4",
+      "5",
+      "−1",
+      "0"
+    ],
+    k: "B",
+    image: null,
+    boss: null
+  },
+  {
+    id: 461,
+    code: "N1-27",
+    cat: "Numerik",
+    type: "Berhitung (selisih kuadrat, pecahan istimewa, persen/diskon)",
+    q: "Sebuah sepatu seharga Rp750.000 diberi diskon 30%, lalu diskon 20% dari harga setelah diskon pertama, lalu diskon 25% lagi dari harga setelah diskon kedua. Berapa harga sepatu setelah ketiga diskon itu?",
+    options: [
+      "Rp187.500",
+      "Rp315.000",
+      "Rp420.000",
+      "Rp525.000",
+      "Rp375.000"
+    ],
+    k: "B",
+    image: null,
+    boss: null
+  },
+  {
+    id: 462,
+    code: "N2-05",
+    cat: "Numerik",
+    type: "Deret angka tambah/kurang",
+    q: "Perhatikan deret: 2, 7, 1, 10, 0, 13, −1, 16, … Angka berikutnya adalah…",
+    options: [
+      "−2",
+      "−1",
+      "14",
+      "18",
+      "−4"
+    ],
+    k: "A",
+    image: null,
+    boss: null
+  },
+  {
+    id: 463,
+    code: "N3-04",
+    cat: "Numerik",
+    type: "Deret angka kali/bagi",
+    q: "Perhatikan deret: 2, 6, 24, 120, 720, 5.040, 40.320, … Angka berikutnya adalah…",
+    options: [
+      "322.560",
+      "362.880",
+      "282.240",
+      "362.088",
+      "403.200"
+    ],
+    k: "B",
+    image: null,
+    boss: null
+  },
+  {
+    id: 464,
+    code: "N5-04",
+    cat: "Numerik",
+    type: "Deret angka selang-seling/lompat pola",
+    q: "Perhatikan deret: 5, 40, 11, 34, 23, 28, 47, 22, … Angka berikutnya adalah…",
+    options: [
+      "95",
+      "16",
+      "89",
+      "94",
+      "46"
+    ],
+    k: "A",
+    image: null,
+    boss: null
+  },
+  {
+    id: 465,
+    code: "N7-23",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Diketahui p = 7 dan q = 11. Kuantitas P: 4p + 3q. Kuantitas Q: 5q + p. Manakah pernyataan yang benar?",
+    options: [
+      "P lebih besar daripada Q",
+      "P sama dengan Q",
+      "Q lebih besar daripada P",
+      "Tidak dapat ditentukan",
+      "P dua kali Q"
+    ],
+    k: "C",
+    image: null,
+    boss: null
+  },
+  {
+    id: 466,
+    code: "N7-24",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Diketahui a = 24 dan b = 36. Kuantitas P: a/6 + b/4. Kuantitas Q: b/6 + a/4. Manakah pernyataan yang benar?",
+    options: [
+      "P lebih besar daripada Q",
+      "P sama dengan Q",
+      "Q lebih besar daripada P",
+      "Tidak dapat ditentukan",
+      "Q dua kali P"
+    ],
+    k: "A",
+    image: null,
+    boss: null
+  },
+  {
+    id: 467,
+    code: "N7-25",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Tabel berikut menunjukkan nilai rata-rata Matematika dan IPA empat kelas. Kelas A: Matematika 78, IPA 84. Kelas B: Matematika 82, IPA 79. Kelas C: Matematika 85, IPA 80. Kelas D: Matematika 76, IPA 88. Kelas mana yang rata-rata gabungan kedua mata pelajaran itu tertinggi?",
+    options: [
+      "Kelas A",
+      "Kelas B",
+      "Kelas C",
+      "Kelas D",
+      "Kelas A dan Kelas D sama"
+    ],
+    k: "C",
+    image: null,
+    boss: null
+  },
+  {
+    id: 468,
+    code: "N7-26",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Tabel berikut menunjukkan penjualan (unit) empat toko pada bulan Januari dan Maret. Toko P: Januari 240, Maret 360. Toko Q: Januari 310, Maret 410. Toko R: Januari 180, Maret 320. Toko S: Januari 290, Maret 400. Toko mana yang kenaikan penjualannya tertinggi?",
+    options: [
+      "Toko P",
+      "Toko Q",
+      "Toko R",
+      "Toko S",
+      "Toko P dan Toko Q sama"
+    ],
+    k: "C",
+    image: null,
+    boss: null
+  },
+  {
+    id: 469,
+    code: "N7-27",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Tabel berikut menunjukkan enam peserta seleksi dengan nilai tes, pengalaman kerja, dan usia. Andi: nilai 85, pengalaman 4 tahun, usia 28 tahun. Budi: nilai 92, pengalaman 2 tahun, usia 25 tahun. Citra: nilai 78, pengalaman 5 tahun, usia 27 tahun. Dewi: nilai 88, pengalaman 3 tahun, usia 32 tahun. Eko: nilai 81, pengalaman 6 tahun, usia 29 tahun. Fajar: nilai 95, pengalaman 1 tahun, usia 24 tahun. Syarat lolos: nilai minimal 80 DAN pengalaman minimal 3 tahun DAN usia maksimal 30 tahun. Berapa peserta yang memenuhi ketiga syarat itu?",
+    options: [
+      "1 peserta",
+      "2 peserta",
+      "3 peserta",
+      "4 peserta",
+      "5 peserta"
+    ],
+    k: "B",
+    image: null,
+    boss: null
+  },
+  {
+    id: 470,
+    code: "N7-28",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Sebuah proyek pembangunan 3 rumah selesai dalam 20 hari oleh 12 pekerja. Berapa hari yang dibutuhkan 8 pekerja dengan kemampuan sama untuk membangun 5 rumah?",
+    options: [
+      "30 hari",
+      "40 hari",
+      "45 hari",
+      "50 hari",
+      "90 hari"
+    ],
+    k: "D",
+    image: null,
+    boss: null
+  },
+  {
+    id: 471,
+    code: "B1-03",
+    cat: "Verbal",
+    type: "Silogisme: Jika–Maka — Silogisme Hipotetis",
+    q: "Jika Rudi mengembalikan buku tepat waktu, ia tidak dikenai denda. Jika ia tidak dikenai denda, ia boleh meminjam buku lagi. Hari ini Rudi tidak boleh meminjam buku lagi. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Rudi mengembalikan buku tepat waktu",
+      "Rudi tidak mengembalikan buku tepat waktu",
+      "Rudi tidak dikenai denda",
+      "Tidak dapat disimpulkan",
+      "Rudi boleh meminjam buku lagi"
+    ],
+    k: "B",
+    image: null,
+    boss: 1
+  },
+  {
+    id: 472,
+    code: "B1-04",
+    cat: "Verbal",
+    type: "Silogisme: Semua + Sebagian",
+    q: "Premis 1: Semua anggota klub catur adalah siswa berprestasi. Premis 2: Sebagian siswa berprestasi mengikuti olimpiade matematika. Premis 3: Sebagian peserta olimpiade matematika mendapat piagam penghargaan. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Sebagian anggota klub catur mengikuti olimpiade matematika",
+      "Sebagian anggota klub catur mendapat piagam penghargaan",
+      "Sebagian siswa berprestasi mendapat piagam penghargaan",
+      "Semua peserta olimpiade matematika adalah siswa berprestasi",
+      "Tidak dapat disimpulkan"
+    ],
+    k: "E",
+    image: null,
+    boss: 1
+  },
+  {
+    id: 473,
+    code: "B1-09",
+    cat: "Verbal",
+    type: "Penalaran induktif",
+    q: "Sebuah restoran mencatat bahwa dari 200 pelanggan yang memesan menu baru, 160 orang kembali lagi dalam sebulan. Pemilik restoran menyimpulkan bahwa menu baru pasti membuat semua pelanggan kembali lagi. Kelemahan utama kesimpulan ini adalah…",
+    options: [
+      "Jumlah pelanggan yang dicatat terlalu sedikit untuk menarik kesimpulan apa pun",
+      "Menu baru itu harganya terlalu mahal",
+      "Sampel hanya mencakup pelanggan yang memesan menu baru, bukan seluruh pelanggan restoran",
+      "Pencatatan hanya dilakukan selama satu bulan",
+      "Tidak ada pelanggan yang mengeluh tentang menu baru"
+    ],
+    k: "C",
+    image: null,
+    boss: 1
+  },
+  {
+    id: 474,
+    code: "B1-10",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Lima kota — A, B, C, D, dan E — dihubungkan oleh jalan satu arah sebagai berikut: A → B, A → C, B → C, B → D, C → D, C → E, D → E. Berapa rute berbeda dari kota A ke kota E yang melewati kota C?",
+    options: [
+      "2 rute",
+      "4 rute",
+      "5 rute",
+      "3 rute",
+      "6 rute"
+    ],
+    k: "B",
+    image: null,
+    boss: 1
+  },
+  {
+    id: 475,
+    code: "B1-22",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Diketahui x = 47 dan y = 53. P = x² + y²; Q = 2xy − 36. Hubungan P dan Q adalah…",
+    options: [
+      "P < Q",
+      "P = Q",
+      "P > Q",
+      "P = 2Q",
+      "Tidak dapat ditentukan"
+    ],
+    k: "C",
+    image: null,
+    boss: 1
+  },
+  {
+    id: 476,
+    code: "B2-03",
+    cat: "Verbal",
+    type: "Silogisme: Jika–Maka — Silogisme Hipotetis",
+    q: "Jika nilai IPK Sinta di atas 3,50, ia mendapat beasiswa prestasi. Jika ia mendapat beasiswa prestasi, ia dibebaskan dari biaya SPP semester ini. Semester ini nilai IPK Sinta 3,80. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Sinta tidak dibebaskan dari biaya SPP",
+      "Sinta tidak mendapat beasiswa prestasi",
+      "Tidak dapat disimpulkan",
+      "Sinta dibebaskan dari biaya SPP semester ini",
+      "Nilai IPK Sinta di bawah 3,50"
+    ],
+    k: "D",
+    image: null,
+    boss: 2
+  },
+  {
+    id: 477,
+    code: "B2-04",
+    cat: "Verbal",
+    type: "Silogisme: Tidak ada + Semua",
+    q: "Premis 1: Tidak ada anggota koperasi yang menunggak iuran. Premis 2: Semua pengurus koperasi adalah anggota koperasi. Premis 3: Semua bendahara adalah pengurus koperasi. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Tidak ada bendahara yang menunggak iuran",
+      "Sebagian bendahara menunggak iuran",
+      "Semua pengurus koperasi menunggak iuran",
+      "Tidak dapat disimpulkan",
+      "Semua anggota koperasi adalah pengurus koperasi"
+    ],
+    k: "A",
+    image: null,
+    boss: 2
+  },
+  {
+    id: 478,
+    code: "B2-09",
+    cat: "Verbal",
+    type: "Penalaran induktif",
+    q: "Jumlah pengunjung sebuah perpustakaan tercatat sebagai berikut: Senin 80 orang, Selasa 95 orang, Rabu 110 orang, Kamis 125 orang — naik 15 orang setiap hari. Pustakawan memperkirakan jumlah pengunjung hari Jumat dan Sabtu dengan pola yang sama. Pernyataan yang paling tepat tentang perkiraan itu adalah…",
+    options: [
+      "Jumlah pengunjung hari Sabtu pasti 155 orang",
+      "Kenaikan itu membuktikan bahwa hari dalam seminggu menyebabkan pengunjung bertambah",
+      "Perkiraan untuk hari Jumat lebih dapat diandalkan daripada perkiraan untuk hari Sabtu karena lebih dekat dengan data yang diamati",
+      "Perpustakaan itu pasti tutup pada hari Minggu",
+      "Kenaikan 15 orang per hari berlaku untuk semua perpustakaan"
+    ],
+    k: "C",
+    image: null,
+    boss: 2
+  },
+  {
+    id: 479,
+    code: "B2-10",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Delapan anak — A, B, C, D, E, F, G, dan H — duduk melingkar menghadap ke tengah. Diketahui: (1) A duduk berhadapan dengan E. (2) B duduk tepat di samping A. (3) F duduk berhadapan dengan B. (4) C duduk di antara B dan D. (5) G duduk berhadapan dengan C. (6) H duduk di antara G dan A. Siapa yang duduk berhadapan dengan D?",
+    options: [
+      "F",
+      "G",
+      "B",
+      "H",
+      "Tidak dapat ditentukan"
+    ],
+    k: "D",
+    image: null,
+    boss: 2
+  },
+  {
+    id: 480,
+    code: "B2-22",
+    cat: "Numerik",
+    type: "Berhitung (selisih kuadrat, pecahan istimewa, persen/diskon)",
+    q: "Sebuah televisi seharga Rp4.800.000 dijual dengan diskon 20%, lalu mendapat diskon tambahan 25% dari harga setelah diskon pertama, kemudian diskon lagi 10% dari harga setelah diskon kedua. Harga akhir televisi adalah…",
+    options: [
+      "Rp2.592.000",
+      "Rp2.160.000",
+      "Rp2.880.000",
+      "Rp2.400.000",
+      "Rp3.456.000"
+    ],
+    k: "A",
+    image: null,
+    boss: 2
+  },
+  {
+    id: 481,
+    code: "B3-03",
+    cat: "Verbal",
+    type: "Silogisme: Jika–Maka — Silogisme Hipotetis",
+    q: "Jika karyawan lulus pelatihan dasar, ia boleh mengikuti pelatihan lanjutan. Jika ia mengikuti pelatihan lanjutan, ia mendapat sertifikat keahlian. Jika ia mendapat sertifikat keahlian, ia dipromosikan. Tahun ini Budi tidak dipromosikan. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Budi tidak lulus pelatihan dasar",
+      "Budi mendapat sertifikat keahlian",
+      "Budi mengikuti pelatihan lanjutan",
+      "Budi dipromosikan",
+      "Tidak dapat disimpulkan"
+    ],
+    k: "A",
+    image: null,
+    boss: 3
+  },
+  {
+    id: 482,
+    code: "B3-04",
+    cat: "Verbal",
+    type: "Silogisme: Disjungtif / Atau",
+    q: "Setiap siswa yang lulus harus memilih salah satu: beasiswa, magang, atau kerja. Tahun ini program magang ditutup sehingga tidak ada siswa yang memilih magang. Budi lulus tahun ini dan ia tidak memilih beasiswa. Pilihan Budi adalah…",
+    options: [
+      "Beasiswa",
+      "Magang",
+      "Kerja",
+      "Tidak dapat ditentukan",
+      "Beasiswa atau magang"
+    ],
+    k: "C",
+    image: null,
+    boss: 3
+  },
+  {
+    id: 483,
+    code: "B3-09",
+    cat: "Verbal",
+    type: "Penalaran induktif",
+    q: "Di 20 sekolah yang disurvei, sekolah yang perpustakaannya buka lebih lama cenderung memiliki nilai ujian lebih tinggi. Seorang pengamat menyimpulkan bahwa membuka perpustakaan lebih lama menyebabkan nilai ujian naik. Kelemahan utama kesimpulan ini adalah…",
+    options: [
+      "Data itu membuktikan perpustakaan yang buka lebih lama menyebabkan nilai naik",
+      "Data hanya menunjukkan hubungan antara keduanya; bisa ada faktor lain, misalnya dana sekolah, yang memengaruhi keduanya",
+      "Semua sekolah harus membuka perpustakaan selama 24 jam",
+      "Nilai ujian sama sekali tidak berhubungan dengan perpustakaan",
+      "Perpustakaan tidak berpengaruh apa pun terhadap nilai ujian"
+    ],
+    k: "B",
+    image: null,
+    boss: 3
+  },
+  {
+    id: 484,
+    code: "B3-10",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Rudi ingin membeli satu dari lima laptop berikut. Syaratnya: (1) RAM 16 GB; (2) SSD 512 GB; (3) berat ringan; (4) jika layarnya 15,6 inci, harganya harus di bawah Rp12.000.000. Spesifikasinya: Laptop P: RAM 16 GB, SSD 512 GB, layar 15,6 inci, ringan, Rp13.000.000. Laptop Q: RAM 16 GB, SSD 256 GB, layar 14 inci, ringan, Rp9.000.000. Laptop R: RAM 8 GB, SSD 512 GB, layar 14 inci, ringan, Rp8.000.000. Laptop S: RAM 16 GB, SSD 512 GB, layar 15,6 inci, berat, Rp11.000.000. Laptop T: RAM 16 GB, SSD 512 GB, layar 14 inci, ringan, Rp10.000.000. Laptop mana yang memenuhi semua syarat Rudi?",
+    options: [
+      "Laptop P",
+      "Laptop Q",
+      "Laptop R",
+      "Laptop S",
+      "Laptop T"
+    ],
+    k: "E",
+    image: null,
+    boss: 3
+  },
+  {
+    id: 485,
+    code: "B3-23",
+    cat: "Numerik",
+    type: "Soal cerita (kecepatan/jarak, tabungan, perbandingan senilai/berbalik nilai, umur)",
+    q: "Dari 120 karyawan sebuah perusahaan, 70 orang mengikuti pelatihan A, 60 orang mengikuti pelatihan B, dan 50 orang mengikuti pelatihan C. Sebanyak 30 orang mengikuti pelatihan A dan B, 25 orang mengikuti pelatihan A dan C, 20 orang mengikuti pelatihan B dan C, dan 10 orang mengikuti ketiga pelatihan itu. Berapa karyawan yang tidak mengikuti pelatihan apa pun?",
+    options: [
+      "5 orang",
+      "10 orang",
+      "15 orang",
+      "0 orang",
+      "20 orang"
+    ],
+    k: "A",
+    image: null,
+    boss: 3
+  },
+  {
+    id: 486,
+    code: "B4-03",
+    cat: "Verbal",
+    type: "Silogisme: Jika–Maka — Silogisme Hipotetis",
+    q: "Jika mesin dirawat secara berkala, mesin jarang rusak. Jika mesin jarang rusak, biaya perawatan menjadi rendah. Bulan ini mesin di pabrik itu sering rusak. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Mesin dirawat secara berkala",
+      "Biaya perawatan bulan ini rendah",
+      "Mesin jarang rusak bulan ini",
+      "Tidak dapat disimpulkan",
+      "Mesin tidak dirawat secara berkala"
+    ],
+    k: "E",
+    image: null,
+    boss: 4
+  },
+  {
+    id: 487,
+    code: "B4-04",
+    cat: "Verbal",
+    type: "Silogisme: Sebagian + Semua",
+    q: "Premis 1: Sebagian karyawan divisi Pemasaran mendapat bonus akhir tahun. Premis 2: Semua penerima bonus diundang ke jamuan penghargaan. Premis 3: Semua undangan jamuan penghargaan menerima plakat. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Semua karyawan divisi Pemasaran menerima plakat",
+      "Semua penerima plakat adalah karyawan divisi Pemasaran",
+      "Tidak ada karyawan divisi Pemasaran yang menerima plakat",
+      "Sebagian karyawan divisi Pemasaran menerima plakat",
+      "Tidak dapat disimpulkan"
+    ],
+    k: "D",
+    image: null,
+    boss: 4
+  },
+  {
+    id: 488,
+    code: "B4-09",
+    cat: "Verbal",
+    type: "Penalaran induktif",
+    q: "Selama 10 tahun terakhir, setiap kali tim A bermain di kandang, tim A selalu menang — total 48 pertandingan kandang tanpa satu kekalahan pun. Seorang komentator berkata bahwa tim A tidak akan pernah kalah di kandang. Pernyataan yang paling tepat tentang klaim komentator itu adalah…",
+    options: [
+      "Tim A pasti menang di semua laga kandang berikutnya",
+      "Rekor 48 kemenangan membuktikan tim A tidak mungkin kalah di kandang",
+      "Tim A pasti kalah pada laga kandang berikutnya",
+      "Data masa lalu mendukung harapan tim A menang, tetapi tidak menjamin kemenangan berikutnya",
+      "Hasil 48 laga kandang itu tidak ada artinya sama sekali"
+    ],
+    k: "D",
+    image: null,
+    boss: 4
+  },
+  {
+    id: 489,
+    code: "B4-10",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Delapan orang duduk mengelilingi meja persegi panjang: empat orang di sisi utara (dari barat ke timur) dan empat orang di sisi selatan (dari barat ke timur), sehingga setiap orang berhadapan dengan satu orang di sisi seberang. Diketahui: (1) Rina duduk di ujung barat sisi utara. (2) Budi duduk di sisi utara, di antara Rina dan Sinta. (3) Eka berhadapan dengan Budi. (4) Dedi duduk di ujung barat sisi selatan. (5) Fajar duduk tepat di samping Eka. (6) Agus duduk di ujung timur sisi utara. (7) Hana berhadapan dengan Agus. Siapa yang duduk berhadapan dengan Sinta?",
+    options: [
+      "Dedi",
+      "Eka",
+      "Fajar",
+      "Hana",
+      "Tidak dapat ditentukan"
+    ],
+    k: "C",
+    image: null,
+    boss: 4
+  },
+  {
+    id: 490,
+    code: "B4-16",
+    cat: "Numerik",
+    type: "Deret angka selang-seling/lompat pola",
+    q: "Perhatikan deret: 3, 5, 9, 11, 27, 23, 81, 47, … Angka berikutnya adalah…",
+    options: [
+      "95",
+      "243",
+      "191",
+      "162",
+      "486"
+    ],
+    k: "B",
+    image: null,
+    boss: 4
+  },
+  {
+    id: 491,
+    code: "B4-23",
+    cat: "Numerik",
+    type: "Perbandingan kuantitatif",
+    q: "Perhatikan tabel kinerja enam karyawan berikut. Andi: nilai 85, masa kerja 6 tahun, gaji Rp7.500.000. Budi: nilai 78, masa kerja 8 tahun, gaji Rp8.000.000. Citra: nilai 92, masa kerja 4 tahun, gaji Rp6.500.000. Dedi: nilai 88, masa kerja 7 tahun, gaji Rp9.000.000. Eka: nilai 81, masa kerja 5 tahun, gaji Rp7.000.000. Fajar: nilai 75, masa kerja 9 tahun, gaji Rp8.500.000. P adalah banyak karyawan dengan nilai minimal 80 dan masa kerja minimal 5 tahun. Q adalah banyak karyawan dengan gaji minimal Rp8.000.000. Hubungan P dan Q adalah…",
+    options: [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Tidak dapat ditentukan"
+    ],
+    k: "C",
+    image: null,
+    boss: 4
+  },
+  {
+    id: 492,
+    code: "B5-03",
+    cat: "Verbal",
+    type: "Silogisme: Jika–Maka — Silogisme Hipotetis",
+    q: "Jika warga membayar pajak tepat waktu, kas desa bertambah. Jika kas desa bertambah, jalan desa diperbaiki. Jika jalan desa diperbaiki, akses ke pasar menjadi lancar. Tahun ini jalan desa tidak diperbaiki. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Kas desa bertambah tahun ini",
+      "Akses ke pasar menjadi lancar",
+      "Warga tidak membayar pajak tepat waktu",
+      "Jalan desa diperbaiki tahun ini",
+      "Tidak dapat disimpulkan"
+    ],
+    k: "C",
+    image: null,
+    boss: 5
+  },
+  {
+    id: 493,
+    code: "B5-04",
+    cat: "Verbal",
+    type: "Silogisme: Semua + Sebagian",
+    q: "Premis 1: Semua mahasiswa kedokteran adalah mahasiswa. Premis 2: Sebagian mahasiswa kedokteran mengikuti program pertukaran pelajar. Kesimpulan yang paling tepat adalah…",
+    options: [
+      "Semua mahasiswa mengikuti program pertukaran pelajar",
+      "Sebagian mahasiswa mengikuti program pertukaran pelajar",
+      "Sebagian mahasiswa kedokteran bukan mahasiswa",
+      "Tidak dapat disimpulkan",
+      "Semua mahasiswa kedokteran mengikuti program pertukaran pelajar"
+    ],
+    k: "B",
+    image: null,
+    boss: 5
+  },
+  {
+    id: 494,
+    code: "B5-09",
+    cat: "Verbal",
+    type: "Penalaran induktif",
+    q: "Dari 30 toko yang disurvei, 27 toko melaporkan penjualan naik setelah memasang papan nama baru, sedangkan 3 toko justru melaporkan penjualan turun. Pemilik waralaba menyimpulkan bahwa papan nama baru menaikkan penjualan di semua toko. Pernyataan yang paling tepat tentang kesimpulan itu adalah…",
+    options: [
+      "Semua toko pasti mengalami kenaikan penjualan",
+      "Papan nama baru terbukti tidak berpengaruh terhadap penjualan",
+      "Tiga toko yang turun membuktikan papan nama baru merugikan penjualan",
+      "Data mendukung bahwa papan nama baru cenderung menaikkan penjualan, tetapi tidak untuk semua toko",
+      "Survei terhadap 30 toko terlalu sedikit untuk menarik kesimpulan apa pun"
+    ],
+    k: "D",
+    image: null,
+    boss: 5
+  },
+  {
+    id: 495,
+    code: "B5-10",
+    cat: "Verbal",
+    type: "Analitis",
+    q: "Enam peserta — P, Q, R, S, T, dan U — mengikuti lomba masak dan mendapat peringkat 1 sampai 6 tanpa seri. Diketahui: (1) P berperingkat lebih baik daripada Q. (2) R berperingkat tepat setelah P. (3) S berperingkat di antara Q dan T. (4) U berperingkat terakhir. (5) T berperingkat lebih baik daripada S. (6) R berperingkat lebih baik daripada T. Siapa yang berperingkat ketiga?",
+    options: [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+    ],
+    k: "E",
+    image: null,
+    boss: 5
+  },
+  {
+    id: 496,
+    code: "B5-17",
+    cat: "Numerik",
+    type: "Deret angka bertingkat",
+    q: "Perhatikan deret: 1.250, 1.283, 1.352, 1.469, 1.646, … Angka berikutnya adalah…",
+    options: [
+      "1.895",
+      "1.883",
+      "1.859",
+      "1.823",
+      "1.907"
+    ],
+    k: "A",
+    image: null,
+    boss: 5
+  },
+  {
+    id: 497,
+    code: "B1-28",
+    cat: "Figural",
+    type: "Serial",
+    q: "Perhatikan pola pada gambar. Gambar manakah yang tepat sebagai lanjutan?",
+    options: [
+      "Segi enam dengan 5 titik di dalamnya",
+      "Segi tujuh dengan 7 titik di dalamnya",
+      "Segi enam dengan 7 titik di dalamnya",
+      "Segi enam dengan 9 titik di dalamnya",
+      "Segi lima dengan 7 titik di dalamnya"
+    ],
+    k: "C",
+    image: "figural-images/B1-28.svg",
+    boss: 1
+  },
+  {
+    id: 498,
+    code: "B2-28",
+    cat: "Figural",
+    type: "Analogi gambar",
+    q: "Perhatikan analogi gambar berikut. Gambar manakah yang melengkapi analogi ini?",
+    options: [
+      "Segi enam putih dengan lingkaran kecil di dalamnya",
+      "Segi enam hitam dengan lingkaran kecil di dalamnya",
+      "Segi lima hitam dengan lingkaran kecil di dalamnya",
+      "Segi enam hitam dengan segitiga kecil di dalamnya",
+      "Segi tujuh hitam dengan lingkaran kecil di dalamnya"
+    ],
+    k: "B",
+    image: "figural-images/B2-28.svg",
+    boss: 2
+  },
+  {
+    id: 499,
+    code: "B3-28",
+    cat: "Figural",
+    type: "Penalaran matriks",
+    q: "Perhatikan pola pada matriks 3x3 berikut. Isi apakah yang melengkapi kotak kosong itu?",
+    options: [
+      "2 bintang di sudut kiri atas dan kanan atas",
+      "2 bintang di sudut kiri atas dan kiri bawah",
+      "2 bintang di sudut kanan atas dan kanan bawah",
+      "2 bintang di sudut kiri bawah dan kanan bawah",
+      "2 bintang di sudut kiri atas dan kanan bawah"
+    ],
+    k: "B",
+    image: "figural-images/B3-28.svg",
+    boss: 3
+  },
+  {
+    id: 500,
+    code: "B4-28",
+    cat: "Figural",
+    type: "Serial",
+    q: "Perhatikan pola pada gambar. Gambar manakah yang tepat sebagai lanjutan?",
+    options: [
+      "Segi enam dengan panah menghadap ke kiri",
+      "Segi enam dengan panah menghadap ke kanan atas",
+      "Segi lima dengan panah menghadap ke kiri",
+      "Segi enam dengan panah menghadap ke bawah",
+      "Segi enam dengan panah menghadap ke kanan"
+    ],
+    k: "A",
+    image: "figural-images/B4-28.svg",
+    boss: 4
+  },
+  {
+    id: 501,
+    code: "B5-28",
+    cat: "Figural",
+    type: "Analogi gambar",
+    q: "Perhatikan analogi gambar berikut. Gambar manakah yang melengkapi analogi ini?",
+    options: [
+      "Segi enam hitam dengan 2 lingkaran kecil di dalamnya",
+      "Segi enam putih dengan 3 lingkaran kecil di dalamnya",
+      "Segi lima hitam dengan 3 lingkaran kecil di dalamnya",
+      "Segi enam hitam dengan 3 lingkaran kecil di dalamnya",
+      "Segi tujuh hitam dengan 3 lingkaran kecil di dalamnya"
+    ],
+    k: "D",
+    image: "figural-images/B5-28.svg",
+    boss: 5
   }
 ];
 });

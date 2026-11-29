@@ -1,9 +1,9 @@
 /* Master CPNS 2026 — logika aplikasi (offline penuh; TIU + TWK + TKP).
    Kunci jawaban dipakai HANYA di dalam fungsi gradeFor() untuk menghitung
-   nilai; kunci tidak pernah ditulis ke layar mana pun. Pengecualian yang
-   disengaja: contoh soal di MATERI belajar (materi.js, materi-twk-tkp.js)
-   memang dibahas lengkap dengan jawabannya — itu contoh belajar yang
-   BERBEDA dari soal latihan, bukan kunci soal latihan. */
+   nilai; kunci tidak pernah ditulis ke layar mana pun. (v2.8: kartu
+   "Materi Belajar" di layar detail tingkat menu Ujian dihapus — materi
+   hanya ada di menu Materi; berkas materi.js / materi-twk-tkp.js tidak
+   lagi dibaca aplikasi.) */
 (function () {
   'use strict';
 
@@ -59,12 +59,12 @@
   var MC_SERVER_URL_KEY = 'mc_server_url'; // override URL server (untuk pengujian)
   var MC_PRICE_NORMAL = 59000;
   var MC_PRICE_STRIKE = 99000;
-  var MC_PAY_WAIT_TEXT = 'Menunggu konfirmasi aktivasi maks. 10 menit.';
+  var MC_PAY_WAIT_TEXT = 'Menunggu konfirmasi aktivasi sekitar 1 menit.';
   var MC_PROOF_MAX_BYTES = 2 * 1024 * 1024; // bukti transfer maks 2 MB
   var MC_NET_ERROR = 'Tidak dapat terhubung ke server aktivasi. Periksa internetmu lalu coba lagi.';
   var MC_ERROR_TEXT = {
     'KODE_TIDAK_DIKENAL': 'Kode promo tidak dikenal. Periksa lagi kodenya.',
-    'BELUM_BAYAR': 'Pembayaran belum terkonfirmasi. Selesaikan pembayaran dulu, lalu tunggu konfirmasi maks. 10 menit.',
+    'BELUM_BAYAR': 'Pembayaran belum terkonfirmasi. Selesaikan pembayaran dulu, lalu tunggu konfirmasi sekitar 1 menit.',
     'KUOTA_HABIS': 'Kuota untuk kode promo ini sudah habis.',
     'EMAIL_SUDAH_TERDAFTAR': 'Email ini sudah terdaftar. Silakan masuk.',
     'KODE_BERBEDA': 'Kode promo tidak sesuai dengan pembayaran yang dideklarasikan.',
@@ -182,6 +182,9 @@
   /* Status pendaftaran yang sedang berjalan di tab Daftar. */
   var mcReg = { price: MC_PRICE_NORMAL, promoCode: '', payStatus: 'none', payEmail: '', payTimer: null, proofDataUrl: null, proofName: '' };
   var mcForgotEmail = '';
+  /* Lupa Password dibuka dari Profil (ganti kata sandi, pengguna sudah
+     login): kembali ke Profil bila batal/berhasil, bukan ke Masuk. */
+  var mcForgotFromProfile = false;
 
   function mcUpdatePriceUI() {
     var box = document.getElementById('reg-price');
@@ -194,6 +197,12 @@
       box.appendChild(s);
       box.appendChild(document.createTextNode(' '));
       box.appendChild(b);
+      /* "untuk selamanya" ikut dibangun ulang di sini — kalau tidak,
+         innerHTML = '' di atas akan menghapus <small> statis di HTML. */
+      box.appendChild(document.createTextNode(' '));
+      var sm = document.createElement('small');
+      sm.textContent = 'untuk selamanya';
+      box.appendChild(sm);
     }
     var qr = document.getElementById('reg-pay-qr');
     if (qr) qr.style.display = mcReg.price === 0 ? 'none' : 'block';
@@ -393,7 +402,7 @@
     if (pass.length < 6) { mcSetMsg(document.getElementById('reg-msg'), 'Password minimal 6 karakter.', 'error'); return; }
     if (pass !== pass2) { mcSetMsg(document.getElementById('reg-msg'), 'Konfirmasi password tidak sama.', 'error'); return; }
     if (mcReg.payStatus !== 'confirmed') {
-      mcSetMsg(document.getElementById('reg-msg'), 'Selesaikan pembayaran dulu, lalu tunggu konfirmasi maks. 10 menit.', 'error');
+      mcSetMsg(document.getElementById('reg-msg'), 'Selesaikan pembayaran dulu, lalu tunggu konfirmasi sekitar 1 menit.', 'error');
       return;
     }
     mcSetMsg(document.getElementById('reg-msg'), 'Mendaftarkan...', 'info');
@@ -463,24 +472,25 @@
       return '';
     }
   }
-  /* Daftar akun trial dari form Daftar (email + password yang diisi). */
+  /* Daftar akun trial dari tab Coba Gratis (email + password yang diisi
+     di form trial). Satu trial per email + per perangkat (server-side). */
   function mcDoTrialStart() {
-    var email = (document.getElementById('reg-email').value || '').trim().toLowerCase();
-    var pass = document.getElementById('reg-password').value || '';
-    var pass2 = document.getElementById('reg-password2').value || '';
-    if (!mcValidEmail(email)) { mcSetMsg(document.getElementById('reg-msg'), 'Masukkan alamat email yang benar, contoh: nama@gmail.com', 'error'); return; }
-    if (pass.length < 6) { mcSetMsg(document.getElementById('reg-msg'), 'Password minimal 6 karakter.', 'error'); return; }
-    if (pass !== pass2) { mcSetMsg(document.getElementById('reg-msg'), 'Konfirmasi password tidak sama.', 'error'); return; }
-    mcSetMsg(document.getElementById('reg-msg'), 'Mendaftarkan trial gratis 1 hari...', 'info');
-    mcSetBusy('btn-trial', true);
+    var email = (document.getElementById('trial-email').value || '').trim().toLowerCase();
+    var pass = document.getElementById('trial-password').value || '';
+    var pass2 = document.getElementById('trial-password2').value || '';
+    if (!mcValidEmail(email)) { mcSetMsg(document.getElementById('trial-msg'), 'Masukkan alamat email yang benar, contoh: nama@gmail.com', 'error'); return; }
+    if (pass.length < 6) { mcSetMsg(document.getElementById('trial-msg'), 'Password minimal 6 karakter.', 'error'); return; }
+    if (pass !== pass2) { mcSetMsg(document.getElementById('trial-msg'), 'Konfirmasi password tidak sama.', 'error'); return; }
+    mcSetMsg(document.getElementById('trial-msg'), 'Mendaftarkan trial gratis 1 hari...', 'info');
+    mcSetBusy('btn-trial-start', true);
     mcApi('/api/trial/start', 'POST', { email: email, password: pass, deviceId: mcGetDeviceId() }).then(function (d) {
       Auth.session = { email: d.email || email, token: d.token, packages: d.packages || ['TIU'], trial: d.trial === true, trialExpiresAt: d.trialExpiresAt || null };
       mcSaveSession(Auth.session);
-      mcSetMsg(document.getElementById('reg-msg'), '', '');
+      mcSetMsg(document.getElementById('trial-msg'), '', '');
       mcEnterApp();
     }).catch(function (err) {
-      mcSetMsg(document.getElementById('reg-msg'), mcErrorText(err), 'error', err.code === 'NETWORK' ? mcDoTrialStart : null);
-    }).then(function () { mcSetBusy('btn-trial', false); });
+      mcSetMsg(document.getElementById('trial-msg'), mcErrorText(err), 'error', err.code === 'NETWORK' ? mcDoTrialStart : null);
+    }).then(function () { mcSetBusy('btn-trial-start', false); });
   }
   /* Teks sisa waktu trial (tampilan saja — tidak mengunci). */
   function mcTrialRemainingText() {
@@ -539,6 +549,12 @@
       box.appendChild(s);
       box.appendChild(document.createTextNode(' '));
       box.appendChild(b);
+      /* "untuk selamanya" ikut dibangun ulang di sini — kalau tidak,
+         innerHTML = '' di atas akan menghapus <small> statis di HTML. */
+      box.appendChild(document.createTextNode(' '));
+      var sm = document.createElement('small');
+      sm.textContent = 'untuk selamanya';
+      box.appendChild(sm);
     }
     var qr = document.getElementById('lock-pay-qr');
     if (qr) qr.style.display = mcLock.price === 0 ? 'none' : 'block';
@@ -732,6 +748,34 @@
     showScreen('auth');
     mcSetMsg(document.getElementById('reg-msg'), 'Akun trial \u2014 bayar Rp59.000 untuk lanjut tanpa batas waktu. Progresmu tetap tersimpan.', 'info');
   }
+  /* Buka Lupa Password dari Profil (ganti kata sandi): email akun sudah
+     terisi otomatis. TIDAK ada endpoint ganti password langsung — dipakai
+     ulang alur reset yang sudah ada (kode reset lewat DM). */
+  function mcOpenForgotFromProfile() {
+    if (!Auth.session) return;
+    mcForgotFromProfile = true;
+    var em = document.getElementById('forgot-email');
+    if (em) em.value = Auth.session.email || '';
+    document.getElementById('forgot-reset-box').style.display = 'none';
+    document.getElementById('forgot-code').value = '';
+    document.getElementById('forgot-newpass').value = '';
+    var m = document.getElementById('forgot-msg'); if (m) m.style.display = 'none';
+    var back = document.getElementById('btn-forgot-back');
+    if (back) back.textContent = '\u2039 Kembali ke Profil';
+    showScreen('forgot');
+  }
+  /* Tombol kembali di layar Lupa Password: ke Profil bila datang dari
+     Profil, ke Masuk bila datang dari layar Masuk (perilaku lama). */
+  function mcCloseForgotBack() {
+    if (mcForgotFromProfile) {
+      mcForgotFromProfile = false;
+      var back = document.getElementById('btn-forgot-back');
+      if (back) back.textContent = 'Kembali ke Masuk';
+      showScreen('profile');
+    } else {
+      showScreen('auth'); mcSwitchAuthTab('login');
+    }
+  }
   function mcDoForgotRequest() {
     var email = (document.getElementById('forgot-email').value || '').trim().toLowerCase();
     if (!mcValidEmail(email)) { mcSetMsg(document.getElementById('forgot-msg'), 'Masukkan alamat email yang benar, contoh: nama@gmail.com', 'error'); return; }
@@ -759,6 +803,15 @@
       document.getElementById('forgot-reset-box').style.display = 'none';
       document.getElementById('forgot-code').value = '';
       document.getElementById('forgot-newpass').value = '';
+      if (mcForgotFromProfile) {
+        mcForgotFromProfile = false;
+        var back = document.getElementById('btn-forgot-back');
+        if (back) back.textContent = 'Kembali ke Masuk';
+        showScreen('profile');
+        var pm = document.getElementById('profile-name-msg');
+        if (pm) { pm.textContent = 'Password berhasil diubah.'; pm.style.display = 'block'; }
+        return;
+      }
       mcSwitchAuthTab('login');
       var loginEmail = document.getElementById('login-email');
       if (loginEmail) loginEmail.value = email;
@@ -784,17 +837,20 @@
     mcSwitchAuthTab('login');
   }
   function mcSwitchAuthTab(tab) {
-    var loginOn = tab === 'login';
     var tl = document.getElementById('auth-tab-login');
     var tr = document.getElementById('auth-tab-register');
-    if (tl) tl.classList.toggle('on', loginOn);
-    if (tr) tr.classList.toggle('on', !loginOn);
+    var tt = document.getElementById('auth-tab-trial');
+    if (tl) tl.classList.toggle('on', tab === 'login');
+    if (tr) tr.classList.toggle('on', tab === 'register');
+    if (tt) tt.classList.toggle('on', tab === 'trial');
     var pl = document.getElementById('auth-panel-login');
     var pr = document.getElementById('auth-panel-register');
-    if (pl) pl.style.display = loginOn ? 'block' : 'none';
-    if (pr) pr.style.display = loginOn ? 'none' : 'block';
-    if (loginOn) mcStopPayPoll();
-    else if (mcReg.payStatus === 'pending') mcStartPayPoll();
+    var pt = document.getElementById('auth-panel-trial');
+    if (pl) pl.style.display = tab === 'login' ? 'block' : 'none';
+    if (pr) pr.style.display = tab === 'register' ? 'block' : 'none';
+    if (pt) pt.style.display = tab === 'trial' ? 'block' : 'none';
+    if (tab === 'register' && mcReg.payStatus === 'pending') mcStartPayPoll();
+    else mcStopPayPoll();
   }
   /* Masuk ke aplikasi setelah login/daftar: sembunyikan layar
      otentikasi, tampilkan Beranda. Belajar jalan OFFLINE penuh. */
@@ -882,9 +938,10 @@
     }
     on('auth-tab-login', 'click', function () { mcSwitchAuthTab('login'); });
     on('auth-tab-register', 'click', function () { mcSwitchAuthTab('register'); });
+    on('auth-tab-trial', 'click', function () { mcSwitchAuthTab('trial'); });
     on('btn-login', 'click', mcDoLogin);
     on('btn-register', 'click', mcDoRegister);
-    on('btn-trial', 'click', mcDoTrialStart);
+    on('btn-trial-start', 'click', mcDoTrialStart);
     on('btn-trial-banner-pay', 'click', mcShowPayUpgrade);
     on('btn-lock-promo', 'click', mcLockApplyPromo);
     on('btn-lock-declare', 'click', mcLockDeclare);
@@ -912,10 +969,10 @@
         mcSetMsg(document.getElementById('reg-msg'), 'Email diubah. Periksa lagi status pembayaran untuk email ini.', 'info');
       }
     });
-    on('link-forgot', 'click', function () { showScreen('forgot'); });
+    on('link-forgot', 'click', function () { mcForgotFromProfile = false; var back = document.getElementById('btn-forgot-back'); if (back) back.textContent = 'Kembali ke Masuk'; showScreen('forgot'); });
     on('btn-forgot-request', 'click', mcDoForgotRequest);
     on('btn-forgot-reset', 'click', mcDoForgotReset);
-    on('btn-forgot-back', 'click', function () { showScreen('auth'); mcSwitchAuthTab('login'); });
+    on('btn-forgot-back', 'click', mcCloseForgotBack);
     on('btn-logout', 'click', mcDoLogout);
     enterOn('login-password', mcDoLogin);
     enterOn('login-email', mcDoLogin);
@@ -972,12 +1029,13 @@
      Tiap jalur punya: bank soal sendiri, level + bos sendiri, progres
      sendiri, bank Soal yang Salah sendiri, riwayat sendiri, dan
      simulasi CAT sendiri. TIDAK PERNAH digabung antar jalur.
-     - TIU: 10 level + 5 bos, benar x 5, PG 80, 450 soal.
+     - TIU: 10 level + 5 bos, benar x 5, PG 80, 450 soal (300 level + 150 bos).
      - TWK: 5 level + 5 bos, benar x 5, PG 65, 300 soal.
      - TKP: 6 level + 5 bos, tiap jawaban dinilai skor opsinya 1-5,
        PG 166 HANYA untuk simulasi CAT 45 soal (maks 225); bos TKP
        (30 soal, maks 150) lulus HANYA dengan nilai SEMPURNA 150.
-       Bos TIU/TWK juga lulus hanya dengan nilai sempurna 150.
+       Bos TIU lulus hanya dengan nilai sempurna (maks 150).
+       Bos TWK juga lulus hanya dengan nilai sempurna 150.
      ID soal bertabrakan antar jalur (TIU 1..450, TWK 1..300,
      TKP 1..330), jadi pelacak per-soal memakai kunci gabungan:
      TIU memakai id polos (kompatibel data lama), TWK/TKP memakai
@@ -1083,8 +1141,9 @@
     });
   }
   /* Gelar bertingkat (DIKUNCI Bos 2026-11-26): satu gelar per bos, hanya
-     untuk nilai SEMPURNA (30/30) di bos itu. Tiap bos = 30 soal baru
-     (B1-01..B5-30). */
+     untuk nilai SEMPURNA (semua soal benar) di bos itu. Tiap bos TIU =
+     soal baru (B1/B2/B3/B5 = 24 soal, B4 = 23 soal setelah penghapusan
+     6 subtype di luar kisi-kisi 2026-11-30); bos TWK/TKP tetap 30 soal. */
   var BOSS_TITLES = { 1: 'Ahli TIU', 2: 'Spesialis TIU', 3: 'Pakar TIU', 4: 'Guru TIU', 5: 'Master TIU' };
   var BOSS_TITLES_TWK = { 1: 'Ahli TWK', 2: 'Spesialis TWK', 3: 'Pakar TWK', 4: 'Guru TWK', 5: 'Master TWK' };
   var BOSS_TITLES_TKP = { 1: 'Ahli TKP', 2: 'Spesialis TKP', 3: 'Pakar TKP', 4: 'Guru TKP', 5: 'Master TKP' };
@@ -1104,30 +1163,35 @@
     var m = /-(\d+)$/.exec(String(q.code || ''));
     return m ? parseInt(m[1], 10) : q.id;
   }
-  /* Set soal satu bos, urut B?-01..B?-30. Tiap bos = 30 soal baru
-     (field boss = 1..5, code B1-01..B5-30). */
+  /* Set soal satu bos, urut B?-01..B?-30. Tiap bos = soal baru
+     (field boss = 1..5; jumlah soal per bos mengikuti bank — TIU 23-24). */
   function bossQuestionsOf(questions, tier) {
     return questions.filter(function (q) { return q.boss === tier; })
       .slice().sort(function (a, b) { return bossNumOf(a) - bossNumOf(b); });
   }
   /* Gerbang berurutan SEMPURNA: Bos 1 butuh 10 level nilai 100;
-     Bos N (N>1) butuh Bos N-1 sempurna (30/30). bossScores: {tier: skor}. */
+     Bos N (N>1) butuh Bos N-1 sempurna (semua soal benar). bossScores: {tier: skor}. */
   function bossUnlockedTier(tier, best, bossScores, questions, tb, track) {
     track = track || 'TIU';
     if (tier === 1) return bossUnlocked(best, questions, tb, track);
     if (tier < 2 || tier > 5) return false;
     var prev = (bossScores || {})[tier - 1];
-    return prev === 150;
+    // Sempurna = skor maks bos sebelumnya (jumlah soal bos itu x 5;
+    // TIU 150, TWK/TKP 150 (angka lama TIU 120/115 historis, sebelum 2026-11-30). Dipakai >= supaya skor sempurna lama
+    // (150 dari bos 30 soal sebelum 2026-11-30) tetap membuka bos
+    // berikutnya — sama seperti levelPerfect yang memakai >=.
+    var prevMax = bossQuestionsOf(questions, tier - 1).length * 5;
+    return prevMax > 0 && prev >= prevMax;
   }
-  /* Gelar untuk satu hasil bos: hanya bila mode simulasi, 30 soal, 30/30. */
-  /* Gelar untuk satu hasil bos: hanya bila mode simulasi, 30 soal, 30/30,
-     DAN set yang dikerjakan adalah set bos asli ('bosN') pada jalur yang
-     benar. PENJAGA simSet (LOCKED): set campuran ('campuran') atau
-     simulasi CAT ('sim-TIU' dst.) TIDAK PERNAH memberi gelar — nilai
-     sempurna di sana tidak membuka bos dan tidak memberi gelar.
-     simSet undefined = pemanggilan lama (QA v3): perilaku lama dipertahankan. */
+  /* Gelar untuk satu hasil bos: hanya bila mode simulasi, nilai sempurna
+     (skor = maks set itu), DAN set yang dikerjakan adalah set bos asli
+     ('bosN') pada jalur yang benar. PENJAGA simSet (LOCKED): set campuran
+     ('campuran') atau simulasi CAT ('sim-TIU' dst.) TIDAK PERNAH memberi
+     gelar — nilai sempurna di sana tidak membuka bos dan tidak memberi
+     gelar. simSet undefined = pemanggilan lama (QA v3): perilaku lama
+     dipertahankan. */
   function titleForBossResult(tier, origin, mode, score, max, simSet, track) {
-    if (origin !== 'exam' || mode !== 'exam' || max !== 150 || score !== 150) return null;
+    if (origin !== 'exam' || mode !== 'exam' || max <= 0 || score !== max) return null;
     if (simSet !== undefined && simSet !== 'bos' + tier) return null;
     if (track !== undefined && TRACK_ORDER.indexOf(track) === -1) return null;
     return bossTitleFor(track || 'TIU', tier);
@@ -1146,9 +1210,9 @@
     if (exam && exam.mode === 'repair') exam.optOrder = buildRepairOptionOrder(exam.set);
     return exam;
   }
-  /* Gelar hanya untuk level bos yang diselesaikan SEMPURNA (30/30 benar). */
+  /* Gelar hanya untuk level bos yang diselesaikan SEMPURNA (semua soal benar). */
   function shouldAwardTitle(origin, score, max) {
-    return origin === 'exam' && max === 150 && score === 150;
+    return origin === 'exam' && max > 0 && score === max;
   }
   var PASSING = 80;
   var EXAM_SECONDS = 30 * 60;
@@ -1176,6 +1240,26 @@
     try { localStorage.setItem(SKD_BEST_LS_KEY, JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
   }
   function skdGold() { var b = loadSkdBest(); return !!(b && b.total >= 500); }
+  /* ---------- TRY OUT Nasional (110 soal, 100 menit) ----------
+     Cermin Simulasi SKD, set soal sendiri dari tryout-questions.js
+     (TRYOUT_QUESTIONS). TIDAK DIKUNCI (keputusan Bos 2026-11-30):
+     kartu/submenu/startTryout tanpa gate progres apa pun — meniru
+     mekanisme tidak-terkunci SKD. TIDAK memberi gelar Master CPNS /
+     bingkai emas (keputusan default, BLUEPRINT §10 — gelar tetap
+     milik SKD/Bos 5). Best disimpan dengan rincian per cakupan supaya
+     layar Ranking Try Out Fase 1 bisa menampilkannya. */
+  var TRYOUT_SECONDS = 100 * 60;
+  var TRYOUT_BEST_LS_KEY = 'tiu_tryout_best_v1';
+  function loadTryoutBest() {
+    try {
+      var raw = localStorage.getItem(TRYOUT_BEST_LS_KEY);
+      if (raw) { var o = JSON.parse(raw); if (o && typeof o.total === 'number') return o; }
+    } catch (e) { /* abaikan */ }
+    return null;
+  }
+  function saveTryoutBest(b) {
+    try { localStorage.setItem(TRYOUT_BEST_LS_KEY, JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
+  }
   /* ---------- Bingkai Bos 5 (keputusan Bos 2026-11-28, dikunci) ----------
      Gelar Master CPNS lewat Bos 5 (mengalahkan Bos 5 ketiga jalur
      TIU+TWK+TKP, track 'ALL') mendapat bingkai SAFIR sendiri — JELAS
@@ -1205,6 +1289,12 @@
   function skdBank() {
     try {
       if (typeof SKD_QUESTIONS !== 'undefined') return SKD_QUESTIONS;
+    } catch (e) { /* abaikan */ }
+    return [];
+  }
+  function tryoutBank() {
+    try {
+      if (typeof TRYOUT_QUESTIONS !== 'undefined') return TRYOUT_QUESTIONS;
     } catch (e) { /* abaikan */ }
     return [];
   }
@@ -1336,6 +1426,74 @@
     }
   }
 
+  /* ---------- Ranking TRY OUT Nasional — FASE 1 (lokal/jujur) ----------
+     Ranking nasional LIVE tidak bisa dibuat tanpa redeploy server
+     (BLUEPRINT §6): TIDAK ADA endpoint Try Out di server, dan endpoint
+     SKD (/api/skd/submit, /api/skd/ranking) DILARANG dipakai untuk
+     Try Out — akan meracuni Ranking SKD + dinilai dengan kunci yang
+     salah. Fase 1: fungsi ini murni membaca localStorage
+     (tiu_tryout_best_v1) — skor terbaik sendiri + teks "segera hadir",
+     TANPA daftar peserta / angka peringkat palsu / request jaringan.
+     Fase 2 (butuh persetujuan Bos + redeploy): isi fungsi ini beralih
+     ke GET /api/tryout/ranking + kirim pending via POST
+     /api/tryout/submit (pola loadSkdRanking, ganti nama saja).
+     Jawaban ujian pertama disimpan lokal di tiu_tryout_pending_v1
+     sebagai bekal Fase 2 — JANGAN dikirim ke mana pun di Fase 1. */
+  var TRYOUT_PENDING_LS_KEY = 'tiu_tryout_pending_v1';
+  var tryoutRankingReturn = 'mastery'; // layar kembali dari Ranking Try Out
+  function tryoutLoadPending() {
+    try {
+      var raw = localStorage.getItem(TRYOUT_PENDING_LS_KEY);
+      if (raw) { var o = JSON.parse(raw); if (o && typeof o === 'object') return o; }
+    } catch (e) { /* abaikan */ }
+    return null;
+  }
+  function tryoutSavePending(answers) {
+    /* Hanya jawaban ujian PERTAMA yang boleh tertunda; jangan timpa
+       jawaban pertama yang sedang menunggu (bekal Fase 2). */
+    try {
+      if (localStorage.getItem(TRYOUT_PENDING_LS_KEY)) return;
+      localStorage.setItem(TRYOUT_PENDING_LS_KEY, JSON.stringify(answers || {}));
+    } catch (e) { /* abaikan */ }
+  }
+  function tryoutClearPending() {
+    try { localStorage.removeItem(TRYOUT_PENDING_LS_KEY); } catch (e) { /* abaikan */ }
+  }
+  function loadTryoutRanking() {
+    var list = $('ranking-tryout-list');
+    var totalEl = $('ranking-tryout-total');
+    var note = $('ranking-tryout-note');
+    if (!list) return;
+    function setNote(t) {
+      if (!note) return;
+      note.style.display = t ? 'block' : 'none';
+      note.textContent = t || '';
+    }
+    var best = loadTryoutBest();
+    if (totalEl) totalEl.textContent = '';
+    list.innerHTML = '';
+    if (!best) {
+      setNote('Belum ada skor Try Out. Kerjakan Try Out dulu!');
+      return;
+    }
+    setNote('Peringkat nasional Try Out segera hadir \u2014 saat ini hanya skor terbaikmu yang tersimpan di perangkat ini.');
+    var twk = (typeof best.twk === 'number') ? best.twk : null;
+    var tiu = (typeof best.tiu === 'number') ? best.tiu : null;
+    var tkp = (typeof best.tkp === 'number') ? best.tkp : null;
+    var div = document.createElement('div');
+    div.className = 'rank-row mine';
+    var who = (Auth.session && Auth.session.email) ? esc(Auth.session.email) : 'Kamu';
+    div.innerHTML = '<span class="rank-pos">&#127942;</span>' +
+      '<span class="rank-who"><b>' + who + '</b> (kamu)' +
+      ((twk !== null && tiu !== null && tkp !== null)
+        ? '<span>TWK ' + twk + ' &middot; TIU ' + tiu + ' &middot; TKP ' + tkp + '</span>'
+        : '<span>Try Out Nasional &middot; 110 soal</span>') +
+      '<span class="rank-mine">Skor terbaik Try Out Nasional</span></span>' +
+      '<span class="rank-score">' + best.total + '</span>';
+    list.appendChild(div);
+    if (totalEl) totalEl.textContent = 'Skor terbaik: ' + best.total + ' / 550';
+  }
+
   /* ---------- Jalur Penguasaan: 10 sub-materi (KepmenPANRB 674/2026) ---------- */
   var MASTERY_ORDER = [
     { key: 'silogisme', name: 'Silogisme' },
@@ -1353,17 +1511,18 @@
   /* Pemetaan subtype soal (field `type`) ke sub-materi jalur penguasaan.
      Sengaja toleran terhadap label lama v1 (mis. 'Silogisme', 'Deret Angka',
      'Analogi Gambar') dan label baru dari JSON ('Silogisme: Semua + Semua',
-     'Deret angka bertingkat'). 'Analogi kata' dan 'Ketidaksamaan' tidak
-     masuk jalur ini — keduanya tetap ada di Latihan per Jenis Soal. */
+     'Deret angka bertingkat'). Enam subtype di luar kisi-kisi Kepmen 674/2026
+     dihapus dari bank 2026-11-30 (daftarnya di REMOVAL-6-TIPE-DI-LUAR-KISI.md),
+     jadi tidak ada lagi pemetaan untuk keenamnya di bawah ini. */
   function masteryOf(type) {
     var t = String(type == null ? '' : type).toLowerCase();
     if (t.indexOf('silogisme') === 0) return 'silogisme';
     if (t === 'penalaran induktif') return 'induktif';
-    if (t === 'analitis' || t === 'penguat/pelemah argumen') return 'analitis';
-    if (t.indexOf('berhitung') === 0 || t === 'mencari hasil yang sama') return 'berhitung';
-    if (t.indexOf('deret angka') === 0 || t === 'deret fibonacci' || t === 'deret huruf' ||
+    if (t === 'analitis') return 'analitis';
+    if (t.indexOf('berhitung') === 0) return 'berhitung';
+    if (t.indexOf('deret angka') === 0 || t === 'deret fibonacci' ||
         t === 'deret/pola dalam tabel') return 'deret';
-    if (t === 'perbandingan kuantitatif' || t === 'kecukupan data') return 'perbandingan';
+    if (t === 'perbandingan kuantitatif') return 'perbandingan';
     if (t.indexOf('soal cerita') === 0) return 'cerita';
     if (t === 'serial') return 'serial';
     if (t === 'analogi gambar') return 'analogi';
@@ -1407,8 +1566,8 @@
     return groups;
   }
   function masteryQuestionsOf(questions, key) {
-    // Soal bos (boss = 1..5) TIDAK masuk jalur penguasaan: tiap sub-materi
-    // tetap tepat 30 soal, dan skor maks tiap level tetap 150.
+    // Soal bos (boss = 1..5) TIDAK masuk jalur penguasaan. Skor maks tiap
+    // level = jumlah soal level itu x 5 (30 soal per level).
     return questions.filter(function (q) { return masteryOf(q.type) === key && !q.boss; })
       .slice().sort(function (a, b) { return a.id - b.id; });
   }
@@ -1621,7 +1780,7 @@
      opsinya 1-5 (field scores), kosong 0; "benar" = opsi terbaik (k,
      skor 5); lulus simulasi CAT bila skor >= 166 (hanya bermakna untuk
      45 soal, maks 225). Lulus BOS tidak memakai pass ini — bos lulus
-     hanya dengan nilai SEMPURNA 150 (diatur di submitExam). */
+     hanya dengan nilai SEMPURNA (semua soal benar; diatur di submitExam). */
   function gradeFor(track, questions, answers) {
     var correct = 0, wrong = 0, blank = 0, wrongIds = [];
     var score = 0;
@@ -1708,6 +1867,7 @@
       hasTitle: hasTitle, hasMasterCpns: hasMasterCpns, wrongBankTrackOf: wrongBankTrackOf,
       isMasterBoss: isMasterBoss, homeFrame: homeFrame, skdGold: skdGold, skdMaskEmail: skdMaskEmail,
       trackBank: trackBank, gradeSkd: gradeSkd, SKD_SECONDS: SKD_SECONDS, SKD_PG: SKD_PG,
+      TRYOUT_SECONDS: TRYOUT_SECONDS,
       WRONG_LS_KEY: WRONG_LS_KEY, TYPEBEST_LS_KEY: TYPEBEST_LS_KEY };
   }
 
@@ -1873,6 +2033,7 @@
       scopes.push({ key: tr === 'TIU' ? 'simulasi' : tr + ':simulasi', name: tr + ' · Simulasi CAT ' + tr });
     });
     scopes.push({ key: 'SKD', name: 'Simulasi SKD (110 soal)' });
+    scopes.push({ key: 'TRYOUT', name: 'Try Out Nasional (110 soal)' });
     scopes.forEach(function (s) {
       var ids = wb[s.key] || [];
       if (ids.length === 0) return;
@@ -1906,14 +2067,23 @@
       startSession(skdQs, skdQs, 'repair', 'skd', { track: 'TIU' });
       return;
     }
+    /* Try Out Nasional: soalnya dari bank Try Out sendiri (nomor
+       1-110) — scope terpisah dari SKD supaya perbaikan Try Out tidak
+       memakai soal SKD (id keduanya 1-110 dan bertabrakan). */
+    if (scope === 'TRYOUT') {
+      var toQs = tryoutBank().filter(function (q) { return ids.indexOf(q.id) !== -1; });
+      if (toQs.length === 0) return;
+      startSession(toQs, toQs, 'repair', 'tryout', { track: 'TRYOUT' });
+      return;
+    }
     var bank = trackQuestionsOf(track);
     var qs = ids.map(function (id) {
       return bank.filter(function (q) { return q.id === id; })[0];
     }).filter(function (q) { return !!q; });
     if (qs.length === 0) return;
     if (trackOrderOf(track).some(function (m) { return m.key === skey; })) {
-      // Perbaiki di bank sub-materi: nilai penuh 30 soal dihitung dari
-      // jawaban awal yang tersimpan + perbaikan di bank ini.
+      // Perbaiki di bank sub-materi: nilai penuh (semua soal sub-materi)
+      // dihitung dari jawaban awal yang tersimpan + perbaikan di bank ini.
       var full = trackLevelQuestions(track, skey);
       var base = (loadAnswers()[scope]) || (loadAnswers()[skey]) || {};
       if (Object.keys(base).length === 0) {
@@ -1945,7 +2115,9 @@
        Lupa Password yang boleh tampil; sesudah login layar otentikasi
        tidak bisa dibuka lagi (kecuali lewat Keluar). */
     if (!Auth.isLoggedIn() && name !== 'auth' && name !== 'forgot') name = 'auth';
-    if (Auth.isLoggedIn() && (name === 'auth' || name === 'forgot') && !mcUpgradeMode) name = 'home';
+    /* Lupa Password boleh tampil saat login HANYA bila dibuka dari Profil
+       (ganti kata sandi) — kalau tidak, pengguna login diarahkan ke Beranda. */
+    if (Auth.isLoggedIn() && (name === 'auth' || (name === 'forgot' && !mcForgotFromProfile)) && !mcUpgradeMode) name = 'home';
     /* Saat trial terkunci, semua navigasi tetap di layar terkunci
        sampai bayar + terkonfirmasi (dibuka lewat mcTrialUpgrade). */
     if (mcTrialLocked && name !== 'trial-locked') name = 'trial-locked';
@@ -1966,46 +2138,508 @@
     $('timer').classList.toggle('hidden', !showTimer);
     window.scrollTo(0, 0);
     if (name === 'exam' && state.exam && state.exam.running) renderQuestion();
-    if (name === 'home') { renderTitleBadge(); mcUpdateTrialUI(); }
+    if (name === 'home') { renderTitleBadge(); mcUpdateTrialUI(); renderAvatar(); }
+    if (name === 'profile') renderProfile();
     if (name === 'mastery') renderMasteryList();
     if (name === 'guide') { showGuidePicker(); }
     if (name === 'ranking') loadSkdRanking();
+    if (name === 'ranking-tryout') loadTryoutRanking();
     if (name === 'wrongbank') renderWrongBank();
     if (name === 'riwayat') renderHistory();
   }
 
+  /* Ketuk tab/kartu menu Ujian atau Materi: selalu kembali ke daftar
+     awal menu itu (dikunci Bos 2026-11-30) — Ujian: 7 kartu (TWK/TIU/
+     TKP/SKD/TRY OUT/Riwayat/Soal yang Salah); Materi: 3 kartu jalur. Berlaku
+     juga saat sudah jauh di dalam (mis. di Ujian TIU): ketuk Ujian
+     langsung tampil daftar awal lagi. Tombol kembali tetap ada dan
+     tetap jalan seperti biasa. */
+  function gotoTopMenu(name) {
+    if (name === 'mastery') state.trackSel = null;
+    if (name === 'guide') guideCurrent = null;
+    showScreen(name);
+  }
   document.querySelectorAll('#tabbar button').forEach(function (b) {
-    b.addEventListener('click', function () { showScreen(b.getAttribute('data-tab')); });
+    b.addEventListener('click', function () { gotoTopMenu(b.getAttribute('data-tab')); });
   });
   document.querySelectorAll('.menu-card[data-goto]').forEach(function (b) {
-    b.addEventListener('click', function () { showScreen(b.getAttribute('data-goto')); });
+    b.addEventListener('click', function () { gotoTopMenu(b.getAttribute('data-goto')); });
   });
-  /* ---------- Panduan (Materi TIU / TWK / TKP) ----------
-     Tiga panduan panjang, masing-masing dimuat saat dipilih dari
-     pemilih Materi. Kunci jawaban soal latihan TIDAK ada di file-file
-     ini (bagian Kunci Jawaban dibuang saat build); jawaban contoh di
-     dalam materi BOLEH tampil — itu konten pengajaran. */
+  /* ---------- Panduan (Materi TIU / TWK / TKP) — MENU BERLAPIS KARTU ----------
+     Dulu: ketuk kartu jalur langsung menampilkan SELURUH panduan panjang
+     (mis. guide-twk.html 347 baris menumpuk). Sekarang: Level 1 tiga kartu
+     jalur, Level 2 kartu per sub-materi (TWK 5, TKP 6) + kartu Panduan Umum;
+     TIU beda satu lapis lagi — Level 2 tiga kartu kemampuan (Verbal, Numerik,
+     Figural, sesuai KepmenPANRB 674/2026), Level 3 kartu sub-materi dalam
+     satu kemampuan, Level 4 HANYA isi sub-materi yang diketuk.
+     ISI TIDAK DIUBAH — parser di bawah hanya memotong berkas panduan
+     menjadi potongan per heading (h2/h3); teks, tabel, dan contoh tetap
+     sama persis. Kunci jawaban soal latihan TIDAK ada di file-file ini
+     (bagian Kunci Jawaban dibuang saat build); jawaban contoh di dalam
+     materi BOLEH tampil — itu konten pengajaran. */
   var GUIDE_FILES = { 'guide.html': 'Materi TIU', 'guide-twk.html': 'Materi TWK', 'guide-tkp.html': 'Materi TKP' };
+  var GUIDE_TRACK = { 'guide.html': 'TIU', 'guide-twk.html': 'TWK', 'guide-tkp.html': 'TKP' };
+  /* Tiga kemampuan TIU menurut KepmenPANRB 674/2026 — urutan kartu di
+     Level 2 menu Materi TIU (perintah Bos 2026-11-30): Verbal (3 sub-materi),
+     Numerik (4), Figural (3). */
+  var TIU_ABILITIES = [
+    { key: 'Verbal', title: 'Kemampuan Verbal' },
+    { key: 'Numerik', title: 'Kemampuan Numerik' },
+    { key: 'Figural', title: 'Kemampuan Figural' }
+  ];
+  var guideCache = {}; /* file -> { title, desc, subs, general } (sudah diurai) */
+  var guideCurrent = null; /* { file, sec } — panduan + potongan yang dibuka */
+  function guideLevelNames(track) {
+    if (track === 'TWK') return ['Nasionalisme', 'Integritas', 'Bela Negara', 'Empat Konsensus Kebangsaan', 'Bahasa Indonesia'];
+    if (track === 'TKP') return ['Pelayanan Publik', 'Jejaring Kerja', 'Sosial Budaya', 'Adaptasi TIK', 'Profesionalisme', 'Anti Radikalisme'];
+    return ['Silogisme', 'Penalaran Induktif', 'Analitis', 'Berhitung', 'Deret Angka', 'Perbandingan Kuantitatif', 'Soal Cerita', 'Serial', 'Analogi Gambar', 'Penalaran Matriks'];
+  }
+  function guideTitleCase(t) {
+    t = String(t || '').toLowerCase();
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+  function guideLevelIndex(track, text) {
+    var names = guideLevelNames(track);
+    var t = String(text || '').toLowerCase();
+    for (var i = 0; i < names.length; i++) {
+      if (t.indexOf(names[i].toLowerCase()) !== -1) return i;
+    }
+    return -1;
+  }
+  function guideSectionHtml(nodes) {
+    var d = document.createElement('div');
+    nodes.forEach(function (n) { d.appendChild(n.cloneNode(true)); });
+    return d.innerHTML;
+  }
+  /* Potong berkas panduan menjadi potongan per sub-materi + potongan umum.
+     Aturan: TIU dipecah per h3 bernomor (2.1–4.4); TWK/TKP dipecah per h2
+     yang namanya cocok dengan nama level. Judul kemampuan TIU (h2 VERBAL /
+     NUMERIK / FIGURAL) beserta pengantarnya menempel ke sub-materi pertama
+     di bawahnya; h3 tanpa nama level (bagian figural tambahan di akhir) menempel
+     ke potongan sub-materi yang sedang berjalan (Penalaran Matriks). */
+  function parseGuideSections(file, html) {
+    var track = GUIDE_TRACK[file] || 'TIU';
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var title = '', desc = '';
+    var h1 = doc.querySelector('h1');
+    if (h1) title = h1.textContent.replace(/\s+/g, ' ').trim();
+    var subs = [], general = [];
+    var cur = null, lead = [], ability = '';
+    function cleanTitle(t) { return String(t || '').replace(/\s+/g, ' ').trim(); }
+    function flush() {
+      if (!cur) return;
+      cur.html = guideSectionHtml(cur.nodes);
+      delete cur.nodes;
+      (cur.kind === 'sub' ? subs : general).push(cur);
+      cur = null;
+    }
+    Array.prototype.slice.call(doc.body.childNodes).forEach(function (n) {
+      if (n.nodeType === 1 && n.tagName === 'H1') return;
+      if (n.nodeType === 1 && n.tagName === 'H2') {
+        var ht = cleanTitle(n.textContent);
+        if (/^SKD CPNS 2026/i.test(ht)) { desc = ht; return; }
+        if (track === 'TIU' && /KEMAMPUAN/.test(ht)) {
+          flush();
+          ability = guideTitleCase(ht.replace(/^\d+\.\s*KEMAMPUAN\s*/i, ''));
+          lead = [n];
+          return;
+        }
+        var li = guideLevelIndex(track, ht);
+        if (li !== -1) {
+          flush();
+          cur = { kind: 'sub', idx: li, id: 'sub-' + li, title: guideLevelNames(track)[li],
+            sub: track === 'TIU' ? '' : 'Kisi-kisi resmi KepmenPANRB 674/2026', nodes: lead.concat([n]) };
+          lead = [];
+          return;
+        }
+        flush();
+        ability = '';
+        cur = { kind: 'gen', id: 'gen-' + general.length, title: ht, sub: 'Panduan umum', nodes: lead.concat([n]) };
+        lead = [];
+        return;
+      }
+      if (track === 'TIU' && n.nodeType === 1 && n.tagName === 'H3') {
+        var h3t = cleanTitle(n.textContent);
+        var li3 = guideLevelIndex(track, h3t);
+        if (li3 !== -1) {
+          flush();
+          cur = { kind: 'sub', idx: li3, id: 'sub-' + li3, title: guideLevelNames(track)[li3],
+            sub: ability ? 'Kemampuan ' + ability : '', ability: ability || '', nodes: lead.concat([n]) };
+          lead = [];
+          return;
+        }
+        if (!cur) { lead.push(n); return; }
+        cur.nodes.push(n);
+        return;
+      }
+      if (!cur) { lead.push(n); return; }
+      cur.nodes.push(n);
+    });
+    flush();
+    subs.sort(function (a, b) { return a.idx - b.idx; });
+    return { title: title || GUIDE_FILES[file], desc: desc, subs: subs, general: general };
+  }
   function showGuidePicker() {
+    guideCurrent = null;
     $('guide-picker').classList.remove('hidden');
+    $('guide-sub').classList.add('hidden');
     $('guide-view').classList.add('hidden');
+    $('guide-trick').classList.add('hidden');
+    $('guide-trick-view').classList.add('hidden');
+  }
+  function showGuideSubs(file, ability) {
+    var data = guideCache[file];
+    if (!data) { loadGuide(file); return; }
+    var track = GUIDE_TRACK[file] || 'TIU';
+    guideCurrent = { file: file, ability: ability || null };
+    $('guide-picker').classList.add('hidden');
+    $('guide-view').classList.add('hidden');
+    $('guide-trick').classList.add('hidden');
+    $('guide-trick-view').classList.add('hidden');
+    var list = $('guide-sub-list');
+    list.innerHTML = '';
+    function subCard(sec, num) {
+      var b = document.createElement('button');
+      b.className = 'menu-card mastery-card trk-' + track.toLowerCase();
+      b.innerHTML = '<span class="mnum">' + num + '</span>' +
+        '<span class="tx"><b>' + esc(sec.title) + '</b>' +
+        (sec.sub ? '<span>' + esc(sec.sub) + '</span>' : '') + '</span>' +
+        '<span class="chev">›</span>';
+      b.addEventListener('click', function () { showGuideSection(file, sec.id); });
+      return b;
+    }
+    /* Kartu kemampuan TIU: judul + jumlah isi ("3 sub-materi", dst.)
+       supaya langsung ketahuan ada berapa di dalamnya (perintah Bos). */
+    function abilityCard(ab, subs, num) {
+      var b = document.createElement('button');
+      b.className = 'menu-card mastery-card trk-' + track.toLowerCase();
+      b.innerHTML = '<span class="mnum">' + num + '</span>' +
+        '<span class="tx"><b>' + esc(ab.title) + '</b>' +
+        '<span>' + subs.length + ' sub-materi: ' + esc(subs.map(function (s) { return s.title; }).join(', ')) + '</span></span>' +
+        '<span class="chev">›</span>';
+      b.addEventListener('click', function () { showGuideSubs(file, ab.key); });
+      return b;
+    }
+    function generalGroup() {
+      var h2 = document.createElement('p');
+      h2.className = 'sub-group';
+      h2.textContent = 'Panduan Umum';
+      list.appendChild(h2);
+      data.general.forEach(function (g) { list.appendChild(subCard(g, '§')); });
+    }
+    if (track === 'TIU' && !ability) {
+      /* Level 2 TIU: 3 kartu kemampuan (Kepmen 674/2026) + Panduan Umum. */
+      $('guide-sub-title').textContent = data.title;
+      $('guide-sub-desc').textContent = (data.desc ? data.desc + ' — ' : '') + 'Pilih satu kemampuan untuk membuka sub-materinya.';
+      $('guide-sub-back').innerHTML = '&lsaquo; Kembali ke Materi';
+      var h0 = document.createElement('p');
+      h0.className = 'sub-group';
+      h0.textContent = 'Kemampuan';
+      list.appendChild(h0);
+      TIU_ABILITIES.forEach(function (ab, i) {
+        var subs = data.subs.filter(function (s) { return s.ability === ab.key; });
+        if (subs.length) list.appendChild(abilityCard(ab, subs, i + 1));
+      });
+      /* Jaga-jaga: sub-materi tanpa kemampuan (bila panduan berubah)
+         tetap tampil apa adanya, tidak hilang. */
+      var orphan = data.subs.filter(function (s) { return !s.ability; });
+      if (orphan.length) {
+        var hOr = document.createElement('p');
+        hOr.className = 'sub-group';
+        hOr.textContent = 'Sub-Materi';
+        list.appendChild(hOr);
+        orphan.forEach(function (s, i) { list.appendChild(subCard(s, i + 1)); });
+      }
+      generalGroup();
+    } else if (track === 'TIU' && ability) {
+      /* Level 3 TIU: hanya kartu sub-materi dalam satu kemampuan. */
+      var ab = null;
+      TIU_ABILITIES.forEach(function (a) { if (a.key === ability) ab = a; });
+      if (!ab) ab = { key: ability, title: 'Kemampuan ' + ability };
+      var subs = data.subs.filter(function (s) { return s.ability === ability; });
+      $('guide-sub-title').textContent = ab.title;
+      $('guide-sub-desc').textContent = 'Pilih satu sub-materi untuk membuka isinya.';
+      $('guide-sub-back').innerHTML = '&lsaquo; Kembali ke Materi TIU';
+      var h1 = document.createElement('p');
+      h1.className = 'sub-group';
+      h1.textContent = ab.title;
+      list.appendChild(h1);
+      subs.forEach(function (s, i) { list.appendChild(subCard(s, i + 1)); });
+    } else {
+      /* TWK/TKP: seperti sebelumnya — daftar sub-materi + Panduan Umum. */
+      $('guide-sub-title').textContent = data.title;
+      $('guide-sub-desc').textContent = (data.desc ? data.desc + ' — ' : '') + 'Pilih satu sub-materi untuk membuka isinya.';
+      $('guide-sub-back').innerHTML = '&lsaquo; Kembali ke Materi';
+      var h1b = document.createElement('p');
+      h1b.className = 'sub-group';
+      h1b.textContent = 'Sub-Materi';
+      list.appendChild(h1b);
+      data.subs.forEach(function (s, i) { list.appendChild(subCard(s, i + 1)); });
+      generalGroup();
+    }
+    $('guide-sub').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+  function showGuideSection(file, secId) {
+    var data = guideCache[file];
+    if (!data) return;
+    var sec = null;
+    data.subs.concat(data.general).forEach(function (s) { if (s.id === secId) sec = s; });
+    if (!sec) return;
+    guideCurrent = { file: file, sec: secId, ability: sec.ability || null };
+    $('guide-picker').classList.add('hidden');
+    $('guide-sub').classList.add('hidden');
+    $('guide-trick').classList.add('hidden');
+    $('guide-trick-view').classList.add('hidden');
+    $('guide-view').classList.remove('hidden');
+    $('guide-content').innerHTML = sec.html;
+    $('guide-back').innerHTML = sec.ability
+      ? '&lsaquo; Kembali ke Kemampuan ' + esc(sec.ability)
+      : '&lsaquo; Kembali ke Daftar Sub-Materi ' + esc(GUIDE_TRACK[file] || '');
+    window.scrollTo(0, 0);
   }
   function loadGuide(file) {
     if (!GUIDE_FILES[file]) file = 'guide.html';
+    if (guideCache[file]) { showGuideSubs(file); return; }
+    guideCurrent = { file: file };
     $('guide-picker').classList.add('hidden');
-    $('guide-view').classList.remove('hidden');
-    $('guide-content').innerHTML = '<p class="muted">Memuat materi…</p>';
+    $('guide-view').classList.add('hidden');
+    $('guide-trick').classList.add('hidden');
+    $('guide-trick-view').classList.add('hidden');
+    $('guide-sub-title').textContent = GUIDE_FILES[file];
+    $('guide-sub-desc').textContent = 'Memuat materi…';
+    $('guide-sub-list').innerHTML = '';
+    $('guide-sub').classList.remove('hidden');
     fetch(file).then(function (r) { return r.text(); }).then(function (html) {
-      $('guide-content').innerHTML = html;
+      guideCache[file] = parseGuideSections(file, html);
+      showGuideSubs(file);
     }).catch(function () {
-      $('guide-content').innerHTML = '<p class="muted">Materi tidak dapat dimuat.</p>';
+      $('guide-sub-desc').textContent = 'Materi tidak dapat dimuat.';
     });
     window.scrollTo(0, 0);
   }
   document.querySelectorAll('#guide-picker [data-guide]').forEach(function (b) {
     b.addEventListener('click', function () { loadGuide(b.getAttribute('data-guide')); });
   });
-  $('guide-back').addEventListener('click', showGuidePicker);
+  $('guide-sub-back').addEventListener('click', function () {
+    /* Level 3 TIU: kembali ke daftar 3 kemampuan; Level 2 / TWK / TKP:
+       kembali ke pemilih Materi. */
+    if (guideCurrent && guideCurrent.ability) showGuideSubs(guideCurrent.file);
+    else showGuidePicker();
+  });
+  $('guide-back').addEventListener('click', function () {
+    if (guideCurrent) showGuideSubs(guideCurrent.file, guideCurrent.ability); else showGuidePicker();
+  });
+
+  /* ---------- Menu Trik Cepat (rangkuman trik per jalur) ----------
+     Kartu ke-4 di menu Materi, sejajar Materi TIU/TWK/TKP (perintah Bos
+     2026-11-30). Isi: 3 infografis SKD CPNS 2026 yang dikirim Bos,
+     ditampilkan LANGSUNG sebagai gambar, tanpa diubah apa pun —
+     www/img/trik-cepat-tiu.jpg, trik-cepat-twk.jpg, trik-cepat-tkp.jpg.
+     Gambar tampil utuh (lebar penuh, tinggi proporsional); ketuk gambar
+     membuka penampil layar penuh dengan tombol zoom + / −, reset 1x,
+     tutup, pinch dua jari, geser, dan ketuk dua kali (perintah Bos
+     2026-11-30). Tabel Trik Cepat di tiap sub-materi TETAP — kartu ini
+     hanya rangkuman. */
+  var TRICK_HTML = {};
+  TRICK_HTML.TIU =
+    '<h2>Trik TIU</h2>' +
+    '<p>Ketuk gambar untuk membuka tampilan besar — ada tombol zoom + / &minus;.</p>' +
+    '<div class="trick-img"><img src="img/trik-cepat-tiu.jpg" alt="Infografis Trik Cepat TIU — SKD CPNS 2026"></div>';
+  TRICK_HTML.TWK =
+    '<h2>Trik TWK</h2>' +
+    '<p>Ketuk gambar untuk membuka tampilan besar — ada tombol zoom + / &minus;.</p>' +
+    '<div class="trick-img"><img src="img/trik-cepat-twk.jpg" alt="Infografis Trik Cepat TWK — SKD CPNS 2026"></div>';
+  TRICK_HTML.TKP =
+    '<h2>Trik TKP</h2>' +
+    '<p>Ketuk gambar untuk membuka tampilan besar — ada tombol zoom + / &minus;.</p>' +
+    '<div class="trick-img"><img src="img/trik-cepat-tkp.jpg" alt="Infografis Trik Cepat TKP — SKD CPNS 2026"></div>';
+  function showTrickPicker() {
+    guideCurrent = null;
+    $('guide-picker').classList.add('hidden');
+    $('guide-sub').classList.add('hidden');
+    $('guide-view').classList.add('hidden');
+    $('guide-trick-view').classList.add('hidden');
+    var list = $('guide-trick-list');
+    list.innerHTML = '';
+    [['TIU', 'Trik TIU', 'Verbal, Numerik, Figural — trik cepat + rumus penting'],
+     ['TWK', 'Trik TWK', '8 topik — kata kunci + trik cepat tiap topik'],
+     ['TKP', 'Trik TKP', '6 topik — situasi umum + trik cepat tiap topik']].forEach(function (g, i) {
+      var b = document.createElement('button');
+      b.className = 'menu-card mastery-card trk-' + g[0].toLowerCase();
+      b.innerHTML = '<span class="mnum">' + (i + 1) + '</span>' +
+        '<span class="tx"><b>' + esc(g[1]) + '</b><span>' + esc(g[2]) + '</span></span>' +
+        '<span class="chev">›</span>';
+      b.addEventListener('click', function () { showTrickGroup(g[0]); });
+      list.appendChild(b);
+    });
+    $('guide-trick').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+  function showTrickGroup(track) {
+    var html = TRICK_HTML[track];
+    if (!html) return;
+    $('guide-picker').classList.add('hidden');
+    $('guide-sub').classList.add('hidden');
+    $('guide-view').classList.add('hidden');
+    $('guide-trick').classList.add('hidden');
+    $('guide-trick-content').innerHTML = html;
+    $('guide-trick-view-back').innerHTML = '&lsaquo; Kembali ke Trik Cepat';
+    $('guide-trick-view').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+  $('btn-guide-trick').addEventListener('click', showTrickPicker);
+  $('guide-trick-back').addEventListener('click', showGuidePicker);
+  $('guide-trick-view-back').addEventListener('click', showTrickPicker);
+  /* Ketuk gambar trik cepat -> buka penampil layar penuh (zoom + / −,
+     reset 1x, tutup, pinch dua jari, geser, ketuk dua kali).
+     Perintah Bos 2026-11-30: tulisan infografis kecil, harus bisa dibaca. */
+  $('guide-trick-content').addEventListener('click', function (e) {
+    if (e.target && e.target.tagName === 'IMG') openTrickViewer(e.target);
+  });
+
+  /* ---------- Penampil zoom gambar Trik Cepat ---------- */
+  var TRICK_ZOOM_MIN = 1, TRICK_ZOOM_MAX = 4, TRICK_ZOOM_STEP = 0.5;
+  var trickZoom = { scale: 1, x: 0, y: 0 };
+  var trickPointers = {}; /* pointerId -> {x, y} */
+  var trickPinch = null; /* {dist, scale} saat dua jari */
+  var trickDrag = null; /* {x, y, startX, startY, moved, t} saat satu jari */
+  var trickLastTap = 0;
+  function trickViewerEls() {
+    return {
+      viewer: $('trick-viewer'), stage: $('trick-viewer-stage'),
+      img: $('trick-viewer-img'), scale: $('trick-viewer-scale')
+    };
+  }
+  function trickApply() {
+    var v = trickViewerEls();
+    v.img.style.transform = 'translate(' + trickZoom.x + 'px,' + trickZoom.y + 'px) scale(' + trickZoom.scale + ')';
+    v.scale.textContent = Math.round(trickZoom.scale * 100) + '%';
+  }
+  function trickClamp() {
+    var v = trickViewerEls();
+    var stageW = v.stage.clientWidth || 0, stageH = v.stage.clientHeight || 0;
+    var dispW = v.img.clientWidth || 0, dispH = v.img.clientHeight || 0;
+    if (!stageW || !stageH || !dispW || !dispH) return; /* tanpa layout (jsdom), biarkan bebas */
+    var maxX = Math.max(0, (dispW * trickZoom.scale - stageW) / 2);
+    var maxY = Math.max(0, (dispH * trickZoom.scale - stageH) / 2);
+    trickZoom.x = Math.max(-maxX, Math.min(maxX, trickZoom.x));
+    trickZoom.y = Math.max(-maxY, Math.min(maxY, trickZoom.y));
+  }
+  function trickSetScale(s, cx, cy) {
+    /* Zoom ke s; titik (cx, cy) relatif ke tengah stage tetap di bawah
+       jari. cx/cy = 0,0 berarti zoom dari tengah. */
+    var old = trickZoom.scale;
+    var ns = Math.max(TRICK_ZOOM_MIN, Math.min(TRICK_ZOOM_MAX, s));
+    if (ns === old) { trickApply(); return; }
+    var f = ns / old;
+    trickZoom.x = cx - (cx - trickZoom.x) * f;
+    trickZoom.y = cy - (cy - trickZoom.y) * f;
+    trickZoom.scale = ns;
+    if (ns === TRICK_ZOOM_MIN) { trickZoom.x = 0; trickZoom.y = 0; }
+    trickClamp();
+    trickApply();
+  }
+  function openTrickViewer(img) {
+    var v = trickViewerEls();
+    trickZoom = { scale: 1, x: 0, y: 0 };
+    v.img.setAttribute('src', img.getAttribute('src') || '');
+    v.img.setAttribute('alt', img.getAttribute('alt') || '');
+    v.img.style.transform = '';
+    v.viewer.classList.remove('hidden');
+    try { document.body.style.overflow = 'hidden'; } catch (e) { /* abaikan */ }
+    trickApply();
+  }
+  function closeTrickViewer() {
+    var v = trickViewerEls();
+    v.viewer.classList.add('hidden');
+    try { document.body.style.overflow = ''; } catch (e) { /* abaikan */ }
+    trickPointers = {}; trickPinch = null; trickDrag = null;
+  }
+  function trickStageCenter(v) {
+    var r = v.stage.getBoundingClientRect ? v.stage.getBoundingClientRect() : null;
+    if (!r) return { cx: 0, cy: 0 };
+    return { cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
+  }
+  function trickOnPointerDown(e) {
+    var v = trickViewerEls();
+    if (v.viewer.classList.contains('hidden')) return;
+    if (e.preventDefault) e.preventDefault();
+    trickPointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if (v.stage.setPointerCapture) { try { v.stage.setPointerCapture(e.pointerId); } catch (err) { /* abaikan */ } }
+    var ids = Object.keys(trickPointers);
+    if (ids.length === 2) {
+      var a = trickPointers[ids[0]], b = trickPointers[ids[1]];
+      trickPinch = { dist: Math.hypot(a.x - b.x, a.y - b.y), scale: trickZoom.scale };
+      trickDrag = null;
+    } else if (ids.length === 1) {
+      trickDrag = { x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY, moved: false, t: Date.now() };
+      v.img.classList.add('no-anim');
+    }
+  }
+  function trickOnPointerMove(e) {
+    var v = trickViewerEls();
+    if (!trickPointers[e.pointerId]) return;
+    if (e.preventDefault) e.preventDefault();
+    trickPointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var ids = Object.keys(trickPointers);
+    if (ids.length === 2 && trickPinch) {
+      var a = trickPointers[ids[0]], b = trickPointers[ids[1]];
+      var dist = Math.hypot(a.x - b.x, a.y - b.y);
+      if (dist > 0 && trickPinch.dist > 0) {
+        var c = trickStageCenter(v);
+        var mx = (a.x + b.x) / 2 - c.cx, my = (a.y + b.y) / 2 - c.cy;
+        trickSetScale(trickPinch.scale * dist / trickPinch.dist, mx, my);
+      }
+    } else if (ids.length === 1 && trickDrag) {
+      var dx = e.clientX - trickDrag.x, dy = e.clientY - trickDrag.y;
+      if (Math.abs(e.clientX - trickDrag.startX) > 10 || Math.abs(e.clientY - trickDrag.startY) > 10) trickDrag.moved = true;
+      trickDrag.x = e.clientX; trickDrag.y = e.clientY;
+      if (trickZoom.scale > TRICK_ZOOM_MIN) {
+        trickZoom.x += dx; trickZoom.y += dy;
+        trickClamp(); trickApply();
+      }
+    }
+  }
+  function trickOnPointerUp(e) {
+    var v = trickViewerEls();
+    var wasTap = trickDrag && !trickDrag.moved && (Date.now() - trickDrag.t) < 500;
+    delete trickPointers[e.pointerId];
+    var ids = Object.keys(trickPointers);
+    if (ids.length === 1) {
+      /* Satu jari tersisa setelah pinch: lanjutkan sebagai drag. */
+      var p = trickPointers[ids[0]];
+      trickDrag = { x: p.x, y: p.y, startX: p.x, startY: p.y, moved: true, t: Date.now() };
+      trickPinch = null;
+    } else {
+      trickDrag = null; trickPinch = null;
+    }
+    v.img.classList.remove('no-anim');
+    if (wasTap) {
+      var now = Date.now();
+      if (now - trickLastTap < 300) {
+        /* Ketuk dua kali: toggle 1x <-> 2x. */
+        trickLastTap = 0;
+        if (trickZoom.scale < 1.5) trickSetScale(2, 0, 0); else trickSetScale(1, 0, 0);
+      } else {
+        trickLastTap = now;
+      }
+    }
+  }
+  $('trick-viewer-zoom-in').addEventListener('click', function () { trickSetScale(trickZoom.scale + TRICK_ZOOM_STEP, 0, 0); });
+  $('trick-viewer-zoom-out').addEventListener('click', function () { trickSetScale(trickZoom.scale - TRICK_ZOOM_STEP, 0, 0); });
+  $('trick-viewer-reset').addEventListener('click', function () { trickSetScale(TRICK_ZOOM_MIN, 0, 0); });
+  $('trick-viewer-close').addEventListener('click', closeTrickViewer);
+  $('trick-viewer-stage').addEventListener('pointerdown', trickOnPointerDown);
+  $('trick-viewer-stage').addEventListener('pointermove', trickOnPointerMove);
+  $('trick-viewer-stage').addEventListener('pointerup', trickOnPointerUp);
+  $('trick-viewer-stage').addEventListener('pointercancel', trickOnPointerUp);
+  /* Pindah tab saat penampil terbuka: tutup penampil supaya tidak
+     menutupi layar lain. */
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-tab]') : null;
+    if (t) closeTrickViewer();
+  });
 
   function renderTitleBadge() {
     var badge = $('title-badge');
@@ -2035,21 +2669,111 @@
     }
   }
 
+  /* ---------- Profil (menu Profil, dikunci Bos 2026-11-30) ----------
+     Avatar bulat di pojok kanan atas hero Beranda; ketuk -> layar Profil.
+     Isi: nama akun (dari sesi login), pengingat belajar (pengaturan lokal
+     saja — bukan notifikasi sistem), gelar yang didapatkan (data gelar
+     yang sudah ada). Foto profil disimpan per perangkat di localStorage
+     sebagai data URL, dikecilkan dulu max 256px. Aturan gelar TIDAK
+     diubah di sini — hanya dibaca dan ditampilkan. */
+  var PROFILE_PHOTO_KEY = 'mc_profile_photo_v1';
+  var PROFILE_NAME_KEY = 'mc_profile_name_v1';
+  var PROFILE_REMINDER_KEY = 'mc_profile_reminder_v1';
+  function loadProfilePhoto() { try { return localStorage.getItem(PROFILE_PHOTO_KEY) || ''; } catch (e) { return ''; } }
+  function loadProfileName() { try { return localStorage.getItem(PROFILE_NAME_KEY) || ''; } catch (e) { return ''; } }
+  function saveProfileName(v) { try { localStorage.setItem(PROFILE_NAME_KEY, v); } catch (e) { /* abaikan */ } }
+  function loadReminder() {
+    try { var o = JSON.parse(localStorage.getItem(PROFILE_REMINDER_KEY) || 'null'); if (o && typeof o === 'object') return { on: !!o.on, time: o.time || '19:00' }; } catch (e) { /* abaikan */ }
+    return { on: false, time: '19:00' };
+  }
+  function saveReminder(r) { try { localStorage.setItem(PROFILE_REMINDER_KEY, JSON.stringify(r)); } catch (e) { /* abaikan */ } }
+  function profileAccountEmail() { return (Auth.session && Auth.session.email) || ''; }
+  function profileDisplayName() {
+    var n = loadProfileName();
+    if (n) return n;
+    var em = profileAccountEmail();
+    return em ? em.split('@')[0] : 'Peserta CPNS';
+  }
+  function profileInitial() { return (profileDisplayName() || '?').charAt(0).toUpperCase(); }
+  /* Gambar avatar di Beranda + layar Profil (foto bila ada, huruf awal bila belum). */
+  function renderAvatar() {
+    var photo = loadProfilePhoto();
+    var initial = profileInitial();
+    [['avatar-img', 'avatar-initial'], ['profile-avatar-img', 'profile-avatar-initial']].forEach(function (pair) {
+      var img = $(pair[0]), ini = $(pair[1]);
+      if (!img || !ini) return;
+      if (photo) { img.src = photo; img.style.display = 'block'; ini.style.display = 'none'; }
+      else { img.removeAttribute('src'); img.style.display = 'none'; ini.textContent = initial; ini.style.display = 'flex'; }
+    });
+  }
+  function handleProfilePhotoFile(file) {
+    if (!file || !file.type || file.type.indexOf('image/') !== 0) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      var img = new Image();
+      img.onload = function () {
+        var max = 256, w = img.width, h = img.height;
+        var scale = Math.min(1, max / Math.max(w, h));
+        var cv = document.createElement('canvas');
+        cv.width = Math.max(1, Math.round(w * scale));
+        cv.height = Math.max(1, Math.round(h * scale));
+        cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+        try { localStorage.setItem(PROFILE_PHOTO_KEY, cv.toDataURL('image/jpeg', 0.85)); } catch (e) { /* abaikan: penyimpanan penuh */ }
+        renderAvatar();
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  }
+  /* Isi layar Profil: nama akun, pengingat, daftar gelar (diraih / terkunci + cara meraihnya). */
+  function renderProfile() {
+    var em = profileAccountEmail();
+    var nameEl = $('profile-name'); if (nameEl) nameEl.textContent = profileDisplayName();
+    var emEl = $('profile-email'); if (emEl) emEl.textContent = em ? 'Masuk sebagai ' + em : '';
+    var inp = $('profile-display-name'); if (inp && document.activeElement !== inp) inp.value = loadProfileName();
+    var r = loadReminder();
+    var on = $('profile-reminder-on'); if (on) on.checked = r.on;
+    var tm = $('profile-reminder-time'); if (tm) tm.value = r.time;
+    var list = $('profile-titles');
+    if (list) {
+      var earned = {};
+      state.titles.forEach(function (t) { earned[t.title] = t; });
+      var html = '';
+      TRACK_ORDER.forEach(function (tr) {
+        for (var tier = 1; tier <= 5; tier++) {
+          var nm = bossTitleFor(tr, tier);
+          var got = earned[nm];
+          html += '<li class="title-item' + (got ? ' earned' : '') + '"><span class="title-ico">' + (got ? '&#10003;' : '&#128274;') + '</span><span class="title-tx"><b>' + esc(nm) + '</b><small>' + (got ? 'Diraih ' + new Date(got.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Kalahkan Bos ' + tier + ' ' + tr + ' dengan nilai sempurna') + '</small></span></li>';
+        }
+      });
+      var mc = earned['Master CPNS'];
+      html += '<li class="title-item master' + (mc ? ' earned' : '') + '"><span class="title-ico">' + (mc ? '&#127942;' : '&#128274;') + '</span><span class="title-tx"><b>Master CPNS</b><small>' + (mc ? 'Diraih ' + new Date(mc.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Kalahkan Bos 5 ketiga jalur, atau lulus Simulasi SKD (ketiga passing grade) / total \u2265 500') + '</small></span></li>';
+      list.innerHTML = html;
+      var emp = $('profile-titles-empty');
+      if (emp) emp.style.display = state.titles.length ? 'none' : 'block';
+    }
+    renderAvatar();
+  }
+
   /* ---------- Jalur Penguasaan (Level 1-10 + BOS) ---------- */
   function renderMasteryList() {
     var box = $('mastery-list');
     box.innerHTML = '';
     var trackBack = $('btn-mastery-track-back');
-    /* Pemilih menu: empat kartu sejajar (TIU / SKD / TWK / TKP). TIU, TWK
-       dan TKP punya tingkat, bos, dan simulasi sendiri — tidak pernah
-       digabung. SKD berisi Simulasi SKD dan Ranking SKD. */
+    /* Pemilih menu: kartu berlapis (TWK / TIU / TKP / Ujian Simulasi SKD),
+       lalu Riwayat Latihan dan Soal yang Salah. TWK, TIU dan TKP punya
+       tingkat, bos, dan simulasi sendiri — tidak pernah digabung.
+       Ujian Simulasi SKD berisi Simulasi SKD dan Ranking SKD. */
     if (!state.trackSel) {
       if (trackBack) trackBack.style.display = 'none';
-      $('mastery-progress').textContent = 'Pilih satu menu. TIU, TWK, dan TKP punya tingkat, bos, dan simulasi sendiri; SKD berisi Simulasi SKD 110 soal dan Ranking SKD.';
-      /* LOCKED (Bos 2026-11-28): kartu "Soal yang Salah" dan "Riwayat
-         Latihan" PALING ATAS di menu Ujian — langsung terlihat begitu
-         klik Ujian; di bawahnya kartu jalur (TIU/SKD/TWK/TKP), lalu
-         tingkat-tingkatnya saat satu jalur dibuka. */
+      $('mastery-progress').textContent = 'Pilih satu menu — TWK, TIU, TKP, Ujian Simulasi SKD, atau TRY OUT Nasional. Tiap jalur punya tingkat, bos, dan simulasi sendiri; Ujian Simulasi SKD berisi Simulasi SKD 110 soal dan Ranking SKD; TRY OUT Nasional berisi Try Out 110 soal dan Ranking Try Out.';
+      /* URUTAN BARU menu Ujian (dikunci Bos 2026-11-30, "Iya tata ulang"):
+         TWK, TIU, TKP, Ujian Simulasi SKD, TRY OUT Nasional, Riwayat
+         Latihan, Soal yang Salah (PALING TERAKHIR). Menggantikan aturan
+         2026-11-28 yang menaruh Soal yang Salah & Riwayat paling atas.
+         TRY OUT Nasional ditambah 2026-11-30 tepat di bawah kartu SKD.
+         Hanya urutan tampilan kartu; aturan main dan urutan soal SKD
+         TIDAK berubah. */
       var wbTotal = wrongBankTotal();
       var wbCard = document.createElement('button');
       wbCard.className = 'menu-card mastery-card';
@@ -2060,7 +2784,6 @@
         '<span class="prog">Perbaiki sampai semua benar — soal yang sudah benar keluar dari daftar.</span></span>' +
         '<span class="chev">›</span>';
       wbCard.addEventListener('click', function () { showScreen('wrongbank'); });
-      box.appendChild(wbCard);
       var histTotal = loadHistory().length;
       var histCard = document.createElement('button');
       histCard.className = 'menu-card mastery-card';
@@ -2071,14 +2794,13 @@
         '<span class="prog">Semua percobaan latihan, simulasi, dan bos — dikelompokkan per tingkat, lengkap dengan skor dan tanggal.</span></span>' +
         '<span class="chev">›</span>';
       histCard.addEventListener('click', function () { showScreen('riwayat'); });
-      box.appendChild(histCard);
-      TRACK_ORDER.forEach(function (tr) {
+      ['TWK', 'TIU', 'TKP'].forEach(function (tr) {
         var order = trackOrderOf(tr);
         var qs = trackQuestionsOf(tr);
         var done = order.filter(function (m) { return levelPerfect(m.key, qs, state.best, state.typeBest, tr); }).length;
         var bosses = [1, 2, 3, 4, 5].filter(function (t) { return hasTitle(state.titles, t, tr); }).length;
         var card = document.createElement('button');
-        card.className = 'menu-card mastery-card';
+        card.className = 'menu-card mastery-card trk-' + tr.toLowerCase();
         card.innerHTML =
           '<span class="mnum">' + esc(tr) + '</span>' +
           '<span class="tx"><b>Ujian ' + esc(tr) + '</b>' +
@@ -2089,28 +2811,50 @@
           state.trackSel = tr; state.track = tr; renderMasteryList();
         });
         box.appendChild(card);
-        if (tr === 'TIU') {
-          /* Menu SKD (LOCKED): kartu sendiri sejajar TIU/TWK/TKP, tepat di
-             bawah TIU. Diklik membuka submenu SKD (Simulasi SKD +
-             Ranking SKD) — bukan langsung mulai ujian. */
+        if (tr === 'TKP') {
+          /* Kartu Ujian Simulasi SKD (urutan baru Bos 2026-11-30): kartu
+             sendiri sejajar TWK/TIU/TKP, tepat di bawah TKP. Diklik
+             membuka submenu (Simulasi SKD + Ranking SKD) — bukan
+             langsung mulai ujian. Nama lengkap "Ujian Simulasi SKD"
+             dikoreksi Bos 2026-11-30 (bukan sekadar "SKD"). */
           var skdMenuCard = document.createElement('button');
-          skdMenuCard.className = 'menu-card mastery-card';
+          skdMenuCard.className = 'menu-card mastery-card skd-card trk-skd';
           skdMenuCard.innerHTML =
             '<span class="mnum">SKD</span>' +
-            '<span class="tx"><b>SKD &middot; Simulasi SKD</b>' +
+            '<span class="tx"><b>Ujian Simulasi SKD</b>' +
             '<span>110 soal &middot; 100 menit &middot; TWK 30 + TIU 35 + TKP 45</span>' +
-            '<span class="prog">Seperti ujian SKD asli &middot; Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
+            '<span class="prog">Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
             '<span class="chev">›</span>';
           skdMenuCard.addEventListener('click', function () {
             state.trackSel = 'SKD'; renderMasteryList();
           });
           box.appendChild(skdMenuCard);
+          /* Kartu TRY OUT Nasional (2026-11-30, tepat di bawah kartu
+             SKD): TIDAK DIKUNCI — tanpa class 'locked', tanpa badge,
+             tanpa pemanggilan masteryUnlocked / bossUnlockedTier /
+             hasTitle (meniru kartu SKD). Diklik membuka submenu
+             Try Out (Try Out + Ranking Try Out), bukan langsung ujian. */
+          var tryoutMenuCard = document.createElement('button');
+          tryoutMenuCard.className = 'menu-card mastery-card tryout-card trk-tryout';
+          tryoutMenuCard.innerHTML =
+            '<span class="mnum">TO</span>' +
+            '<span class="tx"><b>TRY OUT Nasional</b>' +
+            '<span>110 soal &middot; 100 menit &middot; TWK 30 + TIU 35 + TKP 45</span>' +
+            '<span class="prog">Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
+            '<span class="chev">›</span>';
+          tryoutMenuCard.addEventListener('click', function () {
+            state.trackSel = 'TRYOUT'; renderMasteryList();
+          });
+          box.appendChild(tryoutMenuCard);
         }
       });
-      /* Kartu Simulasi SKD dan Ranking SKD TIDAK lagi di sini — keduanya
-         pindah ke dalam submenu SKD (klik kartu SKD di atas). */
-      /* Kartu "Soal yang Salah" dan "Riwayat Latihan" sudah di PALING ATAS
-         menu Ujian (di atas kartu jalur) — bukan lagi di sini. */
+      /* 5. TRY OUT Nasional (di atas, setelah kartu SKD), 6. Riwayat
+         Latihan, 7. Soal yang Salah (PALING TERAKHIR — Bos
+         2026-11-30). Kartu Simulasi SKD dan Ranking SKD TIDAK lagi di
+         sini — keduanya ada di dalam submenu Ujian Simulasi SKD
+         (klik kartu SKD di atas). */
+      box.appendChild(histCard);
+      box.appendChild(wbCard);
       return;
     }
     var track = state.trackSel;
@@ -2121,21 +2865,21 @@
       trackBack.onclick = function () { state.trackSel = null; renderMasteryList(); };
     }
     if (track === 'SKD') {
-      /* Submenu SKD (LOCKED): isinya dua kartu — Simulasi SKD, lalu
+      /* Submenu Ujian Simulasi SKD: isinya dua kartu — Simulasi SKD, lalu
          Ranking SKD di bawahnya. Tombol kembali ke pilihan menu. */
-      $('mastery-progress').textContent = 'SKD: Simulasi SKD 110 soal, 100 menit — seperti ujian asli. Nilai dihitung server.';
+      $('mastery-progress').textContent = 'Ujian Simulasi SKD: Simulasi SKD 110 soal, 100 menit. Nilai dihitung server.';
       var simSkdCard = document.createElement('button');
-      simSkdCard.className = 'menu-card mastery-card';
+      simSkdCard.className = 'menu-card mastery-card skd-card trk-skd';
       simSkdCard.innerHTML =
         '<span class="mnum">SKD</span>' +
         '<span class="tx"><b>Simulasi SKD</b>' +
         '<span>110 soal baru &middot; 100 menit &middot; TWK 1&ndash;30, TIU 31&ndash;65, TKP 66&ndash;110</span>' +
-        '<span class="prog">Seperti ujian SKD asli &middot; Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
+        '<span class="prog">Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
         '<span class="chev">›</span>';
       simSkdCard.addEventListener('click', function () { startSimSKD(); });
       box.appendChild(simSkdCard);
       var rankSkdCard = document.createElement('button');
-      rankSkdCard.className = 'menu-card mastery-card';
+      rankSkdCard.className = 'menu-card mastery-card trk-skd';
       rankSkdCard.innerHTML =
         '<span class="mnum">&#127942;</span>' +
         '<span class="tx"><b>Ranking SKD</b>' +
@@ -2144,6 +2888,33 @@
         '<span class="chev">›</span>';
       rankSkdCard.addEventListener('click', function () { skdRankingReturn = 'mastery'; showScreen('ranking'); });
       box.appendChild(rankSkdCard);
+      return;
+    }
+    if (track === 'TRYOUT') {
+      /* Submenu TRY OUT Nasional: isinya dua kartu — Try Out Nasional,
+         lalu Ranking Try Out PALING BAWAH. Tombol kembali ke pilihan
+         menu. TANPA gate apa pun (§8 BLUEPRINT — tidak dikunci). */
+      $('mastery-progress').textContent = 'TRY OUT Nasional: Try Out 110 soal, 100 menit. Nilai dihitung dari jawabanmu.';
+      var tryoutCard = document.createElement('button');
+      tryoutCard.className = 'menu-card mastery-card tryout-card trk-tryout';
+      tryoutCard.innerHTML =
+        '<span class="mnum">TO</span>' +
+        '<span class="tx"><b>Try Out Nasional</b>' +
+        '<span>110 soal baru &middot; 100 menit &middot; TWK 1&ndash;30, TIU 31&ndash;65, TKP 66&ndash;110</span>' +
+        '<span class="prog">Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
+        '<span class="chev">›</span>';
+      tryoutCard.addEventListener('click', function () { startTryout(); });
+      box.appendChild(tryoutCard);
+      var rankTryoutCard = document.createElement('button');
+      rankTryoutCard.className = 'menu-card mastery-card trk-tryout';
+      rankTryoutCard.innerHTML =
+        '<span class="mnum">&#127942;</span>' +
+        '<span class="tx"><b>Ranking Try Out</b>' +
+        '<span>Peringkat nasional peserta Try Out Nasional</span>' +
+        '<span class="prog">Terpisah dari Ranking SKD &middot; peringkat nasional segera hadir &mdash; saat ini menampilkan skor terbaikmu.</span></span>' +
+        '<span class="chev">›</span>';
+      rankTryoutCard.addEventListener('click', function () { tryoutRankingReturn = 'mastery'; showScreen('ranking-tryout'); });
+      box.appendChild(rankTryoutCard);
       return;
     }
     order.forEach(function (m, idx) {
@@ -2157,7 +2928,7 @@
       var progText = lp.tried === 0 ? 'Progress: Belum dikerjakan'
         : 'Progress: ' + lp.pct + '% — benar ' + lp.correct + ' dari ' + lp.total + ' soal';
       var card = document.createElement('button');
-      card.className = 'menu-card mastery-card' + (unlocked ? '' : ' locked');
+      card.className = 'menu-card mastery-card trk-' + track.toLowerCase() + (unlocked ? '' : ' locked');
       card.innerHTML =
         '<span class="mnum">' + (idx + 1) + '</span>' +
         '<span class="tx"><b>Tingkat ' + (idx + 1) + ' · ' + esc(m.name) + '</b>' +
@@ -2172,7 +2943,7 @@
     /* Simulasi CAT jalur ini (bukan bos, tanpa gelar). */
     var sim = TRACKS[track];
     var simCard = document.createElement('button');
-    simCard.className = 'menu-card mastery-card';
+    simCard.className = 'menu-card mastery-card trk-' + track.toLowerCase();
     simCard.innerHTML =
       '<span class="mnum">✎</span>' +
       '<span class="tx"><b>Simulasi CAT ' + esc(track) + '</b>' +
@@ -2183,24 +2954,35 @@
     box.appendChild(simCard);
     /* 5 BOS bertingkat — Bos 1 terbuka setelah semua level jalur ini
        mencapai 100; Bos 2-5 terbuka berurutan setelah bos sebelumnya
-       diselesaikan SEMPURNA (30/30). Tiap bos = 30 soal baru. */
-    var bossDesc = track === 'TIU' ? '30 soal baru · 30 menit · Passing grade 80 · Verbal 10 / Numerik 13 / Figural 7'
+       diselesaikan SEMPURNA (semua soal benar). Tiap bos TIU kini 23-24
+       soal baru (B4 = 23); bos TWK/TKP tetap 30 soal baru. */
+    var bossDesc = track === 'TIU' ? 'soal baru · 30 menit · Passing grade 80'
       : track === 'TWK' ? '30 soal baru · 30 menit · Passing grade 65 · 6 soal per sub-materi'
       : '30 soal baru · 30 menit · Lulus hanya nilai sempurna 150 · 5 soal per sub-materi';
     [1, 2, 3, 4, 5].forEach(function (tier) {
       var bossOpen = bossUnlockedTier(tier, state.best, (state.boss[track] || {}), tqs, state.typeBest, track);
       var earned = hasTitle(state.titles, tier, track);
       var bossScore = (state.boss[track] || {})[tier];
+      var bossDescTier = bossDesc, bossMax = 150;
+      if (track === 'TIU') {
+        // Deskripsi + skor maks mengikuti jumlah soal bos itu (24 soal,
+        // B4 23 soal — setelah penghapusan 6 subtype di luar kisi-kisi).
+        var bqs = bossQuestionsOf(tqs, tier);
+        var bv = 0, bn = 0, bf = 0;
+        bqs.forEach(function (q) { if (q.cat === 'Verbal') bv++; else if (q.cat === 'Numerik') bn++; else if (q.cat === 'Figural') bf++; });
+        bossMax = bqs.length * 5;
+        bossDescTier = bqs.length + ' soal baru · 30 menit · Passing grade 80 · Verbal ' + bv + ' / Numerik ' + bn + ' / Figural ' + bf;
+      }
       var card = document.createElement('button');
-      card.className = 'menu-card mastery-card boss-card' + (bossOpen ? '' : ' locked');
+      card.className = 'menu-card mastery-card boss-card trk-' + track.toLowerCase() + (bossOpen ? '' : ' locked');
       card.innerHTML =
         '<span class="mnum boss">🏆</span>' +
         '<span class="tx"><b>BOS ' + tier + ' · Tingkat ' + tier + '</b>' +
-        '<span>' + bossDesc + (bossScore !== undefined && bossScore !== null ? ' · Skor terbaik: ' + bossScore + ' / 150' : '') + '</span></span>' +
+        '<span>' + bossDescTier + (bossScore !== undefined && bossScore !== null ? ' · Skor terbaik: ' + bossScore + ' / ' + bossMax : '') + '</span></span>' +
         '<span class="badge ' + (earned ? 'pass' : (bossOpen ? 'open' : 'lock')) + '">' +
         (earned ? '👑 ' + esc(bossTitlesFor(track)[tier]) : (bossOpen ? 'Terbuka' : 'Terkunci')) + '</span>';
       if (bossOpen) {
-        // Ketuk kartu BOS langsung masuk ujian penuh 30 soal bos itu —
+        // Ketuk kartu BOS langsung masuk ujian penuh soal bos itu —
         // tanpa layar intro perantara.
         card.addEventListener('click', function () {
           if (tier > 1) startBoss(track, tier);
@@ -2246,12 +3028,6 @@
       showScreen('mastery-detail');
       return;
     }
-    var MATERI_BY_TRACK = {
-      TIU: (typeof TIU_MATERI !== 'undefined' ? TIU_MATERI : null),
-      TWK: (typeof TWK_MATERI !== 'undefined' ? TWK_MATERI : null),
-      TKP: (typeof TKP_MATERI !== 'undefined' ? TKP_MATERI : null)
-    };
-    var mat = (MATERI_BY_TRACK[track] || {})[key] || null;
     var qs = trackLevelQuestions(track, key);
     var max = qs.length * 5;
     var best = state.best[key];
@@ -2290,22 +3066,10 @@
     var wbScopeKey = track === 'TIU' ? key : track + ':' + key;
     var wbIds = (loadWrongBank()[wbScopeKey]) || [];
     if (wbIds.length > 0) {
+      var lvlCount = (track === 'TIU' ? masteryQuestionsOf(tqs, key) : trackLevelQuestions(track, key)).length;
       html += '<div class="card"><h2>Soal yang Salah</h2>' +
-        '<p class="muted">' + wbIds.length + ' soal dari sub-materi ini masih salah. Perbaiki di bank ini sampai semua benar — nilai sub-materi menjadi 100 kalau semua 30 soal benar.</p>' +
+        '<p class="muted">' + wbIds.length + ' soal dari sub-materi ini masih salah. Perbaiki di bank ini sampai semua benar — nilai sub-materi menjadi 100 kalau semua ' + lvlCount + ' soal benar.</p>' +
         '<button class="btn secondary" id="btn-wrongbank-level">Perbaiki ' + wbIds.length + ' Soal yang Salah</button></div>';
-    }
-    if (mat) {
-      html += '<div class="card"><h2>Materi Belajar</h2><p>' + esc(mat.intro).replace(/\n/g, '<br>') + '</p>' +
-        '<p class="muted">Baca materi dulu, baru kerjakan latihannya sampai nilai 100. Contoh di bawah ini dibahas lengkap dengan jawabannya — contohnya berbeda dari soal latihan.</p></div>';
-      mat.jenis.forEach(function (j) {
-        html += '<div class="card materi-kind"><h3>' + esc(j.n) + '</h3>' +
-          '<p><b>Konsep:</b> ' + esc(j.k).replace(/\n/g, '<br>') + '</p>' +
-          '<p><b>Cara cepat:</b> ' + esc(j.t).replace(/\n/g, '<br>') + '</p>' +
-          '<div class="contoh"><div class="contoh-title">Contoh soal</div>' +
-          '<p>' + esc(j.c.q).replace(/\n/g, '<br>') + '</p><ol class="contoh-opts" type="A">';
-        j.c.o.forEach(function (o) { html += '<li>' + esc(o) + '</li>'; });
-        html += '</ol><p><b>Jawaban: ' + esc(j.c.a) + '.</b> ' + esc(j.c.p).replace(/\n/g, '<br>') + '</p></div></div>';
-      });
     }
     box.innerHTML = html;
     $('btn-start-mastery').style.display = 'block';
@@ -2370,9 +3134,9 @@
   }
 
   /* Level BOS 1: hanya terbuka setelah 10 level mencapai 100.
-     Bos 1 = 30 soal baru B1-01..B1-30 (sama seperti bos lain). */
+     Bos 1 = soal baru (jumlah mengikuti bank; TIU 24, TWK/TKP 30). */
   /* Level BOS 1: hanya terbuka setelah semua level jalur itu mencapai 100.
-     Bos 1 = 30 soal baru (sama seperti bos lain). */
+     Bos 1 = soal baru (sama seperti bos lain). */
   function startExam(track) {
     track = track || 'TIU';
     if (!bossUnlocked(state.best, trackQuestionsOf(track), state.typeBest, track)) return;
@@ -2388,13 +3152,13 @@
     if (qs.length < 30) return;
     startSession(qs, qs, 'exam', 'exam', { simSet: 'campuran', bossTier: null, track: 'TIU' });
   }
-  /* Level BOS 2-5: 30 soal baru tiap bos, gerbang berurutan sempurna. */
+  /* Level BOS 2-5: soal baru tiap bos, gerbang berurutan sempurna. */
   function startBoss(track, tier) {
     if (typeof track === 'number') { tier = track; track = 'TIU'; } // kompatibel pemanggilan lama startBoss(tier)
     track = track || 'TIU';
     if (!bossUnlockedTier(tier, state.best, (state.boss[track] || {}), trackQuestionsOf(track), state.typeBest, track)) return;
     var qs = bossQuestionsOf(trackQuestionsOf(track), tier);
-    if (qs.length < 30) return;
+    if (qs.length === 0) return; // Bos TIU kini 23-24 soal (bukan 30) setelah penghapusan 2026-11-30.
     startSession(qs, qs, 'exam', 'exam', { simSet: 'bos' + tier, bossTier: tier, track: track });
   }
   /* Simulasi CAT per jalur (bukan bos, tanpa gelar): TIU/TWK 30 soal
@@ -2422,6 +3186,16 @@
     var qs = skdBank().slice();
     if (qs.length < 110) return;
     startSession(qs, qs, 'exam', 'skd', { simSet: 'skd', bossTier: null, track: 'SKD', seconds: SKD_SECONDS });
+  }
+
+  /* TRY OUT Nasional (110 soal baru, 100 menit): TWK 1-30, TIU
+     31-65, TKP 66-110, sesuai ujian asli. Langsung masuk ujian seperti
+     Simulasi SKD — tanpa layar intro perantara. TIDAK DIKUNCI: satu-
+     satunya guard adalah jumlah soal (bukan guard progres). */
+  function startTryout() {
+    var qs = tryoutBank().slice();
+    if (qs.length < 110) return;
+    startSession(qs, qs, 'exam', 'tryout', { simSet: 'tryout', bossTier: null, track: 'TRYOUT', seconds: TRYOUT_SECONDS });
   }
 
   function startPractice(a, b, c, d) {
@@ -2481,7 +3255,7 @@
     var q = qs[state.exam.current];
     if (!q) { submitExam(false); return; }
     $('qpos').textContent = 'Soal ' + (state.exam.current + 1) + ' dari ' + qs.length;
-    $('qcat').textContent = (state.exam.origin === 'skd' && q.sec)
+    $('qcat').textContent = ((state.exam.origin === 'skd' || state.exam.origin === 'tryout') && q.sec)
       ? q.sec + ' \u00b7 ' + q.cat + ' \u00b7 ' + q.type
       : q.cat + ' \u00b7 ' + q.type;
     $('qtext').textContent = q.q;
@@ -2517,18 +3291,18 @@
        tidak harus mengetuk nomor di LJK (keluhan Bos: mengetuk nomor LJK
        itu lama). Grid Nomor tetap tidak ada di SKD — LJK-nya sendiri yang
        jadi grid nomor. */
-    /* LJK hanya untuk ujian SKD asli; sesi perbaikan soal salah SKD
-       memakai navigasi biasa (Sebelumnya/Berikutnya + Grid Nomor). */
-    var isSkd = state.exam.origin === 'skd' && state.exam.mode !== 'repair';
+    /* LJK hanya untuk ujian SKD / Try Out asli; sesi perbaikan soal
+       salah memakai navigasi biasa (Sebelumnya/Berikutnya + Grid Nomor). */
+    var isSkdLike = (state.exam.origin === 'skd' || state.exam.origin === 'tryout') && state.exam.mode !== 'repair';
     $('btn-prev').style.display = '';
     $('btn-next').style.display = '';
-    $('btn-finish').textContent = isSkd ? 'Kumpulkan Jawaban' : 'Selesai';
+    $('btn-finish').textContent = isSkdLike ? 'Kumpulkan Jawaban' : 'Selesai';
     var bg = $('btn-grid');
-    if (bg) bg.style.display = isSkd ? 'none' : '';
+    if (bg) bg.style.display = isSkdLike ? 'none' : '';
     var ljk = $('skd-ljk');
     if (ljk) {
-      ljk.style.display = isSkd ? 'block' : 'none';
-      if (isSkd) renderSkdLjk();
+      ljk.style.display = isSkdLike ? 'block' : 'none';
+      if (isSkdLike) renderSkdLjk();
     }
   }
 
@@ -2582,7 +3356,7 @@
   /* LJK: ketuk bulatan = jawab + lompat ke soal itu; ketuk nomor = lompat
      saja. Setelah dikumpulkan (running=false) LJK terkunci total. */
   $('skd-ljk').addEventListener('click', function (e) {
-    if (!state.exam || !state.exam.running || state.exam.origin !== 'skd') return;
+    if (!state.exam || !state.exam.running || (state.exam.origin !== 'skd' && state.exam.origin !== 'tryout')) return;
     var t = e.target;
     if (!t || !t.closest) return;
     var b = t.closest('.ljk-b');
@@ -2652,7 +3426,7 @@
   function submitExam(auto) {
     stopTimer();
     var res;
-    if (state.exam.origin === 'skd' && state.exam.mode !== 'repair') {
+    if ((state.exam.origin === 'skd' || state.exam.origin === 'tryout') && state.exam.mode !== 'repair') {
       res = gradeSkd(state.exam.fullSet, state.exam.answers);
     } else if (state.exam.mode === 'repair') {
       // Gabungkan jawaban perbaikan dengan jawaban sebelumnya, lalu nilai
@@ -2664,7 +3438,7 @@
       var merged = {};
       state.exam.fullSet.forEach(function (q) { merged[q.id] = base[q.id]; });
       Object.keys(state.exam.answers).forEach(function (id) { merged[id] = state.exam.answers[id]; });
-      res = state.exam.origin === 'skd'
+      res = (state.exam.origin === 'skd' || state.exam.origin === 'tryout')
         ? gradeSkd(state.exam.fullSet, merged)
         : gradeFor(state.exam.track || 'TIU', state.exam.fullSet, merged);
       state.exam.answers = merged;
@@ -2692,17 +3466,32 @@
         state.exam.newTitle = { title: 'Master CPNS', boss: 5, track: 'SKD' };
       }
     }
+    /* TRY OUT Nasional — first-attempt-only (cermin SKD): hanya ujian
+       PERTAMA yang disimpan sebagai best (dengan rincian per cakupan,
+       untuk layar Ranking Try Out Fase 1). TIDAK memberi gelar Master
+       CPNS / bingkai emas (keputusan default BLUEPRINT §10). Jawaban
+       pertama disimpan lokal sebagai pending (bekal ranking Fase 2) —
+       JANGAN dikirim ke endpoint SKD mana pun. */
+    if (state.exam.origin === 'tryout' && state.exam.mode !== 'repair') {
+      var prevTryoutBest = loadTryoutBest();
+      state.exam.isFirstTryout = !prevTryoutBest;
+      if (!prevTryoutBest) {
+        saveTryoutBest({ total: res.score, twk: res.twk.score, tiu: res.tiu.score, tkp: res.tkp.score, t: Date.now() });
+        tryoutSavePending(state.exam.answers);
+      }
+    }
     var isBoss = state.exam.origin === 'exam' && state.exam.mode === 'exam' && state.exam.bossTier;
-    // LULUS BOS = nilai SEMPURNA 150 di semua jalur (PG tidak berlaku
-    // untuk bos; PG 166 TKP hanya untuk simulasi CAT 45 soal).
-    if (isBoss) res.pass = (res.score === 150 && res.max === 150);
+    // LULUS BOS = nilai SEMPURNA (semua soal benar) di semua jalur
+    // (PG tidak berlaku untuk bos; PG 166 TKP hanya untuk simulasi CAT 45 soal).
+    if (isBoss) res.pass = (res.max > 0 && res.score === res.max);
     // Skor bos + gelar bertingkat: hanya dari sesi simulasi bos (mode exam).
-    // Gelar hanya bila bos itu diselesaikan SEMPURNA (30/30); sesi perbaikan
-    // tidak memberi gelar dan tidak mengubah skor bos.
+    // Gelar hanya bila bos itu diselesaikan SEMPURNA (semua soal benar);
+    // sesi perbaikan tidak memberi gelar dan tidak mengubah skor bos.
     // Skor bos + gelar bertingkat: hanya dari sesi simulasi bos ASLI
     // (simSet 'bosN' pada jalur yang benar, mode exam). Gelar hanya bila
-    // bos itu diselesaikan SEMPURNA (30/30); sesi perbaikan, set campuran,
-    // dan simulasi CAT tidak memberi gelar dan tidak mengubah skor bos.
+    // bos itu diselesaikan SEMPURNA (semua soal benar); sesi perbaikan,
+    // set campuran, dan simulasi CAT tidak memberi gelar dan tidak
+    // mengubah skor bos.
     if (isBoss && state.exam.simSet === 'bos' + state.exam.bossTier) {
       var tier = state.exam.bossTier;
       var trk = state.exam.track || 'TIU';
@@ -2746,19 +3535,23 @@
     // cakupan 'SKD' sendiri (bukan bagian level mana pun) — tombol
     // "Lihat Soal yang Salah" di layar hasil SKD membukanya untuk belajar.
     // Nilai SKD tetap dari ujian pertama; bank hanya untuk belajar.
-    var wbScope = state.exam.origin === 'skd' ? 'SKD' : wrongBankScopeOf(state.exam.origin, state.exam.masteryKey, state.exam.track || 'TIU');
+    var wbScope = state.exam.origin === 'skd' ? 'SKD'
+      : state.exam.origin === 'tryout' ? 'TRYOUT'
+      : wrongBankScopeOf(state.exam.origin, state.exam.masteryKey, state.exam.track || 'TIU');
     var wb = loadWrongBank();
     updateWrongBank(wb, wbScope, state.exam.fullSet.map(function (q) { return q.id; }), res.wrongIds);
     saveWrongBank(wb);
     // Pelacak jawaban benar terbaik per JENIS soal (progress kartu jenis +
     // buka level otomatis): dicatat dari SEMUA mode yang dinilai — latihan
     // jenis, level penuh, perbaikan soal salah, simulasi campuran.
-    // KECUALI Simulasi SKD: soal simulasi bukan soal level/bank mana pun.
-    if (state.exam.origin !== 'skd') {
+    // KECUALI Simulasi SKD dan Try Out Nasional: soal simulasi/try out
+    // bukan soal level/bank mana pun.
+    if (state.exam.origin !== 'skd' && state.exam.origin !== 'tryout') {
       state.typeBest = recordTypeBest(state.exam.fullSet, state.exam.answers, state.typeBest, state.exam.track || 'TIU');
     }
     var trkLabel = state.exam.track || 'TIU';
     var label = state.exam.origin === 'skd' ? 'Simulasi SKD (110 soal)'
+      : state.exam.origin === 'tryout' ? 'Try Out Nasional (110 soal)'
       : state.exam.origin === 'exam' ? trkLabel + ' Simulasi BOS ' + (state.exam.bossTier || 1) + ' (Set Soal Baru)'
       : state.exam.origin === 'sim' ? trkLabel + ' Simulasi CAT ' + trkLabel + ' (' + state.exam.fullSet.length + ' soal)'
       : state.exam.origin === 'practice' ? trkLabel + ' Latihan: ' + (state.exam.practiceKey ? state.exam.practiceKey.subtype : '')
@@ -2770,9 +3563,10 @@
     showResult(res, auto);
   }
 
-  /* HTML rincian hasil Simulasi SKD: nilai tiap materi (maks + PG kecil)
-     dengan LULUS / TIDAK LULUS, nilai total, dan pernyataan lulus SKD. */
-  function skdResultHtml(res) {
+  /* HTML rincian hasil Simulasi SKD / Try Out: nilai tiap materi (maks + PG kecil)
+     dengan LULUS / TIDAK LULUS, nilai total, dan pernyataan lulus. */
+  function skdResultHtml(res, label) {
+    label = label || 'SKD';
     function row(name, r, max, pg) {
       return '<div class="skd-row"><span class="skd-sec">' + name + '</span>' +
         '<span class="skd-nums"><b>' + r.score + ' / ' + max + '</b>' +
@@ -2784,8 +3578,8 @@
       '</div>' +
       '<div class="skd-total">Nilai total: <b>' + res.score + ' / 550</b></div>' +
       '<div class="skd-overall">' + (res.pass
-        ? 'Lulus SKD keseluruhan \u2014 ketiga materi mencapai passing grade.'
-        : 'Belum lulus SKD keseluruhan \u2014 lulus hanya bila ketiga materi mencapai passing grade-nya.') + '</div>';
+        ? 'Lulus ' + label + ' keseluruhan \u2014 ketiga materi mencapai passing grade.'
+        : 'Belum lulus ' + label + ' keseluruhan \u2014 lulus hanya bila ketiga materi mencapai passing grade-nya.') + '</div>';
   }
 
   function showResult(res, auto) {
@@ -2809,12 +3603,28 @@
         v.textContent = res.pass ? 'LULUS SKD' : 'BELUM LULUS';
         v.className = 'verdict ' + (res.pass ? 'pass' : 'fail');
       }
+    } else if (origin === 'tryout') {
+      if (state.exam.mode === 'repair') {
+        v.textContent = 'SELESAI';
+        v.className = 'verdict neutral';
+      } else {
+        v.textContent = res.pass ? 'LULUS TRY OUT' : 'BELUM LULUS';
+        v.className = 'verdict ' + (res.pass ? 'pass' : 'fail');
+      }
     } else {
       v.textContent = res.pass ? 'LULUS' : 'BELUM LULUS';
       v.className = 'verdict ' + (res.pass ? 'pass' : 'fail');
     }
     var note;
-    if (origin === 'skd') {
+    if (origin === 'tryout') {
+      if (state.exam.mode === 'repair') {
+        note = 'Perbaikan soal salah Try Out Nasional \u2014 untuk belajar dari soal yang keliru. Nilai dan ranking tetap memakai ujian pertama; perbaikan ini tidak mengubahnya.';
+      } else {
+        note = 'Try Out Nasional \u2014 110 soal, 100 menit. Lulus Try Out hanya bila ketiga materi mencapai passing grade-nya (TWK \u2265 65, TIU \u2265 80, TKP \u2265 166). ' +
+          (res.pass ? 'Ketiga passing grade tercapai \u2014 lulus Try Out!' : 'Belum lulus Try Out \u2014 ada materi yang belum mencapai passing grade-nya.');
+        if (!state.exam.isFirstTryout) note += ' Ini percobaan ulang \u2014 nilai yang dipakai untuk ranking tetap dari ujian pertama.';
+      }
+    } else if (origin === 'skd') {
       if (state.exam.mode === 'repair') {
         note = 'Perbaikan soal salah Simulasi SKD \u2014 untuk belajar dari soal yang keliru. Nilai, gelar, dan ranking tetap memakai ujian pertama; perbaikan ini tidak mengubahnya.';
       } else {
@@ -2862,18 +3672,18 @@
       note += res.pass ? ' Lulus passing grade.' : ' Belum lulus passing grade — bisa diulang.';
     } else {
       var trkBoss = state.exam.track || 'TIU';
-      var pgText = trkBoss === 'TKP' ? 'Bos TKP lulus hanya dengan nilai sempurna 150 (30/30).'
-        : 'Passing grade ' + trkBoss + ': ' + TRACKS[trkBoss].passing + ' (minimal ' + (TRACKS[trkBoss].passing / 5) + ' soal benar); lulus bos hanya dengan nilai sempurna 150.';
+      var pgText = trkBoss === 'TKP' ? 'Bos TKP lulus hanya dengan nilai sempurna ' + res.max + '.'
+        : 'Passing grade ' + trkBoss + ': ' + TRACKS[trkBoss].passing + ' (minimal ' + (TRACKS[trkBoss].passing / 5) + ' soal benar); lulus bos hanya dengan nilai sempurna ' + res.max + '.';
       note = 'BOS ' + (state.exam.bossTier || 1) + ' ' + trkBoss + ' — Set Soal Baru. ' + pgText;
       if (perfect) {
         var earnedTitle = bossTitlesFor(trkBoss)[state.exam.bossTier || 1];
         note += ' Nilai sempurna! Gelar ‘' + earnedTitle + '’ diraih' +
           ((state.exam.bossTier || 1) < 5 ? ' dan BOS ' + ((state.exam.bossTier || 1) + 1) + ' sudah terbuka.' : ' — semua bos ' + trkBoss + ' sudah ditaklukkan!');
       } else {
-        note += ' Gelar ‘' + bossTitlesFor(trkBoss)[state.exam.bossTier || 1] + '’ hanya untuk nilai sempurna (30/30). Bisa diulang sampai sempurna.';
+        note += ' Gelar ‘' + bossTitlesFor(trkBoss)[state.exam.bossTier || 1] + '’ hanya untuk nilai sempurna. Bisa diulang sampai sempurna.';
       }
     }
-    if (state.exam.prevScore !== null && state.exam.prevScore !== undefined && !(origin === 'skd' && state.exam.mode === 'repair')) {
+    if (state.exam.prevScore !== null && state.exam.prevScore !== undefined && !((origin === 'skd' || origin === 'tryout') && state.exam.mode === 'repair')) {
       note = 'Nilai diperbarui dari ' + state.exam.prevScore + ' menjadi ' + res.score + '. ' + note;
     } else if (auto) {
       note = 'Waktu habis \u2014 jawaban otomatis dikumpulkan dan dinilai. ' + note;
@@ -2882,14 +3692,15 @@
     $('res-correct').textContent = res.correct;
     $('res-wrong').textContent = res.wrong;
     $('res-blank').textContent = res.blank;
-    /* Rincian nilai Simulasi SKD per materi + total + pernyataan lulus. */
+    /* Rincian nilai Simulasi SKD / Try Out per materi + total + pernyataan lulus. */
     var skdBox = $('skd-result');
     if (skdBox) {
-      /* Rincian per materi hanya untuk ujian SKD asli; perbaikan soal
-         salah menampilkan skornya saja (maks bisa kurang dari 550). */
-      if (origin === 'skd' && state.exam.mode !== 'repair' && res.twk && res.tiu && res.tkp) {
+      /* Rincian per materi hanya untuk ujian SKD / Try Out asli;
+         perbaikan soal salah menampilkan skornya saja (maks bisa
+         kurang dari 550). */
+      if ((origin === 'skd' || origin === 'tryout') && state.exam.mode !== 'repair' && res.twk && res.tiu && res.tkp) {
         skdBox.style.display = 'block';
-        skdBox.innerHTML = skdResultHtml(res);
+        skdBox.innerHTML = skdResultHtml(res, origin === 'tryout' ? 'Try Out' : 'SKD');
       } else {
         skdBox.style.display = 'none';
         skdBox.innerHTML = '';
@@ -2905,6 +3716,12 @@
       mcSubmitSkd(state.exam.answers);
     } else if (origin === 'skd' && state.exam.mode !== 'repair' && !state.exam.isFirstSkd) {
       if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Percobaan ulang \u2014 nilai tidak dikirim ke Ranking SKD; yang dipakai tetap ujian pertama.'; }
+    } else if (origin === 'tryout' && state.exam.mode !== 'repair' && state.exam.isFirstTryout) {
+      /* FASE 1: JANGAN panggil mcSubmitSkd untuk Try Out (akan meracuni
+         Ranking SKD). Nilai tersimpan lokal di perangkat ini. */
+      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Nilai Try Out tersimpan di perangkat ini. Peringkat nasional segera hadir.'; }
+    } else if (origin === 'tryout' && state.exam.mode !== 'repair' && !state.exam.isFirstTryout) {
+      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Percobaan ulang \u2014 nilai tidak dikirim ke Ranking Try Out; yang dipakai tetap ujian pertama.'; }
     } else {
       if (skdNote) { skdNote.style.display = 'none'; skdNote.textContent = ''; }
     }
@@ -2926,11 +3743,13 @@
        Simulasi SKD (keputusan Bos 2026-11-28) — untuk belajar dari
        soal yang keliru. Nilai ujian pertama tidak berubah. */
     $('btn-repair').style.display = res.wrongIds.length > 0 ? 'block' : 'none';
-    $('btn-repair').textContent = origin === 'skd' ? 'Lihat Soal yang Salah' : 'Perbaiki soal yang salah';
+    $('btn-repair').textContent = (origin === 'skd' || origin === 'tryout') ? 'Lihat Soal yang Salah' : 'Perbaiki soal yang salah';
     if (origin === 'exam') {
       $('btn-retry').textContent = state.exam.bossTier ? 'Ulangi BOS ' + state.exam.bossTier : 'Ulangi simulasi dari awal';
     } else if (origin === 'skd') {
       $('btn-retry').textContent = 'Ulangi Simulasi SKD';
+    } else if (origin === 'tryout') {
+      $('btn-retry').textContent = 'Ulangi Try Out Nasional';
     } else if (origin === 'sim') {
       $('btn-retry').textContent = 'Ulangi Simulasi CAT ' + (state.exam.track || 'TIU');
     } else if (origin === 'practice') {
@@ -2987,6 +3806,8 @@
     var o = state.exam ? state.exam.origin : 'exam';
     if (o === 'skd') {
       startSimSKD();
+    } else if (o === 'tryout') {
+      startTryout();
     } else if (o === 'practice' && state.exam.practiceKey) {
       startPractice(state.exam.track || 'TIU', state.exam.practiceKey.cat, state.exam.practiceKey.subtype, state.exam.practiceKey.prefix);
     } else if (o === 'mastery' && state.exam.masteryKey) {
@@ -3037,11 +3858,31 @@
   // saat muat pertama, jadi tanpa ini badge gelar tersembunyi.
   // (Riwayat latihan dan jumlah soal salah tidak lagi ditampilkan di Beranda.)
   renderTitleBadge();
+  /* Menu Profil: avatar bulat di hero Beranda -> layar Profil. */
+  renderAvatar();
+  $('btn-avatar').addEventListener('click', function () { showScreen('profile'); });
+  $('btn-profile-back').addEventListener('click', function () { showScreen('home'); });
+  $('btn-profile-change-pass').addEventListener('click', mcOpenForgotFromProfile);
+  $('btn-profile-avatar').addEventListener('click', function () { $('profile-file').click(); });
+  $('profile-file').addEventListener('change', function () { if (this.files && this.files[0]) handleProfilePhotoFile(this.files[0]); this.value = ''; });
+  $('btn-profile-save-name').addEventListener('click', function () {
+    var v = ($('profile-display-name').value || '').trim().slice(0, 30);
+    saveProfileName(v);
+    var m = $('profile-name-msg');
+    if (m) { m.textContent = 'Nama tampilan disimpan.'; m.style.display = 'block'; }
+    renderProfile();
+  });
+  $('profile-reminder-on').addEventListener('change', function () { var r = loadReminder(); r.on = this.checked; saveReminder(r); });
+  $('profile-reminder-time').addEventListener('change', function () { var r = loadReminder(); r.time = this.value || '19:00'; saveReminder(r); });
   $('btn-wrongbank-back').addEventListener('click', function () { showScreen('mastery'); });
   $('btn-riwayat-back').addEventListener('click', function () { showScreen('mastery'); });
   /* Ranking SKD: hanya dari kartu di menu Ujian (keputusan Bos item 9). */
   $('btn-ranking-back').addEventListener('click', function () { showScreen(skdRankingReturn); });
   $('btn-ranking-refresh').addEventListener('click', function () { loadSkdRanking(); });
+  /* Ranking Try Out: hanya dari kartu di submenu Try Out; kembali ke
+     submenu Try Out (bukan ke Ranking SKD / pemilih menu). */
+  $('btn-ranking-tryout-back').addEventListener('click', function () { showScreen(tryoutRankingReturn); });
+  $('btn-ranking-tryout-refresh').addEventListener('click', function () { loadTryoutRanking(); });
   /* Gerbang otentikasi di startup: ada sesi -> Beranda, tidak ada -> layar Masuk/Daftar. */
   mcInitAuth();
 })();
