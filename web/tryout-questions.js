@@ -35,6 +35,7 @@
       "Menyerang warganet negara itu dengan ujaran kebencian agar klaim itu dicabut"
     ],
     "k": "B",
+    exp: "Nasionalisme diwujudkan dengan cara yang sah dan bermartabat: mendokumentasikan asal-usul dan bukti sejarah kesenian itu, mendaftarkannya lewat jalur resmi, dan memperjuangkannya melalui diplomasi budaya, bukan dengan klaim balasan, boikot, atau ujaran kebencian.",
     "image": null,
     "boss": null
   },
@@ -54,6 +55,7 @@
       "Soepomo mengusulkan agar negara tidak campur tangan dalam kehidupan rakyat"
     ],
     "k": "D",
+    exp: "Gagasan integralistik Soepomo justru menuntut negara menyatu dengan seluruh rakyatnya dan mengutamakan kepentingan bersama berdasarkan semangat kekeluargaan, bukan memaksakan paham satu golongan atas seluruh rakyat.",
     "image": null,
     "boss": null
   },
@@ -73,6 +75,7 @@
       "Mewajibkan warga hanya membeli produk dalam negeri dengan ancaman denda"
     ],
     "k": "A",
+    exp: "Nasionalisme yang terbuka diwujudkan dengan memperkuat UMKM lewat pelatihan digital, insentif, dan penegakan persaingan usaha yang adil, sehingga pelaku usaha setempat mampu bersaing tanpa menutup diri dari perdagangan dunia.",
     "image": null,
     "boss": null
   },
@@ -92,6 +95,7 @@
       "Memperjuangkan perbaikan akses jalan, jaringan, dan layanan dasar ke desa itu sambil menguatkan pendidikan kebangsaan di sekolah"
     ],
     "k": "E",
+    exp: "Akar masalah di desa perbatasan adalah keterisolasian, sehingga langkah yang tepat adalah memperjuangkan perbaikan akses jalan, jaringan, dan layanan dasar ke desa itu sambil menguatkan pendidikan kebangsaan di sekolah.",
     "image": null,
     "boss": null
   },
@@ -111,6 +115,7 @@
       "Bahasa persatuan dalam Sumpah Pemuda adalah bahasa daerah masing-masing peserta kongres"
     ],
     "k": "C",
+    exp: "Sumpah Pemuda berisi tiga ikrar yang tidak terpisahkan, yaitu satu tanah air, satu bangsa, dan satu bahasa persatuan, sehingga peringatannya tidak cukup hanya berisi lomba pidato berbahasa Indonesia.",
     "image": null,
     "boss": null
   },
@@ -130,6 +135,7 @@
       "Sikap yang merusak semangat juang para suporter"
     ],
     "k": "A",
+    exp: "Sikap itu mencerminkan cinta tanah air yang disertai sikap menghormati bangsa lain, karena bangga pada bangsa sendiri tidak berarti boleh merendahkan bangsa lain.",
     "image": null,
     "boss": null
   },
@@ -149,6 +155,7 @@
       "Menyerahkan keputusan kepada anggota panitia lain tanpa memberi tahu alasan sebenarnya"
     ],
     "k": "C",
+    exp: "Integritas menuntut pejabat menghindari konflik kepentingan: ia harus mengundurkan diri dari panitia dan melaporkan hubungan keluarga itu kepada atasan agar proses lelang dinilai secara objektif.",
     "image": null,
     "boss": null
   },
@@ -168,6 +175,7 @@
       "Melaporkan hasil pengujian apa adanya, mendokumentasikan tekanan dari perusahaan, dan menyampaikannya melalui jalur resmi"
     ],
     "k": "E",
+    exp: "Integritas peneliti adalah melaporkan hasil pengujian apa adanya, mendokumentasikan tekanan dari perusahaan, dan menyampaikannya melalui jalur resmi, bukan merapikan laporan demi kepentingan penyandang dana.",
     "image": null,
     "boss": null
   },
@@ -187,6 +195,7 @@
       "Mengundurkan diri diam-diam tanpa memberi tahu siapa pun tentang temuannya"
     ],
     "k": "B",
+    exp: "Bendahara yang berintegritas melaporkan penyalahgunaan dana beserta buktinya kepada pembina organisasi melalui jalur resmi, meski ada risiko jabatannya dicopot, karena teguran pribadi sudah tidak mempan.",
     "image": null,
     "boss": null
   },
@@ -206,6 +215,7 @@
       "Meminta teman sekelasnya mengaku bahwa mereka melakukan hal yang sama"
     ],
     "k": "D",
+    exp: "Mahasiswa yang berintegritas mengakui secara jujur bagian mana yang dibantu aplikasi, menjelaskan proses pengerjaannya, dan bersedia memperbaiki tugas sesuai ketentuan kampus.",
     "image": null,
     "boss": null
   },
@@ -225,6 +235,7 @@
       "Terus memamerkan gaya hidup itu sebagai bukti keberhasilan kariernya"
     ],
     "k": "A",
+    exp: "Integritas pejabat ditunjukkan dengan menjalani gaya hidup sederhana sesuai penghasilan, melaporkan harta kekayaannya secara jujur, dan bersedia diaudit, bukan dengan menghapus unggahan atau mengarang alasan.",
     "image": null,
     "boss": null
   },
@@ -244,6 +255,7 @@
       "Menyalahkan rekan kerja lain bila pencairan itu kelak dipermasalahkan"
     ],
     "k": "C",
+    exp: "Pegawai yang berintegritas menolak melaksanakan perintah yang melanggar aturan, meminta perintah itu diberikan secara tertulis, dan melaporkannya melalui jalur berjenjang bila atasan tetap memaksa.",
     "image": null,
     "boss": null
   },
@@ -263,6 +275,7 @@
       "Memeriksa kebenaran kabar itu pada sumber tepercaya, tidak ikut menyebarkannya, dan mengingatkan warga lain agar tidak mudah terprovokasi"
     ],
     "k": "E",
+    exp: "Bela negara dalam menghadapi kabar bohong berarti memeriksa kebenarannya pada sumber tepercaya, tidak ikut menyebarkannya, dan mengingatkan warga lain agar tidak mudah terprovokasi.",
     "image": null,
     "boss": null
   },
@@ -282,6 +295,7 @@
       "Semua pernyataan salah, karena rakyat adalah kekuatan utama dan TNI/Polri hanya pendukung"
     ],
     "k": "B",
+    exp: "Ketiga pernyataan itu benar menurut UUD 1945: Pasal 27 ayat (3) tentang pembelaan negara, Pasal 30 ayat (1) tentang pertahanan dan keamanan negara, serta Pasal 30 ayat (2) tentang sistem pertahanan dan keamanan rakyat semesta dengan TNI dan Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung.",
     "image": null,
     "boss": null
   },
@@ -301,6 +315,7 @@
       "Ketidakmampuan bersaing dengan siaran negara tetangga"
     ],
     "k": "D",
+    exp: "Sikap operator itu mencerminkan kecintaan kepada tanah air dan kerelaan berkorban untuk menjaga kehadiran negara di wilayah terdepan, karena ia menolak bayaran dan tetap menyiarkan konten dalam negeri meski peralatannya sudah tua.",
     "image": null,
     "boss": null
   },
@@ -320,6 +335,7 @@
       "Penyuluh pertanian tidak perlu melibatkan warga dalam upaya ketahanan pangan"
     ],
     "k": "A",
+    exp: "Ketahanan pangan adalah bela negara karena kemampuan bangsa memenuhi kebutuhan dasarnya sendiri memperkuat kedaulatan dan keselamatan bangsa, sehingga tidak selalu bergantung pada pasokan luar.",
     "image": null,
     "boss": null
   },
@@ -339,6 +355,7 @@
       "Wajib militer sudah dihapus dari seluruh negara di dunia sehingga tidak mungkin diterapkan"
     ],
     "k": "C",
+    exp: "Bela negara di Indonesia diwujudkan sesuai peran dan profesi masing-masing, dan keikutsertaan sebagai Komponen Cadangan pertahanan negara bersifat sukarela, bukan wajib militer bagi semua warga.",
     "image": null,
     "boss": null
   },
@@ -358,6 +375,7 @@
       "Keamanan lingkungan dijaga melalui peran serta warga yang tertib hukum: pelaku diamankan lalu diserahkan kepada aparat penegak hukum, bukan dihakimi sendiri"
     ],
     "k": "E",
+    exp: "Keamanan lingkungan dijaga melalui peran serta warga yang tertib hukum: pelaku diamankan lalu diserahkan kepada aparat penegak hukum, bukan dihakimi sendiri beramai-ramai.",
     "image": null,
     "boss": null
   },
@@ -377,6 +395,7 @@
       "Sila kelima, karena pembangunan rumah ibadah menyangkut pemerataan pembangunan"
     ],
     "k": "B",
+    exp: "Penilaian itu didasarkan pada sila pertama, karena sila Ketuhanan Yang Maha Esa menjamin kebebasan tiap penduduk memeluk agama dan beribadat menurut agama dan kepercayaannya.",
     "image": null,
     "boss": null
   },
@@ -396,6 +415,7 @@
       "Cara (1) dan (3) sama-sama benar karena keduanya menghemat waktu rapat"
     ],
     "k": "D",
+    exp: "Sila keempat mengutamakan musyawarah untuk mencapai mufakat, dan pemungutan suara hanya ditempuh bila mufakat tidak tercapai, lalu hasilnya dijalankan bersama.",
     "image": null,
     "boss": null
   },
@@ -415,6 +435,7 @@
       "Hak untuk tidak dituntut atas dasar hukum yang berlaku surut"
     ],
     "k": "A",
+    exp: "Hak untuk memperoleh pekerjaan dan penghidupan yang layak tidak termasuk daftar hak yang tidak dapat dikurangi dalam keadaan apa pun menurut Pasal 28I ayat (1); yang termasuk di antaranya adalah hak untuk hidup, hak untuk tidak disiksa, hak beragama, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut.",
     "image": null,
     "boss": null
   },
@@ -434,6 +455,7 @@
       "Usul itu harus diajukan ulang kepada Dewan Perwakilan Rakyat, bukan kepada MPR"
     ],
     "k": "C",
+    exp: "Pengajuan perubahan UUD mensyaratkan sekurang-kurangnya sepertiga dari jumlah anggota MPR, yaitu 244 dari 732 anggota, sehingga usul yang diajukan 200 anggota belum dapat dibahas.",
     "image": null,
     "boss": null
   },
@@ -453,6 +475,7 @@
       "Moneter dan fiskal nasional serta pertahanan dan keamanan termasuk urusan pemerintahan absolut yang menjadi kewenangan pemerintah pusat, bukan daerah"
     ],
     "k": "E",
+    exp: "Moneter dan fiskal nasional serta pertahanan dan keamanan termasuk urusan pemerintahan absolut yang menjadi kewenangan pemerintah pusat, bukan daerah, sehingga kabupaten tidak boleh membentuk mata uang dan pasukan bersenjata sendiri.",
     "image": null,
     "boss": null
   },
@@ -472,6 +495,7 @@
       "Perayaan sekolah seharusnya memisahkan siswa berdasarkan suku masing-masing"
     ],
     "k": "B",
+    exp: "Persatuan dalam keberagaman berarti perbedaan budaya dihormati dan diberi ruang, bukan dihapus dengan menyeragamkan semua orang pada satu budaya.",
     "image": null,
     "boss": null
   },
@@ -491,6 +515,7 @@
       "Siswa memakai kecerdasan buatan untuk mencari bahan referensi"
     ],
     "k": "D",
+    exp: "Gagasan utama paragraf itu adalah kecerdasan buatan di sekolah memerlukan aturan yang jelas agar teknologi itu membantu, bukan menggantikan, proses belajar siswa, sebagaimana ditegaskan pada kalimat pertama dan kalimat penutupnya.",
     "image": null,
     "boss": null
   },
@@ -510,6 +535,7 @@
       "Kualitas layanan puskesmas itu meningkat setelah petugas mengikuti pelatihan teknik komunikasi dan praktek lapangan."
     ],
     "k": "A",
+    exp: "Kalimat A sudah baku seluruhnya, karena memakai 'kualitas' (bukan 'kwalitas'), 'puskesmas', dan 'teknik' (bukan 'tekhnik'), sedangkan pilihan lain mengandung kata tidak baku seperti 'apotik' dan 'praktek'.",
     "image": null,
     "boss": null
   },
@@ -529,6 +555,7 @@
       "Kantor Kementerian pendidikan dasar dan menengah berada di Jalan Jenderal sudirman, Jakarta."
     ],
     "k": "C",
+    exp: "Penulisan huruf kapital yang benar adalah pada nama lembaga 'Kementerian Pendidikan Dasar dan Menengah', nama jalan 'Jalan Jenderal Sudirman', dan nama kota 'Jakarta'.",
     "image": null,
     "boss": null
   },
@@ -548,6 +575,7 @@
       "Peristiwa (1) merupakan misinformasi karena kabar bohong itu disebarkan tanpa niat menyesatkan, sedangkan peristiwa (2) merupakan disinformasi karena kabar bohong itu dibuat dan disebarkan dengan sengaja untuk menyesatkan"
     ],
     "k": "E",
+    exp: "Peristiwa (1) merupakan misinformasi karena kabar bohong itu disebarkan tanpa niat menyesatkan, sedangkan peristiwa (2) merupakan disinformasi karena kabar bohong itu dibuat dan disebarkan dengan sengaja untuk menyesatkan.",
     "image": null,
     "boss": null
   },
@@ -567,6 +595,7 @@
       "Keberhasilan bank sampah desa hanya ditentukan oleh pengurusnya saja"
     ],
     "k": "B",
+    exp: "Keberlanjutan bank sampah desa bergantung pada pengelolaan yang konsisten dan dukungan berbagai pihak, bukan hanya pada semangat awal warga, terbukti dari program yang sempat tersendat lalu pulih setelah pengurus baru menggandeng koperasi dan sekolah.",
     "image": null,
     "boss": null
   },
@@ -586,6 +615,7 @@
       "Supaya tubuhnya sehat, oleh karena itu ia berolahraga setiap pagi."
     ],
     "k": "D",
+    exp: "Kata hubung 'supaya' pada kalimat D dipakai tepat untuk menyatakan tujuan, sedangkan pilihan lain memakai pasangan kata hubung yang bertabrakan, seperti 'meskipun — tetapi', 'walaupun — namun', 'karena — sehingga', dan 'supaya — oleh karena itu'.",
     "image": null,
     "boss": null
   },
@@ -605,6 +635,7 @@
       "Tidak dapat disimpulkan apa pun tentang kurator museum dan pengelola arsip digital"
     ],
     "k": "D",
+    exp: "Semua kurator adalah ahli sejarah seni dan semua ahli sejarah seni menguasai katalogisasi, sedangkan tidak ada pengelola arsip digital yang menguasai katalogisasi, sehingga tidak ada pengelola arsip digital yang menjadi kurator museum.",
     "image": null,
     "boss": null
   },
@@ -624,6 +655,7 @@
       "Semua dokumen yang dapat dibuka oleh siapa saja dinyatakan rahasia"
     ],
     "k": "B",
+    exp: "Dengan modus tollens berantai, dokumen rahasia disimpan di brankas dan dokumen di brankas hanya boleh dibuka pejabat berwenang; karena Dokumen X dapat dibuka siapa saja, maka X tidak disimpan di brankas dan tidak dinyatakan rahasia.",
     "image": null,
     "boss": null
   },
@@ -643,6 +675,7 @@
       "Tidak dapat disimpulkan apa pun tentang staf medis"
     ],
     "k": "C",
+    exp: "Sebagian staf medis bertugas di klinik pratama dan semua yang bertugas di klinik pratama mengikuti pelatihan gawat darurat, sehingga dapat disimpulkan sebagian staf medis mengikuti pelatihan; soal teknisi tidak dapat disimpulkan karena teknisi belum tentu termasuk dalam sebagian staf medis itu.",
     "image": null,
     "boss": null
   },
@@ -662,6 +695,7 @@
       "Tidak dapat disimpulkan apa pun tentang anggota tim SAR"
     ],
     "k": "D",
+    exp: "Semua anggota tim SAR menjalani latihan panjat tebing dan semua yang menjalani latihan itu membawa peralatan pengaman pribadi, sehingga semua anggota tim SAR membawa peralatan pengaman pribadi.",
     "image": null,
     "boss": null
   },
@@ -681,6 +715,7 @@
       "Rina tidak lulus uji kompetensi"
     ],
     "k": "E",
+    exp: "Dengan modus tollens berantai, lulus uji kompetensi berarti berhak mengikuti seleksi jabatan dan yang berhak berarti telah menyerahkan berkas lengkap; karena Rina tidak menyerahkan berkas lengkap, maka ia tidak berhak mengikuti seleksi dan tidak lulus uji kompetensi.",
     "image": null,
     "boss": null
   },
@@ -700,6 +735,7 @@
       "Kimia, Matematika, Fisika, Geografi, Biologi, Sejarah"
     ],
     "k": "A",
+    exp: "Susunan A memenuhi semua syarat: Fisika tepat di kanan Matematika, Kimia di posisi 3 (bukan di ujung), Biologi di kiri Sejarah, dan Geografi di posisi genap ke-4.",
     "image": null,
     "boss": null
   },
@@ -719,6 +755,7 @@
       "Rudi, Tono, Udin, Wati"
     ],
     "k": "C",
+    exp: "Susunan Rudi, Udin, Wati, dan Yanto memenuhi semua ketentuan: Udin wajib ditugaskan, Rudi ditugaskan tanpa Vina, Wati ditugaskan bersama Yanto, serta Sari dan Tono tidak ditugaskan bersama.",
     "image": null,
     "boss": null
   },
@@ -738,6 +775,7 @@
       "Sinta"
     ],
     "k": "B",
+    exp: "Dari pasangan berhadapan Rina–Tono dan Wawan–Xenia serta posisi Sinta di antara Rina dan Udin, pasangan berhadapan yang tersisa untuk Yoga adalah Udin.",
     "image": null,
     "boss": null
   },
@@ -757,6 +795,7 @@
       "Jam buka adalah satu-satunya faktor yang menentukan omzet toko"
     ],
     "k": "B",
+    exp: "Data menunjukkan toko yang memperpanjang jam buka secara konsisten mencatat omzet lebih tinggi, termasuk toko yang omzetnya naik setelah memperpanjang jam buka, sehingga kesimpulan yang tepat adalah memperpanjang jam buka cenderung meningkatkan omzet.",
     "image": null,
     "boss": null
   },
@@ -776,6 +815,7 @@
       "Semua desa tanpa perpustakaan pasti memiliki nilai ujian yang rendah"
     ],
     "k": "D",
+    exp: "Desa yang membuka perpustakaan mencatat minat baca meningkat dan nilai ujian naik rata-rata 12%, sementara desa pembanding relatif tidak berubah, sehingga membuka perpustakaan cenderung meningkatkan minat baca dan prestasi belajar anak.",
     "image": null,
     "boss": null
   },
@@ -795,6 +835,7 @@
       "Semua koperasi yang menyampaikan laporan tepat waktu pasti lolos audit"
     ],
     "k": "A",
+    exp: "Tiga koperasi dengan pola yang sama, yaitu pembukuan digital dan laporan tepat waktu selama dua tahun, semuanya lolos audit, sehingga Koperasi D berpeluang besar lolos audit, meskipun tidak dapat dipastikan.",
     "image": null,
     "boss": null
   },
@@ -814,6 +855,7 @@
       "Penyusunan program berdasarkan data survei kebutuhan warga cenderung membuat program lebih tepat sasaran"
     ],
     "k": "E",
+    exp: "Prinsip umum dari ketiga fakta itu adalah penyusunan program berdasarkan data survei kebutuhan warga cenderung membuat program lebih tepat sasaran.",
     "image": null,
     "boss": null
   },
@@ -833,6 +875,7 @@
       "1.751"
     ],
     "k": "E",
+    exp: "Hitungannya: 22,5% × 4.800 = 1.080; 5/8 × 1.920 = 1.200; 23² = 529; sehingga 1.080 + 1.200 − 529 = 1.751.",
     "image": null,
     "boss": null
   },
@@ -852,6 +895,7 @@
       "1.625"
     ],
     "k": "C",
+    exp: "Hitungannya: √2.025 = 45; 3/5 × 2.750 = 1.650; 12,5% × 1.360 = 170; sehingga 45 + 1.650 − 170 = 1.525.",
     "image": null,
     "boss": null
   },
@@ -871,6 +915,7 @@
       "136"
     ],
     "k": "B",
+    exp: "Hitungannya: 2⁹ = 512; 3⁴ × 5 = 405; (7² − 13) ÷ 4 = 9; sehingga 512 − 405 + 9 = 116.",
     "image": null,
     "boss": null
   },
@@ -890,6 +935,7 @@
       "Rp336.000"
     ],
     "k": "D",
+    exp: "Diskon dihitung berurutan: Rp840.000 × 70% = Rp588.000 setelah diskon pertama, lalu × 80% = Rp470.400 setelah diskon tambahan 20%.",
     "image": null,
     "boss": null
   },
@@ -909,6 +955,7 @@
       "863"
     ],
     "k": "C",
+    exp: "Polanya dikali 3 lalu dikurangi 1: 4 → 11 → 32 → 95 → 284, sehingga bilangan berikutnya adalah 284 × 3 − 1 = 851.",
     "image": null,
     "boss": null
   },
@@ -928,6 +975,7 @@
       "93"
     ],
     "k": "E",
+    exp: "Polanya bergantian tambah 1 lalu dikali 2 tambah 1: 9 → 10 → 21 → 22 → 45 → 46, sehingga bilangan berikutnya adalah 46 × 2 + 1 = 93.",
     "image": null,
     "boss": null
   },
@@ -947,6 +995,7 @@
       "735"
     ],
     "k": "A",
+    exp: "Polanya dikali 3 lalu ditambah bilangan ganjil berurutan 1, 3, 5, 7: 2 → 7 → 24 → 77 → 238, sehingga suku berikutnya adalah 238 × 3 + 9 = 723.",
     "image": null,
     "boss": null
   },
@@ -966,6 +1015,7 @@
       "Nilai P sama dengan nilai Q"
     ],
     "k": "E",
+    exp: "P = 28% × 3.500 = 980 dan Q = 35% × 2.800 = 980, sehingga nilai P sama dengan nilai Q.",
     "image": null,
     "boss": null
   },
@@ -985,6 +1035,7 @@
       "P, Q, dan R ketiganya sama besar"
     ],
     "k": "B",
+    exp: "P = 5/6 × 1.440 = 1.200; Q = 7/8 × 1.280 = 1.120; R = 0,75 × 1.600 = 1.200; sehingga P sama dengan R dan lebih besar dari Q.",
     "image": null,
     "boss": null
   },
@@ -1004,6 +1055,7 @@
       "Q = 2 × P"
     ],
     "k": "A",
+    exp: "Kelipatan 6 di antara 30 dan 90 ada 9 bilangan (36 sampai 84), sedangkan kelipatan 8 ada 8 bilangan (32 sampai 88), sehingga P lebih besar dari Q.",
     "image": null,
     "boss": null
   },
@@ -1023,6 +1075,7 @@
       "40 hari"
     ],
     "k": "C",
+    exp: "Total pekerjaan 18 × 24 = 432 hari-pekerja; setelah 8 hari terselesaikan 144, sisanya 288 dikerjakan 12 orang selama 24 hari, sehingga total waktunya 8 + 24 = 32 hari.",
     "image": null,
     "boss": null
   },
@@ -1042,6 +1095,7 @@
       "20 orang"
     ],
     "k": "A",
+    exp: "Yang mengikuti A atau B sebanyak 72 + 58 − 26 = 104 orang, sehingga yang tidak mengikuti keduanya adalah 120 − 104 = 16 orang.",
     "image": null,
     "boss": null
   },
@@ -1061,6 +1115,7 @@
       "11.00"
     ],
     "k": "D",
+    exp: "Pukul 08.00 mobil pertama sudah menempuh 60 km sehingga jarak tersisa 270 km; dengan kecepatan gabungan 135 km/jam keduanya berpapasan setelah 2 jam, yaitu pukul 10.00.",
     "image": null,
     "boss": null
   },
@@ -1080,6 +1135,7 @@
       "Segi enam dengan 5 garis di dalamnya"
     ],
     "k": "A",
+    exp: "Setiap bangun berikutnya memiliki satu sisi lebih banyak dan satu garis tambahan di dalamnya (segitiga 1 garis, segiempat 2 garis, segilima 3 garis), sehingga berikutnya adalah segi enam dengan 4 garis di dalamnya.",
     "image": "figural-images/TO-F01.svg",
     "boss": null
   },
@@ -1099,6 +1155,7 @@
       "Lingkaran dengan jarum ke kiri bawah dan 4 titik"
     ],
     "k": "B",
+    exp: "Jarum bergerak 45 derajat searah jarum jam pada setiap langkah (atas, kanan atas, kanan) dan titik kecil bertambah satu, sehingga berikutnya jarum ke kanan bawah dengan 4 titik.",
     "image": "figural-images/TO-F02.svg",
     "boss": null
   },
@@ -1118,6 +1175,7 @@
       "Segitiga dengan titik hitam di kiri bawah"
     ],
     "k": "D",
+    exp: "Segitiga berputar 60 derajat searah jarum jam pada setiap langkah dan titik hitam ikut berpindah mengikuti putaran sudutnya, sehingga pada langkah berikutnya titik hitam berada di bawah.",
     "image": "figural-images/TO-F03.svg",
     "boss": null
   },
@@ -1137,6 +1195,7 @@
       "Segitiga berisi 4 titik"
     ],
     "k": "E",
+    exp: "Aturannya sisi bangun berkurang satu dan titik bertambah dua: segi enam berisi 1 titik menjadi segi lima berisi 3 titik, sehingga segi empat berisi 2 titik menjadi segitiga berisi 4 titik.",
     "image": "figural-images/TO-F04.svg",
     "boss": null
   },
@@ -1156,6 +1215,7 @@
       "Segitiga ke bawah hitam"
     ],
     "k": "C",
+    exp: "Perubahannya adalah bangun diputar 180 derajat dan dihitamkan: panah ke atas putih menjadi panah ke bawah hitam, sehingga segitiga ke kanan putih menjadi segitiga ke kiri hitam.",
     "image": "figural-images/TO-F05.svg",
     "boss": null
   },
@@ -1175,6 +1235,7 @@
       "Segi empat hitam berisi 3 titik"
     ],
     "k": "A",
+    exp: "Perubahannya adalah sisi bertambah satu, titik berkurang satu, dan warna menjadi hitam: segi lima putih berisi 3 titik menjadi segi enam hitam berisi 2 titik, sehingga segi empat putih berisi 4 titik menjadi segi lima hitam berisi 3 titik.",
     "image": "figural-images/TO-F06.svg",
     "boss": null
   },
@@ -1194,6 +1255,7 @@
       "Segitiga tanpa titik"
     ],
     "k": "B",
+    exp: "Titik berpindah ke sudut yang berhadapan secara horizontal (dicerminkan kiri-kanan): pada persegi titik di kiri atas berpindah ke kanan atas, sehingga pada segitiga titik di kiri bawah berpindah ke kanan bawah.",
     "image": "figural-images/TO-F07.svg",
     "boss": null
   },
@@ -1213,6 +1275,7 @@
       "Lingkaran berisi 3 titik"
     ],
     "k": "D",
+    exp: "Setiap baris dan kolom memuat lingkaran, segitiga, dan persegi masing-masing sekali serta 1, 2, dan 3 titik masing-masing sekali; baris ketiga sudah punya persegi 2 titik dan lingkaran 3 titik, sehingga yang melengkapinya adalah segitiga berisi 1 titik.",
     "image": "figural-images/TO-F08.svg",
     "boss": null
   },
@@ -1232,6 +1295,7 @@
       "Segitiga dan segitiga"
     ],
     "k": "C",
+    exp: "Dalam setiap baris, bangun yang sama pada dua kotak pertama saling menghilangkan dan menyisakan dua bangun yang berbeda pada kotak ketiga; pada baris ketiga segitiga yang sama hilang, sehingga tersisa lingkaran dan persegi.",
     "image": "figural-images/TO-F09.svg",
     "boss": null
   },
@@ -1251,6 +1315,7 @@
       "Lingkaran berisi 6 titik"
     ],
     "k": "E",
+    exp: "Pada setiap baris jumlah titik bertambah satu: segitiga 2, 3, 4 titik dan persegi 3, 4, 5 titik, sehingga lingkaran pada baris ketiga adalah 4, 5, dan 6 titik.",
     "image": "figural-images/TO-F10.svg",
     "boss": null
   },
@@ -1270,6 +1335,7 @@
       "Memanggil warga lain yang sedang antre dan memintanya menjadi penerjemah dadakan bagi warga tersebut."
     ],
     "k": "A",
+    exp: "Melayani warga tuna rungu dengan sabar memakai tulisan dan isyarat sederhana, menyelesaikan urusannya hari itu juga, lalu mengusulkan layanan pendamping atau petugas terlatih bahasa isyarat adalah yang terbaik karena pelayanan publik harus inklusif dan tidak boleh menolak warga disabilitas hanya karena keterbatasan komunikasi.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1296,6 +1362,7 @@
       "Memproses dokumennya tetapi memintanya antre seperti warga biasa tanpa penjelasan mengenai jalur darurat."
     ],
     "k": "D",
+    exp: "Menjelaskan prosedur darurat, membantu membuat surat keterangan kehilangan dan dari kepala desa, memverifikasi identitas lewat data di sistem, lalu memproses dokumen pengganti secepat aturan darurat memungkinkan adalah yang terbaik karena menolong korban bencana tanpa mengabaikan verifikasi identitas.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1322,6 +1389,7 @@
       "Memberangkatkan tim ke desa terpencil tanpa memberi penjelasan apa pun kepada warga kota yang protes."
     ],
     "k": "A",
+    exp: "Tetap memberangkatkan tim ke desa terpencil yang paling sulit mengakses layanan, sambil menjelaskan alasan itu secara terbuka kepada warga kota dan menambah jam loket sebagai pengganti, adalah yang terbaik karena pelayanan publik harus berpihak pada kelompok yang paling membutuhkan akses, bukan yang paling banyak atau paling berdaya.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1348,6 +1416,7 @@
       "Memintanya menunggu di akhir antrean sampai semua warga yang memakai aplikasi selesai dilayani."
     ],
     "k": "C",
+    exp: "Melayani petani lanjut usia secara tatap muka hari itu, menjelaskan aplikasi dengan bahasa sederhana dan mendampinginya mendaftar langkah demi langkah, serta mengusulkan loket tatap muka tetap tersedia, adalah yang terbaik karena layanan digital tidak boleh menghalangi warga yang belum mampu memakai teknologi.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1374,6 +1443,7 @@
       "Menjelaskan tarif resmi saja tanpa menyinggung pungutan oleh oknum, agar citra kantor tidak rusak."
     ],
     "k": "B",
+    exp: "Menyampaikan klarifikasi terbuka yang jujur — mengakui pungutan oknum, menjelaskan tarif resmi yang benar, menindak oknum dan membuka kanal pengaduan — adalah yang terbaik karena kepercayaan publik hanya pulih lewat kejujuran dan perbaikan nyata, bukan bantahan atau menutup-nutupi.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1400,6 +1470,7 @@
       "Menyambut keduanya dengan tenang, menjelaskan bahwa keduanya sama-sama prioritas, melayani yang satu di loket sambil menyiapkan berkas yang lain agar tidak ada waktu terbuang, memastikan keduanya selesai sebelum kendaraan terakhir berangkat, dan mengusulkan penambahan petugas prioritas."
     ],
     "k": "E",
+    exp: "Menyambut keduanya dengan tenang, melayani yang satu sambil menyiapkan berkas yang lain agar keduanya selesai sebelum kendaraan terakhir, lalu mengusulkan penambahan petugas prioritas, adalah yang terbaik karena kedua warga sama-sama berhak atas layanan prioritas dan tidak boleh ada yang dikorbankan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1426,6 +1497,7 @@
       "Menunda-nunda jawaban sampai keluarganya menyerah dan mengurusnya sendiri."
     ],
     "k": "B",
+    exp: "Mengajukan kunjungan rumah sebagai kasus kemanusiaan ke atasan dengan prosedur tercatat dan dua petugas, sambil menjelaskan kunjungan hanya untuk yang benar-benar tidak bisa datang, adalah yang terbaik karena menolong warga sakit kronis tanpa melanggar aturan atau membuka preseden layanan sembarangan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1452,6 +1524,7 @@
       "Menyuruh warga itu mencari sendiri alamat tetangganya lewat media sosial."
     ],
     "k": "C",
+    exp: "Menolak memberikan alamat dan nomor telepon tetangga dengan penjelasan sopan tentang kewajiban menjaga kerahasiaan data warga, lalu mengarahkannya ke mediasi atau pengadilan, adalah yang terbaik karena data pribadi warga dilindungi dan sengketa harus diselesaikan lewat jalur resmi yang berwenang.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1478,6 +1551,7 @@
       "Menerima kerja sama itu tetapi menyisipkan syarat-syarat yang memberatkan mereka sebagai balasan atas penolakan dulu."
     ],
     "k": "B",
+    exp: "Datang dengan sikap terbuka dan profesional, mengakui riwayat yang kurang baik tanpa menyalahkan, menjelaskan manfaat bersama program pusat, dan mengusulkan langkah kecil yang mudah disepakati adalah yang terbaik karena jejaring kerja dibangun dengan kepercayaan dan kepentingan bersama, bukan dengan membalas sikap dingin.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1504,6 +1578,7 @@
       "Menemui penanggung jawab itu secara langsung, menjelaskan bahwa laporan itu untuk perbaikan bersama bukan untuk menyalahkan, menyepakati cara penyajian data yang jujur namun adil, dan bila ia tetap menolak, menyampaikan kendala itu secara resmi ke pimpinan dengan bukti permintaan yang sudah dilakukan."
     ],
     "k": "E",
+    exp: "Menemui penanggung jawab data secara langsung, menjelaskan laporan itu untuk perbaikan bersama bukan untuk menyalahkan, menyepakati penyajian data yang jujur namun adil, dan bila tetap menolak menyampaikan kendala resmi ke pimpinan adalah yang terbaik karena laporan harus berdasarkan data asli agar tidak menyesatkan pimpinan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1530,6 +1605,7 @@
       "Menerima bantuannya untuk tugas yang mendesak ini, lalu setelah tugas selesai, berbicara dengannya secara pribadi dan tenang bahwa Anda menghargai ilmunya tetapi cara penyampaiannya membuat Anda sulit belajar, dan mengusulkan cara kerja sama yang lebih saling menghormati ke depan."
     ],
     "k": "E",
+    exp: "Menerima bantuan senior untuk tugas mendesak ini, lalu setelah selesai berbicara dengannya secara pribadi bahwa cara penyampaiannya menyulitkan Anda belajar dan mengusulkan kerja sama yang lebih saling menghormati, adalah yang terbaik karena tugas tetap selesai tanpa membiarkan pola merendahkan berlanjut.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1556,6 +1632,7 @@
       "Meminta LSM itu berhenti mengkritik kantor Anda dulu sebagai syarat kerja sama."
     ],
     "k": "B",
+    exp: "Menyambut kerja sama dengan LSM lewat kesepakatan tertulis yang jelas tentang tujuan, pembagian peran, dan batas data yang boleh dibagikan adalah yang terbaik karena kritik LSM bisa menjadi masukan perbaikan, sementara batasan yang jelas melindungi data internal dan menjaga kepercayaan kedua belah pihak.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1582,6 +1659,7 @@
       "Membiarkan permintaannya menggantung tanpa jawaban apa pun."
     ],
     "k": "D",
+    exp: "Menjelaskan dengan sopan bahwa urutan prioritas ditetapkan atasan langsung dan berkas warga sudah menunggu lama, lalu menawarkan menyampaikan permintaannya lewat jalur resmi, adalah yang terbaik karena menjaga profesionalisme dan antrean yang adil tanpa merusak hubungan dengan kepala unit lain.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1608,6 +1686,7 @@
       "Memintanya mengikuti kursus bahasa formal sebelum boleh bergabung dalam tugas tim."
     ],
     "k": "C",
+    exp: "Secara aktif mendekati rekan baru, mengajaknya berbincang santai untuk memahami maksudnya, menjembatani komunikasinya dengan rekan lain, dan melibatkannya dalam tugas tim kecil dulu adalah yang terbaik karena jejaring kerja yang baik dibangun dengan memahami perbedaan, bukan membiarkan rekan menarik diri.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1634,6 +1713,7 @@
       "Membentuk kelompok tandingan sendiri bersama pendatang baru lainnya."
     ],
     "k": "C",
+    exp: "Mendekati anggota kelompok tertutup satu per satu secara sopan, menunjukkan kesediaan membantu, dan bertanya dengan rendah hati sampai kepercayaan terbangun adalah yang terbaik karena masuk ke jejaring yang sudah terbentuk membutuhkan kesabaran dan ketulusan, bukan keluhan atau penyusupan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1660,6 +1740,7 @@
       "Menerima pelatihan itu dengan syarat perusahaan tersebut mengundurkan diri dari tender."
     ],
     "k": "B",
+    exp: "Menangguhkan keputusan, menyampaikan secara terbuka adanya potensi konflik kepentingan karena perusahaan itu sedang mengikuti tender, dan mengusulkan pelatihan ditunda atau dialihkan ke penyedia lain adalah yang terbaik karena menjaga netralitas pengadaan lebih penting daripada manfaat pelatihan gratis.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1686,6 +1767,7 @@
       "Memindahkan tenggat itu tanpa berkoordinasi dengan siapa pun dan tanpa mengumumkan alasannya."
     ],
     "k": "B",
+    exp: "Menghormati hari pantang adat, berkoordinasi dengan tokoh adat dan pimpinan untuk memperpanjang tenggat, mengumumkannya jauh-jauh hari, dan tetap membuka layanan darurat terbatas adalah yang terbaik karena menghormati budaya setempat sekaligus memastikan warga tidak kehilangan hak atas bantuan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1712,6 +1794,7 @@
       "Memberikan balai itu kepada kelompok yang datang lebih dulu dalam pertemuan tersebut."
     ],
     "k": "B",
+    exp: "Memfasilitasi musyawarah dengan menegaskan balai warga adalah fasilitas umum milik bersama, menyusun jadwal pakai yang adil dan bergiliran, serta membentuk pengurus bersama dari kedua kelompok adalah yang terbaik karena menyelesaikan perebutan fasilitas lewat keadilan dan keterlibatan semua pihak.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1738,6 +1821,7 @@
       "Menemui ketiga keluarga itu secara pribadi untuk mendengarkan keberatan mereka, menjelaskan bahwa jalan itu juga dipakai anak-anak mereka saat pulang dan ambulans saat darurat, menawarkan bentuk kontribusi lain yang sesuai kemampuan mereka, lalu menyampaikan hasilnya dalam musyawarah agar warga lain memahami dan tidak ada yang dikucilkan."
     ],
     "k": "E",
+    exp: "Menemui tiga keluarga penolak secara pribadi untuk mendengarkan keberatan mereka, menjelaskan manfaat jalan itu bagi anak-anak dan ambulans, dan menawarkan bentuk kontribusi lain sesuai kemampuan adalah yang terbaik karena gotong royong harus dibangun lewat pengertian, bukan paksaan atau pengucilan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1764,6 +1848,7 @@
       "Meminta pimpinan melarang salah satu cara itu dipakai di kantor."
     ],
     "k": "A",
+    exp: "Mengusulkan pembagian yang saling melengkapi — urusan yang butuh penjelasan dan empati diselesaikan tatap muka seperti cara senior, urusan rutin dipercepat lewat kanal digital seperti cara pegawai muda — lalu menyepakati standar bersama adalah yang terbaik karena menggabungkan kelebihan kedua generasi membuat pelayanan konsisten bagi warga.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1790,6 +1875,7 @@
       "Mengajukan usulan secara sopan kepada atasan: tradisi itu dipersingkat dan dijadwalkan dengan jelas agar tidak mengganggu jam layanan, sambil menjelaskan manfaatnya bagi kekompakan tim lintas budaya yang sulit diukur dari jam kerja semata, dan meminta atasan menilai dari hasil kerja tim selama sebulan ke depan."
     ],
     "k": "E",
+    exp: "Mengajukan usulan sopan kepada atasan agar tradisi makan bersama dipersingkat dan dijadwalkan jelas, sambil menjelaskan manfaatnya bagi kekompakan tim lintas budaya, adalah yang terbaik karena tradisi yang mempererat tim bisa dipertahankan tanpa mengorbankan jam layanan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1816,6 +1902,7 @@
       "Menjelaskan bahwa aula adalah fasilitas umum yang terbuka bagi semua kelompok secara adil, menawarkan jadwal di luar jam layanan tersibuk dengan aturan pakai yang sama bagi semua kelompok, dan mencatat kesepakatan itu secara tertulis agar tidak ada kelompok yang merasa diistimewakan atau disingkirkan."
     ],
     "k": "E",
+    exp: "Menjelaskan aula adalah fasilitas umum yang terbuka bagi semua kelompok secara adil, menawarkan jadwal di luar jam layanan tersibuk dengan aturan pakai yang sama, dan mencatat kesepakatan secara tertulis adalah yang terbaik karena fasilitas umum harus bisa dipakai semua keyakinan tanpa ada yang diistimewakan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1842,6 +1929,7 @@
       "Membiarkan ketegangan itu berlarut sampai salah satu pihak pindah sendiri."
     ],
     "k": "D",
+    exp: "Mempertemukan kedua belah pihak dalam suasana santai, menjelaskan norma setempat tanpa menghakimi, mendengarkan alasan anak muda pendatang, lalu menyepakati batas waktu dan volume suara bersama adalah yang terbaik karena mediasi yang saling memahami lebih efektif daripada memihak salah satu pihak atau membuat larangan sepihak.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1868,6 +1956,7 @@
       "Mendaftarkannya tetapi memintanya menandatangani persetujuan tanpa ia pahami isinya."
     ],
     "k": "A",
+    exp: "Membantu nenek berusia 78 tahun mendaftar lewat perangkat kantor dengan pendampingan dan penjelasan sederhana, menyelesaikan urusannya hari itu, serta mengusulkan loket bantuan manual tetap tersedia adalah yang terbaik karena teknologi harus membantu warga lanjut usia, bukan menjadi penghalang layanan yang mendesak.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1894,6 +1983,7 @@
       "Menyebarkan foto itu juga ke grup lain untuk meminta bantuan membaca tulisan yang buram."
     ],
     "k": "C",
+    exp: "Menegur rekan secara pribadi, meminta semua anggota grup menghapus foto KTP warga itu, memberitahu warga yang bersangkutan dengan jujur, dan mengusulkan aturan tertulis soal dokumen warga adalah yang terbaik karena kebocoran data pribadi harus dihentikan, korban diberitahu, dan dicegah terulang lewat aturan yang jelas.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1920,6 +2010,7 @@
       "Mengumumkan bahwa semua layanan KTP digratiskan untuk sementara agar warga kembali percaya."
     ],
     "k": "A",
+    exp: "Menyusun klarifikasi resmi yang tenang dan berbasis bukti — tarif resmi, tangkapan layar asli, dan alur layanan yang benar — lalu menyebarkannya lewat kanal resmi dan membuka layanan tanya jawab adalah yang terbaik karena hoaks hanya bisa dilawan dengan fakta yang mudah dicek warga.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1946,6 +2037,7 @@
       "Memberi warga itu jawaban yang benar tetapi menyuruhnya pulang dan kembali besok dengan berkas lengkap."
     ],
     "k": "D",
+    exp: "Meminta maaf, membantu warga melengkapi berkas yang benar hari itu juga, mencatat kesalahan chatbot, dan melaporkannya ke tim pengembang beserta usulan perbaikan adalah yang terbaik karena warga tidak boleh menanggung akibat kesalahan sistem, dan kesalahan itu harus diperbaiki agar tidak terulang.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1972,6 +2064,7 @@
       "Mengejeknya di depan rekan lain agar ia malu dan mau belajar."
     ],
     "k": "A",
+    exp: "Menawarkan pendampingan singkat yang menghormati pengalaman rekan senior — menunjukkan aplikasi itu hanya memindahkan cara lamanya ke bentuk digital dan mendampinginya mengisi entri pertama sampai percaya diri — adalah yang terbaik karena adaptasi teknologi berhasil lewat pendampingan yang menghargai, bukan paksaan atau ejekan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -1998,6 +2091,7 @@
       "Meminta seluruh tim mencatat setiap pemakaian sistem dalam buku log harian agar ada jejak pengguna, sambil menunggu keputusan atasan tentang akun masing-masing."
     ],
     "k": "B",
+    exp: "Mengusulkan setiap pegawai memakai akun dan kata sandi masing-masing dengan pencatatan jejak pengguna, menonaktifkan akses mantan pegawai, dan menelusuri perubahan data mencurigakan bersama tim keamanan sistem adalah yang terbaik karena keamanan data membutuhkan akuntabilitas tiap pengguna, bukan kata sandi bersama yang menghilangkan jejak.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2024,6 +2118,7 @@
       "Mengabaikan semua pesannya tanpa penjelasan dan berharap ia berhenti sendiri."
     ],
     "k": "D",
+    exp: "Membalas sekali dengan sopan bahwa urusan layanan sebaiknya lewat kanal resmi kantor agar tercatat dan bisa ditangani siapa pun, lalu memberikan nomor kanal resmi dan jam layanannya, adalah yang terbaik karena menjaga batas profesional antara akun pribadi dan tugas dinas tanpa mengabaikan warga.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2050,6 +2145,7 @@
       "Hanya mensosialisasikan ke desa yang sudah ada sinyalnya dan mengabaikan desa tanpa sinyal."
     ],
     "k": "D",
+    exp: "Menyusun sosialisasi hibrida lewat radio komunitas dan pertemuan desa, membawa perangkat dan jaringan portabel agar warga bisa mencoba mendaftar dengan pendampingan, serta melaporkan secara jujur bahwa indikator perlu disesuaikan dengan kondisi sinyal adalah yang terbaik karena layanan digital harus menjangkau desa tanpa sinyal tanpa memalsukan data.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2076,6 +2172,7 @@
       "Menyampaikan temuan itu secara lisan kepada atasan dan menunggu perintah lanjutannya, tanpa menyertakan bukti tertulis."
     ],
     "k": "A",
+    exp: "Menyampaikan temuan dokumen yang tampak dipalsukan secara tertulis dan sopan kepada atasan beserta bukti perbandingan stempel, meminta verifikasi ke instansi penerbit sebelum izin diterbitkan, adalah yang terbaik karena profesionalisme berarti menolak menerbitkan izin yang meragukan meski diperintah atasan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2102,6 +2199,7 @@
       "Menyebarkan kebiasaannya itu ke rekan-rekan lain agar ia malu dan berhenti."
     ],
     "k": "B",
+    exp: "Mengingatkan rekan secara pribadi bahwa kebiasaannya membebani tim, memintanya memperbaiki sendiri dalam waktu yang disepakati, dan menjelaskan Anda tidak bisa lagi menutupinya bila atasan bertanya adalah yang terbaik karena loyalitas kepada rekan tidak boleh menutupi pelanggaran yang merugikan tim.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2128,6 +2226,7 @@
       "Menghubungi kedua atasan itu, menjelaskan secara jujur benturan tenggat dan kapasitas Anda, mengusulkan urutan pengerjaan berdasarkan dampaknya bagi warga dan tenggat eksternal yang mengikat, meminta kesepakatan mereka, lalu melaksanakan sesuai kesepakatan itu dan memberi kabar berkala."
     ],
     "k": "E",
+    exp: "Menghubungi kedua atasan, menjelaskan secara jujur benturan tenggat dan kapasitas Anda, mengusulkan urutan pengerjaan berdasarkan dampak bagi warga, lalu melaksanakan sesuai kesepakatan adalah yang terbaik karena konflik prioritas harus diselesaikan lewat komunikasi terbuka dengan kedua pemberi tugas, bukan dikerjakan asal-asalan atau diam-diam.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2154,6 +2253,7 @@
       "Menghubungi warga yang bersangkutan dan menerbitkan surat pengganti yang benar, tetapi tanpa memberi tahu atasan tentang kesalahan itu."
     ],
     "k": "C",
+    exp: "Segera memberi tahu atasan tentang kesalahan ketik Anda, menghubungi warga dengan penjelasan jujur, dan menerbitkan surat pengganti yang benar secepatnya adalah yang terbaik karena mengakui dan memperbaiki kesalahan sendiri melindungi warga dari masalah di kemudian hari.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2180,6 +2280,7 @@
       "Mengikuti sebagian materi pelatihan secara daring di luar jam kerja sambil tetap menyelesaikan tugas mendesak itu, walau pemahaman Anda atas pelatihan menjadi tidak penuh."
     ],
     "k": "A",
+    exp: "Mengajukan solusi kepada atasan — mengikuti pelatihan sambil menyiapkan panduan tertulis dan pendampingan singkat bagi rekan pengganti, serta tetap dapat dihubungi untuk hal mendesak — adalah yang terbaik karena pengembangan kompetensi dan tugas kantor sama-sama bisa berjalan bila dipersiapkan dengan baik.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2206,6 +2307,7 @@
       "Menyuruhnya bertanya langsung ke panitia seleksi dan berharap panitia yang menolaknya."
     ],
     "k": "D",
+    exp: "Menolak dengan tegas tetapi tetap hangat, menjelaskan seleksi harus adil dan membocorkan materi adalah pelanggaran jabatan, lalu membantunya lewat materi belajar umum dan informasi resmi adalah yang terbaik karena integritas rekrutmen tidak boleh dikorbankan demi hubungan keluarga.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2232,6 +2334,7 @@
       "Meminta vendor itu memberikan uang itu kepada rekan Anda saja agar Anda tidak terlibat langsung."
     ],
     "k": "C",
+    exp: "Menolak uang transport dari vendor dengan sopan dan tegas, menjelaskan verifikasi berjalan sesuai prosedur dan akan selesai besok, lalu mencatat tawaran itu dan melaporkannya ke atasan sesuai ketentuan gratifikasi adalah yang terbaik karena gratifikasi sekecil apa pun merusak netralitas pengadaan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2258,6 +2361,7 @@
       "Keluar dari grup itu secara diam-diam agar Anda tidak terlibat."
     ],
     "k": "C",
+    exp: "Menegur rekan secara pribadi dan tenang, menjelaskan konten itu merendahkan kelompok lain dan bertentangan dengan nilai persatuan, memintanya berhenti membagikannya, dan bila tetap melanjutkan melaporkannya ke atasan beserta bukti adalah yang terbaik karena konten intoleran harus dihentikan sejak dini sebelum menular ke pegawai lain.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2284,6 +2388,7 @@
       "Menyuruh mereka mengurus izin ke instansi lain tanpa penjelasan."
     ],
     "k": "D",
+    exp: "Menolak memfasilitasi kegiatan yang menolak Pancasila dengan penjelasan tegas dan sopan, mendokumentasikan selebaran dan rencana kegiatan, lalu melaporkannya kepada pimpinan dan pihak berwenang adalah yang terbaik karena kebebasan berpendapat tidak mencakup kegiatan yang menolak dasar negara.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2310,6 +2415,7 @@
       "Mengikuti kelompok itu juga agar Anda bisa mengawasinya dari dalam."
     ],
     "k": "D",
+    exp: "Mengajak adik bicara dengan tenang dan penuh empati, mendengarkan apa yang ia cari di kelompok itu, menunjukkan bukti materi yang bertentangan dengan hukum dan Pancasila, serta menawarkan alternatif sah seperti beasiswa resmi adalah yang terbaik karena membimbing keluarga keluar dari paham menyimpang membutuhkan pengertian, bukan paksaan.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2336,6 +2442,7 @@
       "Membiarkan mereka menyelesaikan sendiri karena itu urusan pribadi, bukan urusan pekerjaan."
     ],
     "k": "C",
+    exp: "Mempertemukan perwakilan kedua kelompok dalam mediasi yang difasilitasi secara netral, menegaskan perbedaan keyakinan tidak boleh mengganggu pelayanan publik, dan menyepakati aturan perilaku bersama adalah yang terbaik karena konflik antar kelompok keyakinan di tempat kerja harus diselesaikan lewat dialog yang adil, bukan dengan memihak.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2362,6 +2469,7 @@
       "Berbicara dengan orang tuanya secara pribadi dan hati-hati, menyampaikan perubahan perilaku yang Anda amati beserta buktinya, mengusulkan agar orang tua lebih terlibat dalam kegiatan daring anaknya dan mengarahkan anak itu ke komunitas gim yang positif, serta mengingatkan bahwa bila ada ajakan kekerasan, hal itu harus dilaporkan ke pihak berwenang."
     ],
     "k": "E",
+    exp: "Berbicara dengan orang tua remaja itu secara pribadi dan hati-hati, menyampaikan perubahan perilaku yang Anda amati beserta buktinya, dan mengusulkan orang tua lebih terlibat dalam kegiatan daring anaknya adalah yang terbaik karena perekrutan paham radikal lewat gim harus dicegah sedini mungkin dengan melibatkan keluarga.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2388,6 +2496,7 @@
       "Membuat pernyataan tandingan di media sosial tanpa menyebut nama tokoh itu."
     ],
     "k": "A",
+    exp: "Menemui tokoh masyarakat itu secara pribadi dengan hormat, menyampaikan dampak ucapannya terhadap kerukunan warga, mengingatkan Pancasila menjamin setiap warga hidup berdampingan, dan mengusulkan ia menyampaikan pesan persatuan dalam ceramah berikutnya adalah yang terbaik karena menegur tokoh berpengaruh secara pribadi menjaga hubungan kerja sama sekaligus menghentikan penyebaran paham intoleran.",
     "image": null,
     "boss": null,
     "scores": {
@@ -2414,6 +2523,7 @@
       "Berbicara dengan rekan yang menolak itu secara pribadi dan tenang: menjelaskan bahwa bekerja sama dalam tugas negara tidak berarti menyetujui keyakinan orang lain, bahwa penolakan atas dasar keyakinan merugikan tim dan melanggar nilai persatuan, mengajaknya tetap menjalankan tugas bersama dengan pembagian peran yang jelas, dan bila ia tetap menolak, menyampaikan hal itu kepada atasan untuk pembinaan."
     ],
     "k": "E",
+    exp: "Berbicara dengan rekan yang menolak itu secara pribadi dan tenang, menjelaskan bekerja sama dalam tugas negara tidak berarti menyetujui keyakinan orang lain, dan mengajaknya tetap menjalankan tugas bersama dengan pembagian peran yang jelas adalah yang terbaik karena penolakan bekerja sama atas dasar perbedaan keyakinan merugikan tim dan melanggar nilai persatuan.",
     "image": null,
     "boss": null,
     "scores": {

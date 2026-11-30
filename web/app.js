@@ -229,11 +229,21 @@
         if (at) at.textContent = mcReg.price === 0 ? 'Pendaftaran Gratis Aktif' : 'Pembayaran Berhasil';
         var as = document.getElementById('reg-active-sub');
         if (as) as.textContent = 'Akun Anda Sudah Aktif';
+        /* Mode upgrade: akun sudah ada — tidak ada lagi "Lanjut Daftar".
+           Tombol banner jadi "Mulai Belajar" (cadangan bila aktivasi
+           otomatis gagal); di mode daftar baru tetap "Lanjut Daftar &
+           Mulai Belajar". */
+        var ab = document.getElementById('btn-active-continue');
+        if (ab) ab.textContent = mcUpgradeMode ? 'Mulai Belajar' : 'Lanjut Daftar & Mulai Belajar';
+        var an = document.querySelector('#reg-pay-active .auth-active-note');
+        if (an) an.textContent = mcUpgradeMode
+          ? 'Pembayaran Anda sudah dikonfirmasi. Akunmu sudah aktif — silakan mulai belajar.'
+          : 'Pembayaran Anda sudah dikonfirmasi. Lanjut daftar, lalu mulai belajar.';
       }
     }
     var st = document.getElementById('reg-pay-status');
     if (st) {
-      st.textContent = mcReg.payStatus === 'confirmed' ? 'Pembayaran terkonfirmasi. Silakan daftar.'
+      st.textContent = mcReg.payStatus === 'confirmed' ? (mcUpgradeMode ? 'Pembayaran terkonfirmasi. Akunmu sudah aktif.' : 'Pembayaran terkonfirmasi. Silakan daftar.')
         : mcReg.payStatus === 'pending' ? MC_PAY_WAIT_TEXT
         : mcReg.payStatus === 'rejected' ? 'Pembayaran ditolak. Hubungi admin lewat DM Instagram @ardicorianto.'
         : '';
@@ -253,7 +263,7 @@
     }, 20000);
   }
   function mcCheckPayment(manual, silent) {
-    var email = (document.getElementById('reg-email').value || '').trim().toLowerCase();
+    var email = mcPayEmail();
     if (!mcValidEmail(email)) {
       if (manual) mcSetMsg(document.getElementById('reg-msg'), 'Masukkan alamat email yang benar dulu di atas, contoh: nama@gmail.com', 'error');
       return;
@@ -264,7 +274,12 @@
       mcReg.payEmail = email;
       if (d.status === 'confirmed') {
         mcStopPayPoll();
-        mcSetMsg(document.getElementById('reg-msg'), 'Pembayaran terkonfirmasi. Silakan daftar.', 'ok');
+        /* Mode upgrade: begitu cek berkala menemukan "confirmed", akun
+           langsung diaktifkan otomatis (tanpa ketuk tombol apa pun) —
+           perintah Bos 2026-11-30: tidak ada lagi langkah "Lanjut
+           Daftar" di Cara Beli upgrade. */
+        if (mcUpgradeMode) mcDoTrialUpgrade();
+        else mcSetMsg(document.getElementById('reg-msg'), 'Pembayaran terkonfirmasi. Silakan daftar.', 'ok');
       } else if (d.status === 'pending') {
         mcSetMsg(document.getElementById('reg-msg'), MC_PAY_WAIT_TEXT, 'info');
       } else if (d.status === 'rejected') {
@@ -345,7 +360,7 @@
     reader.readAsDataURL(file);
   }
   function mcDeclarePayment() {
-    var email = (document.getElementById('reg-email').value || '').trim().toLowerCase();
+    var email = mcPayEmail();
     if (!mcValidEmail(email)) { mcSetMsg(document.getElementById('reg-msg'), 'Masukkan alamat email yang benar dulu di atas, contoh: nama@gmail.com', 'error'); return; }
     mcSetMsg(document.getElementById('reg-msg'), 'Mengirim konfirmasi pembayaran...', 'info');
     var body = { email: email };
@@ -356,7 +371,9 @@
       if (d.status === 'confirmed') {
         mcReg.payStatus = 'confirmed';
         mcStopPayPoll();
-        mcSetMsg(document.getElementById('reg-msg'), 'Pembayaran terkonfirmasi. Silakan daftar.', 'ok');
+        /* Mode upgrade: langsung aktif otomatis, tanpa tombol tambahan. */
+        if (mcUpgradeMode) mcDoTrialUpgrade();
+        else mcSetMsg(document.getElementById('reg-msg'), 'Pembayaran terkonfirmasi. Silakan daftar.', 'ok');
       } else {
         mcReg.payStatus = 'pending';
         mcSetMsg(document.getElementById('reg-msg'), d.message || MC_PAY_WAIT_TEXT, 'info');
@@ -394,7 +411,33 @@
       mcSetMsg(document.getElementById('login-msg'), mcErrorText(err), 'error', err.code === 'NETWORK' ? mcDoLogin : null);
     }).then(function () { mcSetBusy('btn-login', false); });
   }
+  /* Naik kelas trial -> berbayar TANPA isi password lagi: pakai token
+     sesi yang sedang login (endpoint /api/trial/upgrade). Dipakai tombol
+     "Daftar" saat mode upgrade; idempotent di server. */
+  function mcDoTrialUpgrade() {
+    if (!Auth.session || !Auth.session.token) {
+      mcSetMsg(document.getElementById('reg-msg'), 'Sesi sudah berakhir. Silakan masuk lagi.', 'error');
+      return;
+    }
+    if (mcReg.payStatus !== 'confirmed') {
+      mcSetMsg(document.getElementById('reg-msg'), 'Selesaikan pembayaran dulu, lalu tunggu konfirmasi sekitar 1 menit.', 'error');
+      return;
+    }
+    mcSetMsg(document.getElementById('reg-msg'), 'Mengaktifkan akun berbayar...', 'info');
+    mcSetBusy('btn-register', true);
+    mcApi('/api/trial/upgrade', 'POST', { token: Auth.session.token }).then(function (d) {
+      Auth.session = { email: d.email || Auth.session.email, token: Auth.session.token, packages: d.packages || ['TIU'], trial: false, trialExpiresAt: null };
+      mcSaveSession(Auth.session);
+      mcSetMsg(document.getElementById('reg-msg'), '', '');
+      mcEnterApp();
+    }).catch(function (err) {
+      mcSetMsg(document.getElementById('reg-msg'), mcErrorText(err), 'error', err.code === 'NETWORK' ? mcDoTrialUpgrade : null);
+    }).then(function () { mcSetBusy('btn-register', false); });
+  }
   function mcDoRegister() {
+    /* Mode upgrade: akun sudah ada — naik kelas pakai token sesi,
+       jangan pakai kolom email/password (disembunyikan). */
+    if (mcUpgradeMode) { mcDoTrialUpgrade(); return; }
     var email = (document.getElementById('reg-email').value || '').trim().toLowerCase();
     var pass = document.getElementById('reg-password').value || '';
     var pass2 = document.getElementById('reg-password2').value || '';
@@ -737,7 +780,37 @@
     if (loginTab) loginTab.style.display = mcUpgradeMode ? 'none' : '';
     var note = document.getElementById('reg-upgrade-note');
     if (note) note.style.display = mcUpgradeMode ? 'block' : 'none';
+    /* Mode upgrade: pengguna sudah punya akun — sembunyikan HANYA kolom
+       email/password/konfirmasi. Kode Promo TETAP tampil di atas area
+       pembayaran (sebelum harga), siapa tahu pengguna punya kode.
+       Cara Beli diganti versi upgrade (tanpa langkah isi email/password).
+       Mode daftar baru tidak berubah. */
+    ['reg-email', 'reg-password', 'reg-password2'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.style.display = mcUpgradeMode ? 'none' : '';
+      var lb = document.querySelector('label[for="' + id + '"]');
+      if (lb) lb.style.display = mcUpgradeMode ? 'none' : '';
+    });
+    var stepsNormal = document.getElementById('reg-steps-normal');
+    if (stepsNormal) stepsNormal.style.display = mcUpgradeMode ? 'none' : '';
+    var stepsUp = document.getElementById('reg-steps-upgrade');
+    if (stepsUp) stepsUp.style.display = mcUpgradeMode ? 'block' : 'none';
+    /* Mode upgrade: tombol "Daftar" di paling bawah DIHILANGKAN (pengguna
+       sudah punya akun). Begitu cek berkala menemukan pembayaran
+       "confirmed", akun langsung diaktifkan otomatis (mcDoTrialUpgrade)
+       tanpa ketuk tombol apa pun. Banner "Pembayaran Berhasil" tetap
+       ada sebagai cadangan, tombolnya "Mulai Belajar". */
+    var regBtn = document.getElementById('btn-register');
+    if (regBtn) regBtn.style.display = mcUpgradeMode ? 'none' : '';
+    var waitNote = document.getElementById('reg-upgrade-wait-note');
+    if (waitNote) waitNote.style.display = mcUpgradeMode ? 'block' : 'none';
     if (mcUpgradeMode) mcSwitchAuthTab('register');
+  }
+  /* Email untuk alur bayar: di mode upgrade pakai email sesi yang sedang
+     login (kolom email disembunyikan); di mode daftar baru pakai kolom. */
+  function mcPayEmail() {
+    if (mcUpgradeMode && Auth.session && Auth.session.email) return String(Auth.session.email).trim().toLowerCase();
+    return (document.getElementById('reg-email').value || '').trim().toLowerCase();
   }
   function mcShowPayUpgrade() {
     if (!Auth.session) return;
@@ -1247,7 +1320,8 @@
      mekanisme tidak-terkunci SKD. TIDAK memberi gelar Master CPNS /
      bingkai emas (keputusan default, BLUEPRINT §10 — gelar tetap
      milik SKD/Bos 5). Best disimpan dengan rincian per cakupan supaya
-     layar Ranking Try Out Fase 1 bisa menampilkannya. */
+     tampilan lokal Ranking Try Out (fallback offline Fase 2) bisa
+     menampilkannya. */
   var TRYOUT_SECONDS = 100 * 60;
   var TRYOUT_BEST_LS_KEY = 'tiu_tryout_best_v1';
   function loadTryoutBest() {
@@ -1297,6 +1371,71 @@
       if (typeof TRYOUT_QUESTIONS !== 'undefined') return TRYOUT_QUESTIONS;
     } catch (e) { /* abaikan */ }
     return [];
+  }
+  /* ---------- Pengacakan urutan soal per peserta — SKD + Try Out
+     (keputusan Bos 2026-11-30, dikunci): berlaku untuk Simulasi SKD
+     DAN Try Out Nasional. Soal diacak DI DALAM tiap cakupan (TWK
+     sesama TWK, TIU sesama TIU, TKP sesama TKP); urutan cakupan
+     TETAP TWK -> TIU -> TKP (seperti ujian asli). Pilihan jawaban
+     (A-E) TIDAK diacak. Pengacakan dibuat SEKALI saat ujian dimulai
+     (seed = hash email peserta + waktu mulai) dan urutannya disimpan
+     di localStorage untuk attempt itu, supaya Prev/Next, Grid/LJK,
+     dan pindah soal TIDAK PERNAH mengacak ulang. Jawaban dipetakan
+     berdasarkan ID soal (bukan posisi), jadi nilai, passing grade,
+     first-attempt-only, gelar Master CPNS, bank Soal yang Salah, dan
+     pengiriman skor/ranking TIDAK berubah. Sesi perbaikan ("Lihat
+     Soal yang Salah") TIDAK diacak — ia memakai urutan bank soal
+     yang salah itu sendiri. */
+  var SKD_ORDER_LS_KEY = 'tiu_skd_order_v1';
+  var TRYOUT_ORDER_LS_KEY = 'tiu_tryout_order_v1';
+  function examHashSeed(str) {
+    var h = 2166136261 >>> 0;
+    var s = String(str || '');
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function shuffleSkdLikeOrder(bank, seed) {
+    /* Murni (tidak mengubah bank): kembalikan array ID soal, diacak
+       di dalam tiap cakupan, cakupan tetap TWK -> TIU -> TKP. */
+    var rnd = mulberry32((seed >>> 0) || 1);
+    var order = [];
+    ['TWK', 'TIU', 'TKP'].forEach(function (sec) {
+      var ids = bank.filter(function (q) { return q.sec === sec; }).map(function (q) { return q.id; });
+      order = order.concat(shuffleWith(ids, rnd));
+    });
+    return order;
+  }
+  function buildShuffledSet(bank, order) {
+    var byId = {};
+    bank.forEach(function (q) { byId[q.id] = q; });
+    return order.map(function (id) { return byId[id]; }).filter(function (q) { return !!q; });
+  }
+  function examOrderKey(origin) { return origin === 'tryout' ? TRYOUT_ORDER_LS_KEY : SKD_ORDER_LS_KEY; }
+  function saveExamOrder(origin, rec) {
+    try { localStorage.setItem(examOrderKey(origin), JSON.stringify(rec || {})); } catch (e) { /* abaikan */ }
+  }
+  function loadExamOrder(origin) {
+    try {
+      var raw = localStorage.getItem(examOrderKey(origin));
+      if (raw) { var o = JSON.parse(raw); if (o && Array.isArray(o.order)) return o; }
+    } catch (e) { /* abaikan */ }
+    return null;
+  }
+  function clearExamOrder(origin) {
+    try { localStorage.removeItem(examOrderKey(origin)); } catch (e) { /* abaikan */ }
+  }
+  function startSkdLike(bank, origin, extra) {
+    /* Satu pintu masuk ujian SKD-like (SKD + Try Out): acak per
+       cakupan, simpan urutan attempt ini, lalu mulai sesi dengan set
+       yang sudah diacak (set DAN fullSet sama-sama teracak — penilaian
+       memakai ID soal, jadi hasilnya identik dengan urutan bank). */
+    var email = (typeof Auth !== 'undefined' && Auth.session && Auth.session.email) ? Auth.session.email : '';
+    var startedAt = Date.now();
+    var seed = examHashSeed(email + '|' + startedAt);
+    var order = shuffleSkdLikeOrder(bank, seed);
+    saveExamOrder(origin, { seed: seed, startedAt: startedAt, email: email, order: order });
+    var qs = buildShuffledSet(bank, order);
+    startSession(qs, qs, 'exam', origin, extra);
   }
   /* ---------- Ranking SKD (server-side) ----------
      Nilai dikirim ke server setelah simulasi selesai; server yang
@@ -1364,7 +1503,63 @@
       }
     });
   }
+  function mcSubmitTryout(answers) {
+    /* FASE 2: cermin mcSubmitSkd dengan endpoint /api/tryout/submit.
+       Hanya dipanggil untuk ujian PERTAMA Try Out (isFirstTryout).
+       Jawaban ujian pertama Fase 1 yang tersimpan lokal dikirim lewat
+       loadTryoutRanking (saat ranking dibuka), bukan dari sini. */
+    var note = $('skd-submit-note');
+    function setNote(t) { if (note) note.textContent = t; }
+    if (!Auth.session || !Auth.session.token) {
+      setNote('Login diperlukan untuk mengirim nilai ke Ranking Try Out.');
+      return;
+    }
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      tryoutSavePending(answers);
+      setNote('Kamu sedang offline \u2014 nilai belum terkirim ke Ranking Try Out. Buka Ranking Try Out saat online untuk mengirimnya.');
+      return;
+    }
+    mcApi('/api/tryout/submit', 'POST', { token: Auth.session.token, answers: answers || {} }).then(function (d) {
+      tryoutClearPending();
+      setNote('Nilai terkirim ke Ranking Try Out. Lihat peringkatmu di menu Ujian.');
+    }).catch(function (err) {
+      if (err && err.code === 'SESI_TIDAK_VALID') {
+        tryoutClearPending();
+        setNote('Sesi berakhir \u2014 login ulang untuk mengirim nilai ke Ranking Try Out.');
+      } else if (err && err.code === 'NETWORK') {
+        tryoutSavePending(answers);
+        setNote('Tidak dapat terhubung ke server ranking \u2014 nilai belum terkirim. Buka Ranking Try Out saat online untuk mengirimnya.');
+      } else {
+        tryoutSavePending(answers);
+        setNote('Ranking Try Out belum tersedia \u2014 nilai akan dikirim saat kamu membuka Ranking Try Out.');
+      }
+    });
+  }
+  /* ---------- Ranking KHUSUS PENGGUNA BERBAYAR (keputusan Bos
+     2026-11-30, dikunci): akun TRIAL gratis 1 hari TIDAK BISA
+     membuka Ranking SKD / Ranking Try Out — mengetuk kartunya
+     menampilkan layar terkunci yang sopan + ajakan beralih ke
+     berbayar (Rp59.000 sekali bayar untuk selamanya). Yang dikunci
+     hanya MELIHAT ranking: skor trial TETAP tercatat dan dihitung
+     dalam peringkat (endpoint submit SKD + Try Out menerima token
+     trial aktif — hanya trial HABIS yang ditolak).
+     Akun berbayar membuka ranking seperti biasa, tanpa label/gembok. */
+  function isTrialUser() { return !!(Auth.session && Auth.session.trial); }
+  var rankingLockedKind = 'skd'; // 'skd' | 'tryout'
+  var rankingLockedReturn = 'mastery'; // layar kembali dari layar terkunci
+  function showRankingLocked(kind, ret) {
+    rankingLockedKind = kind === 'tryout' ? 'tryout' : 'skd';
+    rankingLockedReturn = ret || 'mastery';
+    var t = $('ranking-locked-text');
+    if (t) t.textContent = (rankingLockedKind === 'tryout' ? 'Ranking Try Out' : 'Ranking SKD') +
+      ' hanya bisa dilihat oleh pengguna berbayar (Rp59.000 sekali bayar untuk selamanya). Akun trial gratis 1 hari tetap bisa mengerjakan ujian — dan skormu tetap tercatat serta dihitung dalam peringkat nasional — tapi daftar peringkatnya baru bisa dilihat setelah kamu beralih ke akun berbayar.';
+    showScreen('ranking-locked');
+  }
   function loadSkdRanking() {
+    /* Trial: jangan muat daftar — tampilkan layar terkunci. Nilai yang
+       tertunda TETAP dikirim dulu (skor trial tetap tercatat dan dihitung
+       dalam peringkat), tanpa memuat daftar peringkatnya. */
+    if (isTrialUser()) { flushSkdPending(); showRankingLocked('skd', skdRankingReturn); return; }
     var list = $('ranking-list');
     var totalEl = $('ranking-total');
     var note = $('ranking-note');
@@ -1380,7 +1575,7 @@
     function fetchRanking() {
       return mcApi('/api/skd/ranking', 'GET').then(function (d) {
         var rows = d.ranking || [];
-        if (totalEl) totalEl.textContent = 'Total Peserta: ' + d.total + ' orang';
+        if (totalEl) totalEl.textContent = d.total + ' peserta sudah mengikuti Simulasi SKD';
         list.innerHTML = '';
         if (rows.length === 0) {
           list.innerHTML = '<p class="muted">Belum ada peserta ranking. Jadilah yang pertama!</p>';
@@ -1408,7 +1603,9 @@
       if (err && err.code === 'NETWORK') setNote('Ranking butuh internet. Periksa koneksimu lalu tekan Muat Ulang Ranking.');
       else setNote('Ranking SKD belum tersedia di server. Coba lagi nanti.');
       list.innerHTML = '';
-      if (totalEl) totalEl.textContent = '';
+      /* Jujur: jumlah peserta nasional tidak diketahui saat offline —
+         jangan tampilkan angka atau kosong tanpa keterangan. */
+      if (totalEl) totalEl.textContent = 'Jumlah peserta nasional belum dapat dimuat — perlu internet.';
     }
     // Kirim dulu nilai yang tertunda (bila ada), baru muat ranking.
     var pending = skdLoadPending();
@@ -1426,19 +1623,32 @@
     }
   }
 
-  /* ---------- Ranking TRY OUT Nasional — FASE 1 (lokal/jujur) ----------
-     Ranking nasional LIVE tidak bisa dibuat tanpa redeploy server
-     (BLUEPRINT §6): TIDAK ADA endpoint Try Out di server, dan endpoint
-     SKD (/api/skd/submit, /api/skd/ranking) DILARANG dipakai untuk
-     Try Out — akan meracuni Ranking SKD + dinilai dengan kunci yang
-     salah. Fase 1: fungsi ini murni membaca localStorage
-     (tiu_tryout_best_v1) — skor terbaik sendiri + teks "segera hadir",
-     TANPA daftar peserta / angka peringkat palsu / request jaringan.
-     Fase 2 (butuh persetujuan Bos + redeploy): isi fungsi ini beralih
-     ke GET /api/tryout/ranking + kirim pending via POST
-     /api/tryout/submit (pola loadSkdRanking, ganti nama saja).
-     Jawaban ujian pertama disimpan lokal di tiu_tryout_pending_v1
-     sebagai bekal Fase 2 — JANGAN dikirim ke mana pun di Fase 1. */
+  /* Kirim nilai SKD tertunda (offline) ke server tanpa memuat daftar
+     ranking — dipakai untuk akun trial: skornya tetap tercatat meski
+     daftar peringkatnya terkunci. (Didefinisikan di sini, sesudah
+     loadSkdRanking, supaya irisan statis mcSubmitTryout→loadSkdRanking
+     di QA Fase 2 tetap bebas '/api/skd/'.) */
+  function flushSkdPending() {
+    var pending = skdLoadPending();
+    var online = typeof navigator === 'undefined' || navigator.onLine !== false;
+    if (pending && Auth.session && Auth.session.token && online) {
+      mcApi('/api/skd/submit', 'POST', { token: Auth.session.token, answers: pending }).then(function () {
+        skdClearPending();
+      }).catch(function (err) {
+        if (err && err.code === 'SESI_TIDAK_VALID') skdClearPending();
+      });
+    }
+  }
+
+  /* ---------- Ranking TRY OUT Nasional — FASE 2 (server) ----------
+     Cermin loadSkdRanking: kirim dulu jawaban pertama yang tertunda
+     (tiu_tryout_pending_v1 — termasuk jawaban pertama dari Fase 1,
+     supaya peserta awal tidak hilang), baru GET /api/tryout/ranking.
+     Daftar nasional TERPISAH dari Ranking SKD; baris sendiri email
+     lengkap + "Peringkat #X dari N peserta", orang lain tersamar.
+     Bila OFFLINE / server tidak terjangkau: tampilkan tampilan Fase 1
+     (skor terbaik sendiri dari localStorage) dengan catatan jujur —
+     JANGAN menampilkan angka peringkat palsu. */
   var TRYOUT_PENDING_LS_KEY = 'tiu_tryout_pending_v1';
   var tryoutRankingReturn = 'mastery'; // layar kembali dari Ranking Try Out
   function tryoutLoadPending() {
@@ -1460,6 +1670,10 @@
     try { localStorage.removeItem(TRYOUT_PENDING_LS_KEY); } catch (e) { /* abaikan */ }
   }
   function loadTryoutRanking() {
+    /* Trial: jangan muat daftar — tampilkan layar terkunci. Nilai yang
+       tertunda TETAP dikirim dulu (skor trial tetap tercatat dan dihitung
+       dalam peringkat), tanpa memuat daftar peringkatnya. */
+    if (isTrialUser()) { flushTryoutPending(); showRankingLocked('tryout', tryoutRankingReturn); return; }
     var list = $('ranking-tryout-list');
     var totalEl = $('ranking-tryout-total');
     var note = $('ranking-tryout-note');
@@ -1469,29 +1683,106 @@
       note.style.display = t ? 'block' : 'none';
       note.textContent = t || '';
     }
-    var best = loadTryoutBest();
-    if (totalEl) totalEl.textContent = '';
-    list.innerHTML = '';
-    if (!best) {
-      setNote('Belum ada skor Try Out. Kerjakan Try Out dulu!');
-      return;
+    /* Tampilan lokal (Fase 1) — dipakai bila ranking server tidak bisa
+       dimuat (offline / server tidak terjangkau): skor terbaik sendiri
+       + catatan jujur, tanpa angka peringkat. */
+    function renderLocalBest(noteText) {
+      var best = loadTryoutBest();
+      if (totalEl) totalEl.textContent = '';
+      list.innerHTML = '';
+      setNote(noteText);
+      if (!best) return false;
+      var twk = (typeof best.twk === 'number') ? best.twk : null;
+      var tiu = (typeof best.tiu === 'number') ? best.tiu : null;
+      var tkp = (typeof best.tkp === 'number') ? best.tkp : null;
+      var div = document.createElement('div');
+      div.className = 'rank-row mine';
+      var who = (Auth.session && Auth.session.email) ? esc(Auth.session.email) : 'Kamu';
+      div.innerHTML = '<span class="rank-pos">&#127942;</span>' +
+        '<span class="rank-who"><b>' + who + '</b> (kamu)' +
+        ((twk !== null && tiu !== null && tkp !== null)
+          ? '<span>TWK ' + twk + ' &middot; TIU ' + tiu + ' &middot; TKP ' + tkp + '</span>'
+          : '<span>Try Out Nasional &middot; 110 soal</span>') +
+        '<span class="rank-mine">Skor terbaik Try Out Nasional</span></span>' +
+        '<span class="rank-score">' + best.total + '</span>';
+      list.appendChild(div);
+      /* Jujur: yang diketahui lokal hanya peserta di perangkat ini
+         (kamu sendiri) — peringkat nasional belum dapat dimuat. */
+      if (totalEl) totalEl.textContent = '1 peserta tercatat di perangkat ini (kamu). Peringkat nasional belum dapat dimuat.';
+      return true;
     }
-    setNote('Peringkat nasional Try Out segera hadir \u2014 saat ini hanya skor terbaikmu yang tersimpan di perangkat ini.');
-    var twk = (typeof best.twk === 'number') ? best.twk : null;
-    var tiu = (typeof best.tiu === 'number') ? best.tiu : null;
-    var tkp = (typeof best.tkp === 'number') ? best.tkp : null;
-    var div = document.createElement('div');
-    div.className = 'rank-row mine';
-    var who = (Auth.session && Auth.session.email) ? esc(Auth.session.email) : 'Kamu';
-    div.innerHTML = '<span class="rank-pos">&#127942;</span>' +
-      '<span class="rank-who"><b>' + who + '</b> (kamu)' +
-      ((twk !== null && tiu !== null && tkp !== null)
-        ? '<span>TWK ' + twk + ' &middot; TIU ' + tiu + ' &middot; TKP ' + tkp + '</span>'
-        : '<span>Try Out Nasional &middot; 110 soal</span>') +
-      '<span class="rank-mine">Skor terbaik Try Out Nasional</span></span>' +
-      '<span class="rank-score">' + best.total + '</span>';
-    list.appendChild(div);
-    if (totalEl) totalEl.textContent = 'Skor terbaik: ' + best.total + ' / 550';
+    list.innerHTML = '<p class="muted">Memuat ranking\u2026</p>';
+    if (totalEl) totalEl.textContent = '';
+    setNote('');
+    function fetchRanking() {
+      return mcApi('/api/tryout/ranking', 'GET').then(function (d) {
+        var rows = d.ranking || [];
+        if (totalEl) totalEl.textContent = d.total + ' peserta sudah mengikuti Try Out Nasional';
+        list.innerHTML = '';
+        if (rows.length === 0) {
+          list.innerHTML = '<p class="muted">Belum ada peserta ranking. Jadilah yang pertama!</p>';
+          return;
+        }
+        var mine = Auth.session ? skdMaskEmail(Auth.session.email) : '';
+        var totalPeserta = d.total;
+        rows.forEach(function (r) {
+          var isMine = r.name === mine;
+          var div = document.createElement('div');
+          div.className = 'rank-row' + (isMine ? ' mine' : '');
+          /* Baris sendiri: email LENGKAP (tidak disamarkan) + peringkat
+             langsung. Baris orang lain: tetap nama tersamar dari server. */
+          var who = isMine && Auth.session ? esc(Auth.session.email) : esc(r.name);
+          div.innerHTML = '<span class="rank-pos">#' + r.rank + '</span>' +
+            '<span class="rank-who"><b>' + who + '</b>' + (isMine ? ' (kamu)' : '') +
+            '<span>TWK ' + r.twk + ' &middot; TIU ' + r.tiu + ' &middot; TKP ' + r.tkp + '</span>' +
+            (isMine ? '<span class="rank-mine">Peringkat #' + r.rank + ' dari ' + totalPeserta + ' peserta</span>' : '') + '</span>' +
+            '<span class="rank-score">' + r.total + '</span>';
+          list.appendChild(div);
+        });
+      });
+    }
+    function failNote(err) {
+      if (err && err.code === 'NETWORK') {
+        if (!renderLocalBest('Ranking butuh internet. Periksa koneksimu lalu tekan Muat Ulang Ranking. Di bawah ini skor terbaikmu yang tersimpan di perangkat ini.')) {
+          setNote('Ranking butuh internet. Periksa koneksimu lalu tekan Muat Ulang Ranking. Belum ada skor Try Out. Kerjakan Try Out dulu!');
+        }
+      } else {
+        if (!renderLocalBest('Ranking Try Out belum tersedia di server. Coba lagi nanti. Di bawah ini skor terbaikmu yang tersimpan di perangkat ini.')) {
+          setNote('Ranking Try Out belum tersedia di server. Coba lagi nanti. Belum ada skor Try Out. Kerjakan Try Out dulu!');
+        }
+      }
+      if (totalEl && !list.innerHTML) totalEl.textContent = '';
+    }
+    // Kirim dulu nilai yang tertunda (bila ada — termasuk jawaban
+    // pertama Fase 1), baru muat ranking.
+    var pending = tryoutLoadPending();
+    var online = typeof navigator === 'undefined' || navigator.onLine !== false;
+    if (pending && Auth.session && Auth.session.token && online) {
+      mcApi('/api/tryout/submit', 'POST', { token: Auth.session.token, answers: pending }).then(function () {
+        tryoutClearPending();
+        return fetchRanking();
+      }).catch(function (err) {
+        if (err && err.code === 'SESI_TIDAK_VALID') tryoutClearPending();
+        return fetchRanking();
+      }).catch(failNote);
+    } else {
+      fetchRanking().catch(failNote);
+    }
+  }
+
+  /* Kirim nilai Try Out tertunda (offline) ke server tanpa memuat daftar
+     ranking — dipakai untuk akun trial: skornya tetap tercatat meski
+     daftar peringkatnya terkunci. */
+  function flushTryoutPending() {
+    var pending = tryoutLoadPending();
+    var online = typeof navigator === 'undefined' || navigator.onLine !== false;
+    if (pending && Auth.session && Auth.session.token && online) {
+      mcApi('/api/tryout/submit', 'POST', { token: Auth.session.token, answers: pending }).then(function () {
+        tryoutClearPending();
+      }).catch(function (err) {
+        if (err && err.code === 'SESI_TIDAK_VALID') tryoutClearPending();
+      });
+    }
   }
 
   /* ---------- Jalur Penguasaan: 10 sub-materi (KepmenPANRB 674/2026) ---------- */
@@ -1867,7 +2158,8 @@
       hasTitle: hasTitle, hasMasterCpns: hasMasterCpns, wrongBankTrackOf: wrongBankTrackOf,
       isMasterBoss: isMasterBoss, homeFrame: homeFrame, skdGold: skdGold, skdMaskEmail: skdMaskEmail,
       trackBank: trackBank, gradeSkd: gradeSkd, SKD_SECONDS: SKD_SECONDS, SKD_PG: SKD_PG,
-      TRYOUT_SECONDS: TRYOUT_SECONDS,
+      TRYOUT_SECONDS: TRYOUT_SECONDS, examHashSeed: examHashSeed,
+      shuffleSkdLikeOrder: shuffleSkdLikeOrder, buildShuffledSet: buildShuffledSet,
       WRONG_LS_KEY: WRONG_LS_KEY, TYPEBEST_LS_KEY: TYPEBEST_LS_KEY };
   }
 
@@ -2686,7 +2978,90 @@
     try { var o = JSON.parse(localStorage.getItem(PROFILE_REMINDER_KEY) || 'null'); if (o && typeof o === 'object') return { on: !!o.on, time: o.time || '19:00' }; } catch (e) { /* abaikan */ }
     return { on: false, time: '19:00' };
   }
-  function saveReminder(r) { try { localStorage.setItem(PROFILE_REMINDER_KEY, JSON.stringify(r)); } catch (e) { /* abaikan */ } }
+  function saveReminder(r) { try { localStorage.setItem(PROFILE_REMINDER_KEY, JSON.stringify(r)); } catch (e) { /* abaikan */ } applyReminderSchedule(r); }
+  /* ---------- Penjadwalan pengingat belajar ----------
+     APK (native): bridge AndroidReminder di MainActivity menjadwalkan
+     alarm harian lewat AlarmManager — notifikasi sistem muncul walau
+     aplikasi tertutup (dijadwalkan ulang otomatis tiap hari + setelah
+     HP di-restart). Web/preview: Notifications API bila diizinkan;
+     bila tidak tersedia/ditolak, pengingat muncul di dalam aplikasi
+     saat halaman sedang dibuka. */
+  var REMINDER_SHOWN_KEY = 'mc_profile_reminder_shown_v1';
+  var REMINDER_TITLE = 'Master CPNS — Waktunya Belajar';
+  var REMINDER_BODY = 'Saatnya latihan soal CPNS hari ini. Buka aplikasi dan lanjutkan progresmu!';
+  var reminderWebTimer = null;
+  var reminderWebInterval = null;
+  function reminderParseTime(time) {
+    var m = /^(\d{1,2}):(\d{2})$/.exec(time || '');
+    if (!m) return null;
+    var h = parseInt(m[1], 10), mn = parseInt(m[2], 10);
+    if (h < 0 || h > 23 || mn < 0 || mn > 59) return null;
+    return { h: h, m: mn };
+  }
+  /* Milidetik sampai kemunculan berikutnya dari jam "HH:MM" (hari ini
+     bila belum lewat, besok bila sudah lewat). */
+  function reminderNextTriggerMs(time) {
+    var p = reminderParseTime(time) || { h: 19, m: 0 };
+    var now = new Date();
+    var t = new Date(now.getFullYear(), now.getMonth(), now.getDate(), p.h, p.m, 0, 0);
+    if (t.getTime() <= now.getTime()) t.setDate(t.getDate() + 1);
+    return t.getTime() - now.getTime();
+  }
+  function reminderShowBanner() {
+    var b = $('reminder-banner');
+    if (b) b.style.display = 'flex';
+  }
+  /* Pengingat di dalam aplikasi (fallback web): tampil sekali per hari. */
+  function reminderFireInApp() {
+    var today = new Date().toDateString();
+    var shown = '';
+    try { shown = localStorage.getItem(REMINDER_SHOWN_KEY) || ''; } catch (e) { /* abaikan */ }
+    if (shown === today) return;
+    try { localStorage.setItem(REMINDER_SHOWN_KEY, today); } catch (e) { /* abaikan */ }
+    reminderShowBanner();
+  }
+  /* Jalur web/preview: Notifications API bila diizinkan, kalau tidak
+     pengingat di dalam aplikasi (cek tiap 20 detik, hanya saat halaman
+     sedang dibuka). */
+  function reminderArmWeb(r) {
+    if (reminderWebTimer) { clearTimeout(reminderWebTimer); reminderWebTimer = null; }
+    if (reminderWebInterval) { clearInterval(reminderWebInterval); reminderWebInterval = null; }
+    if (!r.on) return;
+    if (typeof window.Notification !== 'undefined' && window.Notification) {
+      if (window.Notification.permission === 'granted') {
+        reminderWebTimer = setTimeout(function () {
+          try { new window.Notification(REMINDER_TITLE, { body: REMINDER_BODY }); }
+          catch (e) { reminderFireInApp(); }
+          reminderArmWeb(r); // persenjatai lagi untuk besok
+        }, Math.max(1000, reminderNextTriggerMs(r.time)));
+        return;
+      }
+      if (window.Notification.permission === 'default') {
+        try {
+          var pr = window.Notification.requestPermission();
+          if (pr && pr.then) pr.then(function () { reminderArmWeb(r); }).catch(function () { reminderArmWeb(r); });
+        } catch (e) { /* lanjut ke fallback di bawah */ }
+      }
+    }
+    reminderWebInterval = setInterval(function () {
+      var now = new Date();
+      var hh = ('0' + now.getHours()).slice(-2) + ':' + ('0' + now.getMinutes()).slice(-2);
+      if (hh === (r.time || '19:00')) reminderFireInApp();
+    }, 20000);
+  }
+  /* Terapkan jadwal pengingat: native bila ada bridge AndroidReminder
+     (APK), kalau tidak jalur web. Dipanggil tiap kali pengaturan diubah
+     dan sekali saat aplikasi dibuka. */
+  function applyReminderSchedule(r) {
+    try {
+      if (typeof window.AndroidReminder !== 'undefined' && window.AndroidReminder) {
+        if (r.on) window.AndroidReminder.schedule(r.time || '19:00');
+        else window.AndroidReminder.cancel();
+        return;
+      }
+    } catch (e) { /* jatuh ke jalur web */ }
+    reminderArmWeb(r);
+  }
   function profileAccountEmail() { return (Auth.session && Auth.session.email) || ''; }
   function profileDisplayName() {
     var n = loadProfileName();
@@ -2879,12 +3254,14 @@
       simSkdCard.addEventListener('click', function () { startSimSKD(); });
       box.appendChild(simSkdCard);
       var rankSkdCard = document.createElement('button');
-      rankSkdCard.className = 'menu-card mastery-card trk-skd';
+      var skdRankTrial = isTrialUser();
+      rankSkdCard.className = 'menu-card mastery-card trk-skd' + (skdRankTrial ? ' locked' : '');
       rankSkdCard.innerHTML =
         '<span class="mnum">&#127942;</span>' +
         '<span class="tx"><b>Ranking SKD</b>' +
         '<span>Peringkat semua peserta Simulasi SKD</span>' +
-        '<span class="prog">Butuh internet &middot; nilai dihitung server dari jawaban.</span></span>' +
+        '<span class="prog">Butuh internet &middot; nilai dihitung server dari jawaban.</span>' +
+        (skdRankTrial ? '<span class="paid-badge">&#128274; Khusus Berbayar &middot; Rp59.000 sekali bayar untuk selamanya</span>' : '') + '</span>' +
         '<span class="chev">›</span>';
       rankSkdCard.addEventListener('click', function () { skdRankingReturn = 'mastery'; showScreen('ranking'); });
       box.appendChild(rankSkdCard);
@@ -2906,12 +3283,14 @@
       tryoutCard.addEventListener('click', function () { startTryout(); });
       box.appendChild(tryoutCard);
       var rankTryoutCard = document.createElement('button');
-      rankTryoutCard.className = 'menu-card mastery-card trk-tryout';
+      var toRankTrial = isTrialUser();
+      rankTryoutCard.className = 'menu-card mastery-card trk-tryout' + (toRankTrial ? ' locked' : '');
       rankTryoutCard.innerHTML =
         '<span class="mnum">&#127942;</span>' +
         '<span class="tx"><b>Ranking Try Out</b>' +
         '<span>Peringkat nasional peserta Try Out Nasional</span>' +
-        '<span class="prog">Terpisah dari Ranking SKD &middot; peringkat nasional segera hadir &mdash; saat ini menampilkan skor terbaikmu.</span></span>' +
+        '<span class="prog">Terpisah dari Ranking SKD &middot; butuh internet untuk peringkat nasional.</span>' +
+        (toRankTrial ? '<span class="paid-badge">&#128274; Khusus Berbayar &middot; Rp59.000 sekali bayar untuk selamanya</span>' : '') + '</span>' +
         '<span class="chev">›</span>';
       rankTryoutCard.addEventListener('click', function () { tryoutRankingReturn = 'mastery'; showScreen('ranking-tryout'); });
       box.appendChild(rankTryoutCard);
@@ -3185,7 +3564,7 @@
   function startSimSKD() {
     var qs = skdBank().slice();
     if (qs.length < 110) return;
-    startSession(qs, qs, 'exam', 'skd', { simSet: 'skd', bossTier: null, track: 'SKD', seconds: SKD_SECONDS });
+    startSkdLike(qs, 'skd', { simSet: 'skd', bossTier: null, track: 'SKD', seconds: SKD_SECONDS });
   }
 
   /* TRY OUT Nasional (110 soal baru, 100 menit): TWK 1-30, TIU
@@ -3195,7 +3574,7 @@
   function startTryout() {
     var qs = tryoutBank().slice();
     if (qs.length < 110) return;
-    startSession(qs, qs, 'exam', 'tryout', { simSet: 'tryout', bossTier: null, track: 'TRYOUT', seconds: TRYOUT_SECONDS });
+    startSkdLike(qs, 'tryout', { simSet: 'tryout', bossTier: null, track: 'TRYOUT', seconds: TRYOUT_SECONDS });
   }
 
   function startPractice(a, b, c, d) {
@@ -3465,13 +3844,18 @@
         state.exam.newlyTitled = true;
         state.exam.newTitle = { title: 'Master CPNS', boss: 5, track: 'SKD' };
       }
+      /* Attempt selesai: urutan acak attempt ini dihapus (attempt
+         berikutnya diacak baru). */
+      clearExamOrder('skd');
     }
     /* TRY OUT Nasional — first-attempt-only (cermin SKD): hanya ujian
        PERTAMA yang disimpan sebagai best (dengan rincian per cakupan,
-       untuk layar Ranking Try Out Fase 1). TIDAK memberi gelar Master
-       CPNS / bingkai emas (keputusan default BLUEPRINT §10). Jawaban
-       pertama disimpan lokal sebagai pending (bekal ranking Fase 2) —
-       JANGAN dikirim ke endpoint SKD mana pun. */
+       untuk tampilan lokal Ranking Try Out / fallback offline). TIDAK
+       memberi gelar Master CPNS / bingkai emas (keputusan default
+       BLUEPRINT §10). Jawaban pertama disimpan lokal sebagai pending —
+       dikirim ke /api/tryout/submit saat hasil tampil (mcSubmitTryout)
+       atau saat Ranking Try Out dibuka; JANGAN dikirim ke endpoint
+       SKD mana pun. */
     if (state.exam.origin === 'tryout' && state.exam.mode !== 'repair') {
       var prevTryoutBest = loadTryoutBest();
       state.exam.isFirstTryout = !prevTryoutBest;
@@ -3479,6 +3863,9 @@
         saveTryoutBest({ total: res.score, twk: res.twk.score, tiu: res.tiu.score, tkp: res.tkp.score, t: Date.now() });
         tryoutSavePending(state.exam.answers);
       }
+      /* Attempt selesai: urutan acak attempt ini dihapus (attempt
+         berikutnya diacak baru). */
+      clearExamOrder('tryout');
     }
     var isBoss = state.exam.origin === 'exam' && state.exam.mode === 'exam' && state.exam.bossTier;
     // LULUS BOS = nilai SEMPURNA (semua soal benar) di semua jalur
@@ -3717,9 +4104,11 @@
     } else if (origin === 'skd' && state.exam.mode !== 'repair' && !state.exam.isFirstSkd) {
       if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Percobaan ulang \u2014 nilai tidak dikirim ke Ranking SKD; yang dipakai tetap ujian pertama.'; }
     } else if (origin === 'tryout' && state.exam.mode !== 'repair' && state.exam.isFirstTryout) {
-      /* FASE 1: JANGAN panggil mcSubmitSkd untuk Try Out (akan meracuni
-         Ranking SKD). Nilai tersimpan lokal di perangkat ini. */
-      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Nilai Try Out tersimpan di perangkat ini. Peringkat nasional segera hadir.'; }
+      /* FASE 2: kirim jawaban pertama ke Ranking Try Out (server).
+         Bila offline/gagal, mcSubmitTryout menyimpan sebagai tertunda
+         dan akan dikirim saat Ranking Try Out dibuka dalam keadaan online. */
+      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Mengirim nilai ke Ranking Try Out\u2026'; }
+      mcSubmitTryout(state.exam.answers);
     } else if (origin === 'tryout' && state.exam.mode !== 'repair' && !state.exam.isFirstTryout) {
       if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Percobaan ulang \u2014 nilai tidak dikirim ke Ranking Try Out; yang dipakai tetap ujian pertama.'; }
     } else {
@@ -3744,6 +4133,12 @@
        soal yang keliru. Nilai ujian pertama tidak berubah. */
     $('btn-repair').style.display = res.wrongIds.length > 0 ? 'block' : 'none';
     $('btn-repair').textContent = (origin === 'skd' || origin === 'tryout') ? 'Lihat Soal yang Salah' : 'Perbaiki soal yang salah';
+    /* Pembahasan (keputusan Bos 2026-11-30): HANYA untuk hasil ujian
+       SKD / Try Out asli (bukan perbaikan, bukan latihan/bos) dan
+       hanya bila ada soal salah — mengesampingkan aturan lama "kunci
+       tidak pernah ditampilkan", khusus layar pembahasan ini. */
+    var rvBtn = $('btn-review');
+    if (rvBtn) rvBtn.style.display = ((origin === 'skd' || origin === 'tryout') && state.exam.mode !== 'repair' && res.wrongIds.length > 0) ? 'block' : 'none';
     if (origin === 'exam') {
       $('btn-retry').textContent = state.exam.bossTier ? 'Ulangi BOS ' + state.exam.bossTier : 'Ulangi simulasi dari awal';
     } else if (origin === 'skd') {
@@ -3780,6 +4175,54 @@
     renderMasteryList();
     if (state.exam.newlyTitled) { showCelebration(res); return; }
     showScreen('exam');
+  }
+
+  /* Layar Pembahasan (SKD / Try Out, sesudah submit): daftar soal yang
+     SALAH saja, diurutkan mengikuti nomor tampil peserta (posisi di set
+     ujian yang sudah diacak + 1). Pilihan peserta yang salah = MERAH,
+     jawaban benar = HIJAU, penjelasan singkat di bawah jawaban benar.
+     Soal kosong (tidak dijawab) tampil tanpa pilihan merah. Hanya bisa
+     dibuka dari layar hasil — tidak pernah saat ujian berjalan. */
+  function showReview() {
+    if (!state.exam || !state.exam.lastResult) return;
+    var res = state.exam.lastResult;
+    var origin = state.exam.origin;
+    if (origin !== 'skd' && origin !== 'tryout') return;
+    if (state.exam.mode === 'repair') return;
+    if (!res.wrongIds || res.wrongIds.length === 0) return;
+    var list = $('review-list');
+    var sub = $('review-sub');
+    var set = state.exam.set || [];
+    var posById = {};
+    var byId = {};
+    set.forEach(function (q, i) { posById[q.id] = i + 1; byId[q.id] = q; });
+    var ids = res.wrongIds.slice().sort(function (a, b) { return (posById[a] || 0) - (posById[b] || 0); });
+    if (sub) sub.textContent = (origin === 'tryout' ? 'Try Out Nasional' : 'Simulasi SKD') + ' — ' + ids.length + ' soal salah dari ' + set.length + ' soal. Merah = jawabanmu yang salah, hijau = jawaban benar.';
+    list.innerHTML = '';
+    ids.forEach(function (id) {
+      var q = byId[id];
+      if (!q) return;
+      var picked = state.exam.answers[q.id];
+      var item = document.createElement('div');
+      item.className = 'card rev-item';
+      var h = '<div class="rev-head"><b>Soal ' + posById[id] + '</b><span class="muted">' + esc(q.sec) + ' &middot; ' + esc(q.cat) + '</span>' + (picked ? '' : '<span class="rev-blank">tidak dijawab</span>') + '</div>' +
+        '<p class="rev-q">' + esc(q.q) + '</p>';
+      if (q.image) h += '<div class="rev-img"><img src="' + esc(q.image) + '" alt="Gambar soal"></div>';
+      h += '<div class="rev-opts">';
+      q.options.forEach(function (opt, i) {
+        var L = letters()[i];
+        var cls = 'rev-opt';
+        var tag = '';
+        if (L === q.k) { cls += ' rev-correct'; tag = '<span class="rev-tag">Jawaban benar</span>'; }
+        else if (picked && L === picked) { cls += ' rev-wrong'; tag = '<span class="rev-tag">Jawabanmu</span>'; }
+        h += '<div class="' + cls + '"><span class="letter">' + L + '</span><span class="otx">' + esc(opt) + '</span>' + tag + '</div>';
+      });
+      h += '</div>';
+      h += '<div class="rev-exp"><b>Pembahasan:</b> ' + esc(q.exp || 'Pembahasan belum tersedia untuk soal ini.') + '</div>';
+      item.innerHTML = h;
+      list.appendChild(item);
+    });
+    showScreen('review');
   }
 
   function showCelebration(res) {
@@ -3850,6 +4293,8 @@
     showScreen('exam'); // timer disembunyikan otomatis (bukan mode simulasi)
     renderQuestion();
   });
+  $('btn-review').addEventListener('click', function () { showReview(); });
+  $('btn-review-back').addEventListener('click', function () { showScreen('exam'); });
 
   // Tampilkan intro ujian saat pertama kali membuka tab Latihan
   if (!state.exam) { $('exam-intro').style.display = 'block'; }
@@ -3860,6 +4305,14 @@
   renderTitleBadge();
   /* Menu Profil: avatar bulat di hero Beranda -> layar Profil. */
   renderAvatar();
+  /* Pengingat belajar: tegaskan jadwal saat aplikasi dibuka — alarm
+     native bisa hilang bila aplikasi dipaksa berhenti; jadwal web
+     dipersenjatai ulang tiap kali halaman dibuka. */
+  applyReminderSchedule(loadReminder());
+  var rbClose = $('btn-reminder-banner-close');
+  if (rbClose) rbClose.addEventListener('click', function () { var b = $('reminder-banner'); if (b) b.style.display = 'none'; });
+  var rbGo = $('btn-reminder-banner-go');
+  if (rbGo) rbGo.addEventListener('click', function () { var b = $('reminder-banner'); if (b) b.style.display = 'none'; showScreen('mastery'); });
   $('btn-avatar').addEventListener('click', function () { showScreen('profile'); });
   $('btn-profile-back').addEventListener('click', function () { showScreen('home'); });
   $('btn-profile-change-pass').addEventListener('click', mcOpenForgotFromProfile);
@@ -3883,6 +4336,11 @@
      submenu Try Out (bukan ke Ranking SKD / pemilih menu). */
   $('btn-ranking-tryout-back').addEventListener('click', function () { showScreen(tryoutRankingReturn); });
   $('btn-ranking-tryout-refresh').addEventListener('click', function () { loadTryoutRanking(); });
+  /* Ranking terkunci (trial): tombol ke Daftar/pembayaran memakai alur
+     upgrade yang sudah ada (tab Daftar + email terisi); kembali ke
+     submenu asal (SKD / Try Out). */
+  $('btn-ranking-locked-upgrade').addEventListener('click', function () { mcShowPayUpgrade(); });
+  $('btn-ranking-locked-back').addEventListener('click', function () { showScreen(rankingLockedReturn); });
   /* Gerbang otentikasi di startup: ada sesi -> Beranda, tidak ada -> layar Masuk/Daftar. */
   mcInitAuth();
 })();

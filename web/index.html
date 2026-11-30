@@ -17,6 +17,16 @@
     <div class="timer hidden" id="timer">30:00</div>
   </header>
 
+  <!-- Banner pengingat belajar (fallback web saat notifikasi sistem
+       tidak tersedia): hanya tampil di jam pengingat, sekali sehari. -->
+  <div class="reminder-banner" id="reminder-banner" style="display:none">
+    <span>&#128276; <b>Waktunya belajar!</b> Saatnya latihan soal CPNS hari ini.</span>
+    <span class="reminder-banner-btns">
+      <button class="btn secondary reminder-banner-btn" type="button" id="btn-reminder-banner-go">Mulai Belajar</button>
+      <button class="btn ghost reminder-banner-btn" type="button" id="btn-reminder-banner-close" aria-label="Tutup pengingat">&times;</button>
+    </span>
+  </div>
+
   <main id="main">
     <!-- ============ OTENTIKASI (Masuk / Daftar / Lupa Password) ============ -->
     <section class="screen" id="screen-auth">
@@ -46,7 +56,7 @@
 
         <!-- Tab Daftar -->
         <div id="auth-panel-register" style="display:none">
-          <div class="auth-steps">
+          <div class="auth-steps" id="reg-steps-normal">
             <h3>Cara Beli</h3>
             <ol>
               <li>Isi email dan password (minimal 6 karakter) di bawah ini.</li>
@@ -55,6 +65,14 @@
               <li>Tunggu konfirmasi sekitar 1 menit, lalu ketuk <b>&ldquo;Daftar&rdquo;</b> dan mulai belajar.</li>
             </ol>
             <p class="auth-note">Punya kode redeem? Masukkan di kolom Kode Promo sebelum membayar.</p>
+          </div>
+          <div class="auth-steps" id="reg-steps-upgrade" style="display:none">
+            <h3>Cara Beli</h3>
+            <ol>
+              <li>Bayar <b>Rp59.000</b> dengan memindai kode QRIS di bawah &mdash; masukkan nominal secara manual sesuai harga.</li>
+              <li>Unggah foto bukti transfer, lalu ketuk <b>&ldquo;Saya Sudah Bayar&rdquo;</b>.</li>
+              <li>Tunggu konfirmasi maksimal satu menit dan cek status pembayaran &mdash; kalau sudah aktif, akunmu langsung berbayar.</li>
+            </ol>
           </div>
           <p class="auth-note" id="reg-upgrade-note" style="display:none">Akun trial &mdash; bayar Rp59.000 untuk lanjut tanpa batas waktu. Progresmu tetap tersimpan.</p>
           <label class="auth-label" for="reg-email">Email</label>
@@ -77,6 +95,7 @@
               <p class="auth-qr-cap">Atas Nama: Rianto</p>
               <p class="auth-note">Periksa kembali nominal sebelum mentransfer. Masukkan nominal secara manual sesuai harga di atas &mdash; angkanya tidak muncul otomatis saat memindai QR. Pembayaran yang kurang dari nominal tidak akan diproses, dan kelebihan pembayaran tidak akan dikembalikan, kecuali ada pengecualian khusus.</p>
             </div>
+            <p class="auth-note" id="reg-upgrade-wait-note" style="display:none">Selesaikan pembayaran dulu, lalu tunggu konfirmasi maksimal satu menit.</p>
             <p class="auth-note" id="reg-pay-free" style="display:none">Tidak perlu membayar &mdash; kode GRATIS10 membuat pendaftaranmu gratis.</p>
             <div id="reg-pay-proof">
               <label class="auth-label" for="reg-proof">Upload Bukti Transfer (foto/screenshot, maks. 2 MB)</label>
@@ -196,7 +215,7 @@
         <p class="title-badge" id="title-badge" style="display:none"></p>
         <div class="trial-banner" id="trial-banner" style="display:none">
           <span id="trial-banner-text">Trial Gratis</span>
-          <button class="btn secondary trial-banner-btn" type="button" id="btn-trial-banner-pay">Bayar Sekarang</button>
+          <button class="btn secondary trial-banner-btn" type="button" id="btn-trial-banner-pay">Bayar</button>
         </div>
       </div>
       <div class="card welcome-card">
@@ -228,7 +247,7 @@
         <label class="reminder-row"><input type="checkbox" id="profile-reminder-on"> Aktifkan pengingat belajar</label>
         <label class="auth-label" for="profile-reminder-time">Jam pengingat</label>
         <input class="auth-input" type="time" id="profile-reminder-time" value="19:00">
-        <p class="muted">Pengingat tersimpan di perangkat ini dan berlaku di dalam aplikasi &mdash; bukan notifikasi sistem.</p>
+        <p class="muted" id="profile-reminder-note">Di aplikasi Android, pengingat muncul sebagai notifikasi sistem setiap hari di jam ini, walau aplikasi sedang tertutup (izinkan notifikasi saat diminta). Di preview web, pengingat muncul saat halaman ini sedang dibuka.</p>
       </div>
       <div class="card">
         <h2>Gelar yang Didapatkan</h2>
@@ -312,7 +331,7 @@
         <img class="logo-big" src="logo.png" alt="Logo Master CPNS">
         <h2>Master CPNS</h2>
         <p class="muted">by Ardico Rianto</p>
-        <p class="muted">Versi 2.8.1</p>
+        <p class="muted">Versi 2.9</p>
         <p>Aplikasi latihan soal SKD CPNS 2026/2027: TIU, TWK, dan TKP. Materi belajar per jenis soal, ujian level sampai nilai 100, dan level BOS bertingkat; gelar bertingkat untuk nilai sempurna di tiap bos.</p>
         <p class="muted">Aplikasi berjalan sepenuhnya offline. TIU/TWK: jawaban benar &times; 5. TKP: tiap jawaban dinilai 1&ndash;5 sesuai pilihan.</p>
         <p class="muted" id="about-email"></p>
@@ -420,10 +439,26 @@
         <div style="height:12px"></div>
         <button class="btn secondary" id="btn-repair">Perbaiki soal yang salah</button>
         <div style="height:12px"></div>
+        <button class="btn secondary" id="btn-review">Lihat Pembahasan</button>
+        <div style="height:12px"></div>
         <p class="muted" id="skd-submit-note" style="display:none"></p>
         <div style="height:12px"></div>
         <button class="btn btn-back" id="btn-back-home">Kembali ke Beranda</button>
       </div>
+    </section>
+
+    <!-- ============ PEMBAHASAN SOAL SALAH (SKD / Try Out) ============ -->
+    <!-- Hanya sesudah ujian selesai: daftar soal yang SALAH saja, dengan
+         jawaban peserta (merah), jawaban benar (hijau), dan penjelasan
+         singkat. Tidak pernah tampil saat ujian berjalan. -->
+    <section class="screen" id="screen-review">
+      <div class="card">
+        <h2>Pembahasan Soal yang Salah</h2>
+        <p class="muted" id="review-sub"></p>
+      </div>
+      <div id="review-list"></div>
+      <div style="height:12px"></div>
+      <button class="btn btn-back" id="btn-review-back">Kembali ke Hasil</button>
     </section>
 
     <!-- ============ RANKING SKD ============ -->
@@ -442,16 +477,16 @@
       <button class="btn btn-back" id="btn-ranking-back">Kembali</button>
     </section>
 
-    <!-- ============ RANKING TRY OUT (Fase 1: mode lokal/jujur) ============ -->
-    <!-- Terpisah dari Ranking SKD: layar, id, dan fungsi sendiri. Fase 1
-         TIDAK memanggil endpoint server apa pun — hanya menampilkan skor
-         terbaik Try Out milik sendiri + teks "peringkat nasional segera
-         hadir". Tidak ada daftar peserta / angka peringkat palsu. -->
+    <!-- ============ RANKING TRY OUT (Fase 2: ranking nasional server) ============ -->
+    <!-- Terpisah dari Ranking SKD: layar, id, dan fungsi sendiri.
+         FASE 2: GET /api/tryout/ranking + kirim pending via POST
+         /api/tryout/submit (pola loadSkdRanking). Bila offline, tampilkan
+         skor terbaik sendiri (lokal) dengan catatan jujur. -->
     <section class="screen" id="screen-ranking-tryout">
       <div class="card">
         <h2>Ranking Try Out</h2>
-        <p class="muted">Peringkat nasional peserta Try Out Nasional (110 soal).</p>
-        <p class="muted">Peringkat nasional segera hadir &mdash; saat ini hanya skor terbaikmu yang tersimpan di perangkat ini.</p>
+        <p class="muted">Peringkat nasional peserta Try Out Nasional (110 soal). Nilai dihitung server dari jawaban yang dikirim — bukan dari klaim aplikasi.</p>
+        <p class="muted">Nilai ranking memakai ujian pertama tiap peserta. Kalau mengulangi Try Out, nilai ulangan tidak dipakai dan tidak mengubah peringkat.</p>
         <p class="muted" id="ranking-tryout-total"></p>
         <p class="muted" id="ranking-tryout-note" style="display:none"></p>
       </div>
@@ -460,6 +495,22 @@
       <button class="btn secondary" id="btn-ranking-tryout-refresh">Muat Ulang Ranking</button>
       <div style="height:12px"></div>
       <button class="btn btn-back" id="btn-ranking-tryout-back">Kembali</button>
+    </section>
+
+    <!-- ============ RANKING TERKUNCI (khusus pengguna berbayar) ============ -->
+    <!-- Ditampilkan untuk akun TRIAL saat mengetuk Ranking SKD / Ranking
+         Try Out. Skor trial tetap tercatat & dihitung dalam peringkat —
+         yang dikunci hanya MELIHAT daftar peringkatnya. -->
+    <section class="screen" id="screen-ranking-locked">
+      <div class="card">
+        <h2>&#128274; Ranking Khusus Pengguna Berbayar</h2>
+        <p id="ranking-locked-text">Ranking hanya bisa dilihat oleh pengguna berbayar (Rp59.000 sekali bayar untuk selamanya).</p>
+        <p class="muted">Skor trial kamu tetap tercatat dan dihitung dalam peringkat nasional — yang dikunci hanya melihat daftar peringkatnya.</p>
+        <p class="price-line"><s>Rp99.000</s> <b>Rp59.000</b> <small>sekali bayar untuk selamanya</small></p>
+      </div>
+      <button class="btn" id="btn-ranking-locked-upgrade">Bayar</button>
+      <div style="height:12px"></div>
+      <button class="btn btn-back" id="btn-ranking-locked-back">Kembali</button>
     </section>
 
     <!-- ============ PERAYAAN GELAR ============ -->
