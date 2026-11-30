@@ -785,7 +785,7 @@
       mcForgotEmail = email;
       document.getElementById('forgot-reset-box').style.display = 'block';
       mcSetMsg(document.getElementById('forgot-msg'),
-        (d.message || 'Kode reset telah dibuat.') + ' Kode reset akan dikirim admin lewat DM Instagram @ardicorianto \u2014 minta kodenya ke sana.', 'ok');
+        (d.message || 'Kode reset telah dibuat.'), 'ok');
     }).catch(function (err) {
       mcSetMsg(document.getElementById('forgot-msg'), mcErrorText(err), 'error', err.code === 'NETWORK' ? mcDoForgotRequest : null);
     }).then(function () { mcSetBusy('btn-forgot-request', false); });

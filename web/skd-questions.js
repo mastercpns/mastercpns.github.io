@@ -1,13 +1,14 @@
-// Data soal Simulasi SKD Gabungan CPNS 2026 — 110 soal (106 soal BARU +
-// 4 soal pengganti dari bank level TIU — 4 soal di luar kisi-kisi Kepmen
-// 674/2026 dihapus 2026-11-30 dan diganti soal se-cakupan yang ada di
-// kisi-kisi; lihat REMOVAL-6-TIPE-DI-LUAR-KISI.md).
+// Data soal Simulasi SKD Gabungan CPNS 2026 — 110 soal, semuanya BARU
+// (tidak ada lagi salinan dari bank level TIU — patch v2.8.1, 2026-11-30,
+// mengganti 4 soal pengganti dari bank level + 1 soal asli dengan soal
+// baru se-cakupan yang ada di kisi-kisi KepmenPANRB 674/2026;
+// lihat REMOVAL-6-TIPE-DI-LUAR-KISI.md).
 // Urutan sesuai ujian asli: TWK 30 soal (nomor simulasi 1-30), TIU 35 soal
 // (31-65), TKP 45 soal (66-110); waktu 100 menit.
 // Penilaian: TWK/TIU benar x 5 (maks 150/175; PG 65/80); TKP jumlah skor
 // opsi 1-5 (maks 225; PG 166); total maks 550. Soal figural TIU (10)
-// memakai SVG di figural-images/ (SKD-F01..F08 + B5-26 + B5-29;
-// SKD-F09/F10 tidak terpakai lagi sejak penghapusan 2026-11-30).
+// memakai SVG di figural-images/ (SKD-F01..F10; B5-26 + B5-29 tidak
+// lagi dipakai di SKD sejak patch v2.8.1, 2026-11-30).
 // FIELD id = NOMOR SIMULASI 1..110 (unik di seluruh set — jawaban sesi
 // simulasi dikunci oleh id ini). Nomor asli per cakupan ada di secNo,
 // cakupan ada di sec ('TWK'/'TIU'/'TKP').
@@ -752,15 +753,15 @@
     secNo: 9,
     cat: "Verbal",
     type: "Penalaran induktif",
-    q: "Penelitian mencatat bahwa selama lima tahun terakhir, di lima desa yang membangun embung, hasil panen padi naik rata-rata 22%. Peneliti menyimpulkan bahwa pembangunan embung meningkatkan hasil panen. Temuan manakah yang PALING melemahkan kesimpulan tersebut?",
+    q: "Empat pabrik garmen — P, Q, R, dan S — memakai bahan baku dan jumlah pekerja yang sama. Pabrik P dan Q menerapkan jeda istirahat 15 menit setiap dua jam, sedangkan pabrik R dan S tidak menerapkannya. Selama enam bulan, tingkat cacat produk di pabrik P dan Q turun dari 8% menjadi 3%, sedangkan di pabrik R dan S tetap sekitar 8%. Namun, pada periode yang sama pabrik P dan Q juga mengganti mesin jahitnya dengan mesin yang lebih baru, sedangkan pabrik R dan S tidak. Kesimpulan yang paling didukung oleh data tersebut adalah…",
     options: [
-      "Di lima desa pembanding yang tidak membangun embung, hasil panen juga naik rata-rata 21% pada periode yang sama",
-      "Embung di kelima desa itu juga dimanfaatkan untuk budidaya ikan",
-      "Curah hujan di wilayah itu relatif stabil selama lima tahun terakhir",
-      "Sebagian petani di kelima desa itu menanam varietas padi yang sama seperti sebelumnya",
-      "Biaya pembangunan embung di kelima desa itu relatif mahal",
+      "Jeda istirahat menyebabkan penurunan tingkat cacat produk",
+      "Mesin jahit baru menyebabkan penurunan tingkat cacat produk",
+      "Pabrik garmen yang menerapkan jeda istirahat cenderung memiliki tingkat cacat produk yang lebih rendah",
+      "Semua pabrik garmen yang menerapkan jeda istirahat pasti menurunkan tingkat cacatnya hingga 3%",
+      "Jumlah pekerja adalah penyebab utama perbedaan tingkat cacat produk antarpabrik",
     ],
-    k: "A",
+    k: "C",
     image: null,
     boss: null
   },
@@ -783,8 +784,7 @@
     image: null,
     boss: null
   },
-  // Pengganti SKD-TIU-11 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
-// Pengganti dari bank level: B5-01 (Silogisme: Semua + Sebagian, Verbal).
+  // Soal pengganti BARU v2.8.1 (2026-11-30): Silogisme: Semua + Sebagian, 3 premis (Verbal).
   {
     id: 41,
     code: "SKD-TIU-11",
@@ -792,20 +792,19 @@
     secNo: 11,
     cat: "Verbal",
     type: "Silogisme: Semua + Sebagian",
-    q: "Premis 1: Semua arsitek adalah perancang. Premis 2: Sebagian perancang bekerja di konsultan. Premis 3: Semua yang bekerja di konsultan mengikuti sertifikasi. Premis 4: Sebagian pemegang sertifikasi mendapat proyek besar. Kesimpulan yang paling tepat adalah…",
+    q: "Premis 1: Semua editor naskah adalah pekerja penerbitan. Premis 2: Sebagian pekerja penerbitan menyunting buku anak. Premis 3: Semua yang menyunting buku anak mengikuti lokakarya literasi anak. Kesimpulan yang paling tepat adalah…",
     options: [
-      "Sebagian arsitek bekerja di konsultan",
-      "Semua pemegang sertifikasi adalah perancang",
-      "Semua arsitek mengikuti sertifikasi",
-      "Sebagian perancang mengikuti sertifikasi",
-      "Semua arsitek mendapat proyek besar",
+      "Sebagian editor naskah menyunting buku anak",
+      "Semua editor naskah mengikuti lokakarya literasi anak",
+      "Sebagian pekerja penerbitan mengikuti lokakarya literasi anak",
+      "Semua yang mengikuti lokakarya literasi anak adalah pekerja penerbitan",
+      "Tidak ada editor naskah yang mengikuti lokakarya literasi anak",
     ],
-    k: "D",
+    k: "C",
     image: null,
     boss: null
   },
-  // Pengganti SKD-TIU-12 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
-// Pengganti dari bank level: B5-06 (Penalaran induktif, Verbal).
+  // Soal pengganti BARU v2.8.1 (2026-11-30): Penalaran induktif — prediksi tren (Verbal).
   {
     id: 42,
     code: "SKD-TIU-12",
@@ -813,15 +812,15 @@
     secNo: 12,
     cat: "Verbal",
     type: "Penalaran induktif",
-    q: "Sebuah survei pada 300 pemilik mobil listrik menemukan mereka rata-rata menempuh jarak lebih jauh per hari daripada pemilik mobil bensin. Seorang analis menyimpulkan mobil listrik membuat orang lebih sering bepergian. Pernyataan manakah yang PALING melemahkan kesimpulan analis?",
+    q: "Jumlah unduhan sebuah aplikasi tercatat sebagai berikut: Januari 40.000 unduhan, Februari 60.000 unduhan, Maret 90.000 unduhan, dan April 135.000 unduhan. Jika pola yang sama berlanjut, prediksi jumlah unduhan pada bulan Mei yang paling masuk akal adalah…",
     options: [
-      "Mobil listrik lebih murah biaya operasionalnya",
-      "Survei dilakukan di kota besar saja",
-      "Sebagian pemilik mobil listrik juga memiliki mobil bensin",
-      "Pemilik mobil listrik umumnya tinggal di pinggiran kota yang jauh dari pusat aktivitas",
-      "Mobil listrik semakin populer",
+      "180.000 unduhan",
+      "202.500 unduhan",
+      "225.000 unduhan",
+      "270.000 unduhan",
+      "195.000 unduhan",
     ],
-    k: "D",
+    k: "B",
     image: null,
     boss: null
   },
@@ -1224,8 +1223,7 @@
     image: "figural-images/SKD-F08.svg",
     boss: null
   },
-  // Pengganti SKD-TIU-34 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
-// Pengganti dari bank level: B5-26 (Analogi gambar, Figural).
+  // Soal pengganti BARU v2.8.1 (2026-11-30): Analogi gambar, gambar SKD-F09.svg (Figural).
   {
     id: 64,
     code: "SKD-TIU-34",
@@ -1233,20 +1231,19 @@
     secNo: 34,
     cat: "Figural",
     type: "Analogi gambar",
-    q: "Perhatikan gambar berikut. Pada pasangan pertama, jumlah sisi bertambah dua, jumlah titik menjadi setengahnya, dan warnanya dibalik (putih menjadi hitam). Bangun manakah yang melengkapi pasangan kedua?",
+    q: "Pada gambar berikut, bangun pertama berubah menjadi bangun kedua; bangun ketiga harus berubah dengan cara yang sama. Bangun manakah yang tepat untuk kotak bertanda tanya?",
     options: [
-      "Segi lima hitam dengan 4 titik",
-      "Segi lima hitam dengan 8 titik",
-      "Segi enam hitam dengan 4 titik",
-      "Segi lima putih dengan 4 titik",
-      "Segi empat hitam dengan 4 titik",
+      "Segitiga hitam dengan 6 bintang",
+      "Segitiga hitam dengan 3 bintang",
+      "Segitiga putih dengan 6 bintang",
+      "Segiempat hitam dengan 6 bintang",
+      "Segitiga hitam dengan 12 bintang",
     ],
     k: "A",
-    image: "figural-images/B5-26.svg",
+    image: "figural-images/SKD-F09.svg",
     boss: null
   },
-  // Pengganti SKD-TIU-35 (2026-11-30): soal lama dihapus — tipenya tidak ada di kisi-kisi KepmenPANRB 674/2026.
-// Pengganti dari bank level: B5-29 (Penalaran matriks, Figural).
+  // Soal pengganti BARU v2.8.1 (2026-11-30): Penalaran matriks, gambar SKD-F10.svg (Figural).
   {
     id: 65,
     code: "SKD-TIU-35",
@@ -1254,16 +1251,16 @@
     secNo: 35,
     cat: "Figural",
     type: "Penalaran matriks",
-    q: "Perhatikan matriks 3x3 pada gambar. Gambar manakah yang tepat untuk kotak kosong di sudut kanan bawah?",
+    q: "Amati matriks 3 × 3 pada gambar. Jumlah dan bentuk bangun mengikuti pola yang sama pada setiap baris. Bangun manakah yang melengkapi kotak kosong di sudut kanan bawah?",
     options: [
-      "5 segitiga",
-      "6 segitiga",
-      "6 lingkaran",
-      "6 segi empat",
-      "4 segitiga",
+      "16 segitiga",
+      "12 segitiga",
+      "16 lingkaran",
+      "16 segiempat",
+      "8 segitiga",
     ],
-    k: "B",
-    image: "figural-images/B5-29.svg",
+    k: "A",
+    image: "figural-images/SKD-F10.svg",
     boss: null
   },
   {

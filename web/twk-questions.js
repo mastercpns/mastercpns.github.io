@@ -2054,16 +2054,16 @@
     id: 121,
     code: "BIN-01",
     cat: "Bahasa Indonesia",
-    type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    type: "Kata baku (homofon)",
+    q: "Pegawai yang terbukti membocorkan data rahasia negara dikenai … berat sesuai dengan peraturan yang berlaku.",
     options: [
-      "Objek",
-      "Obyek",
-      "Objeq",
-      "Obyekk",
-      "Opjek"
+      "sangsi",
+      "sanksi",
+      "sangksi",
+      "sankshi",
+      "sanksyi"
     ],
-    k: "A",
+    k: "B",
     image: null,
     boss: null
   },
@@ -2072,15 +2072,15 @@
     code: "BIN-02",
     cat: "Bahasa Indonesia",
     type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    q: "Petugas apotek menarik semua obat yang sudah … karena tidak lagi aman dikonsumsi.",
     options: [
-      "Resiko",
-      "Risiko",
-      "Risico",
-      "Resikho",
-      "Risyko"
+      "kadaluarsa",
+      "kadaluwarsa",
+      "kedaluarsa",
+      "kadarluarsa",
+      "kedaluwarsa"
     ],
-    k: "B",
+    k: "E",
     image: null,
     boss: null
   },
@@ -2088,16 +2088,16 @@
     id: 123,
     code: "BIN-03",
     cat: "Bahasa Indonesia",
-    type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    type: "Imbuhan me-",
+    q: "Kenaikan harga bahan pokok secara langsung … daya beli masyarakat berpenghasilan rendah.",
     options: [
-      "Ijin",
-      "Idzin",
-      "Izin",
-      "Isin",
-      "Idjin"
+      "memengaruhi",
+      "mempengaruhi",
+      "memengarui",
+      "mempengaruhui",
+      "memengaruhui"
     ],
-    k: "C",
+    k: "A",
     image: null,
     boss: null
   },
@@ -2105,14 +2105,14 @@
     id: 124,
     code: "BIN-04",
     cat: "Bahasa Indonesia",
-    type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    type: "Kata serapan",
+    q: "Setelah memeriksa hasil laboratorium, dokter menegakkan … terhadap penyakit yang diderita pasien.",
     options: [
-      "Tilpon",
-      "Telpon",
-      "Telephon",
-      "Telepon",
-      "Tilipun"
+      "diagnosa",
+      "diaghnosa",
+      "diagnoza",
+      "diagnosis",
+      "diagnosys"
     ],
     k: "D",
     image: null,
@@ -2122,16 +2122,16 @@
     id: 125,
     code: "BIN-05",
     cat: "Bahasa Indonesia",
-    type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    type: "Kata serapan",
+    q: "Dalam struktur organisasi kementerian, jabatan menteri berada pada … tertinggi.",
     options: [
-      "Nasehat",
-      "Nasiehat",
-      "Nasihatt",
-      "Naseihat",
-      "Nasihat"
+      "hierarki",
+      "hirarki",
+      "hierarkhi",
+      "hirarkhi",
+      "hierarky"
     ],
-    k: "E",
+    k: "A",
     image: null,
     boss: null
   },
@@ -2139,14 +2139,14 @@
     id: 126,
     code: "BIN-06",
     cat: "Bahasa Indonesia",
-    type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    type: "Kata serapan",
+    q: "Permasalahan kemiskinan di perkotaan merupakan persoalan yang sangat … dan membutuhkan penanganan lintas sektor.",
     options: [
-      "Kwalitas",
-      "Kualites",
-      "Kualitas",
-      "Kwualitas",
-      "Qualitas"
+      "komplek",
+      "kompleqs",
+      "kompleks",
+      "komplekks",
+      "komplekx"
     ],
     k: "C",
     image: null,
@@ -2157,15 +2157,15 @@
     code: "BIN-07",
     cat: "Bahasa Indonesia",
     type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    q: "Para … dari berbagai perguruan tinggi berkumpul untuk merumuskan rekomendasi kebijakan pendidikan.",
     options: [
-      "Kharisma",
-      "Karismha",
-      "Kharismha",
-      "Charisma",
-      "Karisma"
+      "cendikiawan",
+      "cendekiyawan",
+      "cendekiawam",
+      "cendekiawan",
+      "cendikiawam"
     ],
-    k: "E",
+    k: "D",
     image: null,
     boss: null
   },
@@ -2173,16 +2173,16 @@
     id: 128,
     code: "BIN-08",
     cat: "Bahasa Indonesia",
-    type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    type: "Kata serapan",
+    q: "Setiap keputusan yang diambil membawa … yang tidak dapat dihindari.",
     options: [
-      "Praktik",
-      "Praktek",
-      "Praktiq",
-      "Praktikq",
-      "Prakteq"
+      "konsekwensi",
+      "konsekuensi",
+      "konsekuensy",
+      "konskwensi",
+      "konsekuwensi"
     ],
-    k: "A",
+    k: "B",
     image: null,
     boss: null
   },
@@ -2191,15 +2191,15 @@
     code: "BIN-09",
     cat: "Bahasa Indonesia",
     type: "Kata baku",
-    q: "Kata yang ditulis sesuai kaidah baku adalah…",
+    q: "Sejak kecil ia berlatih dengan tekun sehingga kini sangat … memainkan biola.",
     options: [
-      "Apotik",
-      "Apoteq",
-      "Apotikk",
-      "Apotek",
-      "Apotekk"
+      "terampil",
+      "trampil",
+      "terapil",
+      "terampill",
+      "therampil"
     ],
-    k: "D",
+    k: "A",
     image: null,
     boss: null
   },
