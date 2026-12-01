@@ -1,0 +1,55 @@
+name: Deploy web v3.0 (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract www-v30.zip into web/
+        run: |
+          set -e
+          test -f www-v30.zip
+          rm -rf web_new web_flat
+          mkdir -p web_new
+          unzip -q -o www-v30.zip -d web_new
+          if [ "$(find web_new -mindepth 1 -maxdepth 1 | wc -l)" = "1" ] && [ -d "$(find web_new -mindepth 1 -maxdepth 1)" ]; then
+            TOP="$(find web_new -mindepth 1 -maxdepth 1)"
+            mkdir -p web_flat
+            mv "$TOP"/* web_flat/ 2>/dev/null || true
+            mv "$TOP"/.[!.]* web_flat/ 2>/dev/null || true
+            rm -rf web_new
+            mv web_flat web_new
+          fi
+          echo "--- extracted tree (depth 2) ---"
+          find web_new -maxdepth 2 | sort | head -n 100
+          COUNT="$(find web_new -type f | wc -l)"
+          echo "FILE_COUNT=$COUNT"
+          ROOT_COUNT="$(find web_new -mindepth 1 -maxdepth 1 -type f | wc -l)"
+          echo "ROOT_FILE_COUNT=$ROOT_COUNT"
+          FIG_COUNT="$(find web_new/figural-images -type f 2>/dev/null | wc -l)"
+          echo "FIGURAL_COUNT=$FIG_COUNT"
+          IMG_COUNT="$(find web_new/img -type f 2>/dev/null | wc -l)"
+          echo "IMG_COUNT=$IMG_COUNT"
+          if [ "$COUNT" != "265" ]; then echo "ERROR: expected 265 files, got $COUNT"; exit 1; fi
+          if [ "$ROOT_COUNT" != "19" ]; then echo "ERROR: expected 19 root files, got $ROOT_COUNT"; exit 1; fi
+          echo "--- version.json ---"
+          cat web_new/version.json
+          echo "Checks passed. Replacing web/ ..."
+          rm -rf web
+          mv web_new web
+          rm -f www-v30.zip
+          echo "--- new web/ root ---"
+          ls -la web
+          du -sb web
+          git config user.name "Ardic0"
+          git config user.email "ardic0@users.noreply.github.com"
+          git add -A
+          git status --short | head -n 80
+          git commit -m "Deploy Master CPNS v3.0 web/ (265 files)"
+          git push
