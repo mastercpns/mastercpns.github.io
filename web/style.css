@@ -141,6 +141,78 @@ main.exam-mode { padding-bottom: calc(var(--footer-h) + 24px); }
 .title-item .title-tx b { display: block; font-size: 16px; color: var(--navy); }
 .title-item .title-tx small { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 2px; line-height: 1.4; }
 .title-item.master .title-tx b { color: var(--crimson-deep); }
+/* ---------- LENCANA koleksi gelar di Profil (Bos 2026-12-01) ----------
+   LENCANA PENGHARGAAN (revisi 2026-12-01 malam — Bos mengoreksi: yang
+   dimaksud BUKAN garis bingkai warna polos, melainkan LENCANA seperti
+   lencana gelar di Beranda): tiap item adalah badan lencana — bentuk
+   DAN warna BERVARIASI per tingkatan, makin tinggi makin mewah.
+   Badan lencana: border TEBAL + OUTLINE kedua + latar gradasi + glow
+   (gaya Beranda); bentuk lewat --frame-radius (10px → 14px → pil
+   999px → pil garis ganda → 22px + cincin luar); ornamen di TENGAH
+   ATAS menumpang garis (seperti .hero.gold-frame::before); ekor pita
+   (::after) di jenjang atas; medali ikon membesar + cincin warna
+   tingkat (28px → 32px → 36px → 40px). Hiasan naik: B3/B4 bintang,
+   B5 berlian; SKD Madya bintang, Utama mahkota, Master CPNS mahkota.
+   Gelar SKD lebih wow dari gelar bos; Master CPNS paling wow (memakai
+   gold-frame / boss-frame yang sudah ada — class .title-item ini TIDAK
+   mengubah .hero/.title-badge di Beranda dan layar hasil).
+   Yang belum diraih: warna redup (varian -dim) tapi jenjang kemewahan
+   (bentuk, garis ganda, outline, cincin, pita, hiasan) tetap terlihat
+   samar. Ruang atas/bawah item memberi tempat bagi ornamen dan pita. */
+.title-item { position: relative; border: 2px solid var(--frame-c, #d7dee8); border-radius: var(--frame-radius, 14px); padding: 14px 12px 10px; margin: 16px 0 14px; background: var(--frame-bg, #fff); box-shadow: 0 0 10px var(--frame-glow, rgba(0,0,0,0)), 0 0 0 var(--frame-ring-w, 0) var(--frame-ring, transparent); outline: var(--frame-ow, 2px) solid var(--frame-o, transparent); outline-offset: 3px; }
+.title-item:last-child { border-bottom: 2px solid var(--frame-c, #d7dee8); }
+/* Ekor pita lencana (jenjang atas saja, via --frame-ribbon: block):
+   segitiga kecil di tengah bawah badan lencana. */
+.title-item::after { content: ''; position: absolute; bottom: -11px; left: 50%; transform: translateX(-50%); border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 11px solid var(--frame-c); display: var(--frame-ribbon, none); z-index: 1; }
+/* Jalur bos: warna tetap (perunggu/perak/emas/zamrud/safir); BENTUK
+   lencana naik: B1 kotak sudut kecil (10px) tanpa hiasan/pita, B2 sudut
+   lebih membulat (14px) + cincin ikon, B3 pil (999px) + bintang, B4 pil
+   garis ganda + bintang + pita, B5 sudut 22px + garis ganda + berlian
+   + pita + cincin luar. --frame-o = warna outline kedua (gaya Beranda);
+   --frame-ow = tebal outline; --frame-ring = cincin luar (box-shadow). */
+.title-item.frame-bronze, .menu-card.frame-bronze { --frame-c: #b0793a; --frame-bg: linear-gradient(135deg,#fdf6ec,#fbeed3); --frame-glow: rgba(176,121,58,0); --frame-c-dim: #c9ab8a; --frame-bg-dim: linear-gradient(135deg,#fdfbf7,#f7f3ec); --frame-o: #d9b380; --frame-o-dim: #e0cba6; --frame-ow: 2px; --frame-radius: 10px; border-width: 3px; }
+.title-item.frame-silver, .menu-card.frame-silver { --frame-c: #94a3b8; --frame-bg: linear-gradient(135deg,#f8fafc,#e8edf3); --frame-glow: rgba(148,163,184,.25); --frame-c-dim: #b9c2cd; --frame-bg-dim: linear-gradient(135deg,#fbfcfe,#f4f6f9); --frame-o: #cbd5e1; --frame-o-dim: #d6dde5; --frame-ow: 2px; --frame-radius: 14px; border-width: 3px; }
+.title-item.frame-gold, .menu-card.frame-gold { --frame-c: #d4af37; --frame-bg: linear-gradient(135deg,#fefce8,#fef3c7); --frame-glow: rgba(212,175,55,.40); --frame-c-dim: #d6c48c; --frame-bg-dim: linear-gradient(135deg,#fefdf4,#fbf8e8); --frame-o: #f7d774; --frame-o-dim: #e9dcb0; --frame-ow: 3px; --frame-radius: 999px; border-width: 3px; }
+.title-item.frame-emerald, .menu-card.frame-emerald { --frame-c: #059669; --frame-bg: linear-gradient(135deg,#ecfdf5,#d1fae5); --frame-glow: rgba(5,150,105,.45); --frame-c-dim: #8fbfa9; --frame-bg-dim: linear-gradient(135deg,#f5fbf8,#eef7f2); --frame-o: #6ee7b7; --frame-o-dim: #b5d9c6; --frame-ow: 3px; --frame-radius: 999px; --frame-ribbon: block; border-width: 3px; border-style: double; }
+.title-item.frame-sapphire, .menu-card.frame-sapphire { --frame-c: #1d4ed8; --frame-bg: linear-gradient(135deg,#eff6ff,#dbeafe); --frame-glow: rgba(29,78,216,.50); --frame-c-dim: #93a8d8; --frame-bg-dim: linear-gradient(135deg,#f7f9fe,#eef3fd); --frame-o: #93c5fd; --frame-o-dim: #b3c6e6; --frame-ow: 3px; --frame-radius: 22px; --frame-ribbon: block; --frame-ring-w: 2px; --frame-ring: #bfdbfe; --frame-ring-dim: #dbeafe; border-width: 3px; border-style: double; }
+/* Jalur SKD: emas, lencana makin wow dari Pemula ke Utama — Pemula kotak
+   sudut kecil (12px) tanpa hiasan/pita, Madya pil garis ganda + bintang
+   + pita, Utama pil + mahkota + pita + medali 36px. Border Utama tetap
+   3px supaya Master CPNS via Bos 5 tetap di atas Utama — lihat skor di
+   qa_gelar_profil.js). */
+.title-item.frame-skd1 { --frame-c: #d4af37; --frame-bg: linear-gradient(135deg,#fefce8,#fef3c7); --frame-glow: rgba(212,175,55,.30); --frame-c-dim: #d6c48c; --frame-bg-dim: linear-gradient(135deg,#fefdf4,#fbf8e8); --frame-o: #f7d774; --frame-o-dim: #e9dcb0; --frame-ow: 2px; --frame-radius: 12px; border-width: 3px; }
+.title-item.frame-skd2 { --frame-c: #d4af37; --frame-bg: linear-gradient(135deg,#fef9c3,#fde68a); --frame-glow: rgba(212,175,55,.45); --frame-c-dim: #d6c48c; --frame-bg-dim: linear-gradient(135deg,#fefdf4,#fbf8e8); --frame-o: #f7d774; --frame-o-dim: #e9dcb0; --frame-ow: 3px; --frame-radius: 999px; --frame-ribbon: block; border-width: 3px; border-style: double; }
+.title-item.frame-skd3 { --frame-c: #d4af37; --frame-bg: linear-gradient(135deg,#fef3c7,#fde68a); --frame-glow: rgba(212,175,55,.60); --frame-c-dim: #d6c48c; --frame-bg-dim: linear-gradient(135deg,#fefdf4,#fbf8e8); --frame-o: #f7d774; --frame-o-dim: #e9dcb0; --frame-ow: 3px; --frame-radius: 999px; --frame-ribbon: block; border-width: 3px; }
+/* Master CPNS di Profil: memakai bingkai yang SUDAH ADA (paling wow) —
+   pil emas + mahkota + pita + cincin luar, atau sudut 22px safir garis
+   ganda + berlian + pita + cincin luar + medali 40px. */
+.title-item.gold-frame { --frame-c: #d4af37; --frame-bg: linear-gradient(135deg,#fef3c7,#fde68a); --frame-glow: rgba(212,175,55,.75); --frame-c-dim: #d6c48c; --frame-bg-dim: linear-gradient(135deg,#fbf0c4,#f5dd8f); --frame-o: #f7d774; --frame-o-dim: #e9dcb0; --frame-ow: 3px; --frame-radius: 999px; --frame-ribbon: block; --frame-ring-w: 2px; --frame-ring: #fde68a; --frame-ring-dim: #fef3c7; border-width: 4px; }
+.title-item.boss-frame { --frame-c: #1d4ed8; --frame-bg: linear-gradient(135deg,#dbeafe,#bfdbfe); --frame-glow: rgba(29,78,216,.70); --frame-c-dim: #93a8d8; --frame-bg-dim: linear-gradient(135deg,#f7f9fe,#eef3fd); --frame-o: #93c5fd; --frame-o-dim: #b3c6e6; --frame-ow: 3px; --frame-radius: 22px; --frame-ribbon: block; --frame-ring-w: 2px; --frame-ring: #bfdbfe; --frame-ring-dim: #dbeafe; border-width: 4px; border-style: double; }
+/* Hiasan TENGAH ATAS menumpang garis bingkai — gaya Beranda
+   (.hero.gold-frame::before): bintang (B3/B4, Madya), berlian (B5,
+   Bos 5), mahkota (Utama, Master CPNS). Perunggu/perak/Pemula polos. */
+.title-item.frame-gold::before, .title-item.frame-emerald::before, .title-item.frame-skd2::before { content: '\02B50'; position: absolute; top: -13px; left: 50%; transform: translateX(-50%); font-size: 20px; line-height: 1; z-index: 2; }
+.title-item.frame-sapphire::before, .title-item.boss-frame::before { content: '\01F48E'; position: absolute; top: -13px; left: 50%; transform: translateX(-50%); font-size: 20px; line-height: 1; z-index: 2; }
+.title-item.frame-skd3::before, .title-item.gold-frame::before { content: '\01F451'; position: absolute; top: -13px; left: 50%; transform: translateX(-50%); font-size: 20px; line-height: 1; z-index: 2; }
+/* Master CPNS: ornamen lebih besar (paling wow). */
+.title-item.gold-frame::before, .title-item.boss-frame::before { font-size: 26px; top: -15px; }
+/* Medali ikon: lingkaran ikon membesar + cincin warna tingkat — makin
+   tinggi makin besar (28px → 32px → 36px → 40px Master via Bos 5). */
+.title-item.frame-silver .title-ico { border: 2px solid #94a3b8; }
+.title-item.frame-gold .title-ico, .title-item.frame-emerald .title-ico, .title-item.frame-skd2 .title-ico { flex-basis: 32px; width: 32px; height: 32px; font-size: 16px; border: 2px solid var(--frame-c); }
+.title-item.frame-sapphire .title-ico, .title-item.frame-skd3 .title-ico, .title-item.gold-frame .title-ico { flex-basis: 36px; width: 36px; height: 36px; font-size: 18px; border: 3px solid var(--frame-c); }
+.title-item.boss-frame .title-ico { flex-basis: 40px; width: 40px; height: 40px; font-size: 20px; border: 3px solid var(--frame-c); }
+/* Belum diraih: redup, tapi jenjang (bentuk, garis ganda, outline,
+   cincin, pita, hiasan) tetap terlihat samar. */
+.title-item:not(.earned) { --frame-c: var(--frame-c-dim, #d7dee8); --frame-bg: var(--frame-bg-dim, #f8fafc); --frame-glow: rgba(0,0,0,0); --frame-o: var(--frame-o-dim, transparent); --frame-ring: var(--frame-ring-dim, transparent); }
+.title-item:not(.earned)::before, .title-item:not(.earned)::after { opacity: .45; }
+/* Pin lencana (Bos 2026-12-01 ~21:02): mengisi ruang kosong di kanan dalam
+   bingkai tiap gelar. Pin bundar, warna ikut warna bingkai tingkatannya
+   (otomatis redup bila belum diraih lewat --frame-c-dim/--frame-bg-dim).
+   Isi pin: angka tingkat Bos (1-5), angka Romawi paket SKD (I-III),
+   mahkota untuk Master CPNS. */
+.title-item .title-pin { margin-left: auto; flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--frame-o, #fff); background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.55), rgba(255,255,255,0) 55%), linear-gradient(rgba(0,0,0,.22), rgba(0,0,0,.22)), var(--frame-c, #94a3b8); color: #fff; text-shadow: 0 0 2px rgba(0,0,0,.6), 0 1px 2px rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 800; line-height: 1; box-shadow: 0 0 0 2px var(--frame-c, #94a3b8), 0 2px 6px rgba(0,0,0,.18), 0 0 10px var(--frame-glow, rgba(0,0,0,0)); align-self: center; }
+.title-item:not(.earned) .title-pin { background: var(--frame-bg-dim, #f8fafc); color: var(--frame-c-dim, #94a3b8); text-shadow: none; box-shadow: 0 0 0 2px var(--frame-c-dim, #d7dee8); opacity: .55; }
 /* Kartu Selamat Datang: garis atas gradasi crimson→emerald, sudut membulat, bayangan lembut. */
 #screen-home .welcome-card { position: relative; overflow: hidden;
   border-radius: 20px; border: 1px solid #e3eef5; padding: 20px;
@@ -171,9 +243,26 @@ main.exam-mode { padding-bottom: calc(var(--footer-h) + 24px); }
 .menu-card .tx span { font-size: 15px; color: var(--ink-soft); line-height: 1.4; }
 .menu-card .tx .prog { display: block; font-size: 15px; color: var(--ink-soft); line-height: 1.4; }
 .menu-card .tx .prog.done { color: var(--ok); font-weight: 700; }
+/* Alasan paket Simulasi SKD terkunci (Bos 2026-12-01 ~22:14): tampil
+   di bawah kartu paket yang terkunci. Kartu menu berlatar navy gelap,
+   jadi dipakai merah muda terang supaya tetap terbaca. */
+.menu-card .tx .prog.lock-reason { color: #ffc9cd; font-weight: 700; }
 /* Label harga di kartu Ranking untuk akun trial (Bos 2026-11-30):
    langsung menyebut harga supaya tidak perlu mengetuk dulu. */
 .menu-card .tx .paid-badge { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 800; line-height: 1.3; padding: 5px 10px; border-radius: 999px; background: #dc143c; color: #fff; }
+/* Keterangan 2 opsi buka kunci di ATAS menu Ujian (Bos 2026-12-01 ~20:32,
+   dikunci): tulisan MERAH, TEBAL, sedikit diperbesar dari teks biasa,
+   supaya langsung terbaca. Varian .unlocked = penanda sukses hijau bila
+   semua kunci sudah terbuka lewat opsi 2.
+   PERBAIKAN KONTRAS (Bos 2026-12-01 ~21:10): teks merah di atas latar
+   merah muda lama terlihat menyatu — kini teks MERAH TERANG (#ff1e2d)
+   di atas latar PUTIH dengan garis merah terang, supaya teksnya paling
+   terang dan tidak ada lagi yang menyatu. Varian .unlocked: teks hijau
+   di atas latar putih. */
+.unlock-note { color: #ff1e2d; font-weight: 700; font-size: 17px; line-height: 1.55;
+  background: #fff; border: 2px solid #ff1e2d; border-radius: var(--radius);
+  padding: 12px 14px; margin-bottom: var(--gap); }
+.unlock-note.unlocked { color: #059669; background: #fff; border-color: #059669; }
 /* Harga di layar ranking terkunci (sama seperti layar Daftar). */
 .price-line { font-size: 20px; margin-top: 12px; }
 .price-line s { color: var(--ink-soft); margin-right: 6px; }
@@ -266,6 +355,7 @@ nav.tabbar.hidden { display: none; }
   font-weight: 800; font-size: 16px; color: var(--navy); margin-top: 1px;
 }
 .opt .otx { flex: 1; min-width: 0; }
+.opt .opt-img { display: block; max-width: 150px; width: 100%; height: auto; margin-top: 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
 .opt.sel { border-color: var(--teal); background: var(--teal-soft); }
 .opt.sel .letter { background: var(--teal); border-color: var(--teal); color: #fff; }
 .opt.sel::after { content: "\2713"; flex: 0 0 auto; color: var(--teal-dark); font-weight: 800; font-size: 20px; line-height: 1.4; }
@@ -302,6 +392,20 @@ nav.tabbar.hidden { display: none; }
   background: var(--danger-bg); color: var(--danger); font-weight: 700; font-size: 15px;
 }
 .wrong-chips .none { background: var(--ok-bg); color: var(--ok); min-width: 0; }
+/* ---------- Menu hasil: satu kelompok menyatu ----------
+   Layar hasil training (2026-12-01, UX navigasi): keempat tombol hasil
+   berada dalam SATU kartu (#result-menu), bukan terpencar dengan spasi
+   bebas. Urutan visual KHUSUS training — class 'training' hanya
+   dipasang showResult untuk origin training: Pembahasan dulu sebagai
+   tombol utama, lalu Jawab ulang, Ulangi latihan, Kembali. Origin lain
+   (SKD / Try Out / bank lama) memakai urutan DOM seperti sebelumnya. */
+.result-menu { display: flex; flex-direction: column; gap: 12px; }
+.result-menu h2 { margin-bottom: 0; }
+.result-menu .btn-back { margin-bottom: 0; }
+.result-menu.training #btn-review { order: 1; }
+.result-menu.training #btn-repair { order: 2; }
+.result-menu.training #btn-retry { order: 3; }
+.result-menu.training #btn-back-home { order: 4; }
 
 /* ---------- Pembahasan soal salah (SKD / Try Out) ---------- */
 .rev-item { margin-bottom: 14px; }
@@ -315,6 +419,7 @@ nav.tabbar.hidden { display: none; }
 .rev-opt { display: flex; align-items: flex-start; gap: 12px; background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 12px 14px; font-size: 16px; line-height: 1.5; }
 .rev-opt .letter { flex: 0 0 32px; width: 32px; height: 32px; border-radius: 50%; background: var(--bg); border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; color: var(--navy); margin-top: 1px; }
 .rev-opt .otx { flex: 1; min-width: 0; }
+.rev-opt .opt-img { display: block; max-width: 130px; width: 100%; height: auto; margin-top: 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
 .rev-opt .rev-tag { flex: 0 0 auto; font-size: 12px; font-weight: 800; white-space: nowrap; }
 .rev-opt.rev-correct { border-color: var(--ok); background: var(--ok-bg); }
 .rev-opt.rev-correct .letter { background: var(--ok); border-color: var(--ok); color: #fff; }
@@ -342,6 +447,33 @@ nav.tabbar.hidden { display: none; }
 .celebrate .cel-score { font-size: 18px; margin-bottom: 8px; }
 .menu-card.mastery-card.boss-card { border: 2px solid #f59e0b; background: #fffbeb; }
 .menu-card.mastery-card.boss-card .mnum.boss { background: #fef3c7; font-size: 20px; }
+/* Lencana kotak tingkat/bos di menu Ujian (Bos 2026-12-01 19:50, dikunci;
+   bentuk lencana — revisi 2026-12-01 malam): badan lencana mengikuti
+   bentuk tiap jenjang (radius var(--frame-radius): 10px → 14px → pil
+   999px → pil garis ganda → 22px + cincin luar), border TEBAL + OUTLINE
+   kedua + latar gradasi, seperti lencana gelar di Beranda. Ornamen
+   tengah atas DIPERKECIL (16px) supaya tidak menabrak badge di kanan
+   kartu — hanya bintang/berlian, tanpa mahkota; ekor pita kecil di
+   jenjang atas. Class frame-* hanya ditambah app.js bila tingkat/bos
+   sudah sempurna. Spesifisitas (0,3,0) mengalahkan .boss-card kuning di
+   atas supaya warna lencana menang. Kemewahan naik per jenjang
+   (bentuk + outline + glow + garis ganda + pita + cincin) — sama
+   seperti koleksi gelar di Profil. */
+.menu-card.mastery-card.frame-bronze { position: relative; margin: 10px 0 14px; border: 3px solid var(--frame-c); border-radius: var(--frame-radius); outline: 2px solid var(--frame-o); outline-offset: 3px; background: var(--frame-bg); box-shadow: 0 0 10px var(--frame-glow), 0 0 0 var(--frame-ring-w, 0) var(--frame-ring, transparent); }
+.menu-card.mastery-card.frame-silver { position: relative; margin: 10px 0 14px; border: 3px solid var(--frame-c); border-radius: var(--frame-radius); outline: 2px solid var(--frame-o); outline-offset: 3px; background: var(--frame-bg); box-shadow: 0 0 10px var(--frame-glow), 0 0 0 var(--frame-ring-w, 0) var(--frame-ring, transparent); }
+.menu-card.mastery-card.frame-gold { position: relative; margin: 10px 0 14px; border: 3px solid var(--frame-c); border-radius: var(--frame-radius); outline: 3px solid var(--frame-o); outline-offset: 3px; background: var(--frame-bg); box-shadow: 0 0 10px var(--frame-glow), 0 0 0 var(--frame-ring-w, 0) var(--frame-ring, transparent); }
+.menu-card.mastery-card.frame-emerald { position: relative; margin: 10px 0 14px; border: 3px double var(--frame-c); border-radius: var(--frame-radius); outline: 3px solid var(--frame-o); outline-offset: 3px; background: var(--frame-bg); box-shadow: 0 0 10px var(--frame-glow), 0 0 0 var(--frame-ring-w, 0) var(--frame-ring, transparent); }
+.menu-card.mastery-card.frame-sapphire { position: relative; margin: 10px 0 14px; border: 3px double var(--frame-c); border-radius: var(--frame-radius); outline: 3px solid var(--frame-o); outline-offset: 3px; background: var(--frame-bg); box-shadow: 0 0 10px var(--frame-glow), 0 0 0 var(--frame-ring-w, 0) var(--frame-ring, transparent); }
+/* Hiasan tengah atas kartu Ujian — diperkecil (16px) dan hanya
+   bintang/berlian; mahkota tidak dipakai di kartu (ruang sempit). */
+.menu-card.mastery-card.frame-gold::before, .menu-card.mastery-card.frame-emerald::before { content: '\02B50'; position: absolute; top: -9px; left: 50%; transform: translateX(-50%); font-size: 16px; line-height: 1; z-index: 2; }
+.menu-card.mastery-card.frame-sapphire::before { content: '\01F48E'; position: absolute; top: -9px; left: 50%; transform: translateX(-50%); font-size: 16px; line-height: 1; z-index: 2; }
+/* Ekor pita kartu Ujian (jenjang atas): segitiga kecil di tengah bawah. */
+.menu-card.mastery-card.frame-gold::after, .menu-card.mastery-card.frame-emerald::after, .menu-card.mastery-card.frame-sapphire::after { content: ''; position: absolute; bottom: -9px; left: 50%; transform: translateX(-50%); border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 9px solid var(--frame-c); z-index: 1; }
+/* Medali nomor tingkat: cincin warna tingkat di lingkaran nomor. */
+.menu-card.mastery-card.frame-silver .mnum { border: 2px solid #94a3b8; }
+.menu-card.mastery-card.frame-gold .mnum, .menu-card.mastery-card.frame-emerald .mnum { border: 2px solid var(--frame-c); }
+.menu-card.mastery-card.frame-sapphire .mnum { border: 3px solid var(--frame-c); }
 
 /* ---------- Latihan per Jenis Soal & Jalur Penguasaan ---------- */
 .sub-group { font-size: 18px; color: var(--navy); margin: 20px 0 8px; }
@@ -362,6 +494,23 @@ nav.tabbar.hidden { display: none; }
 .menu-card.mastery-card .badge.pass { background: var(--ok-bg); color: var(--ok); }
 .menu-card.mastery-card .badge.open { background: var(--teal-soft); color: var(--teal-dark); }
 .menu-card.mastery-card .badge.lock { background: var(--bg); color: var(--ink-soft); }
+/* Pin lencana di kartu ujian (Bos 2026-12-01 ~21:03, dikunci; tempat
+   SELALU ada sejak ~21:21): slot pin selalu dirender di tiap kartu —
+   menyala penuh bila ujian itu sudah lolos (tingkat nilai 100, bos
+   sudah dikalahkan, gelar SKD diraih), redup (class dim, aturan di
+   bawah) bila belum. Letak di kanan dalam kartu, sebelum label status;
+   isi angka tingkat/bos, warna ikut warna bingkai tingkatannya.
+   Ukuran 36px — pas di kartu, tidak terlalu kecil, tidak terlalu
+   besar (Bos: "kamu atur sebaik mungkin"). */
+.menu-card .card-pin { flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--frame-o, #fff); background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.55), rgba(255,255,255,0) 55%), linear-gradient(rgba(0,0,0,.22), rgba(0,0,0,.22)), var(--frame-c, #94a3b8); color: #fff; text-shadow: 0 0 2px rgba(0,0,0,.6), 0 1px 2px rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 800; line-height: 1; box-shadow: 0 0 0 2px var(--frame-c, #94a3b8), 0 0 8px var(--frame-glow, rgba(0,0,0,0)); margin-top: 4px; }
+/* Pin kartu SKD: kartu paket SKD tidak punya bingkai, jadi pin memakai
+   warna emas sendiri (sama seperti bingkai gelar SKD di Profil). */
+.menu-card .card-pin.skd-pin { --frame-c: #d4af37; --frame-o: #f7d774; --frame-glow: rgba(212,175,55,.45); }
+/* Slot pin redup (Bos 2026-12-01 ~21:21): pola yang sama seperti pin
+   gelar di Profil (.title-item:not(.earned) .title-pin) — latar pudar,
+   angka abu-abu, tanpa glow. Aturan ini ditulis SETELAH .skd-pin supaya
+   menang pada spesifisitas yang sama bila pin SKD belum diraih. */
+.menu-card .card-pin.dim { background: var(--frame-bg-dim, #f8fafc); color: var(--frame-c-dim, #94a3b8); text-shadow: none; box-shadow: 0 0 0 2px var(--frame-c-dim, #d7dee8); opacity: .55; }
 .menu-card.mastery-card.locked { opacity: 0.6; }
 .menu-card.mastery-card.locked .mnum { background: var(--bg); color: var(--ink-soft); }
 .result-hero .verdict.neutral { background: var(--teal-soft); color: var(--teal-dark); }
@@ -685,6 +834,8 @@ body.trial-locked main { padding-bottom: 24px; }
 .menu-card.trk-skd .mnum { background: #d35400; color: #fff; }
 /* Cip TRY OUT: merah terang (lebih terang dari crimson TIU, bukan oranye SKD). */
 .menu-card.trk-tryout .mnum { background: #d43a56; color: #fff; }
+/* Cip Bank Soal Training: teal (selaras logo, beda dari kelima jalur lain). */
+.menu-card.trk-training .mnum { background: #0e7c86; color: #fff; }
 /* Kartu TRY OUT: aksen merah terang (bukan kuning/emas — palet navy/putih/crimson/emerald). */
 .menu-card.mastery-card.tryout-card {
   border: 2px solid #d43a56;

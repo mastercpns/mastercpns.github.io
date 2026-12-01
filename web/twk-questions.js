@@ -24,6 +24,13 @@
       "Ketergantungan pada bantuan pemerintah daerah"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — kesediaan mengabdi untuk kepentingan bangsa di atas keuntungan pribadi — merupakan wujud nasionalisme yang ditanyakan soal.",
+      B: "Salah, karena menafsirkan pengorbanan dan pengabdian sebagai kelemahan, padahal sikap itu lahir dari kesadaran berbangsa.",
+      C: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      D: "Salah, karena menilai pengabdian dari sisi kerugian pribadi, padahal nasionalisme mendahulukan kepentingan bangsa di atas keuntungan pribadi.",
+      E: "Salah, karena ketergantungan, bukan kemandirian mengabdi kepada bangsa."
+    },
     image: null,
     boss: null
   },
@@ -41,6 +48,13 @@
       "Keinginan memperoleh popularitas di dalam negeri"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena menafsirkan pengorbanan dan pengabdian sebagai kelemahan, padahal sikap itu lahir dari kesadaran berbangsa.",
+      B: "Benar, karena seorang atlet bulu tangkis Indonesia ditawari pindah kewarganegaraan oleh negara lain dengan iming-iming fasilitas latihan kelas dunia dan bonus besar. Ia menolak tawaran tersebut dan tetap membela Indonesia di berbagai kejuaraan internasional. Sikap atlet tersebut mencerminkan menjaga nama baik dan kehormatan bangsa di mata dunia.",
+      C: "Salah, karena jawaban yang benar adalah \"Menjaga nama baik dan kehormatan bangsa di mata dunia\"; opsi ini menyatakan \"Ketidakpercayaan pada kemampuan federasi luar negeri\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena menilai pengabdian dari sisi kerugian pribadi, padahal nasionalisme mendahulukan kepentingan bangsa di atas keuntungan pribadi.",
+      E: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan."
+    },
     image: null,
     boss: null
   },
@@ -58,6 +72,13 @@
       "Sikap yang tunduk pada tekanan kelompok mayoritas"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena menafsirkan penghormatan pada simbol negara sebagai ketidakberanian berpendapat, padahal sikap itu adalah wujud cinta tanah air.",
+      B: "Salah, karena \"Sikap yang tidak peduli pada tuntutan massa\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Penghargaan terhadap simbol negara sebagai wujud cinta tanah air\".",
+      C: "Benar, karena sikap tersebut — penghargaan terhadap simbol negara sebagai wujud cinta tanah air — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      E: "Salah, karena \"Sikap yang tunduk pada tekanan kelompok mayoritas\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Penghargaan terhadap simbol negara sebagai wujud cinta tanah air\"."
+    },
     image: null,
     boss: null
   },
@@ -75,6 +96,13 @@
       "Membiarkan perusahaan beroperasi tanpa pengawasan"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena menerima kerja sama yang merugikan bangsa demi pendapatan berarti mendahulukan keuntungan materi di atas kepentingan bangsa.",
+      B: "Salah, karena menyerahkan keputusan sepenuhnya kepada perusahaan asing berarti mengabaikan kedaulatan dan kepentingan bangsa.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak kerja sama yang merugikan kepentingan bangsa dan lingkungan\"; opsi ini menyatakan \"Meminta perusahaan menaikkan gajinya sebagai kepala desa\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — menolak kerja sama yang merugikan kepentingan bangsa dan lingkungan — merupakan wujud nasionalisme yang ditanyakan soal.",
+      E: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur."
+    },
     image: null,
     boss: null
   },
@@ -92,6 +120,13 @@
       "Menggunakan batik produksi perajin lokal untuk mendukung produk dalam negeri"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menggunakan batik produksi perajin lokal untuk mendukung produk dalam negeri\"; opsi ini menyatakan \"Memilih kain impor karena harganya lebih murah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menggunakan batik produksi perajin lokal untuk mendukung produk dalam negeri\"; opsi ini menyatakan \"Memilih kain yang warnanya paling mencolok\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menggunakan batik produksi perajin lokal untuk mendukung produk dalam negeri\"; opsi ini menyatakan \"Menunda penggantian seragam sampai ada anggaran lebih\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menggunakan batik produksi perajin lokal untuk mendukung produk dalam negeri\"; opsi ini menyatakan \"Memilih seragam dari bahan yang paling mudah dicuci\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — menggunakan batik produksi perajin lokal untuk mendukung produk dalam negeri — merupakan wujud nasionalisme yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -109,6 +144,13 @@
       "Tradisi sekolah yang diwariskan turun-temurun"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Rasa cinta tanah air dan kebanggaan sebagai bangsa Indonesia\"; opsi ini menyatakan \"Kewajiban administratif yang harus dipenuhi sekolah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Rasa cinta tanah air dan kebanggaan sebagai bangsa Indonesia\"; opsi ini menyatakan \"Kedisiplinan siswa agar tidak terlambat masuk kelas\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — rasa cinta tanah air dan kebanggaan sebagai bangsa indonesia — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena jawaban yang benar adalah \"Rasa cinta tanah air dan kebanggaan sebagai bangsa Indonesia\"; opsi ini menyatakan \"Kemampuan bernyanyi para siswa di depan umum\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Rasa cinta tanah air dan kebanggaan sebagai bangsa Indonesia\"; opsi ini menyatakan \"Tradisi sekolah yang diwariskan turun-temurun\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -126,6 +168,13 @@
       "Komitmen menjaga aset bangsa dan mengembangkan ekonomi kerakyatan"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Komitmen menjaga aset bangsa dan mengembangkan ekonomi kerakyatan\"; opsi ini menyatakan \"Ketidakmampuan menghitung peluang bisnis yang menguntungkan\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena ketergantungan, bukan kemandirian mengabdi kepada bangsa.",
+      C: "Salah, karena jawaban yang benar adalah \"Komitmen menjaga aset bangsa dan mengembangkan ekonomi kerakyatan\"; opsi ini menyatakan \"Keengganan bekerja sama dengan pihak asing\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Komitmen menjaga aset bangsa dan mengembangkan ekonomi kerakyatan\"; opsi ini menyatakan \"Sikap yang merugikan pembangunan kota\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan)."
+    },
     image: null,
     boss: null
   },
@@ -143,6 +192,13 @@
       "Mengikuti kewajiban kegiatan kampus yang berlaku"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — menjaga dan memperkenalkan identitas budaya bangsa kepada dunia — merupakan wujud nasionalisme yang ditanyakan soal.",
+      B: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      C: "Salah, karena jawaban yang benar adalah \"Menjaga dan memperkenalkan identitas budaya bangsa kepada dunia\"; opsi ini menyatakan \"Membuktikan bahwa budaya Indonesia lebih unggul dari budaya lain\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      E: "Salah, karena jawaban yang benar adalah \"Menjaga dan memperkenalkan identitas budaya bangsa kepada dunia\"; opsi ini menyatakan \"Mengikuti kewajiban kegiatan kampus yang berlaku\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -160,6 +216,13 @@
       "Keinginan memperoleh imbalan dari aparat"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kesadaran menjaga kedaulatan wilayah dan kekayaan laut bangsa\"; opsi ini menyatakan \"Ketidakpedulian terhadap peluang penghasilan tambahan\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kesadaran menjaga kedaulatan wilayah dan kekayaan laut bangsa\"; opsi ini menyatakan \"Keengganan berdagang dengan pihak asing\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kesadaran menjaga kedaulatan wilayah dan kekayaan laut bangsa\"; opsi ini menyatakan \"Ketidaktahuan tentang harga ikan di pasaran\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — kesadaran menjaga kedaulatan wilayah dan kekayaan laut bangsa — merupakan wujud nasionalisme yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Kesadaran menjaga kedaulatan wilayah dan kekayaan laut bangsa\"; opsi ini menyatakan \"Keinginan memperoleh imbalan dari aparat\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -177,6 +240,13 @@
       "Sikap yang mengabaikan tugas pokoknya sebagai guru"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Pengabdian untuk mencerdaskan kehidupan bangsa hingga ke pelosok negeri\"; opsi ini menyatakan \"Keinginan memperoleh penghargaan sebagai guru teladan\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — pengabdian untuk mencerdaskan kehidupan bangsa hingga ke pelosok negeri — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Pengabdian untuk mencerdaskan kehidupan bangsa hingga ke pelosok negeri\"; opsi ini menyatakan \"Ketidakpuasan terhadap fasilitas sekolah tempatnya mengajar\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      E: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi."
+    },
     image: null,
     boss: null
   },
@@ -194,6 +264,13 @@
       "Keengganan meninggalkan daerah tempatnya bertugas"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mendahulukan kepentingan bangsa dan masyarakat yang dilayaninya\"; opsi ini menyatakan \"Ketidakmampuan memanfaatkan kesempatan belajar ke luar negeri\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — mendahulukan kepentingan bangsa dan masyarakat yang dilayaninya — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena ketergantungan, bukan kemandirian mengabdi kepada bangsa.",
+      D: "Salah, karena menilai pengabdian dari sisi kerugian pribadi, padahal nasionalisme mendahulukan kepentingan bangsa di atas keuntungan pribadi.",
+      E: "Salah, karena jawaban yang benar adalah \"Mendahulukan kepentingan bangsa dan masyarakat yang dilayaninya\"; opsi ini menyatakan \"Keengganan meninggalkan daerah tempatnya bertugas\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -211,6 +288,13 @@
       "Upaya mencari dukungan dari pengikut media sosialnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menjaga kehormatan simbol negara dan persatuan bangsa di ruang digital\"; opsi ini menyatakan \"Keinginan menjadi terkenal di media sosial\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menjaga kehormatan simbol negara dan persatuan bangsa di ruang digital\"; opsi ini menyatakan \"Ketidakpedulian terhadap kebebasan berpendapat orang lain\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menjaga kehormatan simbol negara dan persatuan bangsa di ruang digital\"; opsi ini menyatakan \"Sikap yang takut berhadapan dengan pemilik akun\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena jawaban yang benar adalah \"Menjaga kehormatan simbol negara dan persatuan bangsa di ruang digital\"; opsi ini menyatakan \"Upaya mencari dukungan dari pengikut media sosialnya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -228,6 +312,13 @@
       "20 Mei 1908"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"17 Agustus 1945\" adalah tanggal Proklamasi Kemerdekaan Indonesia, bukan tanggal berdirinya Budi Utomo; Budi Utomo didirikan pada 20 Mei 1908.",
+      B: "Salah, karena \"1 Juni 1945\" adalah tanggal lahirnya Pancasila (pidato Soekarno di BPUPKI), bukan tanggal berdirinya Budi Utomo; Budi Utomo didirikan pada 20 Mei 1908.",
+      C: "Salah, karena tahun 1928 adalah tahun sumpah pemuda diikrarkan (28 oktober 1928), bukan tahun peristiwa yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"20 Mei 1908\"; opsi ini menyatakan \"2 Mei 1908\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena Budi Utomo didirikan (20 Mei 1908)."
+    },
     image: null,
     boss: null
   },
@@ -245,6 +336,13 @@
       "1908"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena Kongres Pemuda I dilaksanakan dan Nahdlatul Ulama berdiri.",
+      B: "Salah, karena tahun 1928 adalah tahun sumpah pemuda diikrarkan (28 oktober 1928), bukan tahun peristiwa yang ditanyakan soal.",
+      C: "Salah, karena peristiwa yang ditanyakan terjadi pada tahun 1926, bukan tahun 1938.",
+      D: "Salah, karena tahun 1945 adalah tahun proklamasi kemerdekaan (17 agustus 1945) dan uud 1945 disahkan ppki (18 agustus 1945), bukan tahun peristiwa yang ditanyakan soal.",
+      E: "Salah, karena tahun 1908 adalah tahun budi utomo didirikan (20 mei 1908), bukan tahun peristiwa yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -262,6 +360,13 @@
       "Mohammad Yamin"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena Soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945, bukan jawaban yang ditanyakan soal.",
+      B: "Salah, karena Hatta adalah proklamator dan Wakil Presiden pertama RI, bukan jawaban yang ditanyakan soal.",
+      C: "Benar, karena sidang BPUPKI yang merumuskan dasar negara diketuai oleh radjiman Wedyodiningrat.",
+      D: "Salah, karena Soepomo adalah ketua Panitia Kecil perumus UUD 1945 dan penggagas konsep negara integralistik, bukan jawaban yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Radjiman Wedyodiningrat\"; opsi ini menyatakan \"Mohammad Yamin\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -279,6 +384,13 @@
       "18 Agustus 1945"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"18 Agustus 1945\"; opsi ini menyatakan \"17 Agustus 1945\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"18 Agustus 1945\"; opsi ini menyatakan \"1 Juni 1945\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"18 Agustus 1945\"; opsi ini menyatakan \"22 Juni 1945\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena tahun 1949 adalah tahun pengakuan kedaulatan ri oleh belanda (27 desember 1949) dan perjanjian roem-roijen, bukan tahun peristiwa yang ditanyakan soal.",
+      E: "Benar, karena Proklamasi Kemerdekaan (17 Agustus 1945) dan UUD 1945 disahkan PPKI (18 Agustus 1945)."
+    },
     image: null,
     boss: null
   },
@@ -296,6 +408,13 @@
       "Sukarni"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena naskah teks Proklamasi Kemerdekaan Indonesia diketik oleh sayuti Melik.",
+      B: "Salah, karena \"Ahmad Soebardjo\" tidak sesuai dengan fakta yang ditanyakan soal; naskah teks Proklamasi Kemerdekaan Indonesia diketik oleh Sayuti Melik.",
+      C: "Salah, karena \"Soekarni\" tidak sesuai dengan fakta yang ditanyakan soal; naskah teks Proklamasi Kemerdekaan Indonesia diketik oleh Sayuti Melik.",
+      D: "Salah, karena \"B. M. Diah\" tidak sesuai dengan fakta yang ditanyakan soal; naskah teks Proklamasi Kemerdekaan Indonesia diketik oleh Sayuti Melik.",
+      E: "Salah, karena \"Sukarni\" tidak sesuai dengan fakta yang ditanyakan soal; naskah teks Proklamasi Kemerdekaan Indonesia diketik oleh Sayuti Melik."
+    },
     image: null,
     boss: null
   },
@@ -313,6 +432,13 @@
       "Maria Walanda Maramis"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena Kartini adalah pelopor emansipasi wanita dan penulis \"Habis Gelap Terbitlah Terang\", bukan jawaban yang ditanyakan soal.",
+      B: "Salah, karena Dewi Sartika adalah pelopor pendidikan bagi kaum wanita di Jawa Barat, bukan jawaban yang ditanyakan soal.",
+      C: "Salah, karena Cut Nyak Dien adalah pahlawan Perang Aceh melawan Belanda, bukan jawaban yang ditanyakan soal.",
+      D: "Benar, karena bendera Merah Putih yang dikibarkan saat Proklamasi Kemerdekaan 17 Agustus 1945 dijahit oleh Fatmawati.",
+      E: "Salah, karena jawaban yang benar adalah \"Fatmawati\"; opsi ini menyatakan \"Maria Walanda Maramis\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -330,6 +456,13 @@
       "Semarang"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Jakarta\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Surabaya\".",
+      B: "Salah, karena \"Bandung\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Surabaya\".",
+      C: "Benar, karena pertempuran besar melawan tentara Sekutu yang diperingati sebagai Hari Pahlawan setiap 10 November terjadi di kota Surabaya.",
+      D: "Salah, karena \"Yogyakarta\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Surabaya\".",
+      E: "Salah, karena \"Semarang\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Surabaya\"."
+    },
     image: null,
     boss: null
   },
@@ -347,6 +480,13 @@
       "Ahmad Dahlan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena Kartini adalah pelopor emansipasi wanita dan penulis \"Habis Gelap Terbitlah Terang\", bukan jawaban yang ditanyakan soal.",
+      B: "Benar, karena hari Pendidikan Nasional diperingati setiap tanggal 2 Mei, bertepatan dengan hari lahir tokoh pendidikan ki Hadjar Dewantara.",
+      C: "Salah, karena Dewi Sartika adalah pelopor pendidikan bagi kaum wanita di Jawa Barat, bukan jawaban yang ditanyakan soal.",
+      D: "Salah, karena Hatta adalah proklamator dan Wakil Presiden pertama RI, bukan jawaban yang ditanyakan soal.",
+      E: "Salah, karena Ahmad Dahlan adalah pendiri Muhammadiyah (1912), bukan jawaban yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -364,6 +504,13 @@
       "Semarang"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Jakarta\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Solo\".",
+      B: "Salah, karena \"Bandung\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Solo\".",
+      C: "Salah, karena \"Yogyakarta\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Solo\".",
+      D: "Benar, karena kongres Bahasa Indonesia pertama yang menegaskan kedudukan bahasa Indonesia sebagai bahasa persatuan dilaksanakan pada tahun 1938 di kota Solo.",
+      E: "Salah, karena \"Semarang\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Solo\"."
+    },
     image: null,
     boss: null
   },
@@ -381,6 +528,13 @@
       "Konferensi Asia Afrika"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena Perundingan Linggarjati (November 1946) yang menghasilkan pengakuan de facto RI atas Jawa, Sumatra, dan Madura, bukan perundingan yang ditanyakan soal.",
+      B: "Salah, karena Perjanjian Renville (Januari 1948) yang menetapkan garis Van Mook dan wilayah RI menyempit, bukan perundingan yang ditanyakan soal.",
+      C: "Benar, karena pengakuan kedaulatan Indonesia oleh Belanda pada 27 Desember 1949 merupakan hasil dari perundingan konferensi Meja Bundar.",
+      D: "Salah, karena Perjanjian Roem-Roijen (Mei 1949) tentang gencatan senjata dan kembalinya pemerintah RI ke Yogyakarta, bukan perundingan yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Konferensi Meja Bundar\"; opsi ini menyatakan \"Konferensi Asia Afrika\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -398,6 +552,13 @@
       "Menambah jumlah unduhan di toko aplikasi"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena motif keuntungan materi pribadi, padahal bela negara yang ditanyakan dilakukan demi kepentingan bangsa.",
+      B: "Benar, karena seorang pelajar membuat aplikasi kamus digital bahasa daerahnya agar bahasa itu tidak punah dan dapat dipelajari generasi muda. Tindakan pelajar tersebut merupakan bentuk nasionalisme di era digital karena melestarikan kekayaan budaya bangsa melalui teknologi.",
+      C: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      D: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa.",
+      E: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa."
+    },
     image: null,
     boss: null
   },
@@ -415,6 +576,13 @@
       "Menyebarkan nilai kepahlawanan dan identitas bangsa melalui media digital"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena motif keuntungan materi pribadi, padahal bela negara yang ditanyakan dilakukan demi kepentingan bangsa.",
+      B: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa.",
+      C: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      D: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      E: "Benar, karena sikap tersebut — menyebarkan nilai kepahlawanan dan identitas bangsa melalui media digital — merupakan wujud nasionalisme yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -432,6 +600,13 @@
       "Tidak menyebarkannya dan mengingatkan anggota grup untuk memeriksa kebenarannya"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena rantai adalah simbol sila ke-2 Pancasila (Kemanusiaan yang Adil dan Beradab).",
+      B: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
+      C: "Salah, karena membalas kabar bohong dengan ujaran yang sama kerasnya justru memperkeruh keadaan, bukan menghentikan kabar bohong.",
+      D: "Salah, karena jawaban yang benar adalah \"Menyebarkan pesan itu agar semua orang waspada\"; opsi ini menyatakan \"Menertawakan isi pesan itu bersama teman\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menyebarkan pesan itu agar semua orang waspada\"; opsi ini menyatakan \"Tidak menyebarkannya dan mengingatkan anggota grup untuk memeriksa kebenarannya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -449,6 +624,13 @@
       "Mengikuti tren pembuatan video edukasi"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menambah jumlah pengikut kanal videonya\"; opsi ini menyatakan \"Menanamkan nilai kebangsaan kepada generasi muda melalui media yang mereka sukai\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena seorang ASN membuat kanal video edukasi berbahasa Indonesia yang menjelaskan Pancasila dan sejarah bangsa dengan cara yang ringan untuk anak muda. Kegiatan ASN tersebut merupakan bentuk nasionalisme karena menambah jumlah pengikut kanal videonya.",
+      C: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      D: "Salah, karena jawaban yang benar adalah \"Menambah jumlah pengikut kanal videonya\"; opsi ini menyatakan \"Mendapatkan penghasilan tambahan dari platform video\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa."
+    },
     image: null,
     boss: null
   },
@@ -466,6 +648,13 @@
       "Kesadaran berbangsa dan kepedulian terhadap masa depan bangsa"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kesadaran berbangsa dan kepedulian terhadap masa depan bangsa\"; opsi ini menyatakan \"Keinginan memenangkan hadiah lomba semata\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kesadaran berbangsa dan kepedulian terhadap masa depan bangsa\"; opsi ini menyatakan \"Upaya mengisi portofolio untuk keperluan sekolah\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kesadaran berbangsa dan kepedulian terhadap masa depan bangsa\"; opsi ini menyatakan \"Ketertarikan pada hadiah yang ditawarkan panitia\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Kesadaran berbangsa dan kepedulian terhadap masa depan bangsa\"; opsi ini menyatakan \"Kewajiban mengikuti lomba yang diadakan sekolah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — kesadaran berbangsa dan kepedulian terhadap masa depan bangsa — merupakan wujud nasionalisme yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -483,6 +672,13 @@
       "Menarik perhatian pemain gim dari luar negeri"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mengangkat dan melestarikan cerita rakyat sebagai identitas bangsa\"; opsi ini menyatakan \"Menghasilkan keuntungan dari penjualan gim\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa.",
+      C: "Benar, karena sikap tersebut — mengangkat dan melestarikan cerita rakyat sebagai identitas bangsa — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      E: "Salah, karena jawaban yang benar adalah \"Mengangkat dan melestarikan cerita rakyat sebagai identitas bangsa\"; opsi ini menyatakan \"Menarik perhatian pemain gim dari luar negeri\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -500,6 +696,13 @@
       "Mengisi waktu luang dengan berjualan daring"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — memperkenalkan dan mengangkat produk budaya bangsa ke pasar dunia — merupakan wujud nasionalisme yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"Memperkenalkan dan mengangkat produk budaya bangsa ke pasar dunia\"; opsi ini menyatakan \"Mendapatkan keuntungan dari selisih harga jual\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa.",
+      D: "Salah, karena jawaban yang benar adalah \"Memperkenalkan dan mengangkat produk budaya bangsa ke pasar dunia\"; opsi ini menyatakan \"Membuktikan bahwa tenun desa lebih murah dari produk pabrik\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa."
+    },
     image: null,
     boss: null
   },
@@ -517,6 +720,13 @@
       "Membuktikan kemampuan mahasiswa dalam bermedia sosial"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mendukung kemandirian ekonomi bangsa melalui produk dalam negeri\"; opsi ini menyatakan \"Meningkatkan jumlah pengikut akun media sosial mereka\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa.",
+      C: "Salah, karena jawaban yang benar adalah \"Mendukung kemandirian ekonomi bangsa melalui produk dalam negeri\"; opsi ini menyatakan \"Mencari dukungan sponsor untuk kegiatan kampus\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — mendukung kemandirian ekonomi bangsa melalui produk dalam negeri — merupakan wujud nasionalisme yang ditanyakan soal.",
+      E: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa."
+    },
     image: null,
     boss: null
   },
@@ -534,6 +744,13 @@
       "Meminta kontraktor menggantinya dengan uang tunai"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena seorang kontraktor memberikan voucher menginap di hotel mewah kepada pejabat pengawas proyek sebagai 'tanda persahabatan'. Sikap pejabat tersebut yang paling mencerminkan integritas adalah menolak pemberian itu karena berkaitan dengan jabatannya.",
+      B: "Salah, karena menerima imbalan dengan alasan nilainya kecil, padahal besar-kecilnya nilai tidak mengubah sifat gratifikasi yang berkaitan dengan jabatan.",
+      C: "Salah, karena menerima imbalan lalu menundanya, padahal pemberian yang berkaitan dengan jabatan harus ditolak sejak awal.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak pemberian itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima dan membagikannya kepada staf proyek\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak pemberian itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Meminta kontraktor menggantinya dengan uang tunai\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -551,6 +768,13 @@
       "Meminta warga memberikannya kepada kepala puskesmas"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena menerima imbalan yang berkaitan dengan jabatan, padahal gratifikasi sekecil apa pun dilarang.",
+      B: "Benar, karena sikap tersebut — menolak dengan sopan dan menjelaskan bahwa pelayanan kesehatan tidak memerlukan imbalan — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena menerima imbalan lalu menundanya, padahal pemberian yang berkaitan dengan jabatan harus ditolak sejak awal.",
+      D: "Salah, karena menerima imbalan dengan alasan nilainya kecil, padahal besar-kecilnya nilai tidak mengubah sifat gratifikasi yang berkaitan dengan jabatan.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak dengan sopan dan menjelaskan bahwa pelayanan kesehatan tidak memerlukan imbalan\"; opsi ini menyatakan \"Meminta warga memberikannya kepada kepala puskesmas\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -568,6 +792,13 @@
       "Meminta vendor memberikan diskon yang sama kepada semua orang"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak diskon khusus itu karena merupakan gratifikasi terselubung\"; opsi ini menyatakan \"Menerima diskon itu karena menghemat anggaran negara\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menolak diskon khusus itu karena merupakan gratifikasi terselubung\"; opsi ini menyatakan \"Menerima diskon itu lalu melaporkannya sebagai penghematan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — menolak diskon khusus itu karena merupakan gratifikasi terselubung — merupakan wujud integritas yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak diskon khusus itu karena merupakan gratifikasi terselubung\"; opsi ini menyatakan \"Menerima diskon itu asalkan tidak diketahui atasan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena meminta bagian keuntungan dari pelanggaran justru ikut terlibat dalam pelanggaran itu."
+    },
     image: null,
     boss: null
   },
@@ -585,6 +816,13 @@
       "Meminta pengusaha memberikan beasiswa itu kepada anak pegawai lain"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Menerima karena beasiswa itu untuk anaknya, bukan untuk dirinya\" berarti menerima imbalan yang berkaitan dengan jabatan; pemberian untuk keluarga pejabat tetap merupakan gratifikasi yang berkaitan dengan jabatan, dan sikap yang benar adalah \"Menolak tawaran itu karena berkaitan dengan jabatannya dan berpotensi memengaruhi keputusan\".",
+      B: "Salah, karena \"Menerima karena pengusaha itu memberikannya dengan tulus\" berarti menerima imbalan yang berkaitan dengan jabatan; ketulusan pemberi tidak mengubah sifat gratifikasi yang berkaitan dengan jabatan, dan sikap yang benar adalah \"Menolak tawaran itu karena berkaitan dengan jabatannya dan berpotensi memengaruhi keputusan\".",
+      C: "Salah, karena menerima imbalan lalu menundanya, padahal pemberian yang berkaitan dengan jabatan harus ditolak sejak awal.",
+      D: "Benar, karena sikap tersebut — menolak tawaran itu karena berkaitan dengan jabatannya dan berpotensi memengaruhi keputusan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak tawaran itu karena berkaitan dengan jabatannya dan berpotensi memengaruhi keputusan\"; opsi ini menyatakan \"Meminta pengusaha memberikan beasiswa itu kepada anak pegawai lain\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -602,6 +840,13 @@
       "Menolak hadiah itu karena berkaitan dengan jabatannya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena menerima imbalan yang berkaitan dengan jabatan, padahal gratifikasi sekecil apa pun dilarang.",
+      B: "Salah, karena menerima imbalan lalu menundanya, padahal pemberian yang berkaitan dengan jabatan harus ditolak sejak awal.",
+      C: "Salah, karena menerima imbalan dengan alasan nilainya kecil, padahal besar-kecilnya nilai tidak mengubah sifat gratifikasi yang berkaitan dengan jabatan.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima asalkan harganya di bawah batas tertentu\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena saat acara perpisahan, sebuah perusahaan rekanan memberikan jam tangan mahal kepada pejabat yang selama ini mengurus kerja sama dengan perusahaan tersebut. Sikap pejabat yang paling mencerminkan integritas adalah menolak hadiah itu karena berkaitan dengan jabatannya."
+    },
     image: null,
     boss: null
   },
@@ -619,6 +864,13 @@
       "Badan Pemeriksa Keuangan"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Komisi Pemberantasan Korupsi (KPK)\"; opsi ini menyatakan \"Atasan langsungnya saja\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Komisi Pemberantasan Korupsi (KPK)\"; opsi ini menyatakan \"Kepala daerah setempat\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena seorang ASN menerima bingkisan dari pihak yang dilayaninya dan merasa tidak mungkin menolaknya karena pemberi bersikeras. Menurut ketentuan gratifikasi, bingkisan tersebut wajib dilaporkan kepada komisi Pemberantasan Korupsi (KPK).",
+      D: "Salah, karena jawaban yang benar adalah \"Komisi Pemberantasan Korupsi (KPK)\"; opsi ini menyatakan \"Kementerian Keuangan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Komisi Pemberantasan Korupsi (KPK)\"; opsi ini menyatakan \"Badan Pemeriksa Keuangan\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -636,6 +888,13 @@
       "Menolak undangan itu karena dapat memengaruhi independensi audit"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak undangan itu karena dapat memengaruhi independensi audit\"; opsi ini menyatakan \"Menerima undangan itu karena hanya makan malam biasa\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menolak undangan itu karena dapat memengaruhi independensi audit\"; opsi ini menyatakan \"Menerima undangan itu lalu membayar makanannya sendiri\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak undangan itu karena dapat memengaruhi independensi audit\"; opsi ini menyatakan \"Menerima undangan itu asalkan tidak membahas audit\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak undangan itu karena dapat memengaruhi independensi audit\"; opsi ini menyatakan \"Menerima undangan itu setelah audit selesai\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena bintang adalah simbol sila ke-1 Pancasila (Ketuhanan Yang Maha Esa)."
+    },
     image: null,
     boss: null
   },
@@ -653,6 +912,13 @@
       "Pemberian itu boleh diterima jika pemohon memberikannya dengan ikhlas"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — pemberian setelah layanan selesai bukan gratifikasi sehingga boleh diterima — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"Pemberian setelah layanan selesai bukan gratifikasi sehingga boleh diterima\"; opsi ini menyatakan \"Pemberian yang berkaitan dengan jabatan tetap merupakan gratifikasi walau layanan sudah selesai\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Pemberian setelah layanan selesai bukan gratifikasi sehingga boleh diterima\"; opsi ini menyatakan \"Pemberian itu boleh diterima asalkan nilainya kecil\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Pemberian setelah layanan selesai bukan gratifikasi sehingga boleh diterima\"; opsi ini menyatakan \"Pemberian itu boleh diterima jika diberikan secara terang-terangan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Pemberian setelah layanan selesai bukan gratifikasi sehingga boleh diterima\"; opsi ini menyatakan \"Pemberian itu boleh diterima jika pemohon memberikannya dengan ikhlas\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -670,6 +936,13 @@
       "Menerima tiket itu asalkan tidak diketahui rekan kerja"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena menerima imbalan yang berkaitan dengan jabatan, padahal gratifikasi sekecil apa pun dilarang.",
+      B: "Salah, karena jawaban yang benar adalah \"Menolak tiket itu karena berkaitan dengan jabatan yang sedang dijalankannya\"; opsi ini menyatakan \"Menerima tiket itu lalu mengajak keluarganya menonton\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak tiket itu karena berkaitan dengan jabatan yang sedang dijalankannya\"; opsi ini menyatakan \"Menerima tiket itu setelah izin diterbitkan\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — menolak tiket itu karena berkaitan dengan jabatan yang sedang dijalankannya — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak tiket itu karena berkaitan dengan jabatan yang sedang dijalankannya\"; opsi ini menyatakan \"Menerima tiket itu asalkan tidak diketahui rekan kerja\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -687,6 +960,13 @@
       "Meminta orang tua itu memberikan amplopnya kepada kepala sekolah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak amplop itu dan tetap menjalankan seleksi secara objektif\"; opsi ini menyatakan \"Menerima amplop itu karena seleksi belum dimulai\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — menolak amplop itu dan tetap menjalankan seleksi secara objektif — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak amplop itu dan tetap menjalankan seleksi secara objektif\"; opsi ini menyatakan \"Menerima amplop itu lalu membagikannya kepada panitia\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak amplop itu dan tetap menjalankan seleksi secara objektif\"; opsi ini menyatakan \"Menerima amplop itu asalkan anak tersebut memenuhi syarat\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak amplop itu dan tetap menjalankan seleksi secara objektif\"; opsi ini menyatakan \"Meminta orang tua itu memberikan amplopnya kepada kepala sekolah\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -704,6 +984,13 @@
       "Meminta karyawan itu memberikan hadiahnya kepada atasannya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu dan menjelaskan bahwa pengurusan sertifikat tidak memerlukan imbalan\"; opsi ini menyatakan \"Menerima hadiah itu karena perusahaan itu swasta, bukan pemerintah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — menolak hadiah itu dan menjelaskan bahwa pengurusan sertifikat tidak memerlukan imbalan — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu dan menjelaskan bahwa pengurusan sertifikat tidak memerlukan imbalan\"; opsi ini menyatakan \"Menerima hadiah itu lalu mempercepat pengurusan sertifikatnya\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu dan menjelaskan bahwa pengurusan sertifikat tidak memerlukan imbalan\"; opsi ini menyatakan \"Menerima hadiah itu asalkan nilainya di bawah satu juta rupiah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu dan menjelaskan bahwa pengurusan sertifikat tidak memerlukan imbalan\"; opsi ini menyatakan \"Meminta karyawan itu memberikan hadiahnya kepada atasannya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -721,6 +1008,13 @@
       "Menggunakan kendaraan itu asalkan bahan bakarnya dibayar sendiri"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak fasilitas itu karena merupakan gratifikasi yang berkaitan dengan jabatan\"; opsi ini menyatakan \"Menggunakan kendaraan itu karena menunjang pengawasan proyek\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menolak fasilitas itu karena merupakan gratifikasi yang berkaitan dengan jabatan\"; opsi ini menyatakan \"Menggunakan kendaraan itu hanya pada akhir pekan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak fasilitas itu karena merupakan gratifikasi yang berkaitan dengan jabatan\"; opsi ini menyatakan \"Menggunakan kendaraan itu lalu mengembalikannya setelah proyek selesai\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — menolak fasilitas itu karena merupakan gratifikasi yang berkaitan dengan jabatan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak fasilitas itu karena merupakan gratifikasi yang berkaitan dengan jabatan\"; opsi ini menyatakan \"Menggunakan kendaraan itu asalkan bahan bakarnya dibayar sendiri\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -738,6 +1032,13 @@
       "Tidak adanya konsistensi antara sikap dan tindakan, sehingga bukan integritas"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena kedisiplinan yang hanya muncul saat diawasi bukanlah integritas, karena integritas menuntut konsistensi sikap dan tindakan baik diawasi maupun tidak.",
+      B: "Salah, karena menyesuaikan diri dengan situasi bukanlah integritas, karena integritas menuntut sikap yang konsisten baik diawasi maupun tidak.",
+      C: "Salah, karena pandai membaca suasana bukanlah integritas, karena integritas menuntut sikap yang konsisten baik diawasi maupun tidak.",
+      D: "Salah, karena bersikap baik hanya saat diawasi bukanlah profesionalisme yang berintegritas, karena integritas menuntut konsistensi sikap dan tindakan.",
+      E: "Benar, karena sikap tersebut — tidak adanya konsistensi antara sikap dan tindakan, sehingga bukan integritas — merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -755,6 +1056,13 @@
       "Sikap yang hanya menguntungkan dirinya sendiri"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — integritas, yaitu keselarasan sikap dan tindakan tanpa tergantung diawasi atau tidak — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena menafsirkan ketegasan menolak pungutan liar sebagai kelemahan bergaul, padahal itu wujud integritas.",
+      C: "Salah, karena menafsirkan ketegasan menolak pungutan liar sebagai kekakuan, padahal itu wujud integritas.",
+      D: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      E: "Salah, karena menafsirkan penolakan pungutan liar sebagai kepentingan diri, padahal itu wujud integritas yang konsisten."
+    },
     image: null,
     boss: null
   },
@@ -772,6 +1080,13 @@
       "Kepatuhan pada aturan yang berlaku di instansinya"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Tidak adanya keselarasan antara perkataan dan perbuatan\"; opsi ini menyatakan \"Kemampuan berpidato yang baik di depan umum\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Tidak adanya keselarasan antara perkataan dan perbuatan\"; opsi ini menyatakan \"Kecerdasan dalam menjaga citra di mata publik\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena seorang pejabat sering berpidato tentang pentingnya pemberantasan korupsi di depan umum, tetapi diam-diam menerima suap dari pengusaha yang mengurus proyek di instansinya. Sikap pejabat tersebut menunjukkan tidak adanya keselarasan antara perkataan dan perbuatan.",
+      D: "Salah, karena jawaban yang benar adalah \"Tidak adanya keselarasan antara perkataan dan perbuatan\"; opsi ini menyatakan \"Sikap yang realistis dalam dunia birokrasi\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Tidak adanya keselarasan antara perkataan dan perbuatan\"; opsi ini menyatakan \"Kepatuhan pada aturan yang berlaku di instansinya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -789,6 +1104,13 @@
       "Integritas"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Integritas\"; opsi ini menyatakan \"Nasionalisme\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Integritas\"; opsi ini menyatakan \"Profesionalisme semata\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Integritas\"; opsi ini menyatakan \"Kedisiplinan waktu\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Integritas\"; opsi ini menyatakan \"Patriotisme\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena seorang bendahara selalu membuat laporan keuangan secara jujur dan teliti, meskipun tidak ada yang memeriksa laporannya. Sikap bendahara tersebut mencerminkan nilai Integritas."
+    },
     image: null,
     boss: null
   },
@@ -806,6 +1128,13 @@
       "Ketidakmampuan guru itu membantu teman dekatnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — konsistensi memegang kejujuran tanpa memandang siapa yang meminta — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"Konsistensi memegang kejujuran tanpa memandang siapa yang meminta\"; opsi ini menyatakan \"Ketidakpedulian guru itu pada pertemanan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Konsistensi memegang kejujuran tanpa memandang siapa yang meminta\"; opsi ini menyatakan \"Sikap guru itu yang terlalu kaku dalam bergaul\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Konsistensi memegang kejujuran tanpa memandang siapa yang meminta\"; opsi ini menyatakan \"Keinginan guru itu menjaga rahasia soal demi promosi jabatan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Konsistensi memegang kejujuran tanpa memandang siapa yang meminta\"; opsi ini menyatakan \"Ketidakmampuan guru itu membantu teman dekatnya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -823,6 +1152,13 @@
       "Keinginan ASN itu mencari popularitas di mata warga"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu menepati ucapan dengan tindakan\"; opsi ini menyatakan \"Kepatuhan mutlak pada perintah atasan\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu menepati ucapan dengan tindakan\"; opsi ini menyatakan \"Ketidakmampuan ASN itu mengatur prioritas kerja\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
+      D: "Benar, karena seorang ASN berjanji kepada warga akan menyelesaikan pengaduan dalam waktu tiga hari. Ia tetap menepati janji itu meskipun atasannya memintanya menunda dan tidak ada warga yang menagihnya. Sikap ASN tersebut mencerminkan integritas, yaitu menepati ucapan dengan tindakan.",
+      E: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan."
+    },
     image: null,
     boss: null
   },
@@ -840,6 +1176,13 @@
       "Sikap pegawai itu yang berlebihan dalam melayani"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Keinginan pegawai itu dipuji oleh warga\"; opsi ini menyatakan \"Kemampuan pegawai itu mengatur emosi sesaat\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Keinginan pegawai itu dipuji oleh warga\"; opsi ini menyatakan \"Konsistensi sikap dalam melayani tanpa tergantung situasi\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena seorang pegawai melayani warga dengan ramah dan sabar, baik saat kantor sedang ramai maupun saat sedang sepi. Sikap pegawai tersebut menunjukkan keinginan pegawai itu dipuji oleh warga.",
+      D: "Salah, karena jawaban yang benar adalah \"Keinginan pegawai itu dipuji oleh warga\"; opsi ini menyatakan \"Kepatuhan pegawai itu pada aturan jam kerja\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Keinginan pegawai itu dipuji oleh warga\"; opsi ini menyatakan \"Sikap pegawai itu yang berlebihan dalam melayani\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -857,6 +1200,13 @@
       "Ketidaktahuan pejabat itu tentang gaya hidup modern"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Keselarasan antara ucapan anti korupsi dan tindakan nyata dalam kehidupan sehari-hari\"; opsi ini menyatakan \"Ketidakmampuan pejabat itu menikmati hasil kerjanya\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — keselarasan antara ucapan anti korupsi dan tindakan nyata dalam kehidupan sehari-hari — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Keselarasan antara ucapan anti korupsi dan tindakan nyata dalam kehidupan sehari-hari\"; opsi ini menyatakan \"Sikap pejabat itu yang tidak peduli pada penampilan\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Keselarasan antara ucapan anti korupsi dan tindakan nyata dalam kehidupan sehari-hari\"; opsi ini menyatakan \"Keinginan pejabat itu menarik simpati masyarakat\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Keselarasan antara ucapan anti korupsi dan tindakan nyata dalam kehidupan sehari-hari\"; opsi ini menyatakan \"Ketidaktahuan pejabat itu tentang gaya hidup modern\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -874,6 +1224,13 @@
       "Sikap ASN itu yang takut pada sanksi atasan"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu berpegang pada kebenaran walau ditekan dan tanpa pengawasan\"; opsi ini menyatakan \"Ketidakmampuan ASN itu bekerja sama dalam tim\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu berpegang pada kebenaran walau ditekan dan tanpa pengawasan\"; opsi ini menyatakan \"Sikap ASN itu yang mempersulit pekerjaan rekan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu berpegang pada kebenaran walau ditekan dan tanpa pengawasan\"; opsi ini menyatakan \"Keinginan ASN itu menjaga jarak dari rekan kerjanya\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — integritas, yaitu berpegang pada kebenaran walau ditekan dan tanpa pengawasan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu berpegang pada kebenaran walau ditekan dan tanpa pengawasan\"; opsi ini menyatakan \"Sikap ASN itu yang takut pada sanksi atasan\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -891,6 +1248,13 @@
       "Menghapus laporan itu dan membuat laporan baru tanpa jejak"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Membiarkan kesalahan itu karena jumlahnya kecil\" berarti membiarkan kesalahan, bukan mengakui dan memperbaikinya sesuai prosedur; sikap yang benar adalah \"Memperbaiki kesalahan itu sesuai prosedur dan melaporkannya kepada atasan\".",
+      B: "Salah, karena \"Menyembunyikan kesalahan itu agar tidak ditegur atasan\" berarti menyembunyikan kesalahan, bukan mengakui dan memperbaikinya sesuai prosedur; sikap yang benar adalah \"Memperbaiki kesalahan itu sesuai prosedur dan melaporkannya kepada atasan\".",
+      C: "Benar, karena sikap tersebut — memperbaiki kesalahan itu sesuai prosedur dan melaporkannya kepada atasan — merupakan wujud integritas yang ditanyakan soal.",
+      D: "Salah, karena melempar tanggung jawab kepada orang lain, padahal kejujuran menuntut kesalahan diakui sendiri.",
+      E: "Salah, karena \"Menghapus laporan itu dan membuat laporan baru tanpa jejak\" berarti menghilangkan jejak kesalahan, bukan memperbaikinya sesuai prosedur; sikap yang benar adalah \"Memperbaiki kesalahan itu sesuai prosedur dan melaporkannya kepada atasan\"."
+    },
     image: null,
     boss: null
   },
@@ -907,7 +1271,14 @@
       "Menasihati rekan itu secara diam-diam tanpa melapor",
       "Menyebarkan informasi itu kepada seluruh pegawai"
     ],
-    k: "B",
+    k: "C",
+    expOpts: {
+      A: "Salah, karena membiarkan rekan memakai ijazah palsu berarti menutupi pelanggaran; kejujuran menuntut pelanggaran diakui dan ditindaklanjuti sesuai prosedur.",
+      B: "Salah, karena menggunakan informasi ijazah palsu untuk menekan rekan adalah pemerasan — memanfaatkan pelanggaran orang lain untuk kepentingan sendiri, bukan sikap berintegritas; temuan pelanggaran harus dilaporkan melalui jalur yang berlaku.",
+      C: "Benar, karena melaporkan temuan ijazah palsu melalui jalur yang berlaku di instansi adalah sikap berintegritas: pelanggaran ditindaklanjuti secara resmi, bukan didiamkan, ditekan, atau disebarluaskan.",
+      D: "Salah, karena menasihati secara diam-diam tanpa melapor tidak menyelesaikan pelanggaran; temuan harus dilaporkan melalui jalur yang berlaku.",
+      E: "Salah, karena menyebarkan informasi tanpa jalur resmi, padahal temuan pelanggaran harus dilaporkan melalui mekanisme yang berlaku."
+    },
     image: null,
     boss: null
   },
@@ -925,6 +1296,13 @@
       "Menolak bocoran itu dan menjaga kerahasiaan serta objektivitas seleksi"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak bocoran itu dan menjaga kerahasiaan serta objektivitas seleksi\"; opsi ini menyatakan \"Menerima bocoran itu lalu membagikannya kepada semua peserta\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menolak bocoran itu dan menjaga kerahasiaan serta objektivitas seleksi\"; opsi ini menyatakan \"Menerima bocoran itu asalkan tidak diketahui peserta lain\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak bocoran itu dan menjaga kerahasiaan serta objektivitas seleksi\"; opsi ini menyatakan \"Menerima bocoran itu lalu menggunakannya sebagian saja\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak bocoran itu dan menjaga kerahasiaan serta objektivitas seleksi\"; opsi ini menyatakan \"Menerima bocoran itu untuk dipelajari sendiri\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — menolak bocoran itu dan menjaga kerahasiaan serta objektivitas seleksi — merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -942,6 +1320,13 @@
       "Upaya pejabat itu menghindari pemeriksaan lebih lanjut"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena seorang pejabat mengisi Laporan Harta Kekayaan Penyelenggara Negara (LHKPN) dengan mencantumkan seluruh asetnya secara lengkap dan benar, termasuk aset yang diperoleh sebelum menjabat. Sikap pejabat tersebut mencerminkan kejujuran dan tanggung jawab dalam jabatan publik.",
+      B: "Salah, karena jawaban yang benar adalah \"Kejujuran dan tanggung jawab dalam jabatan publik\"; opsi ini menyatakan \"Keinginan pejabat itu dipuji oleh pemeriksa\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kejujuran dan tanggung jawab dalam jabatan publik\"; opsi ini menyatakan \"Kewajiban administratif yang memberatkan pejabat\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Kejujuran dan tanggung jawab dalam jabatan publik\"; opsi ini menyatakan \"Sikap pejabat itu yang tidak memahami aturan LHKPN\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh."
+    },
     image: null,
     boss: null
   },
@@ -959,6 +1344,13 @@
       "Meminta atasan membuat sendiri berkas tersebut"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menolak dan menyusun laporan sesuai transaksi yang benar-benar terjadi\"; opsi ini menyatakan \"Memenuhi permintaan atasan demi kekompakan tim\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — menolak dan menyusun laporan sesuai transaksi yang benar-benar terjadi — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak dan menyusun laporan sesuai transaksi yang benar-benar terjadi\"; opsi ini menyatakan \"Memasukkan sebagian nota fiktif saja agar tidak ketahuan\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak dan menyusun laporan sesuai transaksi yang benar-benar terjadi\"; opsi ini menyatakan \"Mengundurkan diri dari kepanitiaan tanpa memberi alasan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak dan menyusun laporan sesuai transaksi yang benar-benar terjadi\"; opsi ini menyatakan \"Meminta atasan membuat sendiri berkas tersebut\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -976,6 +1368,13 @@
       "Mengakui kesalahan, memperbaiki data, dan memastikan warga menerima haknya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Membiarkan kesalahan itu karena sudah terlanjur\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengakui kesalahan, memperbaiki data, dan memastikan warga menerima haknya\".",
+      B: "Salah, karena jawaban yang benar adalah \"Mengakui kesalahan, memperbaiki data, dan memastikan warga menerima haknya\"; opsi ini menyatakan \"Menyalahkan sistem aplikasi yang digunakan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Mengakui kesalahan, memperbaiki data, dan memastikan warga menerima haknya\"; opsi ini menyatakan \"Meminta warga itu menunggu sampai periode berikutnya\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena \"Menyembunyikan kesalahan itu agar tidak ditegur\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengakui kesalahan, memperbaiki data, dan memastikan warga menerima haknya\".",
+      E: "Benar, karena sikap tersebut — mengakui kesalahan, memperbaiki data, dan memastikan warga menerima haknya — merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -993,6 +1392,13 @@
       "Ketidaktahuan ASN itu bahwa daftar hadir tidak diperiksa"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Sikap ASN itu yang terlalu kaku pada aturan\"; opsi ini menyatakan \"Ketidakpedulian ASN itu pada aturan kehadiran\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Sikap ASN itu yang terlalu kaku pada aturan\"; opsi ini menyatakan \"Kejujuran dalam hal kecil sebagai wujud integritas\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena seorang ASN selalu mengisi daftar hadir sesuai dengan waktu kedatangannya yang sebenarnya, meskipun tidak ada petugas yang memeriksa daftar hadir itu. Sikap ASN tersebut menunjukkan sikap ASN itu yang terlalu kaku pada aturan.",
+      D: "Salah, karena jawaban yang benar adalah \"Sikap ASN itu yang terlalu kaku pada aturan\"; opsi ini menyatakan \"Keinginan ASN itu memperoleh penilaian kinerja yang baik\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Sikap ASN itu yang terlalu kaku pada aturan\"; opsi ini menyatakan \"Ketidaktahuan ASN itu bahwa daftar hadir tidak diperiksa\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1009,7 +1415,14 @@
       "Menyembunyikan manipulasi itu dari pemeriksa",
       "Memindahkan data itu ke daerah lain agar tidak ketahuan"
     ],
-    k: "A",
+    k: "B",
+    expOpts: {
+      A: "Salah, karena membiarkan manipulasi data bantuan sosial hanya karena dilakukan oleh keluarga adalah pembiaran kecurangan dan nepotisme, bukan kejujuran; bantuan harus disalurkan sesuai ketentuan.",
+      B: "Benar, karena menolak memanipulasi data dan memastikan bantuan disalurkan sesuai ketentuan adalah sikap jujur dalam jabatan, tanpa memandang siapa pelakunya.",
+      C: "Salah, karena meminta bagian keuntungan dari pelanggaran justru ikut terlibat dalam pelanggaran itu.",
+      D: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      E: "Salah, karena memindahkan data itu ke daerah lain agar tidak ketahuan adalah menutupi kecurangan, bukan kejujuran."
+    },
     image: null,
     boss: null
   },
@@ -1027,6 +1440,13 @@
       "Ketidaktahuan ASN itu tentang harga pasar barang tersebut"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kejujuran dalam jabatan dan penolakan terhadap penyalahgunaan wewenang\"; opsi ini menyatakan \"Ketidakmampuan ASN itu bernegosiasi dengan pemasok\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kejujuran dalam jabatan dan penolakan terhadap penyalahgunaan wewenang\"; opsi ini menyatakan \"Keinginan ASN itu mencari pemasok yang lebih murah\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kejujuran dalam jabatan dan penolakan terhadap penyalahgunaan wewenang\"; opsi ini menyatakan \"Sikap ASN itu yang mempersulit proses pengadaan\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — kejujuran dalam jabatan dan penolakan terhadap penyalahgunaan wewenang — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Kejujuran dalam jabatan dan penolakan terhadap penyalahgunaan wewenang\"; opsi ini menyatakan \"Ketidaktahuan ASN itu tentang harga pasar barang tersebut\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1044,6 +1464,13 @@
       "Mementingkan kelompok suku di atas persatuan bangsa"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena berikut ini yang termasuk nilai dasar bela negara menurut UU Nomor 23 Tahun 2019 adalah sadar berbangsa dan bernegara.",
+      B: "Salah, karena kesetiaan pada golongan di atas negara, padahal bela negara menuntut kesetiaan pada Pancasila dan kepentingan bangsa.",
+      C: "Salah, karena \"Mengutamakan kepentingan pribadi dalam setiap keputusan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Sadar berbangsa dan bernegara\".",
+      D: "Salah, karena menolak perubahan, padahal nilai dasar bela negara menuntut kesadaran berbangsa yang dinamis, bukan sikap statis.",
+      E: "Salah, karena \"Mementingkan kelompok suku di atas persatuan bangsa\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Sadar berbangsa dan bernegara\"."
+    },
     image: null,
     boss: null
   },
@@ -1061,6 +1488,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      B: "Benar, karena sikap tersebut — cinta tanah air — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      D: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      E: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\"."
+    },
     image: null,
     boss: null
   },
@@ -1078,6 +1512,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      B: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      C: "Benar, karena sikap tersebut — rela berkorban untuk bangsa dan negara — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      E: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\"."
+    },
     image: null,
     boss: null
   },
@@ -1095,6 +1536,13 @@
       "Cinta tanah air"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      B: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      C: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      D: "Benar, karena seorang warga negara selalu menaati peraturan lalu lintas, membayar pajak tepat waktu, dan tidak menyebarkan berita yang belum jelas kebenarannya. Sikap warga tersebut merupakan wujud nilai dasar bela negara, yaitu sadar berbangsa dan bernegara.",
+      E: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\"."
+    },
     image: null,
     boss: null
   },
@@ -1112,6 +1560,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      E: "Benar, karena seorang pelajar menolak ajakan temannya untuk mengikuti kelompok yang menyebarkan paham yang menolak Pancasila sebagai dasar negara. Sikap pelajar tersebut mencerminkan nilai dasar bela negara, yaitu setia pada Pancasila sebagai ideologi negara."
+    },
     image: null,
     boss: null
   },
@@ -1129,6 +1584,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"kemampuan awal bela negara\".",
+      B: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"kemampuan awal bela negara\".",
+      C: "Benar, karena seorang mahasiswa mengikuti pendidikan kewarganegaraan dan pelatihan dasar kemiliteran yang diselenggarakan kampusnya dengan sungguh-sungguh. Kegiatan mahasiswa tersebut merupakan wujud nilai dasar bela negara, yaitu kemampuan awal bela negara.",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"kemampuan awal bela negara\".",
+      E: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"kemampuan awal bela negara\"."
+    },
     image: null,
     boss: null
   },
@@ -1146,6 +1608,13 @@
       "Menyebarkan ujaran kebencian terhadap kelompok lain"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menyebarkan ujaran kebencian terhadap kelompok lain\"; opsi ini menyatakan \"Mengikuti upacara bendera dengan khidmat\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menyebarkan ujaran kebencian terhadap kelompok lain\"; opsi ini menyatakan \"Membayar pajak tepat waktu\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menyebarkan ujaran kebencian terhadap kelompok lain\"; opsi ini menyatakan \"Menjaga kerukunan antarwarga yang berbeda suku\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menyebarkan ujaran kebencian terhadap kelompok lain\"; opsi ini menyatakan \"Mempelajari sejarah perjuangan bangsa\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena berikut ini sikap yang TIDAK mencerminkan nilai dasar bela negara adalah menyebarkan ujaran kebencian terhadap kelompok lain."
+    },
     image: null,
     boss: null
   },
@@ -1163,6 +1632,13 @@
       "Enam"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena jumlah nilai dasar bela negara menurut UU Nomor 23 Tahun 2019 adalah Lima.",
+      B: "Salah, karena \"Tiga\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Lima\".",
+      C: "Salah, karena \"Empat\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Lima\".",
+      D: "Salah, karena \"Dua\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Lima\".",
+      E: "Salah, karena \"Enam\" adalah penulisan yang salah; bentuk baku yang benar adalah \"Lima\"."
+    },
     image: null,
     boss: null
   },
@@ -1180,6 +1656,13 @@
       "Kemampuan awal bela negara"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      C: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      D: "Benar, karena sikap tersebut — rela berkorban untuk bangsa dan negara — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\"."
+    },
     image: null,
     boss: null
   },
@@ -1197,6 +1680,13 @@
       "Menjaga kebersihan lingkungan tempat tinggal"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Merusak fasilitas umum dan mencoret-coret monumen perjuangan\"; opsi ini menyatakan \"Mengikuti upacara bendera dengan khidmat\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — merusak fasilitas umum dan mencoret-coret monumen perjuangan — merupakan wujud bela negara yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Merusak fasilitas umum dan mencoret-coret monumen perjuangan\"; opsi ini menyatakan \"Mempelajari sejarah perjuangan bangsa\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Merusak fasilitas umum dan mencoret-coret monumen perjuangan\"; opsi ini menyatakan \"Menggunakan produk dalam negeri\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Merusak fasilitas umum dan mencoret-coret monumen perjuangan\"; opsi ini menyatakan \"Menjaga kebersihan lingkungan tempat tinggal\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1214,6 +1704,13 @@
       "Menjalankan tugas kemiliteran setiap saat"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menghafal seluruh pasal dalam UUD 1945\"; opsi ini menyatakan \"Menyadari kedudukan sebagai bagian dari bangsa Indonesia dengan hak dan kewajiban sebagai warga negara\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena nilai dasar bela negara 'sadar berbangsa dan bernegara' berarti menghafal seluruh pasal dalam UUD 1945.",
+      C: "Salah, karena jawaban yang benar adalah \"Menghafal seluruh pasal dalam UUD 1945\"; opsi ini menyatakan \"Menolak segala pengaruh budaya asing\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menghafal seluruh pasal dalam UUD 1945\"; opsi ini menyatakan \"Mengutamakan kepentingan keluarga di atas kepentingan bangsa\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menghafal seluruh pasal dalam UUD 1945\"; opsi ini menyatakan \"Menjalankan tugas kemiliteran setiap saat\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1231,6 +1728,13 @@
       "Rela berkorban untuk bangsa dan negara"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Benar, karena seorang warga negara mempelajari Pancasila dan mengamalkannya dalam kehidupan sehari-hari, seperti bermusyawarah dalam mengambil keputusan bersama. Nilai dasar bela negara yang diwujudkan warga tersebut adalah setia pada Pancasila sebagai ideologi negara.",
+      E: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\"."
+    },
     image: null,
     boss: null
   },
@@ -1248,6 +1752,13 @@
       "Hak dan kewajiban setiap warga negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Hak dan kewajiban setiap warga negara\"; opsi ini menyatakan \"Tugas khusus bagi mereka yang bekerja di bidang pertahanan\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Hak dan kewajiban setiap warga negara\"; opsi ini menyatakan \"Kewajiban pemerintah pusat semata\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena anggapan bela negara bersifat sukarela, padahal Pasal 27 ayat (3) dan Pasal 30 UUD 1945 menegaskan pembelaan negara adalah hak dan kewajiban setiap warga negara.",
+      D: "Salah, karena jawaban yang benar adalah \"Hak dan kewajiban setiap warga negara\"; opsi ini menyatakan \"Urusan internal angkatan bersenjata\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena seorang warga negara berpendapat bahwa ikut serta dalam upaya pembelaan negara hanya tugas tentara dan polisi, bukan tugas warga biasa. Pandangan tersebut keliru karena UUD 1945 menegaskan bahwa upaya pembelaan negara merupakan hak dan kewajiban setiap warga negara."
+    },
     image: null,
     boss: null
   },
@@ -1265,6 +1776,13 @@
       "Keduanya diatur dalam Pasal 29"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena pembelaan negara diatur Pasal 27 ayat (3), sedangkan pertahanan dan keamanan negara diatur Pasal 30 ayat (1).",
+      B: "Salah, karena jawaban yang benar adalah \"Pembelaan negara diatur Pasal 27 ayat (3), sedangkan pertahanan dan keamanan negara diatur Pasal 30 ayat (1)\"; opsi ini menyatakan \"Keduanya diatur dalam Pasal 27 ayat (3)\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena \"Keduanya diatur dalam Pasal 30 ayat (1)\" tidak sesuai dengan fakta yang ditanyakan soal; pembelaan negara diatur Pasal 27 ayat (3), sedangkan pertahanan dan keamanan negara diatur Pasal 30 ayat (1).",
+      D: "Salah, karena \"Pembelaan negara diatur Pasal 30 ayat (1), sedangkan pertahanan dan keamanan negara diatur Pasal 27 ayat (3)\" tidak sesuai dengan fakta yang ditanyakan soal; pembelaan negara diatur Pasal 27 ayat (3), sedangkan pertahanan dan keamanan negara diatur Pasal 30 ayat (1).",
+      E: "Salah, karena Pasal 29 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1282,6 +1800,13 @@
       "Pengabdian sebagai anggota partai politik"
     ],
     k: "C",
+    expOpts: {
+      A: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: pendidikan kewarganegaraan.",
+      B: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: pelatihan dasar kemiliteran.",
+      C: "Benar, karena menurut UU Nomor 23 Tahun 2019, upaya bela negara diselenggarakan melalui komponen-komponen berikut, KECUALI pengabdian sesuai dengan profesi.",
+      D: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: pengabdian sebagai prajurit Tentara Nasional Indonesia.",
+      E: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: pengabdian sebagai anggota partai politik."
+    },
     image: null,
     boss: null
   },
@@ -1299,6 +1824,13 @@
       "Bela negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Bela negara\"; opsi ini menyatakan \"Pelayanan publik\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Bela negara\"; opsi ini menyatakan \"Kegiatan sosial kemasyarakatan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Bela negara\"; opsi ini menyatakan \"Pekerjaan sampingan bagi warga negara\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Bela negara\"; opsi ini menyatakan \"Tugas pemerintah daerah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena pengabdian sebagai prajurit Tentara Nasional Indonesia secara sukarela atau wajib merupakan salah satu bentuk bela negara."
+    },
     image: null,
     boss: null
   },
@@ -1316,6 +1848,13 @@
       "Keduanya mengatur tugas Tentara Nasional Indonesia"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena kewajiban bela negara bagi warga negara didasarkan pada UUD 1945 Pasal 27 ayat (3) dan Pasal 30 ayat (1). Pernyataan yang benar tentang kedua pasal tersebut adalah keduanya mengatur hak sekaligus kewajiban warga negara.",
+      B: "Salah, karena jawaban yang benar adalah \"Keduanya mengatur hak sekaligus kewajiban warga negara\"; opsi ini menyatakan \"Keduanya hanya mengatur hak warga negara\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Keduanya mengatur hak sekaligus kewajiban warga negara\"; opsi ini menyatakan \"Keduanya hanya mengatur kewajiban warga negara\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Keduanya mengatur hak sekaligus kewajiban warga negara\"; opsi ini menyatakan \"Pasal 27 ayat (3) mengatur hak, sedangkan Pasal 30 ayat (1) mengatur kewajiban\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Keduanya mengatur hak sekaligus kewajiban warga negara\"; opsi ini menyatakan \"Keduanya mengatur tugas Tentara Nasional Indonesia\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1333,6 +1872,13 @@
       "Peraturan daerah"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Undang-Undang Dasar 1945\"; opsi ini menyatakan \"Ketetapan Majelis Permusyawaratan Rakyat\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Undang-Undang Dasar 1945\"; opsi ini menyatakan \"Peraturan Presiden\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Undang-Undang Dasar 1945\"; opsi ini menyatakan \"Undang-Undang Nomor 23 Tahun 2019 saja\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena bela negara sebagai hak dan kewajiban setiap warga negara memiliki dasar hukum tertinggi pada undang-Undang Dasar 1945.",
+      E: "Salah, karena jawaban yang benar adalah \"Undang-Undang Dasar 1945\"; opsi ini menyatakan \"Peraturan daerah\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1350,6 +1896,13 @@
       "Pendidikan kesenian tradisional"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Pendidikan kewarganegaraan\"; opsi ini menyatakan \"Pelatihan kerja di perusahaan swasta\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Pendidikan kewarganegaraan\"; opsi ini menyatakan \"Kursus bahasa asing\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena warga negara berhak memperoleh pembinaan kesadaran bela negara, salah satunya melalui pendidikan kewarganegaraan.",
+      D: "Salah, karena jawaban yang benar adalah \"Pendidikan kewarganegaraan\"; opsi ini menyatakan \"Pelatihan keterampilan berwirausaha\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Pendidikan kewarganegaraan\"; opsi ini menyatakan \"Pendidikan kesenian tradisional\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1367,6 +1920,13 @@
       "Memberikan nilai tambah pada rapor siswa"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      B: "Benar, karena sikap tersebut — menanamkan nilai dasar bela negara sejak dini melalui pendidikan — merupakan wujud bela negara yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Menanamkan nilai dasar bela negara sejak dini melalui pendidikan\"; opsi ini menyatakan \"Melatih siswa agar siap menjadi anggota militer\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menanamkan nilai dasar bela negara sejak dini melalui pendidikan\"; opsi ini menyatakan \"Menggantikan mata pelajaran lain yang kurang penting\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menanamkan nilai dasar bela negara sejak dini melalui pendidikan\"; opsi ini menyatakan \"Memberikan nilai tambah pada rapor siswa\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1384,6 +1944,13 @@
       "Ancaman hanya berasal dari dalam negeri"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Ancaman dapat berupa ancaman militer maupun nonmiliter, termasuk paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Ancaman hanya berasal dari serangan militer negara lain\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Ancaman dapat berupa ancaman militer maupun nonmiliter, termasuk paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Ancaman hanya berupa bencana alam yang merusak wilayah\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Ancaman dapat berupa ancaman militer maupun nonmiliter, termasuk paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Ancaman hanya berupa krisis ekonomi global\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — ancaman dapat berupa ancaman militer maupun nonmiliter, termasuk paham yang bertentangan dengan Pancasila — merupakan wujud bela negara yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Ancaman dapat berupa ancaman militer maupun nonmiliter, termasuk paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Ancaman hanya berasal dari dalam negeri\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1401,6 +1968,13 @@
       "Guru itu menghindari persaingan mengajar di kota"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena menafsirkan pengabdian sebagai keterpaksaan, padahal sikap itu dipilih secara sadar demi bangsa.",
+      B: "Salah, karena jawaban yang benar adalah \"Mengabdikan profesinya untuk mencerdaskan kehidupan bangsa hingga ke pelosok negeri\"; opsi ini menyatakan \"Guru itu ingin memperoleh tunjangan daerah terpencil\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — mengabdikan profesinya untuk mencerdaskan kehidupan bangsa hingga ke pelosok negeri — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      E: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh."
+    },
     image: null,
     boss: null
   },
@@ -1418,6 +1992,13 @@
       "Mendapatkan bantuan bibit dari pemerintah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena motif keuntungan materi pribadi, padahal bela negara yang ditanyakan dilakukan demi kepentingan bangsa.",
+      B: "Benar, karena sikap tersebut — memperkuat ketahanan pangan sebagai bagian dari kedaulatan bangsa — merupakan wujud bela negara yang ditanyakan soal.",
+      C: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      D: "Salah, karena jawaban yang benar adalah \"Memperkuat ketahanan pangan sebagai bagian dari kedaulatan bangsa\"; opsi ini menyatakan \"Mengurangi jumlah impor beras dari negara lain\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Memperkuat ketahanan pangan sebagai bagian dari kedaulatan bangsa\"; opsi ini menyatakan \"Mendapatkan bantuan bibit dari pemerintah\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1435,6 +2016,13 @@
       "Menjaga dan memperkenalkan identitas budaya bangsa kepada dunia"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menjaga dan memperkenalkan identitas budaya bangsa kepada dunia\"; opsi ini menyatakan \"Menghasilkan keuntungan dari pertunjukan di luar negeri\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Menjaga dan memperkenalkan identitas budaya bangsa kepada dunia\"; opsi ini menyatakan \"Membuktikan bahwa kesenian Indonesia lebih baik dari kesenian asing\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      D: "Salah, karena jawaban yang benar adalah \"Menjaga dan memperkenalkan identitas budaya bangsa kepada dunia\"; opsi ini menyatakan \"Mendapatkan undangan tampil dari panitia luar negeri\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — menjaga dan memperkenalkan identitas budaya bangsa kepada dunia — merupakan wujud bela negara yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1452,6 +2040,13 @@
       "Mendapatkan hadiah uang dari penyelenggara lomba"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — mengharumkan nama bangsa di kancah internasional melalui prestasi — merupakan wujud bela negara yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"Mengharumkan nama bangsa di kancah internasional melalui prestasi\"; opsi ini menyatakan \"Mendapatkan beasiswa untuk melanjutkan pendidikan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Mengharumkan nama bangsa di kancah internasional melalui prestasi\"; opsi ini menyatakan \"Membuktikan bahwa pelajar Indonesia lebih pintar dari pelajar negara lain\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Mengharumkan nama bangsa di kancah internasional melalui prestasi\"; opsi ini menyatakan \"Mengisi liburan sekolah dengan mengikuti lomba\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Mengharumkan nama bangsa di kancah internasional melalui prestasi\"; opsi ini menyatakan \"Mendapatkan hadiah uang dari penyelenggara lomba\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1469,6 +2064,13 @@
       "Cinta tanah air"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Kemampuan awal bela negara\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — rela berkorban untuk bangsa dan negara — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Sadar berbangsa dan bernegara\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Setia pada Pancasila sebagai ideologi negara\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Cinta tanah air\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1486,6 +2088,13 @@
       "Berkontribusi pada pembangunan dan kesejahteraan bangsa melalui profesinya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Berkontribusi pada pembangunan dan kesejahteraan bangsa melalui profesinya\"; opsi ini menyatakan \"Menambah keuntungan perusahaannya sendiri\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Berkontribusi pada pembangunan dan kesejahteraan bangsa melalui profesinya\"; opsi ini menyatakan \"Membuktikan bahwa perusahaannya taat aturan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      D: "Salah, karena jawaban yang benar adalah \"Berkontribusi pada pembangunan dan kesejahteraan bangsa melalui profesinya\"; opsi ini menyatakan \"Menarik simpati masyarakat sekitar\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — berkontribusi pada pembangunan dan kesejahteraan bangsa melalui profesinya — merupakan wujud bela negara yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1503,6 +2112,13 @@
       "Mengurangi ketergantungan pada obat impor yang mahal"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kepentingan kesehatan bangsa\"; opsi ini menyatakan \"Meningkatkan reputasinya sebagai dokter peneliti\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kepentingan kesehatan bangsa\"; opsi ini menyatakan \"Mendapatkan dana penelitian dari pemerintah\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — mengabdikan keahlian profesinya untuk kepentingan kesehatan bangsa — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kepentingan kesehatan bangsa\"; opsi ini menyatakan \"Membuktikan bahwa obat herbal lebih baik dari obat modern\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena ketergantungan, bukan kemandirian mengabdi kepada bangsa."
+    },
     image: null,
     boss: null
   },
@@ -1520,6 +2136,13 @@
       "Mendapatkan penghargaan jurnalistik atas liputannya"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      C: "Salah, karena jawaban yang benar adalah \"Menjaga persatuan bangsa melalui pemberitaan yang benar dan bertanggung jawab\"; opsi ini menyatakan \"Mengisi halaman berita dengan isu yang menarik\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menjaga persatuan bangsa melalui pemberitaan yang benar dan bertanggung jawab\"; opsi ini menyatakan \"Membuktikan keberaniannya menghadapi ancaman\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menjaga persatuan bangsa melalui pemberitaan yang benar dan bertanggung jawab\"; opsi ini menyatakan \"Mendapatkan penghargaan jurnalistik atas liputannya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1537,6 +2160,13 @@
       "Mengurangi biaya pembangunan irigasi di daerah tersebut"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kesejahteraan dan ketahanan pangan bangsa\"; opsi ini menyatakan \"Meningkatkan reputasinya sebagai insinyur muda\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kesejahteraan dan ketahanan pangan bangsa\"; opsi ini menyatakan \"Mendapatkan proyek irigasi dari pemerintah daerah\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kesejahteraan dan ketahanan pangan bangsa\"; opsi ini menyatakan \"Membuktikan bahwa teknologi sederhana lebih baik dari teknologi mahal\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — mengabdikan keahlian profesinya untuk kesejahteraan dan ketahanan pangan bangsa — merupakan wujud bela negara yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Mengabdikan keahlian profesinya untuk kesejahteraan dan ketahanan pangan bangsa\"; opsi ini menyatakan \"Mengurangi biaya pembangunan irigasi di daerah tersebut\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1554,6 +2184,13 @@
       "Berlaku jika disetujui oleh DPRD setempat"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena suatu peraturan daerah ternyata bertentangan dengan nilai-nilai Pancasila. Berdasarkan kedudukan Pancasila sebagai sumber segala sumber hukum negara, peraturan daerah tersebut tidak boleh berlaku karena bertentangan dengan Pancasila.",
+      B: "Salah, karena peraturan daerah yang bertentangan dengan Pancasila tidak boleh berlaku, karena Pancasila adalah sumber segala sumber hukum negara; siapa pembuatnya tidak mengubah kedudukan itu.",
+      C: "Salah, karena peraturan yang bertentangan dengan Pancasila tidak boleh berlaku sejak awal, bukan menunggu diganti peraturan lain.",
+      D: "Salah, karena pertentangan dengan Pancasila membatalkan berlakunya peraturan itu di mana pun, bukan membatasinya ke daerah itu saja.",
+      E: "Salah, karena persetujuan DPRD tidak membuat peraturan yang bertentangan dengan Pancasila menjadi berlaku."
+    },
     image: null,
     boss: null
   },
@@ -1571,6 +2208,13 @@
       "Kelima"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal.",
+      B: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-1 (Ketuhanan Yang Maha Esa).",
+      C: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal.",
+      D: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1588,6 +2232,13 @@
       "Ketiga"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal.",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-2 (Kemanusiaan yang Adil dan Beradab).",
+      D: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1605,6 +2256,13 @@
       "Keempat"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      C: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      D: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1622,6 +2280,13 @@
       "Keempat"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      C: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      D: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan)."
+    },
     image: null,
     boss: null
   },
@@ -1639,6 +2304,13 @@
       "Keempat"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia).",
+      D: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1655,7 +2327,14 @@
       "Berfungsi sebagai lagu kebangsaan negara",
       "Hanya mengatur hubungan antarlembaga negara"
     ],
-    k: "E",
+    k: "B",
+    expOpts: {
+      A: "Salah, karena Pancasila sebagai pandangan hidup berlaku sepanjang masa, bukan hanya pada masa perjuangan kemerdekaan.",
+      B: "Benar, karena Pancasila disebut pandangan hidup bangsa (way of life) sebab menjadi pedoman dalam kehidupan berbangsa dan bernegara sehari-hari.",
+      C: "Salah, karena Pancasila sebagai pandangan hidup diamalkan dalam kehidupan sehari-hari, bukan hanya dipelajari di sekolah dan perguruan tinggi.",
+      D: "Salah, karena lagu kebangsaan negara adalah Indonesia Raya; Pancasila sebagai pandangan hidup berarti menjadi pedoman hidup berbangsa dan bernegara.",
+      E: "Salah, karena mengatur hubungan antarlembaga negara adalah fungsi konstitusi dan lembaga negara, bukan pengertian Pancasila sebagai pandangan hidup bangsa."
+    },
     image: null,
     boss: null
   },
@@ -1673,6 +2352,13 @@
       "Pancasila dapat diganti dengan ideologi lain yang lebih modern"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — nilai-nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai perkembangan zaman — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"Nilai-nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Nilai-nilai dasarnya dapat diubah kapan pun sesuai kebutuhan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Nilai-nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Pancasila hanya berlaku untuk masa lalu dan tidak relevan lagi\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Nilai-nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Pancasila tertutup dari segala pengaruh perkembangan zaman\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Nilai-nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Pancasila dapat diganti dengan ideologi lain yang lebih modern\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1689,7 +2375,14 @@
       "Menolak membantu orang yang berbeda suku",
       "Mengabaikan penderitaan orang lain"
     ],
-    k: "D",
+    k: "C",
+    expOpts: {
+      A: "Salah, karena mendahulukan kepentingan pribadi atau kelompok di atas kepentingan bangsa dan negara.",
+      B: "Salah, karena memaksakan kehendak kepada orang lain bertentangan dengan sila kedua yang menuntut penghargaan terhadap hak dan martabat orang lain.",
+      C: "Benar, karena menghormati hak orang lain dan tidak berlaku semena-mena adalah butir pengamalan sila kedua, Kemanusiaan yang Adil dan Beradab.",
+      D: "Salah, karena menolak membantu orang yang berbeda suku justru bertentangan dengan sila kedua; kemanusiaan yang adil dan beradab menuntut tolong-menolong tanpa membedakan suku.",
+      E: "Salah, karena mengabaikan penderitaan orang lain bertentangan dengan sila kedua yang menuntut kepedulian terhadap sesama manusia."
+    },
     image: null,
     boss: null
   },
@@ -1707,6 +2400,13 @@
       "Lima kali, yaitu pada tahun 1999 sampai 2003"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena UUD 1945 diamandemen empat kali (1999, 2000, 2001, dan 2002), bukan dua kali, yaitu pada tahun 1999 dan 2000.",
+      B: "Benar, karena UUD 1945 telah diamandemen empat kali, yaitu pada tahun 1999, 2000, 2001, dan 2002.",
+      C: "Salah, karena UUD 1945 diamandemen empat kali (1999, 2000, 2001, dan 2002), bukan tiga kali, yaitu pada tahun 1999, 2000, dan 2001.",
+      D: "Salah, karena tahun 2002 adalah tahun amandemen keempat uud 1945, bukan tahun peristiwa yang ditanyakan soal.",
+      E: "Salah, karena UUD 1945 diamandemen empat kali (1999, 2000, 2001, dan 2002), bukan lima kali, yaitu pada tahun 1999 sampai 2003."
+    },
     image: null,
     boss: null
   },
@@ -1724,6 +2424,13 @@
       "Pasal 3"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena Pasal 1 ayat (1) UUD 1945 mengatur Negara Indonesia adalah negara kesatuan yang berbentuk republik, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (3).",
+      B: "Benar, karena Pasal 1 ayat (3) UUD 1945 mengatur bahwa Negara Indonesia adalah negara hukum.",
+      C: "Salah, karena Pasal 1 ayat (2) UUD 1945 mengatur kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (3).",
+      D: "Salah, karena Pasal 2 UUD 1945 mengatur MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilu, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (3).",
+      E: "Salah, karena Pasal 3 UUD 1945 mengatur MPR berwenang mengubah dan menetapkan UUD serta melantik Presiden dan Wakil Presiden, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (3)."
+    },
     image: null,
     boss: null
   },
@@ -1741,6 +2448,13 @@
       "Pasal 29"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena Pasal 27 ayat (2) UUD 1945 mengatur hak warga negara atas pekerjaan dan penghidupan yang layak bagi kemanusiaan, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 27 ayat (1).",
+      B: "Salah, karena Pasal 27 ayat (3) UUD 1945 mengatur setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 27 ayat (1).",
+      C: "Salah, karena Pasal 28 UUD 1945 mengatur kemerdekaan berserikat dan berkumpul serta mengeluarkan pikiran lisan dan tulisan, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 27 ayat (1).",
+      D: "Benar, karena Pasal 27 ayat (1) UUD 1945 mengatur bahwa segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan.",
+      E: "Salah, karena Pasal 29 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1758,6 +2472,13 @@
       "Pasal 29"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena Pasal 27 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      B: "Salah, karena Pasal 28 UUD 1945 mengatur kemerdekaan berserikat dan berkumpul serta mengeluarkan pikiran lisan dan tulisan, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 29.",
+      C: "Salah, karena Pasal 30 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      D: "Salah, karena Pasal 31 UUD 1945 mengatur hak warga negara atas pendidikan dan kewajiban pemerintah membiayai pendidikan dasar, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 29.",
+      E: "Benar, karena jaminan kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan beribadat menurut agamanya diatur dalam UUD 1945 pasal 29."
+    },
     image: null,
     boss: null
   },
@@ -1775,6 +2496,13 @@
       "Pasal 35"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena Pasal 31 UUD 1945 mengatur bahwa hak warga negara atas pendidikan dan kewajiban pemerintah membiayai pendidikan dasar.",
+      B: "Salah, karena Pasal 32 UUD 1945 mengatur pemajuan kebudayaan nasional Indonesia, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 31.",
+      C: "Salah, karena Pasal 33 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      D: "Salah, karena Pasal 34 UUD 1945 mengatur pemeliharaan fakir miskin dan anak-anak terlantar oleh negara, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 31.",
+      E: "Salah, karena Pasal 35 UUD 1945 mengatur bendera negara Indonesia ialah Sang Merah Putih, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 31."
+    },
     image: null,
     boss: null
   },
@@ -1792,6 +2520,13 @@
       "Pasal 35"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena Pasal 31 UUD 1945 mengatur hak warga negara atas pendidikan dan kewajiban pemerintah membiayai pendidikan dasar, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 34.",
+      B: "Salah, karena Pasal 32 UUD 1945 mengatur pemajuan kebudayaan nasional Indonesia, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 34.",
+      C: "Benar, karena Pasal 34 UUD 1945 mengatur bahwa pemeliharaan fakir miskin dan anak-anak terlantar oleh negara.",
+      D: "Salah, karena Pasal 33 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      E: "Salah, karena Pasal 35 UUD 1945 mengatur bendera negara Indonesia ialah Sang Merah Putih, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 34."
+    },
     image: null,
     boss: null
   },
@@ -1809,6 +2544,13 @@
       "Pasal 35"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena Pasal 36 UUD 1945 mengatur bahasa negara ialah Bahasa Indonesia, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 35.",
+      B: "Salah, karena Pasal 36A UUD 1945 mengatur lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 35.",
+      C: "Salah, karena Pasal 36B UUD 1945 mengatur lagu kebangsaan ialah Indonesia Raya, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 35.",
+      D: "Salah, karena Pasal 36C UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      E: "Benar, karena Pasal 35 UUD 1945 mengatur bahwa bendera negara Indonesia ialah Sang Merah Putih."
+    },
     image: null,
     boss: null
   },
@@ -1826,6 +2568,13 @@
       "Pasal 36C"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena Pasal 36B UUD 1945 mengatur bahwa lagu kebangsaan ialah Indonesia Raya.",
+      B: "Salah, karena Pasal 36A UUD 1945 mengatur lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36B.",
+      C: "Salah, karena Pasal 36 UUD 1945 mengatur bahasa negara ialah Bahasa Indonesia, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36B.",
+      D: "Salah, karena Pasal 35 UUD 1945 mengatur bendera negara Indonesia ialah Sang Merah Putih, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36B.",
+      E: "Salah, karena Pasal 36C UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal."
+    },
     image: null,
     boss: null
   },
@@ -1843,6 +2592,13 @@
       "Pasal 36B"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena Pasal 35 UUD 1945 mengatur bendera negara Indonesia ialah Sang Merah Putih, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36C.",
+      B: "Salah, karena Pasal 36 UUD 1945 mengatur bahasa negara ialah Bahasa Indonesia, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36C.",
+      C: "Salah, karena Pasal 36A UUD 1945 mengatur lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36C.",
+      D: "Benar, karena ketentuan bahwa hal-hal lebih lanjut mengenai bendera, bahasa, lambang negara, dan lagu kebangsaan diatur dengan undang-undang tercantum dalam UUD 1945 pasal 36C.",
+      E: "Salah, karena Pasal 36B UUD 1945 mengatur lagu kebangsaan ialah Indonesia Raya, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 36C."
+    },
     image: null,
     boss: null
   },
@@ -1860,6 +2616,13 @@
       "Pasal 22"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena Pasal 1 ayat (1) UUD 1945 mengatur Negara Indonesia adalah negara kesatuan yang berbentuk republik, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 25A.",
+      B: "Salah, karena Pasal 1 ayat (2) UUD 1945 mengatur kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 25A.",
+      C: "Benar, karena Pasal 25A UUD 1945 mengatur bahwa Negara Kesatuan Republik Indonesia adalah negara kepulauan yang berciri Nusantara.",
+      D: "Salah, karena Pasal 18 UUD 1945 mengatur pemerintahan daerah dan otonomi daerah, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 25A.",
+      E: "Salah, karena Pasal 22 UUD 1945 mengatur Peraturan Pemerintah Pengganti Undang-Undang (Perppu), sedangkan ketentuan yang ditanyakan diatur dalam Pasal 25A."
+    },
     image: null,
     boss: null
   },
@@ -1877,6 +2640,13 @@
       "Negara teokrasi yang dipimpin pemuka agama"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Negara kesatuan yang berbentuk republik, bukan negara federal\"; opsi ini menyatakan \"Negara kerajaan yang dipimpin raja\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — negara kesatuan yang berbentuk republik, bukan negara federal — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Negara kesatuan yang berbentuk republik, bukan negara federal\"; opsi ini menyatakan \"Negara serikat yang terdiri dari negara-negara bagian\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Negara kesatuan yang berbentuk republik, bukan negara federal\"; opsi ini menyatakan \"Negara konfederasi yang longgar\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Negara kesatuan yang berbentuk republik, bukan negara federal\"; opsi ini menyatakan \"Negara teokrasi yang dipimpin pemuka agama\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1894,6 +2664,13 @@
       "Otonomi daerah hanya berlaku untuk daerah yang berbatasan dengan negara lain"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Otonomi daerah tetap berada dalam bingkai Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Otonomi daerah mengubah Indonesia menjadi negara federal\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Otonomi daerah tetap berada dalam bingkai Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Otonomi daerah menghapus kekuasaan pemerintah pusat\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Otonomi daerah tetap berada dalam bingkai Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Otonomi daerah memberikan kemerdekaan penuh kepada setiap daerah\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — otonomi daerah tetap berada dalam bingkai Negara Kesatuan Republik Indonesia — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Otonomi daerah tetap berada dalam bingkai Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Otonomi daerah hanya berlaku untuk daerah yang berbatasan dengan negara lain\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1911,6 +2688,13 @@
       "Pasal 7"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena Pasal 1 ayat (1) UUD 1945 mengatur Negara Indonesia adalah negara kesatuan yang berbentuk republik, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (2).",
+      B: "Salah, karena Pasal 1 ayat (3) UUD 1945 mengatur Negara Indonesia adalah negara hukum, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (2).",
+      C: "Benar, karena Pasal 1 ayat (2) UUD 1945 mengatur bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD.",
+      D: "Salah, karena Pasal 2 UUD 1945 mengatur MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilu, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (2).",
+      E: "Salah, karena Pasal 7 UUD 1945 mengatur masa jabatan Presiden dan Wakil Presiden lima tahun dan dapat dipilih kembali untuk satu kali masa jabatan, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 1 ayat (2)."
+    },
     image: null,
     boss: null
   },
@@ -1928,6 +2712,13 @@
       "Tradisi daerah tempat tinggalnya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Keutuhan Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Kepentingan kelompoknya sendiri\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena seorang warga negara menolak ajakan kelompok yang ingin memisahkan diri dari Indonesia dan membentuk negara sendiri. Sikap warga tersebut mencerminkan komitmen menjaga keutuhan Negara Kesatuan Republik Indonesia.",
+      C: "Salah, karena jawaban yang benar adalah \"Keutuhan Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Kebebasan berpendapat tanpa batas\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Keutuhan Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Kekuasaan pemerintah daerah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Keutuhan Negara Kesatuan Republik Indonesia\"; opsi ini menyatakan \"Tradisi daerah tempat tinggalnya\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1945,6 +2736,13 @@
       "Negara Kesatuan yang berbentuk Republik"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Negara Kesatuan yang berbentuk Republik\"; opsi ini menyatakan \"Negara federal\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Negara Kesatuan yang berbentuk Republik\"; opsi ini menyatakan \"Negara serikat\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Negara Kesatuan yang berbentuk Republik\"; opsi ini menyatakan \"Kerajaan\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Negara Kesatuan yang berbentuk Republik\"; opsi ini menyatakan \"Republik serikat\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena bentuk negara Indonesia menurut UUD 1945 Pasal 1 ayat (1) adalah negara Kesatuan yang berbentuk Republik."
+    },
     image: null,
     boss: null
   },
@@ -1962,6 +2760,13 @@
       "Satu nusa satu bangsa"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena semboyan negara Bhinneka Tunggal Ika memiliki arti berbeda-beda tetapi tetap satu.",
+      B: "Salah, karena \"Satu bangsa satu bahasa\" tidak sesuai dengan fakta yang ditanyakan soal; semboyan negara Bhinneka Tunggal Ika memiliki arti berbeda-beda tetapi tetap satu.",
+      C: "Salah, karena jawaban yang benar adalah \"Berbeda-beda tetapi tetap satu\"; opsi ini menyatakan \"Persatuan di atas segalanya\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Berbeda-beda tetapi tetap satu\"; opsi ini menyatakan \"Keberagaman adalah kekuatan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena \"Satu nusa satu bangsa\" tidak sesuai dengan fakta yang ditanyakan soal; semboyan negara Bhinneka Tunggal Ika memiliki arti berbeda-beda tetapi tetap satu."
+    },
     image: null,
     boss: null
   },
@@ -1979,6 +2784,13 @@
       "Kewajiban warga desa kepada kepala desa"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman\"; opsi ini menyatakan \"Persaingan antar kelompok masyarakat\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman\"; opsi ini menyatakan \"Kepentingan kelompok mayoritas di desa itu\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman\"; opsi ini menyatakan \"Tradisi desa yang diwariskan turun-temurun\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman\"; opsi ini menyatakan \"Kewajiban warga desa kepada kepala desa\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1996,6 +2808,13 @@
       "Memaksakan keyakinan sendiri kepada orang lain"
     ],
     k: "E",
+    expOpts: {
+      A: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: menghormati perayaan hari besar agama lain.",
+      B: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: membantu tetangga yang berbeda suku dan agama.",
+      C: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: mengikuti kerja bakti bersama warga dari berbagai latar belakang.",
+      D: "Pernyataan ini benar dan termasuk dalam hal yang ditanyakan soal, sehingga bukan pengecualian yang dicari: menghargai perbedaan pendapat dalam musyawarah.",
+      E: "Benar, karena dalam masyarakat yang beragam suku dan agama, sikap berikut ini sesuai dengan semangat Bhinneka Tunggal Ika, KECUALI memaksakan keyakinan sendiri kepada orang lain."
+    },
     image: null,
     boss: null
   },
@@ -2013,6 +2832,13 @@
       "Hiburan bagi orang tua siswa"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Persatuan dalam keberagaman sesuai semangat Bhinneka Tunggal Ika\"; opsi ini menyatakan \"Persaingan budaya antar daerah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Persatuan dalam keberagaman sesuai semangat Bhinneka Tunggal Ika\"; opsi ini menyatakan \"Upaya mencari daerah yang budayanya paling unggul\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena jawaban yang benar adalah \"Persatuan dalam keberagaman sesuai semangat Bhinneka Tunggal Ika\"; opsi ini menyatakan \"Kewajiban sekolah dalam kurikulum kesenian\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Persatuan dalam keberagaman sesuai semangat Bhinneka Tunggal Ika\"; opsi ini menyatakan \"Hiburan bagi orang tua siswa\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2030,6 +2856,13 @@
       "Keadilan sosial semata"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena pemerintah memberikan pelayanan publik yang sama kepada seluruh warga negara tanpa membedakan suku, agama, ras, dan golongan. Kebijakan tersebut merupakan penerapan semboyan bhinneka Tunggal Ika, yaitu berbeda-beda tetapi tetap satu.",
+      B: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu berbeda-beda tetapi tetap satu\"; opsi ini menyatakan \"Pancasila sila pertama\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu berbeda-beda tetapi tetap satu\"; opsi ini menyatakan \"Gotong royong dalam masyarakat\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu berbeda-beda tetapi tetap satu\"; opsi ini menyatakan \"Musyawarah untuk mufakat\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu berbeda-beda tetapi tetap satu\"; opsi ini menyatakan \"Keadilan sosial semata\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2047,6 +2880,13 @@
       "Demak"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Majapahit\"; opsi ini menyatakan \"Sriwijaya\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Majapahit\"; opsi ini menyatakan \"Mataram Kuno\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Majapahit\"; opsi ini menyatakan \"Singasari\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena semboyan Bhinneka Tunggal Ika berasal dari kitab Sutasoma pada masa kerajaan Majapahit.",
+      E: "Salah, karena jawaban yang benar adalah \"Majapahit\"; opsi ini menyatakan \"Demak\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2064,6 +2904,13 @@
       "sanksyi"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"sangsi\" berarti ragu-ragu; bentuk baku untuk hukuman adalah \"sanksi\".",
+      B: "Benar, karena pegawai yang terbukti membocorkan data rahasia negara dikenai sanksi berat sesuai dengan peraturan yang berlaku.",
+      C: "Salah, karena \"sangksi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"sanksi\".",
+      D: "Salah, karena \"sankshi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"sanksi\".",
+      E: "Salah, karena \"sanksyi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"sanksi\"."
+    },
     image: null,
     boss: null
   },
@@ -2081,6 +2928,13 @@
       "kedaluwarsa"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"kadaluarsa\" bukan bentuk baku; bentuk bakunya adalah \"kedaluwarsa\".",
+      B: "Salah, karena \"kadaluwarsa\" bukan bentuk baku; bentuk bakunya adalah \"kedaluwarsa\".",
+      C: "Salah, karena \"kedaluarsa\" bukan bentuk baku; bentuk bakunya adalah \"kedaluwarsa\".",
+      D: "Salah, karena \"kadarluarsa\" bukan bentuk baku; bentuk bakunya adalah \"kedaluwarsa\".",
+      E: "Benar, karena petugas apotek menarik semua obat yang sudah kedaluwarsa karena tidak lagi aman dikonsumsi."
+    },
     image: null,
     boss: null
   },
@@ -2098,6 +2952,13 @@
       "memengaruhui"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena kenaikan harga bahan pokok secara langsung memengaruhi daya beli masyarakat berpenghasilan rendah.",
+      B: "Salah, karena \"mempengaruhi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"memengaruhi\".",
+      C: "Salah, karena \"memengarui\" adalah penulisan yang salah; bentuk baku yang benar adalah \"memengaruhi\".",
+      D: "Salah, karena \"mempengaruhui\" adalah penulisan yang salah; bentuk baku yang benar adalah \"memengaruhi\".",
+      E: "Salah, karena \"memengaruhui\" adalah penulisan yang salah; bentuk baku yang benar adalah \"memengaruhi\"."
+    },
     image: null,
     boss: null
   },
@@ -2115,6 +2976,13 @@
       "diagnosys"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"diagnosa\" adalah penulisan yang salah; bentuk baku yang benar adalah \"diagnosis\".",
+      B: "Salah, karena \"diaghnosa\" adalah penulisan yang salah; bentuk baku yang benar adalah \"diagnosis\".",
+      C: "Salah, karena \"diagnoza\" adalah penulisan yang salah; bentuk baku yang benar adalah \"diagnosis\".",
+      D: "Benar, karena setelah memeriksa hasil laboratorium, dokter menegakkan diagnosis terhadap penyakit yang diderita pasien.",
+      E: "Salah, karena \"diagnosys\" adalah penulisan yang salah; bentuk baku yang benar adalah \"diagnosis\"."
+    },
     image: null,
     boss: null
   },
@@ -2132,6 +3000,13 @@
       "hierarky"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena dalam struktur organisasi kementerian, jabatan menteri berada pada hierarki tertinggi.",
+      B: "Salah, karena \"hirarki\" adalah penulisan yang salah; bentuk baku yang benar adalah \"hierarki\".",
+      C: "Salah, karena \"hierarkhi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"hierarki\".",
+      D: "Salah, karena \"hirarkhi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"hierarki\".",
+      E: "Salah, karena \"hierarky\" adalah penulisan yang salah; bentuk baku yang benar adalah \"hierarki\"."
+    },
     image: null,
     boss: null
   },
@@ -2149,6 +3024,13 @@
       "komplekx"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"komplek\" adalah penulisan yang salah; bentuk baku yang benar adalah \"kompleks\".",
+      B: "Salah, karena \"kompleqs\" adalah penulisan yang salah; bentuk baku yang benar adalah \"kompleks\".",
+      C: "Benar, karena permasalahan kemiskinan di perkotaan merupakan persoalan yang sangat kompleks dan membutuhkan penanganan lintas sektor.",
+      D: "Salah, karena \"komplekks\" adalah penulisan yang salah; bentuk baku yang benar adalah \"kompleks\".",
+      E: "Salah, karena \"komplekx\" adalah penulisan yang salah; bentuk baku yang benar adalah \"kompleks\"."
+    },
     image: null,
     boss: null
   },
@@ -2166,6 +3048,13 @@
       "cendikiawam"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"cendikiawan\" bukan bentuk baku; bentuk bakunya adalah \"cendekiawan\".",
+      B: "Salah, karena \"cendekiyawan\" adalah penulisan yang salah; bentuk baku yang benar adalah \"cendekiawan\".",
+      C: "Salah, karena \"cendekiawam\" adalah penulisan yang salah; bentuk baku yang benar adalah \"cendekiawan\".",
+      D: "Benar, karena para cendekiawan dari berbagai perguruan tinggi berkumpul untuk merumuskan rekomendasi kebijakan pendidikan.",
+      E: "Salah, karena \"cendikiawam\" adalah penulisan yang salah; bentuk baku yang benar adalah \"cendekiawan\"."
+    },
     image: null,
     boss: null
   },
@@ -2183,6 +3072,13 @@
       "konsekuwensi"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"konsekwensi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"konsekuensi\".",
+      B: "Benar, karena setiap keputusan yang diambil membawa konsekuensi yang tidak dapat dihindari.",
+      C: "Salah, karena \"konsekuensy\" adalah penulisan yang salah; bentuk baku yang benar adalah \"konsekuensi\".",
+      D: "Salah, karena \"konskwensi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"konsekuensi\".",
+      E: "Salah, karena \"konsekuwensi\" adalah penulisan yang salah; bentuk baku yang benar adalah \"konsekuensi\"."
+    },
     image: null,
     boss: null
   },
@@ -2200,6 +3096,13 @@
       "therampil"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sejak kecil ia berlatih dengan tekun sehingga kini sangat terampil memainkan biola.",
+      B: "Salah, karena \"trampil\" adalah penulisan yang salah; bentuk baku yang benar adalah \"terampil\".",
+      C: "Salah, karena \"terapil\" adalah penulisan yang salah; bentuk baku yang benar adalah \"terampil\".",
+      D: "Salah, karena \"terampill\" adalah penulisan yang salah; bentuk baku yang benar adalah \"terampil\".",
+      E: "Salah, karena \"therampil\" adalah penulisan yang salah; bentuk baku yang benar adalah \"terampil\"."
+    },
     image: null,
     boss: null
   },
@@ -2217,6 +3120,13 @@
       "Mereka bertemu dikantin sekolah."
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Anak-anak belajar di perpustakaan.\"; opsi ini menyatakan \"Mereka pergi kesekolah setiap pagi.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena penulisan kata 'di' yang benar terdapat pada kalimat anak-anak belajar di perpustakaan.",
+      C: "Salah, karena kata depan \"di\" pada kalimat \"Ia tinggal dirumah pamannya.\" ditulis serangkai (\"dirumah\"); kata depan \"di\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"di rumah\".",
+      D: "Salah, karena kata depan \"di\" pada kalimat \"Buku itu dibeli dipasar.\" ditulis serangkai (\"dipasar\"); kata depan \"di\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"di pasar\".",
+      E: "Salah, karena kata depan \"di\" pada kalimat \"Mereka bertemu dikantin sekolah.\" ditulis serangkai (\"dikantin\"); kata depan \"di\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"di kantin\"."
+    },
     image: null,
     boss: null
   },
@@ -2234,6 +3144,13 @@
       "laut jawa"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"gunung semeru\" ditulis seluruhnya dengan huruf kecil; nama geografi harus ditulis dengan huruf kapital pada awal setiap kata, misalnya \"Gunung Semeru\".",
+      B: "Benar, karena penulisan nama geografi yang benar adalah danau Toba.",
+      C: "Salah, karena \"sungai musi\" ditulis seluruhnya dengan huruf kecil; nama geografi harus ditulis dengan huruf kapital pada awal setiap kata, misalnya \"Sungai Musi\".",
+      D: "Salah, karena \"pulau jawa\" ditulis seluruhnya dengan huruf kecil; nama geografi harus ditulis dengan huruf kapital pada awal setiap kata, misalnya \"Pulau Jawa\".",
+      E: "Salah, karena \"laut jawa\" ditulis seluruhnya dengan huruf kecil; nama geografi harus ditulis dengan huruf kapital pada awal setiap kata, misalnya \"Laut Jawa\"."
+    },
     image: null,
     boss: null
   },
@@ -2251,6 +3168,13 @@
       "Ia pulang kerumahnya."
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena kata depan \"ke\" pada kalimat \"Ia berjalan kekantor setiap pagi.\" ditulis serangkai (\"kekantor\"); kata depan \"ke\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"ke kantor\".",
+      B: "Salah, karena kata depan \"ke\" pada kalimat \"Kami pergi kerumah paman.\" ditulis serangkai (\"kerumah\"); kata depan \"ke\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"ke rumah\".",
+      C: "Salah, karena kata depan \"ke\" pada kalimat \"Mereka berlari kelapangan.\" ditulis serangkai (\"kelapangan\"); kata depan \"ke\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"ke lapangan\".",
+      D: "Benar, karena penulisan kata 'ke' yang benar terdapat pada kalimat mereka pergi ke rumah nenek.",
+      E: "Salah, karena kata depan \"ke\" pada kalimat \"Ia pulang kerumahnya.\" ditulis serangkai (\"kerumahnya\"); kata depan \"ke\" harus ditulis terpisah dari kata yang mengikutinya, yaitu \"ke rumahnya\"."
+    },
     image: null,
     boss: null
   },
@@ -2268,6 +3192,13 @@
       "Di mana kamu tinggal?"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Di mana kamu tinggal?\"; opsi ini menyatakan \"Dimana kamu tinggal?\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Di mana kamu tinggal?\"; opsi ini menyatakan \"Saya tinggal dirumah.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Di mana kamu tinggal?\"; opsi ini menyatakan \"Buku itu ada dimeja.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Di mana kamu tinggal?\"; opsi ini menyatakan \"Ia bekerja dikantor.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena penulisan kata tanya 'di mana' yang benar terdapat pada kalimat di mana kamu tinggal."
+    },
     image: null,
     boss: null
   },
@@ -2285,6 +3216,13 @@
       "Presiden Joko widodo berkunjung ke Papua."
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena penulisan nama orang dan jabatannya yang benar terdapat pada kalimat presiden Joko Widodo berkunjung ke Papua.",
+      B: "Salah, karena jawaban yang benar adalah \"Presiden Joko Widodo berkunjung ke Papua.\"; opsi ini menyatakan \"presiden joko widodo berkunjung ke Papua.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Presiden Joko Widodo berkunjung ke Papua.\"; opsi ini menyatakan \"Presiden joko widodo berkunjung ke Papua.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Presiden Joko Widodo berkunjung ke Papua.\"; opsi ini menyatakan \"presiden Joko Widodo berkunjung ke papua.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Presiden Joko Widodo berkunjung ke Papua.\"; opsi ini menyatakan \"Presiden Joko widodo berkunjung ke Papua.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2302,6 +3240,13 @@
       "Di manapun kamu berada, ingatlah tanah air."
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Bagaimanapun caranya, tugas itu harus selesai.\"; opsi ini menyatakan \"Apapun yang terjadi, kita harus bersatu.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Bagaimanapun caranya, tugas itu harus selesai.\"; opsi ini menyatakan \"Siapapun boleh mengikuti lomba ini.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena penulisan kata ganti tak tentu yang benar terdapat pada kalimat bagaimanapun caranya, tugas itu harus selesai.",
+      D: "Salah, karena jawaban yang benar adalah \"Bagaimanapun caranya, tugas itu harus selesai.\"; opsi ini menyatakan \"Kapanpun kamu datang, pintu selalu terbuka.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Bagaimanapun caranya, tugas itu harus selesai.\"; opsi ini menyatakan \"Di manapun kamu berada, ingatlah tanah air.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2319,6 +3264,13 @@
       "Di samping rumahnya ada taman kecil."
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Di samping rumahnya ada taman kecil.\"; opsi ini menyatakan \"Disamping rumahnya ada taman kecil.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Di samping rumahnya ada taman kecil.\"; opsi ini menyatakan \"Rumah itu terletak disamping sungai.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Di samping rumahnya ada taman kecil.\"; opsi ini menyatakan \"Ia duduk disamping jendela.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Di samping rumahnya ada taman kecil.\"; opsi ini menyatakan \"Taman itu berada disamping sekolah.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena penulisan kata 'di samping' yang benar terdapat pada kalimat di samping rumahnya ada taman kecil."
+    },
     image: null,
     boss: null
   },
@@ -2336,6 +3288,13 @@
       "Tas itu disimpan diatas lemari."
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena penulisan kata 'di atas' yang benar terdapat pada kalimat buku itu terletak di atas meja.",
+      B: "Salah, karena jawaban yang benar adalah \"Buku itu terletak di atas meja.\"; opsi ini menyatakan \"Buku itu terletak diatas meja.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Buku itu terletak di atas meja.\"; opsi ini menyatakan \"Kucing itu tidur diatas kasur.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Buku itu terletak di atas meja.\"; opsi ini menyatakan \"Lampu itu tergantung diatas pintu.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Buku itu terletak di atas meja.\"; opsi ini menyatakan \"Tas itu disimpan diatas lemari.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2353,6 +3312,13 @@
       "Jadwal penggunaan air secara bergiliran"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Kekurangan air bersih di Desa Sukamaju\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Musyawarah warga Desa Sukamaju dalam mengatasi kekurangan air bersih\".",
+      B: "Salah, karena \"Kepala desa mengajak warga bermusyawarah\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Musyawarah warga Desa Sukamaju dalam mengatasi kekurangan air bersih\".",
+      C: "Salah, karena \"Pembangunan sumur bersama di desa\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Musyawarah warga Desa Sukamaju dalam mengatasi kekurangan air bersih\".",
+      D: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan).",
+      E: "Salah, karena \"Jadwal penggunaan air secara bergiliran\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Musyawarah warga Desa Sukamaju dalam mengatasi kekurangan air bersih\"."
+    },
     image: null,
     boss: null
   },
@@ -2370,6 +3336,13 @@
       "Bahasa daerah hanya digunakan oleh generasi tua"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Bahasa daerah sudah punah di Indonesia\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa daerah sebagai kekayaan budaya perlu dilestarikan bersama agar tidak punah\".",
+      B: "Salah, karena \"Generasi muda tidak peduli pada budaya bangsa\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa daerah sebagai kekayaan budaya perlu dilestarikan bersama agar tidak punah\".",
+      C: "Benar, karena sikap tersebut — bahasa daerah sebagai kekayaan budaya perlu dilestarikan bersama agar tidak punah — merupakan wujud nilai yang ditanyakan soal.",
+      D: "Salah, karena \"Pemerintah melarang penggunaan bahasa daerah\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa daerah sebagai kekayaan budaya perlu dilestarikan bersama agar tidak punah\".",
+      E: "Salah, karena \"Bahasa daerah hanya digunakan oleh generasi tua\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa daerah sebagai kekayaan budaya perlu dilestarikan bersama agar tidak punah\"."
+    },
     image: null,
     boss: null
   },
@@ -2387,6 +3360,13 @@
       "Bendera Merah Putih yang berkibar di sekolah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Keadaan lapangan sekolah di daerah perbatasan\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Upacara bendera yang khidmat menanamkan cinta tanah air di sekolah perbatasan\".",
+      B: "Benar, karena sikap tersebut — upacara bendera yang khidmat menanamkan cinta tanah air di sekolah perbatasan — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Salah, karena \"Para siswa yang berdiri tegak saat upacara\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Upacara bendera yang khidmat menanamkan cinta tanah air di sekolah perbatasan\".",
+      D: "Salah, karena \"Lagu Indonesia Raya yang dinyanyikan dengan lantang\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Upacara bendera yang khidmat menanamkan cinta tanah air di sekolah perbatasan\".",
+      E: "Salah, karena \"Bendera Merah Putih yang berkibar di sekolah\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Upacara bendera yang khidmat menanamkan cinta tanah air di sekolah perbatasan\"."
+    },
     image: null,
     boss: null
   },
@@ -2404,6 +3384,13 @@
       "Cara Mendirikan Koperasi Baru"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Sejarah Koperasi di Indonesia\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Koperasi: Usaha Bersama atas Asas Kekeluargaan\".",
+      B: "Salah, karena \"Keuntungan Koperasi yang Besar\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Koperasi: Usaha Bersama atas Asas Kekeluargaan\".",
+      C: "Salah, karena \"Koperasi dan Bank Perkreditan\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Koperasi: Usaha Bersama atas Asas Kekeluargaan\".",
+      D: "Benar, karena bacaan: 'Koperasi didirikan atas asas kekeluargaan dengan tujuan menyejahterakan anggotanya. Setiap anggota memiliki hak suara yang sama dalam rapat anggota, berapa pun besar simpanannya. Keuntungan koperasi dibagikan secara adil sesuai dengan jasa masing-masing anggota.' Judul yang paling tepat untuk bacaan di atas adalah koperasi: Usaha Bersama atas Asas Kekeluargaan.",
+      E: "Salah, karena \"Cara Mendirikan Koperasi Baru\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Koperasi: Usaha Bersama atas Asas Kekeluargaan\"."
+    },
     image: null,
     boss: null
   },
@@ -2420,7 +3407,14 @@
       "Perlawanan rakyat di Surabaya tidak terorganisasi",
       "Pemuda itu memimpin perlawanan karena tidak ada pemimpin lain"
     ],
-    k: "C",
+    k: "B",
+    expOpts: {
+      A: "Salah, karena \"Pemuda itu gugur karena usianya masih muda\" bukan simpulan bacaan: pemuda itu gugur dalam pertempuran setelah memimpin perlawanan rakyat, bukan karena usianya yang masih muda.",
+      B: "Benar, karena bacaan menyatakan keberanian pemuda itu \"membakar semangat juang rakyat di seluruh kota\" — simpulannya, keberanian seorang pemuda membangkitkan semangat perjuangan rakyat.",
+      C: "Salah, karena bacaan tidak menyatakan tentara asing berhasil kembali berkuasa; sebaliknya, bacaan menceritakan perlawanan rakyat yang dipimpin pemuda itu dan membakar semangat juang rakyat di seluruh kota.",
+      D: "Salah, karena \"Perlawanan rakyat di Surabaya tidak terorganisasi\" bukan simpulan bacaan: bacaan menceritakan perlawanan rakyat yang dipimpin seorang pemuda dan membakar semangat juang rakyat di seluruh kota.",
+      E: "Salah, karena \"Pemuda itu memimpin perlawanan karena tidak ada pemimpin lain\" bukan simpulan bacaan: bacaan tidak menyatakan alasan pemuda itu memimpin perlawanan."
+    },
     image: null,
     boss: null
   },
@@ -2438,6 +3432,13 @@
       "Sejarah perumusan Pancasila"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Peraturan perundang-undangan di Indonesia\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Pancasila sebagai dasar negara dan sumber segala sumber hukum\".",
+      B: "Benar, karena sikap tersebut — pancasila sebagai dasar negara dan sumber segala sumber hukum — merupakan wujud nilai yang ditanyakan soal.",
+      C: "Salah, karena \"Kebijakan negara yang harus dijiwai Pancasila\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Pancasila sebagai dasar negara dan sumber segala sumber hukum\".",
+      D: "Salah, karena \"Kelima sila Pancasila dalam kehidupan sehari-hari\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Pancasila sebagai dasar negara dan sumber segala sumber hukum\".",
+      E: "Salah, karena \"Sejarah perumusan Pancasila\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Pancasila sebagai dasar negara dan sumber segala sumber hukum\"."
+    },
     image: null,
     boss: null
   },
@@ -2455,6 +3456,13 @@
       "Warga Bersatu Menyelamatkan Sungai Desanya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Sungai yang Keruh di Desa\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Warga Bersatu Menyelamatkan Sungai Desanya\".",
+      B: "Salah, karena \"Sejarah Sungai di Desa Itu\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Warga Bersatu Menyelamatkan Sungai Desanya\".",
+      C: "Salah, karena \"Air Bersih untuk Warga Desa\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Warga Bersatu Menyelamatkan Sungai Desanya\".",
+      D: "Salah, karena \"Sampah yang Menumpuk di Sungai\" tidak sesuai dengan isi bacaan dan bukan judul yang paling tepat untuk bacaan; yang tepat adalah \"Warga Bersatu Menyelamatkan Sungai Desanya\".",
+      E: "Benar, karena sikap tersebut — warga bersatu menyelamatkan sungai desanya — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: null
   },
@@ -2472,6 +3480,13 @@
       "Suku bangsa di Indonesia sulit saling memahami"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — bahasa Indonesia mempersatukan seluruh suku bangsa di Indonesia — merupakan wujud nilai yang ditanyakan soal.",
+      B: "Salah, karena \"Bahasa Indonesia hanya digunakan di sekolah\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa Indonesia mempersatukan seluruh suku bangsa di Indonesia\".",
+      C: "Salah, karena \"Media massa nasional menggunakan bahasa daerah\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa Indonesia mempersatukan seluruh suku bangsa di Indonesia\".",
+      D: "Salah, karena \"Rapat resmi pemerintahan menggunakan banyak bahasa\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa Indonesia mempersatukan seluruh suku bangsa di Indonesia\".",
+      E: "Salah, karena \"Suku bangsa di Indonesia sulit saling memahami\" tidak sesuai dengan isi bacaan dan bukan simpulan bacaan; yang tepat adalah \"Bahasa Indonesia mempersatukan seluruh suku bangsa di Indonesia\"."
+    },
     image: null,
     boss: null
   },
@@ -2489,6 +3504,13 @@
       "Bahasa serapan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena bahasa daerah adalah bahasa yang dipakai di daerah tertentu, bukan bahasa resmi yang dipakai dalam pidato kenegaraan; dalam pidato resmi kenegaraan Presiden memakai bahasa Indonesia sebagai bahasa negara.",
+      B: "Benar, karena bahasa Indonesia berfungsi sebagai bahasa pengantar dalam dunia pendidikan, dari sekolah dasar hingga perguruan tinggi. Fungsi tersebut menunjukkan kedudukan bahasa Indonesia sebagai bahasa nasional.",
+      C: "Salah, karena bahasa asing adalah bahasa dari negara lain, bukan bahasa resmi negara Indonesia; dalam pidato resmi kenegaraan Presiden memakai bahasa Indonesia sebagai bahasa negara.",
+      D: "Salah, karena jawaban yang benar adalah \"Bahasa nasional\"; opsi ini menyatakan \"Bahasa ibu\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Bahasa nasional\"; opsi ini menyatakan \"Bahasa serapan\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2506,6 +3528,13 @@
       "Pasal 32 ayat (2)"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena Pasal 31 UUD 1945 mengatur hak warga negara atas pendidikan dan kewajiban pemerintah membiayai pendidikan dasar, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 32 ayat (2).",
+      B: "Salah, karena Pasal 33 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      C: "Salah, karena Pasal 34 UUD 1945 mengatur pemeliharaan fakir miskin dan anak-anak terlantar oleh negara, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 32 ayat (2).",
+      D: "Salah, karena Pasal 35 UUD 1945 mengatur bendera negara Indonesia ialah Sang Merah Putih, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 32 ayat (2).",
+      E: "Benar, karena ketentuan tersebut tercantum dalam Pasal 32 ayat (2) UUD 1945."
+    },
     image: null,
     boss: null
   },
@@ -2523,6 +3552,13 @@
       "Hak Asasi Manusia"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan\"; opsi ini menyatakan \"Sistem Pendidikan Nasional\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan\"; opsi ini menyatakan \"Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena undang-Undang Nomor 24 Tahun 2009 mengatur tentang bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan.",
+      D: "Salah, karena jawaban yang benar adalah \"Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan\"; opsi ini menyatakan \"Pembentukan Peraturan Perundang-undangan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan\"; opsi ini menyatakan \"Hak Asasi Manusia\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2540,6 +3576,13 @@
       "Bahasa sastra"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena dalam pidato resmi kenegaraan, Presiden menggunakan bahasa Indonesia. Hal ini sesuai dengan kedudukan bahasa Indonesia sebagai bahasa negara.",
+      B: "Salah, karena bahasa daerah adalah bahasa yang dipakai di daerah tertentu, bukan bahasa resmi yang dipakai dalam pidato kenegaraan; dalam pidato resmi kenegaraan Presiden memakai bahasa Indonesia sebagai bahasa negara.",
+      C: "Salah, karena bahasa pergaulan dipakai dalam percakapan sehari-hari, bukan bahasa resmi kenegaraan; dalam pidato resmi kenegaraan Presiden memakai bahasa Indonesia sebagai bahasa negara.",
+      D: "Salah, karena bahasa asing adalah bahasa dari negara lain, bukan bahasa resmi negara Indonesia; dalam pidato resmi kenegaraan Presiden memakai bahasa Indonesia sebagai bahasa negara.",
+      E: "Salah, karena bahasa sastra adalah ragam bahasa dalam karya sastra, bukan kedudukan bahasa resmi negara; dalam pidato resmi kenegaraan Presiden memakai bahasa Indonesia sebagai bahasa negara."
+    },
     image: null,
     boss: null
   },
@@ -2557,6 +3600,13 @@
       "Bahasa yang wajib menggantikan bahasa ibu"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Alat pemersatu seluruh suku bangsa di Indonesia\"; opsi ini menyatakan \"Bahasa sehari-hari di setiap daerah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Alat pemersatu seluruh suku bangsa di Indonesia\"; opsi ini menyatakan \"Pengganti seluruh bahasa daerah\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Alat pemersatu seluruh suku bangsa di Indonesia\"; opsi ini menyatakan \"Bahasa yang hanya digunakan di ibu kota\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena bahasa Indonesia sebagai bahasa persatuan berarti bahasa Indonesia digunakan sebagai alat pemersatu seluruh suku bangsa di Indonesia.",
+      E: "Salah, karena jawaban yang benar adalah \"Alat pemersatu seluruh suku bangsa di Indonesia\"; opsi ini menyatakan \"Bahasa yang wajib menggantikan bahasa ibu\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: null
   },
@@ -2574,6 +3624,13 @@
       "Memproklamasikan kemerdekaan Indonesia"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Salah, karena jawaban yang benar adalah \"Menegaskan persatuan seluruh pemuda Indonesia melampaui batas kedaerahan\"; opsi ini menyatakan \"Mendirikan organisasi pemuda pertama di Indonesia\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menegaskan persatuan seluruh pemuda Indonesia melampaui batas kedaerahan\"; opsi ini menyatakan \"Menetapkan bahasa Belanda sebagai bahasa pengantar\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menegaskan persatuan seluruh pemuda Indonesia melampaui batas kedaerahan\"; opsi ini menyatakan \"Membubarkan seluruh organisasi kedaerahan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menegaskan persatuan seluruh pemuda Indonesia melampaui batas kedaerahan\"; opsi ini menyatakan \"Memproklamasikan kemerdekaan Indonesia\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -2591,6 +3648,13 @@
       "Karena Lapangan Ikada hanya boleh dipakai untuk upacara militer"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Karena Lapangan Ikada dijaga ketat tentara Jepang sehingga lokasi dipindah demi keamanan\"; opsi ini menyatakan \"Karena Lapangan Ikada belum selesai dibangun pada saat itu\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — karena Lapangan Ikada dijaga ketat tentara Jepang sehingga lokasi dipindah demi keamanan — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Karena Lapangan Ikada dijaga ketat tentara Jepang sehingga lokasi dipindah demi keamanan\"; opsi ini menyatakan \"Karena rumah Soekarno lebih dekat dengan stasiun kereta\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Karena Lapangan Ikada dijaga ketat tentara Jepang sehingga lokasi dipindah demi keamanan\"; opsi ini menyatakan \"Karena PPKI memutuskan proklamasi dibacakan di rumah pribadi\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Karena Lapangan Ikada dijaga ketat tentara Jepang sehingga lokasi dipindah demi keamanan\"; opsi ini menyatakan \"Karena Lapangan Ikada hanya boleh dipakai untuk upacara militer\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -2608,6 +3672,13 @@
       "Keinginan mengikuti tren belanja lokal"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Cinta tanah air dan dukungan pada perekonomian bangsa, meski harganya sedikit lebih mahal\"; opsi ini menyatakan \"Pemborosan karena produk lokal lebih mahal\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Cinta tanah air dan dukungan pada perekonomian bangsa, meski harganya sedikit lebih mahal\"; opsi ini menyatakan \"Ketidakmampuan membedakan kualitas produk\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — cinta tanah air dan dukungan pada perekonomian bangsa, meski harganya sedikit lebih mahal — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena jawaban yang benar adalah \"Cinta tanah air dan dukungan pada perekonomian bangsa, meski harganya sedikit lebih mahal\"; opsi ini menyatakan \"Sikap yang merugikan perdagangan internasional\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa."
+    },
     image: null,
     boss: 1
   },
@@ -2625,6 +3696,13 @@
       "Mohammad Hatta"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Soekarno\"; opsi ini menyatakan \"Mohammad Yamin\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena Soepomo adalah ketua Panitia Kecil perumus UUD 1945 dan penggagas konsep negara integralistik, bukan tokoh yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Soekarno\"; opsi ini menyatakan \"Radjiman Wedyodiningrat\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena Soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945.",
+      E: "Salah, karena Hatta adalah proklamator dan Wakil Presiden pertama RI, bukan tokoh yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2642,6 +3720,13 @@
       "Nasionalisme, yaitu berkontribusi pada pembangunan bangsa meski tetangganya tidak membayar pajak"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      B: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu berkontribusi pada pembangunan bangsa meski tetangganya tidak membayar pajak\"; opsi ini menyatakan \"Keinginan memperoleh pengembalian pajak\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu berkontribusi pada pembangunan bangsa meski tetangganya tidak membayar pajak\"; opsi ini menyatakan \"Ketidakmampuan mengelola keuangan pribadi\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu berkontribusi pada pembangunan bangsa meski tetangganya tidak membayar pajak\"; opsi ini menyatakan \"Sikap yang merugikan dirinya sendiri\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — nasionalisme, yaitu berkontribusi pada pembangunan bangsa meski tetangganya tidak membayar pajak — merupakan wujud nasionalisme yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2659,6 +3744,13 @@
       "Mengabaikan peringatan hari besar nasional"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mengikuti upacara bendera dengan khidmat dan menghormati simbol negara\"; opsi ini menyatakan \"Membolos saat upacara bendera berlangsung\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Mengikuti upacara bendera dengan khidmat dan menghormati simbol negara\"; opsi ini menyatakan \"Mengotori dinding sekolah dengan coretan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — mengikuti upacara bendera dengan khidmat dan menghormati simbol negara — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Mengikuti upacara bendera dengan khidmat dan menghormati simbol negara\"; opsi ini menyatakan \"Menolak menyanyikan lagu kebangsaan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi."
+    },
     image: null,
     boss: 1
   },
@@ -2676,6 +3768,13 @@
       "Menolak bingkisan itu karena berkaitan dengan jabatannya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Menerima bingkisan itu karena nilainya kecil\" berarti menerima imbalan yang berkaitan dengan jabatan; besar-kecilnya nilai tidak mengubah sifat gratifikasi, dan sikap yang benar adalah \"Menolak bingkisan itu karena berkaitan dengan jabatannya\".",
+      B: "Salah, karena \"Menerima bingkisan itu lalu membagikannya\" berarti menerima imbalan yang berkaitan dengan jabatan; membagikannya kepada orang lain tidak menghapus sifat gratifikasi, dan sikap yang benar adalah \"Menolak bingkisan itu karena berkaitan dengan jabatannya\".",
+      C: "Salah, karena \"Menerima bingkisan itu setelah izin diterbitkan\" berarti menerima imbalan yang berkaitan dengan jabatan; pemberian tetap berkaitan dengan jabatan meski diterima setelah urusannya selesai, dan sikap yang benar adalah \"Menolak bingkisan itu karena berkaitan dengan jabatannya\".",
+      D: "Salah, karena \"Menerima bingkisan itu asalkan tidak diketahui orang lain\" berarti menerima imbalan yang berkaitan dengan jabatan; gratifikasi tetap dilarang meski tidak ada yang mengetahui, dan sikap yang benar adalah \"Menolak bingkisan itu karena berkaitan dengan jabatannya\".",
+      E: "Benar, karena seorang ASN di bagian perizinan ditawari bingkisan oleh pemohon yang izinnya sedang diproses. Sikap ASN yang paling berintegritas adalah menolak bingkisan itu karena berkaitan dengan jabatannya."
+    },
     image: null,
     boss: 1
   },
@@ -2693,6 +3792,13 @@
       "Parsel itu nilainya di bawah satu juta rupiah"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — parsel itu berkaitan dengan jabatannya dan dapat memengaruhi objektivitasnya — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"Parsel itu berkaitan dengan jabatannya dan dapat memengaruhi objektivitasnya\"; opsi ini menyatakan \"Parsel itu diberikan pada hari raya keagamaan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Parsel itu berkaitan dengan jabatannya dan dapat memengaruhi objektivitasnya\"; opsi ini menyatakan \"Parsel itu berisi makanan dan bukan uang tunai\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Parsel itu berkaitan dengan jabatannya dan dapat memengaruhi objektivitasnya\"; opsi ini menyatakan \"Parsel itu diberikan secara terbuka di depan rekan kerja\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Parsel itu berkaitan dengan jabatannya dan dapat memengaruhi objektivitasnya\"; opsi ini menyatakan \"Parsel itu nilainya di bawah satu juta rupiah\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -2710,6 +3816,13 @@
       "ASN itu tidak dapat dinilai karena tawaran kedua tidak dilaporkan ke KPK"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena sikap yang didasari rasa takut ketahuan bukanlah integritas; integritas adalah konsistensi sikap dan tindakan baik diawasi maupun tidak.",
+      B: "Salah, karena \"ASN itu profesional karena menolak tawaran yang merugikan warga\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"ASN itu tidak konsisten karena baru mencatat tawaran kedua dalam laporannya\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      D: "Benar, karena sikap tersebut — ASN itu berintegritas karena keselarasan sikap dan tindakannya terjaga, baik saat diawasi maupun tidak, dan penolakannya berulang pada tawaran yang lebih besar — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena \"ASN itu tidak dapat dinilai karena tawaran kedua tidak dilaporkan ke KPK\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2727,6 +3840,13 @@
       "Menunggu sampai ada pemeriksaan berkala yang menemukan kesalahan itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      B: "Benar, karena sikap tersebut — melaporkan kesalahan itu dan memperbaikinya sesuai prosedur, meski laporan sudah ditandatangani dan berisiko membuat atasannya ditegur — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"Memperbaiki angka itu diam-diam tanpa memberi tahu siapa pun\" berarti memperbaiki tanpa melapor, bukan kejujuran yang dituntut prosedur; sikap yang benar adalah \"Melaporkan kesalahan itu dan memperbaikinya sesuai prosedur, meski laporan sudah ditandatangani dan berisiko membuat atasannya…\".",
+      D: "Salah, karena \"Menyalahkan bagian keuangan yang menerima laporan itu\" berarti melempar tanggung jawab kepada orang lain, bukan mengakui kesalahan sendiri; sikap yang benar adalah \"Melaporkan kesalahan itu dan memperbaikinya sesuai prosedur, meski laporan sudah ditandatangani dan berisiko membuat atasannya…\".",
+      E: "Salah, karena \"Menunggu sampai ada pemeriksaan berkala yang menemukan kesalahan itu\" berarti menunggu orang lain menemukan kesalahan, bukan mengakui dan memperbaikinya; sikap yang benar adalah \"Melaporkan kesalahan itu dan memperbaikinya sesuai prosedur, meski laporan sudah ditandatangani dan berisiko membuat atasannya…\"."
+    },
     image: null,
     boss: 1
   },
@@ -2744,6 +3864,13 @@
       "Meminta atasan memutuskan apakah bingkisan itu boleh disimpan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Mengembalikan bingkisan itu melalui adiknya keesokan harinya\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      B: "Benar, karena sikap tersebut — melaporkan penerimaan itu kepada KPK paling lambat 30 hari kerja sejak diterima, karena perantara keluarga tidak mengubah hakikat gratifikasi — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"Menyimpan bingkisan itu dan melaporkannya dalam laporan tahunan\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      D: "Salah, karena \"Membagikan bingkisan itu kepada rekan kerja agar tidak dinikmati sendiri\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena \"Meminta atasan memutuskan apakah bingkisan itu boleh disimpan\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2761,6 +3888,13 @@
       "Kedisiplinan dalam mengikuti jam kerja"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Keselarasan antara pikiran, perkataan, sikap, dan tindakan\"; opsi ini menyatakan \"Kepatuhan pada perintah atasan semata\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Keselarasan antara pikiran, perkataan, sikap, dan tindakan\"; opsi ini menyatakan \"Kemampuan bekerja cepat dan efisien\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Keselarasan antara pikiran, perkataan, sikap, dan tindakan\"; opsi ini menyatakan \"Pengetahuan tentang aturan kepegawaian\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena integritas adalah kemampuan memahami dan menerapkan nilai-nilai yang tercermin dalam keselarasan antara pikiran, perkataan, sikap, dan tindakan.",
+      E: "Salah, karena jawaban yang benar adalah \"Keselarasan antara pikiran, perkataan, sikap, dan tindakan\"; opsi ini menyatakan \"Kedisiplinan dalam mengikuti jam kerja\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -2778,6 +3912,13 @@
       "Cinta tanah air"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      B: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      C: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      D: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      E: "Benar, karena sikap tersebut — cinta tanah air — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 1
   },
@@ -2795,6 +3936,13 @@
       "Pasal 36"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena Pasal 27 ayat (3) UUD 1945 mengatur bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+      B: "Salah, karena Pasal 29 UUD 1945 mengatur hal lain, bukan ketentuan yang ditanyakan soal.",
+      C: "Salah, karena Pasal 31 UUD 1945 mengatur hak warga negara atas pendidikan dan kewajiban pemerintah membiayai pendidikan dasar, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 27 ayat (3).",
+      D: "Salah, karena Pasal 35 UUD 1945 mengatur bendera negara Indonesia ialah Sang Merah Putih, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 27 ayat (3).",
+      E: "Salah, karena Pasal 36 UUD 1945 mengatur bahasa negara ialah Bahasa Indonesia, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 27 ayat (3)."
+    },
     image: null,
     boss: 1
   },
@@ -2812,6 +3960,13 @@
       "Bidan itu menghindari persaingan kerja di kota"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena menafsirkan pengabdian sebagai keterpaksaan, padahal sikap itu dipilih secara sadar demi bangsa.",
+      B: "Salah, karena jawaban yang benar adalah \"Mengabdikan profesinya untuk kesehatan bangsa hingga ke pelosok negeri\"; opsi ini menyatakan \"Bidan itu ingin memperoleh tunjangan daerah terpencil\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — mengabdikan profesinya untuk kesehatan bangsa hingga ke pelosok negeri — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      E: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh."
+    },
     image: null,
     boss: 1
   },
@@ -2829,6 +3984,13 @@
       "Cinta tanah air"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      B: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      C: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"cinta tanah air\".",
+      E: "Benar, karena sikap tersebut — cinta tanah air — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 1
   },
@@ -2846,6 +4008,13 @@
       "Cinta tanah air"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — rela berkorban untuk bangsa dan negara — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      D: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\".",
+      E: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"rela berkorban untuk bangsa dan negara\"."
+    },
     image: null,
     boss: 1
   },
@@ -2863,6 +4032,13 @@
       "Rela berkorban untuk bangsa dan negara"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Benar, karena seorang pelajar diajak temannya bergabung dalam kelompok belajar yang ternyata menyebarkan ajakan mengganti Pancasila. Pelajar itu menolak, lalu mengajak teman-temannya mempelajari Pancasila bersama dan melaporkan kelompok itu kepada guru. Sikap pelajar tersebut mencerminkan nilai dasar bela negara, yaitu setia pada Pancasila sebagai ideologi negara.",
+      E: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\"."
+    },
     image: null,
     boss: 1
   },
@@ -2880,6 +4056,13 @@
       "Ketiga"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal.",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-1 (Ketuhanan Yang Maha Esa).",
+      D: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-1 (Ketuhanan Yang Maha Esa) yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2897,6 +4080,13 @@
       "Kedua"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      B: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia).",
+      C: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      D: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2914,6 +4104,13 @@
       "Bahasa negara diatur Pasal 36B"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena urutan dalam UUD 1945 adalah bendera (Pasal 35), bahasa (Pasal 36), lambang (Pasal 36A), lalu lagu (Pasal 36B); lambang diatur setelah bahasa, bukan sebelumnya.",
+      B: "Salah, karena lagu diatur dalam Pasal 36B UUD 1945, bukan Pasal 35.",
+      C: "Salah, karena bendera diatur Pasal 35 sedangkan lagu diatur Pasal 36B — pasal yang berbeda.",
+      D: "Benar, karena lambang negara diatur Pasal 36A, sedangkan lagu kebangsaan diatur Pasal 36B.",
+      E: "Salah, karena Pasal 36B UUD 1945 mengatur lagu kebangsaan ialah Indonesia Raya, bukan ketentuan yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2931,6 +4128,13 @@
       "NKRI tidak mengenal negara bagian; daerah hanya memiliki otonomi dalam satu kesatuan wilayah"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"NKRI tidak mengenal negara bagian; daerah hanya memiliki otonomi dalam satu kesatuan wilayah\"; opsi ini menyatakan \"Daerah tidak boleh memiliki peraturan daerah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"NKRI tidak mengenal negara bagian; daerah hanya memiliki otonomi dalam satu kesatuan wilayah\"; opsi ini menyatakan \"Setiap daerah harus memakai bahasa daerahnya sendiri\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"NKRI tidak mengenal negara bagian; daerah hanya memiliki otonomi dalam satu kesatuan wilayah\"; opsi ini menyatakan \"Pemerintah pusat tidak boleh campur tangan di daerah\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"NKRI tidak mengenal negara bagian; daerah hanya memiliki otonomi dalam satu kesatuan wilayah\"; opsi ini menyatakan \"Otonomi daerah berarti daerah boleh memisahkan diri\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — NKRI tidak mengenal negara bagian; daerah hanya memiliki otonomi dalam satu kesatuan wilayah — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal."
+    },
     image: null,
     boss: 1
   },
@@ -2948,6 +4152,13 @@
       "Mpu Panuluh"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena Mpu Prapanca adalah pengarang Kitab Negarakertagama, bukan Kitab Sutasoma; semboyan Bhinneka Tunggal Ika berasal dari Kitab Sutasoma karya Mpu Tantular.",
+      B: "Benar, karena negarakertagama adalah karya Mpu Prapanca, sedangkan kitab Sutasoma yang menjadi sumber semboyan Bhinneka Tunggal Ika adalah karya mpu Tantular.",
+      C: "Salah, karena jawaban yang benar adalah \"Mpu Tantular\"; opsi ini menyatakan \"Empu Kanwa\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Mpu Tantular\"; opsi ini menyatakan \"Mpu Sedah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Mpu Tantular\"; opsi ini menyatakan \"Mpu Panuluh\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -2965,6 +4176,13 @@
       "Ketiga"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      C: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      D: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-3 (Persatuan Indonesia) yang ditanyakan soal.",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 1
   },
@@ -2982,6 +4200,13 @@
       "terlibat, seharusnya 'dilibatkan'"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena perhatikan kalimat: 'Kegiatan ini membutuhkan kerjasama yang baik antar semua fihak yang terlibat.' Kata yang penulisannya belum baku dalam kalimat tersebut adalah kerjasama dan fihak, seharusnya 'kerja sama' dan 'pihak'.",
+      B: "Salah, karena jawaban yang benar adalah \"kerjasama dan fihak, seharusnya 'kerja sama' dan 'pihak'\"; opsi ini menyatakan \"membutuhkan, seharusnya 'memerlukan'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"kerjasama dan fihak, seharusnya 'kerja sama' dan 'pihak'\"; opsi ini menyatakan \"kegiatan, seharusnya 'aktivitas'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"kerjasama dan fihak, seharusnya 'kerja sama' dan 'pihak'\"; opsi ini menyatakan \"antar, seharusnya 'antara'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"kerjasama dan fihak, seharusnya 'kerja sama' dan 'pihak'\"; opsi ini menyatakan \"terlibat, seharusnya 'dilibatkan'\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -2999,6 +4224,13 @@
       "Penulisan 'jemputan' seharusnya 'penjemputan'"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Penulisan 'dihalaman' seharusnya 'di halaman'\"; opsi ini menyatakan \"Penulisan 'Anak-anak' seharusnya 'Anak anak'\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena perhatikan kalimat: 'Anak-anak bermain dihalaman sekolah sambil menunggu jemputan.' Kesalahan ejaan pada kalimat tersebut terletak pada penulisan 'dihalaman' seharusnya 'di halaman'.",
+      C: "Salah, karena jawaban yang benar adalah \"Penulisan 'dihalaman' seharusnya 'di halaman'\"; opsi ini menyatakan \"Penulisan 'bermain' seharusnya 'ber-main'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Penulisan 'dihalaman' seharusnya 'di halaman'\"; opsi ini menyatakan \"Penulisan 'sambil' seharusnya 'sambil,' dengan koma\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Penulisan 'dihalaman' seharusnya 'di halaman'\"; opsi ini menyatakan \"Penulisan 'jemputan' seharusnya 'penjemputan'\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -3016,6 +4248,13 @@
       "HARI SENIN"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"hari senin\" menulis \"senin\" dengan huruf kecil; nama hari harus ditulis dengan huruf kapital: \"hari Senin\".",
+      B: "Salah, karena kata \"hari\" bukan nama diri sehingga ditulis dengan huruf kecil; yang ditulis kapital hanya nama harinya, seperti pada \"hari Senin\".",
+      C: "Benar, karena penulisan nama hari yang benar adalah hari Senin.",
+      D: "Salah, karena \"Hari senin\" menulis \"Hari\" dengan huruf kapital dan \"senin\" dengan huruf kecil; penulisan yang benar adalah \"hari Senin\" — hanya nama harinya yang ditulis dengan huruf kapital.",
+      E: "Salah, karena nama hari tidak ditulis dengan huruf kapital semua."
+    },
     image: null,
     boss: 1
   },
@@ -3033,6 +4272,13 @@
       "Warga desa menanam kopi di dalam kawasan hutan lindung"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Warga desa melarang semua kegiatan pertanian di lereng gunung\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kesepakatan warga menjaga hutan lindung memulihkan mata air dan meningkatkan hasil kopi\".",
+      B: "Salah, karena \"Hasil kopi meningkat karena warga menebang pohon hutan lindung\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kesepakatan warga menjaga hutan lindung memulihkan mata air dan meningkatkan hasil kopi\".",
+      C: "Benar, karena sikap tersebut — kesepakatan warga menjaga hutan lindung memulihkan mata air dan meningkatkan hasil kopi — merupakan wujud nilai yang ditanyakan soal.",
+      D: "Salah, karena \"Peraturan desa dibuat setelah mata air desa mengering selamanya\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kesepakatan warga menjaga hutan lindung memulihkan mata air dan meningkatkan hasil kopi\".",
+      E: "Salah, karena \"Warga desa menanam kopi di dalam kawasan hutan lindung\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kesepakatan warga menjaga hutan lindung memulihkan mata air dan meningkatkan hasil kopi\"."
+    },
     image: null,
     boss: 1
   },
@@ -3050,6 +4296,13 @@
       "Undang-Undang Nomor 39 Tahun 1999"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena bahasa Indonesia sebagai bahasa negara diatur dalam UUD 1945 Pasal 36, sedangkan aturan lebih lanjutnya terdapat dalam undang-Undang Nomor 24 Tahun 2009.",
+      B: "Salah, karena jawaban yang benar adalah \"Undang-Undang Nomor 24 Tahun 2009\"; opsi ini menyatakan \"Undang-Undang Nomor 20 Tahun 2003\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Undang-Undang Nomor 24 Tahun 2009\"; opsi ini menyatakan \"Undang-Undang Nomor 23 Tahun 2019\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Undang-Undang Nomor 24 Tahun 2009\"; opsi ini menyatakan \"Undang-Undang Nomor 12 Tahun 2011\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Undang-Undang Nomor 24 Tahun 2009\"; opsi ini menyatakan \"Undang-Undang Nomor 39 Tahun 1999\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -3067,6 +4320,13 @@
       "Pemandangan itu indah sekali sekali."
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Pemandangan itu sangat indah.\"; opsi ini menyatakan \"Pemandangan itu sangat indah sekali.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Pemandangan itu sangat indah.\"; opsi ini menyatakan \"Pemandangan itu indah sangat sekali.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Pemandangan itu sangat indah.\"; opsi ini menyatakan \"Pemandangan itu sangat sekali indah.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena perhatikan kalimat: 'Pemandangan itu sangat indah sekali.' Kalimat yang paling efektif sebagai perbaikan kalimat tersebut adalah pemandangan itu sangat indah.",
+      E: "Salah, karena jawaban yang benar adalah \"Pemandangan itu sangat indah.\"; opsi ini menyatakan \"Pemandangan itu indah sekali sekali.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 1
   },
@@ -3084,6 +4344,13 @@
       "Menerima penugasan itu hanya bila diberi tunjangan tambahan"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — menerima penugasan itu dan melayani di daerah terpencil, karena pengabdian kepada bangsa berarti bersedia melayani di seluruh wilayah NKRI meski ada pengorbanan pribadi — merupakan wujud nasionalisme yang ditanyakan soal.",
+      B: "Salah, karena \"Menolak penugasan itu karena keluarga lebih utama daripada tugas negara\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menerima penugasan itu dan melayani di daerah terpencil, karena pengabdian kepada bangsa berarti bersedia melayani di seluruh wilayah NKRI meski ada…\".",
+      C: "Salah, karena \"Menerima penugasan itu tetapi meminta dipindahkan setelah satu bulan\" berarti menerima imbalan yang berkaitan dengan jabatan; pemberian tetap berkaitan dengan jabatan meski diterima setelah urusannya selesai, dan sikap yang benar adalah \"Menerima penugasan itu dan melayani di daerah terpencil, karena pengabdian kepada bangsa berarti bersedia melayani di seluruh…\".",
+      D: "Salah, karena \"Menunda penugasan itu tanpa memberi tahu atasan sampai ujian anaknya selesai\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menerima penugasan itu dan melayani di daerah terpencil, karena pengabdian kepada bangsa berarti bersedia melayani di seluruh wilayah NKRI meski ada…\".",
+      E: "Salah, karena \"Menerima penugasan itu hanya bila diberi tunjangan tambahan\" berarti menerima imbalan yang berkaitan dengan jabatan; gratifikasi sekecil apa pun dilarang, dan sikap yang benar adalah \"Menerima penugasan itu dan melayani di daerah terpencil, karena pengabdian kepada bangsa berarti bersedia melayani di seluruh…\"."
+    },
     image: null,
     boss: 2
   },
@@ -3101,6 +4368,13 @@
       "Bendera dijahit oleh Cut Nyak Dien dan naskah diketik oleh Sayuti Melik"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena Kartini adalah pelopor emansipasi wanita dan penulis \"Habis Gelap Terbitlah Terang\", bukan jawaban yang ditanyakan soal.",
+      B: "Benar, karena sikap tersebut — bendera dijahit oleh Fatmawati dan naskah diketik oleh Sayuti Melik — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena Dewi Sartika adalah pelopor pendidikan bagi kaum wanita di Jawa Barat, bukan jawaban yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Bendera dijahit oleh Fatmawati dan naskah diketik oleh Sayuti Melik\"; opsi ini menyatakan \"Bendera dijahit oleh Fatmawati dan naskah diketik oleh B. M. Diah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena Cut Nyak Dien adalah pahlawan Perang Aceh melawan Belanda, bukan jawaban yang ditanyakan soal."
+    },
     image: null,
     boss: 2
   },
@@ -3118,6 +4392,13 @@
       "Pelajar itu mencari popularitas dari perdebatan yang terjadi"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Membalas ejekan dengan video balasan yang sama kerasnya agar penonton yang mengejek jera\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memperkenalkan dan menjaga bahasa serta budaya daerah di ruang digital sekaligus membalas ejekan dengan edukasi, bukan kebencian\".",
+      B: "Salah, karena \"Pelajar itu membuktikan bahasa daerah lebih unggul dari bahasa asing\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memperkenalkan dan menjaga bahasa serta budaya daerah di ruang digital sekaligus membalas ejekan dengan edukasi, bukan kebencian\".",
+      C: "Benar, karena sikap tersebut — memperkenalkan dan menjaga bahasa serta budaya daerah di ruang digital sekaligus membalas ejekan dengan edukasi, bukan kebencian — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa.",
+      E: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan."
+    },
     image: null,
     boss: 2
   },
@@ -3135,6 +4416,13 @@
       "Sikap yang merugikan pembangunan desa"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu mendahulukan kepentingan dan kesejahteraan warga di atas pencitraan\"; opsi ini menyatakan \"Kepentingan pencitraan kepala desa\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu mendahulukan kepentingan dan kesejahteraan warga di atas pencitraan\"; opsi ini menyatakan \"Pemborosan anggaran desa\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu mendahulukan kepentingan dan kesejahteraan warga di atas pencitraan\"; opsi ini menyatakan \"Pengabaian terhadap keindahan desa\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — nasionalisme, yaitu mendahulukan kepentingan dan kesejahteraan warga di atas pencitraan — merupakan wujud nasionalisme yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu mendahulukan kepentingan dan kesejahteraan warga di atas pencitraan\"; opsi ini menyatakan \"Sikap yang merugikan pembangunan desa\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3152,6 +4440,13 @@
       "Kongres Pemuda II dipimpin Soegondo dan menghasilkan Sumpah Pemuda, sedangkan Kongres Pemuda I dipimpin Tabrani dan belum menghasilkan ikrar persatuan"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kongres Pemuda I dipimpin Soegondo dan menghasilkan Sumpah Pemuda\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kongres Pemuda II dipimpin Soegondo dan menghasilkan Sumpah Pemuda, sedangkan Kongres Pemuda I dipimpin Tabrani dan belum menghasilkan ikrar persatuan\".",
+      B: "Salah, karena \"Kongres Pemuda I dipimpin Tabrani dan belum menghasilkan ikrar persatuan\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kongres Pemuda II dipimpin Soegondo dan menghasilkan Sumpah Pemuda, sedangkan Kongres Pemuda I dipimpin Tabrani dan belum menghasilkan ikrar persatuan\".",
+      C: "Salah, karena \"Kongres Pemuda II dipimpin Tabrani dan membahas bahasa persatuan\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kongres Pemuda II dipimpin Soegondo dan menghasilkan Sumpah Pemuda, sedangkan Kongres Pemuda I dipimpin Tabrani dan belum menghasilkan ikrar persatuan\".",
+      D: "Salah, karena \"Kongres Pemuda I dipimpin Mohammad Yamin dan menghasilkan Sumpah Pemuda\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kongres Pemuda II dipimpin Soegondo dan menghasilkan Sumpah Pemuda, sedangkan Kongres Pemuda I dipimpin Tabrani dan belum menghasilkan ikrar persatuan\".",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 2
   },
@@ -3169,6 +4464,13 @@
       "Ketidaktahuan penari itu tentang kontrak kerja"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu menjaga identitas dan kehormatan budaya bangsa di atas keuntungan pribadi\"; opsi ini menyatakan \"Ketidakmampuan penari itu bersaing di perusahaan asing\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena menilai pengabdian dari sisi kerugian pribadi, padahal nasionalisme mendahulukan kepentingan bangsa di atas keuntungan pribadi.",
+      C: "Benar, karena sikap tersebut — nasionalisme, yaitu menjaga identitas dan kehormatan budaya bangsa di atas keuntungan pribadi — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      E: "Salah, karena jawaban yang benar adalah \"Nasionalisme, yaitu menjaga identitas dan kehormatan budaya bangsa di atas keuntungan pribadi\"; opsi ini menyatakan \"Ketidaktahuan penari itu tentang kontrak kerja\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3186,6 +4488,13 @@
       "Menolak hadiah itu karena berkaitan dengan jabatannya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Menerima karena itu hadiah dari perusahaan swasta\" berarti menerima imbalan yang berkaitan dengan jabatan; asal pemberi dari perusahaan swasta tidak mengubah sifat gratifikasi, dan sikap yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\".",
+      B: "Salah, karena menerima imbalan lalu menundanya, padahal pemberian yang berkaitan dengan jabatan harus ditolak sejak awal.",
+      C: "Salah, karena \"Menerima karena kerja sama belum ditandatangani\" berarti menerima imbalan yang berkaitan dengan jabatan; gratifikasi tetap dilarang meski kerja sama belum ditandatangani, dan sikap yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\".",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima asalkan tidak diketahui atasan\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena seorang ASN di bagian kepegawaian menerima hadiah berupa paket wisata dari perusahaan pelatihan yang sedang mengajukan kerja sama pelatihan pegawai. Sikap ASN yang paling tepat adalah menolak hadiah itu karena berkaitan dengan jabatannya."
+    },
     image: null,
     boss: 2
   },
@@ -3203,6 +4512,13 @@
       "Meminta keluarganya menyimpan aset itu agar tidak tercatat"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — melaporkan seluruh asetnya secara lengkap dan benar sesuai ketentuan LHKPN, termasuk aset atas nama keluarga yang ia kuasai — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      C: "Salah, karena \"Melaporkan sebagian asetnya saja agar laporan terlihat wajar\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Melaporkan seluruh asetnya secara lengkap dan benar sesuai ketentuan LHKPN, termasuk aset atas nama keluarga yang ia kuasai\".",
+      D: "Salah, karena \"Menunda pelaporan sampai aset itu dijual\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Melaporkan seluruh asetnya secara lengkap dan benar sesuai ketentuan LHKPN, termasuk aset atas nama keluarga yang ia kuasai\".",
+      E: "Salah, karena \"Meminta keluarganya menyimpan aset itu agar tidak tercatat\" berarti menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur; sikap yang benar adalah \"Melaporkan seluruh asetnya secara lengkap dan benar sesuai ketentuan LHKPN, termasuk aset atas nama keluarga yang ia kuasai\"."
+    },
     image: null,
     boss: 2
   },
@@ -3220,6 +4536,13 @@
       "ASN itu tidak dapat dinilai karena kamera sempat rusak"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"ASN itu tidak berintegritas karena sikap baiknya hanya muncul saat diawasi, bukan dari keselarasan sikap dan tindakan\"; opsi ini menyatakan \"ASN itu berintegritas karena bersikap baik saat diawasi\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"ASN itu tidak berintegritas karena sikap baiknya hanya muncul saat diawasi, bukan dari keselarasan sikap dan tindakan\"; opsi ini menyatakan \"ASN itu disiplin karena mengikuti aturan saat ada pengawasan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"ASN itu tidak berintegritas karena sikap baiknya hanya muncul saat diawasi, bukan dari keselarasan sikap dan tindakan\"; opsi ini menyatakan \"ASN itu profesional karena menyesuaikan sikap dengan situasi\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — ASN itu tidak berintegritas karena sikap baiknya hanya muncul saat diawasi, bukan dari keselarasan sikap dan tindakan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"ASN itu tidak berintegritas karena sikap baiknya hanya muncul saat diawasi, bukan dari keselarasan sikap dan tindakan\"; opsi ini menyatakan \"ASN itu tidak dapat dinilai karena kamera sempat rusak\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3237,6 +4560,13 @@
       "Menunggu sampai ada yang menemukan kesalahan itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      B: "Benar, karena sikap tersebut — memperbaiki catatan itu dan melaporkan perbaikannya kepada bendahara — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Memperbaiki catatan itu dan melaporkan perbaikannya kepada bendahara\"; opsi ini menyatakan \"Menghapus catatan perjalanan dinas bulan itu\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Memperbaiki catatan itu dan melaporkan perbaikannya kepada bendahara\"; opsi ini menyatakan \"Meminta rekan mengubah catatan itu diam-diam\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Memperbaiki catatan itu dan melaporkan perbaikannya kepada bendahara\"; opsi ini menyatakan \"Menunggu sampai ada yang menemukan kesalahan itu\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3254,6 +4584,13 @@
       "Menyebarkan kabar itu kepada seluruh pegawai"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      B: "Benar, karena seorang ASN menemukan rekan kerjanya memalsukan tanda tangan atasan pada surat tugas. Sikap ASN yang paling berintegritas adalah melaporkan pemalsuan itu melalui prosedur yang berlaku.",
+      C: "Salah, karena meminta bagian keuntungan dari pelanggaran justru ikut terlibat dalam pelanggaran itu.",
+      D: "Salah, karena menasihati secara diam-diam tanpa melapor tidak menyelesaikan pelanggaran; temuan harus dilaporkan melalui jalur yang berlaku.",
+      E: "Salah, karena jawaban yang benar adalah \"Melaporkan pemalsuan itu melalui prosedur yang berlaku\"; opsi ini menyatakan \"Menyebarkan kabar itu kepada seluruh pegawai\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3271,6 +4608,13 @@
       "Keinginan mencari popularitas di mata pegawai"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu berpegang pada kebenaran walau diperintah atasan\"; opsi ini menyatakan \"Kepatuhan mutlak pada perintah atasan\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Integritas, yaitu berpegang pada kebenaran walau diperintah atasan\"; opsi ini menyatakan \"Ketidakmampuan mengatur prioritas kerja\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
+      D: "Benar, karena sikap tersebut — integritas, yaitu berpegang pada kebenaran walau diperintah atasan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan."
+    },
     image: null,
     boss: 2
   },
@@ -3288,6 +4632,13 @@
       "Keduanya membentuk kemampuan awal bela negara, karena keduanya adalah bekal dasar sebelum pengabdian bela negara yang nyata"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Keduanya membentuk sadar berbangsa dan bernegara\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Keduanya membentuk kemampuan awal bela negara, karena keduanya adalah bekal dasar sebelum pengabdian bela negara yang nyata\".",
+      B: "Salah, karena \"Keduanya membentuk cinta tanah air\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Keduanya membentuk kemampuan awal bela negara, karena keduanya adalah bekal dasar sebelum pengabdian bela negara yang nyata\".",
+      C: "Salah, karena \"Keduanya membentuk setia pada Pancasila\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Keduanya membentuk kemampuan awal bela negara, karena keduanya adalah bekal dasar sebelum pengabdian bela negara yang nyata\".",
+      D: "Salah, karena \"Keduanya membentuk rela berkorban\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Keduanya membentuk kemampuan awal bela negara, karena keduanya adalah bekal dasar sebelum pengabdian bela negara yang nyata\".",
+      E: "Benar, karena sikap tersebut — keduanya membentuk kemampuan awal bela negara, karena keduanya adalah bekal dasar sebelum pengabdian bela negara yang nyata — merupakan wujud bela negara yang ditanyakan soal."
+    },
     image: null,
     boss: 2
   },
@@ -3305,6 +4656,13 @@
       "Sukarela bagi warga negara asing"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena salah satu komponen bela negara menurut UU Nomor 23 Tahun 2019 adalah pengabdian sebagai prajurit Tentara Nasional Indonesia. Pengabdian tersebut dapat dilakukan secara sukarela atau wajib.",
+      B: "Salah, karena jawaban yang benar adalah \"Sukarela atau wajib\"; opsi ini menyatakan \"Wajib bagi seluruh warga negara\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Sukarela atau wajib\"; opsi ini menyatakan \"Sukarela bagi yang berminat menjadi pegawai\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Sukarela atau wajib\"; opsi ini menyatakan \"Wajib bagi lulusan sekolah militer\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Sukarela atau wajib\"; opsi ini menyatakan \"Sukarela bagi warga negara asing\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3322,6 +4680,13 @@
       "Arsitek itu menghindari kritik dari warga"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Arsitek itu akhirnya mengikuti keinginan warga tanpa syarat\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk keselamatan bangsa sekaligus melestarikan identitas budaya setempat, tanpa mengorbankan keamanan demi tradisi\".",
+      B: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      C: "Benar, karena sikap tersebut — mengabdikan keahlian profesinya untuk keselamatan bangsa sekaligus melestarikan identitas budaya setempat, tanpa mengorbankan keamanan demi tradisi — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena \"Arsitek itu mendapatkan proyek dari pemerintah daerah\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk keselamatan bangsa sekaligus melestarikan identitas budaya setempat, tanpa mengorbankan keamanan demi tradisi\".",
+      E: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh."
+    },
     image: null,
     boss: 2
   },
@@ -3339,6 +4704,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      E: "Benar, karena seorang warga negara bekerja di perusahaan yang pemiliknya aktif menyebarkan paham yang bertentangan dengan Pancasila dan meminta karyawan menyebarkannya. Warga itu menolak, lalu mengundurkan diri dan melaporkan perusahaan itu kepada pihak berwenang, meski ia belum mendapat pekerjaan baru. Sikap warga itu mencerminkan nilai dasar bela negara, yaitu setia pada Pancasila sebagai ideologi negara."
+    },
     image: null,
     boss: 2
   },
@@ -3356,6 +4728,13 @@
       "Perubahan musim yang memengaruhi hasil panen"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena ancaman terhadap kedaulatan negara dapat berupa ancaman militer maupun nonmiliter. Contoh ancaman nonmiliter yang menyerang ideologi dan persatuan bangsa adalah penyebaran paham yang bertentangan dengan Pancasila.",
+      B: "Salah, karena jawaban yang benar adalah \"Penyebaran paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Serangan tentara asing ke wilayah perbatasan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Penyebaran paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Persaingan harga pasar antar pedagang di daerah\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Penyebaran paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Perbedaan pendapat dalam musyawarah warga\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Penyebaran paham yang bertentangan dengan Pancasila\"; opsi ini menyatakan \"Perubahan musim yang memengaruhi hasil panen\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3373,6 +4752,13 @@
       "Pengrajin itu menghindari persaingan dengan pabrik asing"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Pengrajin itu tidak mampu bernegosiasi dengan pabrik asing\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Melestarikan budaya bangsa dan mewariskannya kepada generasi muda\".",
+      B: "Salah, karena \"Pengrajin itu mencari penghasilan tambahan dari mengajar\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Melestarikan budaya bangsa dan mewariskannya kepada generasi muda\".",
+      C: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      D: "Benar, karena sikap tersebut — melestarikan budaya bangsa dan mewariskannya kepada generasi muda — merupakan wujud bela negara yang ditanyakan soal.",
+      E: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh."
+    },
     image: null,
     boss: 2
   },
@@ -3390,6 +4776,13 @@
       "Ketiga"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan).",
+      D: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) yang ditanyakan soal."
+    },
     image: null,
     boss: 2
   },
@@ -3407,6 +4800,13 @@
       "Pasal 27 ayat (2) sudah tidak berlaku setelah amandemen"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Pasal 27 ayat (2) hanya berlaku bagi PNS, Pasal 28D ayat (2) berlaku bagi pekerja swasta\" tidak sesuai dengan fakta yang ditanyakan soal; pasal 27 ayat (2) menegaskan hak dasar atas pekerjaan dan penghidupan yang layak, sedangkan Pasal 28D ayat (2) menegaskan hak atas imbalan dan perlakuan yang adil dalam hubungan kerja.",
+      B: "Benar, karena pasal 27 ayat (2) menegaskan hak dasar atas pekerjaan dan penghidupan yang layak, sedangkan Pasal 28D ayat (2) menegaskan hak atas imbalan dan perlakuan yang adil dalam hubungan kerja.",
+      C: "Salah, karena \"Pasal 27 ayat (2) mengatur upah minimum, Pasal 28D ayat (2) mengatur jam kerja\" tidak sesuai dengan fakta yang ditanyakan soal; pasal 27 ayat (2) menegaskan hak dasar atas pekerjaan dan penghidupan yang layak, sedangkan Pasal 28D ayat (2) menegaskan hak atas imbalan dan perlakuan yang adil dalam hubungan kerja.",
+      D: "Salah, karena \"Keduanya mengatur hal yang sama sehingga dapat dipakai bergantian\" tidak sesuai dengan fakta yang ditanyakan soal; pasal 27 ayat (2) menegaskan hak dasar atas pekerjaan dan penghidupan yang layak, sedangkan Pasal 28D ayat (2) menegaskan hak atas imbalan dan perlakuan yang adil dalam hubungan kerja.",
+      E: "Salah, karena \"Pasal 27 ayat (2) sudah tidak berlaku setelah amandemen\" tidak sesuai dengan fakta yang ditanyakan soal; pasal 27 ayat (2) menegaskan hak dasar atas pekerjaan dan penghidupan yang layak, sedangkan Pasal 28D ayat (2) menegaskan hak atas imbalan dan perlakuan yang adil dalam hubungan kerja."
+    },
     image: null,
     boss: 2
   },
@@ -3424,6 +4824,13 @@
       "Pancasila dapat diganti dengan ideologi lain"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Nilai dasarnya tetap, tetapi penjabarannya berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Nilai-nilai dasarnya dapat diubah kapan pun\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Nilai dasarnya tetap, tetapi penjabarannya berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Pancasila hanya berlaku untuk masa lalu\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Nilai dasarnya tetap, tetapi penjabarannya berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Pancasila tertutup dari segala pengaruh zaman\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — nilai dasarnya tetap, tetapi penjabarannya berkembang sesuai perkembangan zaman — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Nilai dasarnya tetap, tetapi penjabarannya berkembang sesuai perkembangan zaman\"; opsi ini menyatakan \"Pancasila dapat diganti dengan ideologi lain\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3441,6 +4848,13 @@
       "Sebelum amandemen, tidak ada jabatan wakil presiden"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Sebelum amandemen, masa jabatan presiden tidak dibatasi hanya dua periode\"; opsi ini menyatakan \"Presiden dipilih oleh MPR tanpa batas masa jabatan yang tegas\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Sebelum amandemen, masa jabatan presiden tidak dibatasi hanya dua periode\"; opsi ini menyatakan \"Presiden menjabat seumur hidup\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — sebelum amandemen, masa jabatan presiden tidak dibatasi hanya dua periode — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Sebelum amandemen, masa jabatan presiden tidak dibatasi hanya dua periode\"; opsi ini menyatakan \"Sebelum amandemen, presiden dipilih langsung oleh rakyat\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Sebelum amandemen, masa jabatan presiden tidak dibatasi hanya dua periode\"; opsi ini menyatakan \"Sebelum amandemen, tidak ada jabatan wakil presiden\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3458,6 +4872,13 @@
       "Karena daerah boleh membuat aturan tanpa mengikuti peraturan pusat"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Karena otonomi daerah memberi kewenangan mengatur urusan rumah tangganya dalam satu kesatuan NKRI\"; opsi ini menyatakan \"Karena setiap daerah sebenarnya adalah negara bagian\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — karena otonomi daerah memberi kewenangan mengatur urusan rumah tangganya dalam satu kesatuan NKRI — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Karena otonomi daerah memberi kewenangan mengatur urusan rumah tangganya dalam satu kesatuan NKRI\"; opsi ini menyatakan \"Karena pemerintah pusat tidak berwenang atas daerah\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Karena otonomi daerah memberi kewenangan mengatur urusan rumah tangganya dalam satu kesatuan NKRI\"; opsi ini menyatakan \"Karena peraturan daerah kedudukannya di atas undang-undang\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Karena otonomi daerah memberi kewenangan mengatur urusan rumah tangganya dalam satu kesatuan NKRI\"; opsi ini menyatakan \"Karena daerah boleh membuat aturan tanpa mengikuti peraturan pusat\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3475,6 +4896,13 @@
       "Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman yang diwujudkan lewat kerja sama lintas kelompok"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman yang diwujudkan lewat kerja sama lintas kelompok\"; opsi ini menyatakan \"Persaingan budaya antar daerah\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman yang diwujudkan lewat kerja sama lintas kelompok\"; opsi ini menyatakan \"Pencarian daerah yang budayanya paling unggul\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman yang diwujudkan lewat kerja sama lintas kelompok\"; opsi ini menyatakan \"Kewajiban sekolah dalam kurikulum kesenian\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Bhinneka Tunggal Ika, yaitu persatuan dalam keberagaman yang diwujudkan lewat kerja sama lintas kelompok\"; opsi ini menyatakan \"Hiburan bagi orang tua siswa\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 2
   },
@@ -3492,6 +4920,13 @@
       "karena dan akan — seharusnya 'sebab dan hendak'"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena \"analisis\" adalah bentuk baku sesuai KBBI.",
+      B: "Salah, karena jawaban yang benar adalah \"analisa, frekwensi, dan kwalitas — seharusnya 'analisis, frekuensi, dan kualitas'\"; opsi ini menyatakan \"membutuhkan dan mendalam — seharusnya 'memerlukan dan dalam'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"analisa, frekwensi, dan kwalitas — seharusnya 'analisis, frekuensi, dan kualitas'\"; opsi ini menyatakan \"kegiatan dan hasilnya — seharusnya 'aktivitas dan buahnya'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"analisa, frekwensi, dan kwalitas — seharusnya 'analisis, frekuensi, dan kualitas'\"; opsi ini menyatakan \"acuan dan keputusan — seharusnya 'patokan dan ketetapan'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"analisa, frekwensi, dan kwalitas — seharusnya 'analisis, frekuensi, dan kualitas'\"; opsi ini menyatakan \"karena dan akan — seharusnya 'sebab dan hendak'\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3509,6 +4944,13 @@
       "Tugas di kerjakan bersama."
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Buku itu dibaca oleh Rina.\"; opsi ini menyatakan \"Buku itu di baca oleh Rina.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena penulisan kata 'di' sebagai awalan yang benar terdapat pada kalimat buku itu dibaca oleh Rina.",
+      C: "Salah, karena jawaban yang benar adalah \"Buku itu dibaca oleh Rina.\"; opsi ini menyatakan \"Surat di tulis dengan rapi.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Buku itu dibaca oleh Rina.\"; opsi ini menyatakan \"Pintu di kunci dari dalam.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Buku itu dibaca oleh Rina.\"; opsi ini menyatakan \"Tugas di kerjakan bersama.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3526,6 +4968,13 @@
       "Perpustakaan keliling pemuda desa yang menumbuhkan minat baca anak-anak"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Sepeda motor yang digunakan perpustakaan keliling\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Perpustakaan keliling pemuda desa yang menumbuhkan minat baca anak-anak\".",
+      B: "Salah, karena \"Buku-buku yang dibawa perpustakaan keliling\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Perpustakaan keliling pemuda desa yang menumbuhkan minat baca anak-anak\".",
+      C: "Salah, karena \"Anak-anak desa yang jarang membaca\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Perpustakaan keliling pemuda desa yang menumbuhkan minat baca anak-anak\".",
+      D: "Salah, karena \"Majalah anak dalam perpustakaan keliling\" tidak sesuai dengan isi bacaan dan bukan ide pokok bacaan; yang tepat adalah \"Perpustakaan keliling pemuda desa yang menumbuhkan minat baca anak-anak\".",
+      E: "Benar, karena sikap tersebut — perpustakaan keliling pemuda desa yang menumbuhkan minat baca anak-anak — merupakan wujud nilai yang ditanyakan soal."
+    },
     image: null,
     boss: 2
   },
@@ -3543,6 +4992,13 @@
       "Semua sudah benar"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"pulau Bali\"; opsi ini menyatakan \"danau toba\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"pulau Bali\"; opsi ini menyatakan \"gunung semeru\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena perhatikan kalimat: 'Wisatawan mengunjungi danau toba, gunung semeru, dan pulau Bali dalam satu perjalanan.' Penulisan nama tempat yang sudah benar dalam kalimat tersebut adalah pulau Bali.",
+      D: "Salah, karena jawaban yang benar adalah \"pulau Bali\"; opsi ini menyatakan \"Tidak ada yang benar\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"pulau Bali\"; opsi ini menyatakan \"Semua sudah benar\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3560,6 +5016,13 @@
       "Laporan resmi boleh memakai bahasa apa saja"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — bahasa Indonesia berkedudukan sebagai bahasa negara yang wajib dipakai dalam urusan resmi kenegaraan, sedangkan bahasa daerah dipakai dalam pergaulan setempat — merupakan wujud nilai yang ditanyakan soal.",
+      B: "Salah, karena \"Bahasa daerah tidak boleh dipakai dalam media apa pun\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Bahasa Indonesia berkedudukan sebagai bahasa negara yang wajib dipakai dalam urusan resmi kenegaraan, sedangkan bahasa daerah dipakai dalam pergaulan…\".",
+      C: "Salah, karena \"Bahasa Indonesia hanya boleh dipakai dalam sidang resmi\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Bahasa Indonesia berkedudukan sebagai bahasa negara yang wajib dipakai dalam urusan resmi kenegaraan, sedangkan bahasa daerah dipakai dalam pergaulan…\".",
+      D: "Salah, karena \"Koran lokal wajib memakai bahasa Indonesia\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Bahasa Indonesia berkedudukan sebagai bahasa negara yang wajib dipakai dalam urusan resmi kenegaraan, sedangkan bahasa daerah dipakai dalam pergaulan…\".",
+      E: "Salah, karena \"Laporan resmi boleh memakai bahasa apa saja\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Bahasa Indonesia berkedudukan sebagai bahasa negara yang wajib dipakai dalam urusan resmi kenegaraan, sedangkan bahasa daerah dipakai dalam pergaulan…\"."
+    },
     image: null,
     boss: 2
   },
@@ -3577,6 +5040,13 @@
       "Seperti misalnya gotong royong, kerja sama itu penting."
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama agar cepat selesai.\"; opsi ini menyatakan \"Agar supaya cepat selesai, kita harus bekerja sama.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama agar cepat selesai.\"; opsi ini menyatakan \"Demi untuk kepentingan bersama, kita harus bersatu.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama agar cepat selesai.\"; opsi ini menyatakan \"Adalah merupakan tugas kita menjaga persatuan.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena kalimat yang paling efektif adalah kita harus bekerja sama agar cepat selesai.",
+      E: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama agar cepat selesai.\"; opsi ini menyatakan \"Seperti misalnya gotong royong, kerja sama itu penting.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 2
   },
@@ -3594,6 +5064,13 @@
       "Membiarkan perusahaan beroperasi tanpa pengawasan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Menerima investasi itu demi lapangan kerja bagi warga\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak penyerahan pengelolaan sumber air karena menyangkut hajat hidup warga, sambil membuka negosiasi investasi tanpa syarat itu\".",
+      B: "Benar, karena sikap tersebut — menolak penyerahan pengelolaan sumber air karena menyangkut hajat hidup warga, sambil membuka negosiasi investasi tanpa syarat itu — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena menyerahkan keputusan sepenuhnya kepada perusahaan asing berarti mengabaikan kedaulatan dan kepentingan bangsa.",
+      D: "Salah, karena \"Meminta perusahaan menaikkan imbalan untuk dirinya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak penyerahan pengelolaan sumber air karena menyangkut hajat hidup warga, sambil membuka negosiasi investasi tanpa syarat itu\".",
+      E: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur."
+    },
     image: null,
     boss: 3
   },
@@ -3611,6 +5088,13 @@
       "Kongres Pemuda I belum menghasilkan ikrar persatuan; ikrar satu tanah air, satu bangsa, dan satu bahasa baru lahir pada Sumpah Pemuda 1928"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kongres Pemuda I dipimpin Soegondo dan menghasilkan Sumpah Pemuda\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Salah, karena \"Budi Utomo sudah mempersatukan seluruh pemuda Indonesia\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Salah, karena \"Kongres Pemuda I hanya dihadiri organisasi dari satu daerah\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena \"Proklamasi 1945 yang mempersatukan pemuda dari berbagai daerah\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 3
   },
@@ -3628,6 +5112,13 @@
       "Membalas kabar itu dengan ujaran yang sama kerasnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Salah, karena \"Melaporkan akun penyebar saja tanpa klarifikasi, agar tidak menambah keributan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengunggah klarifikasi disertai bukti dari sumber resmi dan melaporkan akun penyebar, agar kabar bohong berhenti dan persatuan terjaga\".",
+      C: "Salah, karena \"Mengunggah klarifikasi saja tanpa melapor, karena pelaporan butuh waktu lama\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengunggah klarifikasi disertai bukti dari sumber resmi dan melaporkan akun penyebar, agar kabar bohong berhenti dan persatuan terjaga\".",
+      D: "Salah, karena klarifikasi tanpa bukti tidak dapat menghentikan kabar bohong; bukti dari sumber resmi diperlukan.",
+      E: "Salah, karena membalas kabar bohong dengan ujaran yang sama kerasnya justru memperkeruh keadaan, bukan menghentikan kabar bohong."
+    },
     image: null,
     boss: 3
   },
@@ -3645,6 +5136,13 @@
       "Pelajar itu lebih menyukai olahraga daripada berdebat"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Menjaga persatuan dan menyelesaikan perbedaan dengan cara damai, bukan kekerasan atas nama daerah\"; opsi ini menyatakan \"Pelajar itu takut menghadapi lawan dalam tawuran\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena menafsirkan penghormatan pada simbol negara sebagai sikap tunduk atau tidak peduli, padahal sikap itu adalah wujud cinta tanah air.",
+      C: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      D: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena jawaban yang benar adalah \"Menjaga persatuan dan menyelesaikan perbedaan dengan cara damai, bukan kekerasan atas nama daerah\"; opsi ini menyatakan \"Pelajar itu lebih menyukai olahraga daripada berdebat\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3662,6 +5160,13 @@
       "Piagam Jakarta hanya memuat empat sila"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Piagam Jakarta memuat tujuh kata tentang kewajiban menjalankan syariat Islam bagi pemeluknya yang kemudian dihapus\"; opsi ini menyatakan \"Piagam Jakarta disusun oleh PPKI, sedangkan Pancasila disusun oleh BPUPKI\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Piagam Jakarta memuat tujuh kata tentang kewajiban menjalankan syariat Islam bagi pemeluknya yang kemudian dihapus\"; opsi ini menyatakan \"Piagam Jakarta tidak memuat sila Ketuhanan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — piagam Jakarta memuat tujuh kata tentang kewajiban menjalankan syariat Islam bagi pemeluknya yang kemudian dihapus — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Piagam Jakarta memuat tujuh kata tentang kewajiban menjalankan syariat Islam bagi pemeluknya yang kemudian dihapus\"; opsi ini menyatakan \"Piagam Jakarta disahkan pada 17 Agustus 1945\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Piagam Jakarta memuat tujuh kata tentang kewajiban menjalankan syariat Islam bagi pemeluknya yang kemudian dihapus\"; opsi ini menyatakan \"Piagam Jakarta hanya memuat empat sila\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3679,6 +5184,13 @@
       "Reaksi kedua mencari dukungan dari penonton asing"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Membela budaya bangsa dengan bukti dan edukasi, bukan dengan kebencian yang justru merusak citra bangsa\"; opsi ini menyatakan \"Reaksi kedua membuktikan budaya Indonesia lebih unggul\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Membela budaya bangsa dengan bukti dan edukasi, bukan dengan kebencian yang justru merusak citra bangsa\"; opsi ini menyatakan \"Reaksi kedua menuntut kreator asing menghapus videonya\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — membela budaya bangsa dengan bukti dan edukasi, bukan dengan kebencian yang justru merusak citra bangsa — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
+      E: "Salah, karena jawaban yang benar adalah \"Membela budaya bangsa dengan bukti dan edukasi, bukan dengan kebencian yang justru merusak citra bangsa\"; opsi ini menyatakan \"Reaksi kedua mencari dukungan dari penonton asing\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3696,6 +5208,13 @@
       "Diberikan dengan sebutan uang transport, bukan komisi"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Merupakan pemberian yang berkaitan dengan jabatan panitia pengadaan\"; opsi ini menyatakan \"Diberikan secara terang-terangan di depan banyak orang\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Merupakan pemberian yang berkaitan dengan jabatan panitia pengadaan\"; opsi ini menyatakan \"Nilainya kecil dan tidak memengaruhi keputusan\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Merupakan pemberian yang berkaitan dengan jabatan panitia pengadaan\"; opsi ini menyatakan \"Diberikan setelah pengadaan selesai\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — merupakan pemberian yang berkaitan dengan jabatan panitia pengadaan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Merupakan pemberian yang berkaitan dengan jabatan panitia pengadaan\"; opsi ini menyatakan \"Diberikan dengan sebutan uang transport, bukan komisi\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3713,6 +5232,13 @@
       "Meminta pengusaha itu berhenti tanpa melapor agar tidak ribut"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — menolak suap itu dan melaporkan percobaan suap tersebut, karena integritas berarti berpegang pada kejujuran walau godaan datang berulang melalui pihak lain — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena \"Menolak suap itu dan menyimpan buktinya sendiri tanpa melapor, agar dapat dipakai bila pengusaha itu mengulanginya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak suap itu dan melaporkan percobaan suap tersebut, karena integritas berarti berpegang pada kejujuran walau godaan datang berulang melalui…\".",
+      C: "Salah, karena menerima imbalan yang berkaitan dengan jabatan, padahal gratifikasi sekecil apa pun dilarang.",
+      D: "Salah, karena \"Menolak suap pertama tetapi menerima yang kedua karena melalui keluarga\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak suap itu dan melaporkan percobaan suap tersebut, karena integritas berarti berpegang pada kejujuran walau godaan datang berulang melalui…\".",
+      E: "Salah, karena \"Meminta pengusaha itu berhenti tanpa melapor agar tidak ribut\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak suap itu dan melaporkan percobaan suap tersebut, karena integritas berarti berpegang pada kejujuran walau godaan datang berulang melalui…\"."
+    },
     image: null,
     boss: 3
   },
@@ -3730,6 +5256,13 @@
       "ASN itu seharusnya menyembunyikan temuan itu dari pemeriksa"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"ASN itu tidak loyal karena melaporkan atasannya\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena \"ASN itu seharusnya menegur atasan secara pribadi dan tidak melapor, karena masalah internal cukup diselesaikan internal\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"ASN itu seharusnya diam demi keamanan jabatannya\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      D: "Benar, karena sikap tersebut — ASN itu berintegritas karena kesetiaan pada kebenaran lebih utama daripada loyalitas yang menutupi pelanggaran, dan jalur pengaduan adalah cara yang benar — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur."
+    },
     image: null,
     boss: 3
   },
@@ -3747,6 +5280,13 @@
       "Menerima hadiah itu karena rekanan memberikannya dengan tulus"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena seorang pejabat menerima hadiah ulang tahun berupa barang mewah dari rekanan yang sedang mengurus izin di instansinya. Sikap pejabat yang paling berintegritas adalah menolak hadiah itu karena berkaitan dengan jabatannya.",
+      B: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima hadiah itu karena diberikan dalam rangka ulang tahun\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima hadiah itu lalu membagikannya kepada staf\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima hadiah itu asalkan nilainya di bawah batas tertentu\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Menolak hadiah itu karena berkaitan dengan jabatannya\"; opsi ini menyatakan \"Menerima hadiah itu karena rekanan memberikannya dengan tulus\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3764,6 +5304,13 @@
       "Meminta rekan lain yang menandatangani dokumen itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Ketidakmampuan ASN itu bekerja sama dengan atasan\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      B: "Benar, karena sikap tersebut — kejujuran dalam jabatan, karena menolak mengesahkan sesuatu yang tidak sesuai fakta walau diperintah atasan dan selisihnya dianggap kecil, serta meminta penghitungan ulang agar kebenaran terjaga — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"Menandatangani dokumen itu karena selisihnya kecil dan pencairan dana lebih penting\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      D: "Salah, karena \"Menandatangani dokumen itu dengan catatan keberatan, agar proyek tetap berjalan dan keberatannya tercatat\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena \"Meminta rekan lain yang menandatangani dokumen itu\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -3781,6 +5328,13 @@
       "Menunggu sampai bendahara menanyakan selisih itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Melaporkan selisih itu kepada bendahara dan mengembalikannya, meski laporan kegiatan sudah ditutup dan harus diperbaiki\"; opsi ini menyatakan \"Menyimpan selisih itu karena laporan sudah ditutup\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Melaporkan selisih itu kepada bendahara dan mengembalikannya, meski laporan kegiatan sudah ditutup dan harus diperbaiki\"; opsi ini menyatakan \"Membagikan selisih itu kepada rekan kerja\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Melaporkan selisih itu kepada bendahara dan mengembalikannya, meski laporan kegiatan sudah ditutup dan harus diperbaiki\"; opsi ini menyatakan \"Menggunakan selisih itu untuk kegiatan berikutnya tanpa laporan\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — melaporkan selisih itu kepada bendahara dan mengembalikannya, meski laporan kegiatan sudah ditutup dan harus diperbaiki — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Melaporkan selisih itu kepada bendahara dan mengembalikannya, meski laporan kegiatan sudah ditutup dan harus diperbaiki\"; opsi ini menyatakan \"Menunggu sampai bendahara menanyakan selisih itu\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3798,6 +5352,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      E: "Benar, karena seorang ASN menolak melaksanakan perintah atasannya karena perintah itu bertentangan dengan nilai-nilai Pancasila. Sikap ASN tersebut merupakan wujud nilai dasar bela negara, yaitu setia pada Pancasila sebagai ideologi negara."
+    },
     image: null,
     boss: 3
   },
@@ -3815,6 +5376,13 @@
       "Komponen cadangan dibentuk dari pegawai negeri sipil saja"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Keduanya anggota komponen cadangan karena bela negara hak semua warga\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Hanya warga yang sudah mengikuti pelatihan dasar kemiliteran yang dapat menjadi komponen cadangan; kegiatan pramuka bukan syaratnya\".",
+      B: "Benar, karena sikap tersebut — hanya warga yang sudah mengikuti pelatihan dasar kemiliteran yang dapat menjadi komponen cadangan; kegiatan pramuka bukan syaratnya — merupakan wujud bela negara yang ditanyakan soal.",
+      C: "Salah, karena \"Komponen cadangan hanya berasal dari kalangan militer aktif\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Hanya warga yang sudah mengikuti pelatihan dasar kemiliteran yang dapat menjadi komponen cadangan; kegiatan pramuka bukan syaratnya\".",
+      D: "Salah, karena \"Warga yang aktif pramuka dapat menjadi komponen cadangan karena pramuka melatih kedisiplinan\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Hanya warga yang sudah mengikuti pelatihan dasar kemiliteran yang dapat menjadi komponen cadangan; kegiatan pramuka bukan syaratnya\".",
+      E: "Salah, karena \"Komponen cadangan dibentuk dari pegawai negeri sipil saja\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Hanya warga yang sudah mengikuti pelatihan dasar kemiliteran yang dapat menjadi komponen cadangan; kegiatan pramuka bukan syaratnya\"."
+    },
     image: null,
     boss: 3
   },
@@ -3832,6 +5400,13 @@
       "Menjaga kesehatan ternak di daerahnya saja, tanpa perlu melaporkan wabah itu ke pemerintah"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena motif keuntungan materi pribadi, padahal bela negara yang ditanyakan dilakukan demi kepentingan bangsa.",
+      B: "Salah, karena \"Mendapatkan proyek dari pemerintah daerah\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk ketahanan pangan dan kesejahteraan bangsa, termasuk saat tugas itu tidak dibayar tambahan\".",
+      C: "Benar, karena sikap tersebut — mengabdikan keahlian profesinya untuk ketahanan pangan dan kesejahteraan bangsa, termasuk saat tugas itu tidak dibayar tambahan — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena \"Membuktikan obat wabah itu lebih baik dari obat lain\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk ketahanan pangan dan kesejahteraan bangsa, termasuk saat tugas itu tidak dibayar tambahan\".",
+      E: "Salah, karena \"Menjaga kesehatan ternak di daerahnya saja, tanpa perlu melaporkan wabah itu ke pemerintah\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk ketahanan pangan dan kesejahteraan bangsa, termasuk saat tugas itu tidak dibayar tambahan\"."
+    },
     image: null,
     boss: 3
   },
@@ -3849,6 +5424,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      C: "Benar, karena seorang warga negara menghormati perbedaan suku dan agama, tidak menyebarkan ujaran kebencian, dan aktif menjaga kerukunan di lingkungannya. Sikap warga tersebut merupakan wujud nilai dasar bela negara, yaitu sadar berbangsa dan bernegara.",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      E: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\"."
+    },
     image: null,
     boss: 3
   },
@@ -3866,6 +5448,13 @@
       "Mengajar hanya di sekolah favorit di kota besar"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — mengajar dengan sungguh-sungguh di daerah terpencil sekaligus menanamkan nilai bela negara melalui kegiatan pramuka dan kepedulian lingkungan — merupakan wujud bela negara yang ditanyakan soal.",
+      B: "Salah, karena \"Menjadi anggota partai politik\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud bela negara yang ditanyakan soal.",
+      C: "Salah, karena \"Membuka usaha sampingan di luar jam mengajar\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena \"Menolak ditempatkan di daerah terpencil\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud bela negara yang ditanyakan soal.",
+      E: "Salah, karena \"Mengajar hanya di sekolah favorit di kota besar\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud bela negara yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -3883,6 +5472,13 @@
       "Cinta tanah air"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Kemampuan awal bela negara\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Sadar berbangsa dan bernegara\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Setia pada Pancasila sebagai ideologi negara\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — rela berkorban untuk bangsa dan negara — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena jawaban yang benar adalah \"Rela berkorban untuk bangsa dan negara\"; opsi ini menyatakan \"Cinta tanah air\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3900,6 +5496,13 @@
       "Kelima"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-3 (Persatuan Indonesia), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal.",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-2 (Kemanusiaan yang Adil dan Beradab).",
+      D: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal.",
+      E: "Salah, karena ini sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia), bukan sila ke-2 (Kemanusiaan yang Adil dan Beradab) yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -3917,6 +5520,13 @@
       "Mahkamah Agung, karena peraturan menteri berada di bawah undang-undang"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mahkamah Agung, karena peraturan menteri berada di bawah undang-undang\"; opsi ini menyatakan \"Mahkamah Konstitusi, karena semua peraturan diuji di sana\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Mahkamah Agung, karena peraturan menteri berada di bawah undang-undang\"; opsi ini menyatakan \"Komisi Yudisial, karena mengawasi hakim\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Mahkamah Agung, karena peraturan menteri berada di bawah undang-undang\"; opsi ini menyatakan \"DPR, karena DPR yang membentuk undang-undang\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Mahkamah Agung, karena peraturan menteri berada di bawah undang-undang\"; opsi ini menyatakan \"MPR, karena MPR mengubah UUD 1945\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — mahkamah Agung, karena peraturan menteri berada di bawah undang-undang — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -3934,6 +5544,13 @@
       "Karena DPR hanya bertugas membentuk undang-undang"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Karena DPR tidak memiliki anggaran untuk program pemerintah\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      B: "Salah, karena \"Karena program pemerintah hanya boleh dijalankan oleh presiden\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      C: "Salah, karena \"Karena anggota DPR tidak memiliki keahlian teknis\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      D: "Benar, karena sikap tersebut — karena fungsi pengawasan berbeda dengan fungsi pelaksanaan; DPR mengawasi, sedangkan pemerintah melaksanakan undang-undang, dan bila DPR melaksanakan sendiri maka tidak ada yang mengawasinya — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      E: "Salah, karena \"Karena DPR hanya bertugas membentuk undang-undang\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -3951,6 +5568,13 @@
       "Membatasi pembangunan hanya di daerah tertentu"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Mempercepat kesejahteraan masyarakat daerah dalam bingkai NKRI\"; opsi ini menyatakan \"Mengubah Indonesia menjadi negara federal\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Mempercepat kesejahteraan masyarakat daerah dalam bingkai NKRI\"; opsi ini menyatakan \"Menghapus kekuasaan pemerintah pusat\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — mempercepat kesejahteraan masyarakat daerah dalam bingkai NKRI — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"Mempercepat kesejahteraan masyarakat daerah dalam bingkai NKRI\"; opsi ini menyatakan \"Memberikan kemerdekaan penuh kepada setiap daerah\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Mempercepat kesejahteraan masyarakat daerah dalam bingkai NKRI\"; opsi ini menyatakan \"Membatasi pembangunan hanya di daerah tertentu\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -3968,6 +5592,13 @@
       "Membiarkan perbedaan itu menjadi permusuhan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Berdialog dan mencari titik temu dengan menghormati perbedaan, bukan memutuskan sepihak lewat suara terbanyak\"; opsi ini menyatakan \"Memaksakan pendapat kelompok mayoritas\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — berdialog dan mencari titik temu dengan menghormati perbedaan, bukan memutuskan sepihak lewat suara terbanyak — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      C: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      D: "Salah, karena jawaban yang benar adalah \"Berdialog dan mencari titik temu dengan menghormati perbedaan, bukan memutuskan sepihak lewat suara terbanyak\"; opsi ini menyatakan \"Menyerahkan penyelesaian kepada kelompok yang paling kuat\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur."
+    },
     image: null,
     boss: 3
   },
@@ -3985,6 +5616,13 @@
       "Benar, karena dasar negara berkaitan dengan kedudukan hukumnya, sedangkan ideologi negara berkaitan dengan cita-cita dan pedomannya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena pernyataan \"keduanya menunjukkan Pancasila sebagai dasar negara\" keliru; pernyataan ini tepat: dasar negara berkaitan dengan kedudukan hukumnya, sedangkan ideologi negara berkaitan dengan cita-cita dan pedomannya.",
+      B: "Salah, karena pernyataan \"keduanya menunjukkan Pancasila sebagai ideologi negara\" keliru; pernyataan ini tepat: dasar negara berkaitan dengan kedudukan hukumnya, sedangkan ideologi negara berkaitan dengan cita-cita dan pedomannya.",
+      C: "Salah, karena pernyataan \"Pancasila tidak dapat menjadi keduanya sekaligus\" keliru; pernyataan ini tepat: dasar negara berkaitan dengan kedudukan hukumnya, sedangkan ideologi negara berkaitan dengan cita-cita dan pedomannya.",
+      D: "Pernyataan ini tidak benar: dasar negara berkaitan dengan kedudukan hukumnya, sedangkan ideologi negara berkaitan dengan cita-cita dan pedomannya.",
+      E: "Benar, pernyataan ini tepat: dasar negara berkaitan dengan kedudukan hukumnya, sedangkan ideologi negara berkaitan dengan cita-cita dan pedomannya."
+    },
     image: null,
     boss: 3
   },
@@ -4002,6 +5640,13 @@
       "ini dan karena — seharusnya 'tersebut dan sebab'"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena perhatikan kalimat: 'Jadwal kegiatan ini sudah ditetapkan dan tidak dapat dirubah, karena semua fihak sudah menyetujuinya.' Kata-kata yang penulisannya belum baku adalah dirubah dan fihak — seharusnya 'diubah' dan 'pihak'.",
+      B: "Salah, karena jawaban yang benar adalah \"dirubah dan fihak — seharusnya 'diubah' dan 'pihak'\"; opsi ini menyatakan \"jadwal dan kegiatan — seharusnya 'jadual dan aktivitas'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"dirubah dan fihak — seharusnya 'diubah' dan 'pihak'\"; opsi ini menyatakan \"ditetapkan dan menyetujui — seharusnya 'ditentukan dan setuju'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"dirubah dan fihak — seharusnya 'diubah' dan 'pihak'\"; opsi ini menyatakan \"semua dan sudah — seharusnya 'seluruh dan telah'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"dirubah dan fihak — seharusnya 'diubah' dan 'pihak'\"; opsi ini menyatakan \"ini dan karena — seharusnya 'tersebut dan sebab'\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -4019,6 +5664,13 @@
       "Kamu akan pergi ke mana"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Ke mana kamu akan pergi?\"; opsi ini menyatakan \"Kemana kamu akan pergi?\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena penulisan kata 'ke mana' yang benar terdapat pada kalimat ke mana kamu akan pergi.",
+      C: "Salah, karena jawaban yang benar adalah \"Ke mana kamu akan pergi?\"; opsi ini menyatakan \"Kamu akan pergi kemana?\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Ke mana kamu akan pergi?\"; opsi ini menyatakan \"Kemana kamu akan pergi\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Ke mana kamu akan pergi?\"; opsi ini menyatakan \"Kamu akan pergi ke mana\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -4036,6 +5688,13 @@
       "Benar sebagian, karena panen memang meningkat tiga kali lipat"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena kesimpulan \"Benar, karena bendungan itu mengairi sawah warga\" keliru: bendungan itu memang mengairi sawah, tetapi kesimpulan siswa (dibangun pemerintah dan panen meningkat tiga kali lipat) salah — bendungan dibangun warga secara gotong royong dan panen meningkat dua kali lipat.",
+      B: "Benar, pernyataan ini tepat: bendungan itu dibangun warga secara gotong royong dan panen meningkat dua kali lipat, bukan tiga kali lipat.",
+      C: "Salah, karena kesimpulan \"Benar sebagian, karena bendungan itu memang dibangun pemerintah\" keliru: bendungan itu tidak dibangun pemerintah, melainkan dibangun warga secara gotong royong.",
+      D: "Pernyataan ini keliru: bendungan itu dibangun warga secara gotong royong dan panen meningkat dua kali lipat, bukan tiga kali lipat.",
+      E: "Salah, karena kesimpulan \"Benar sebagian, karena panen memang meningkat tiga kali lipat\" keliru: panen meningkat dua kali lipat, bukan tiga kali lipat."
+    },
     image: null,
     boss: 3
   },
@@ -4053,6 +5712,13 @@
       "'Tanggungjawab' seharusnya ditulis terpisah: 'tanggung jawab'"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"'Tanggungjawab' seharusnya ditulis terpisah: 'tanggung jawab'\"; opsi ini menyatakan \"Tidak ada kesalahan, kalimat sudah benar\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"'Tanggungjawab' seharusnya ditulis terpisah: 'tanggung jawab'\"; opsi ini menyatakan \"'Tanggungjawab' seharusnya 'tanggung-jawab'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"'Tanggungjawab' seharusnya ditulis terpisah: 'tanggung jawab'\"; opsi ini menyatakan \"'kebersihan' seharusnya 'ke-bersihan'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"'Tanggungjawab' seharusnya ditulis terpisah: 'tanggung jawab'\"; opsi ini menyatakan \"'bersama' seharusnya 'ber-sama'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — 'Tanggungjawab' seharusnya ditulis terpisah: 'tanggung jawab' — merupakan wujud nilai yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -4070,6 +5736,13 @@
       "Bahasa Indonesia hanya wajib dipakai dalam sidang kenegaraan"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — bahasa Indonesia berkedudukan sebagai bahasa negara yang wajib dipakai dalam dokumen resmi, sedangkan bahasa asing hanya dapat dipakai sebagai lampiran terjemahan — merupakan wujud nilai yang ditanyakan soal.",
+      B: "Salah, karena \"Bahasa asing dilarang dipakai dalam bentuk apa pun di Indonesia\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal.",
+      C: "Salah, karena \"Mitra asing wajib belajar bahasa Indonesia sebelum bekerja sama\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal.",
+      D: "Salah, karena \"Surat resmi harus memakai dua bahasa secara bersamaan dalam satu naskah\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal.",
+      E: "Salah, karena \"Bahasa Indonesia hanya wajib dipakai dalam sidang kenegaraan\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal."
+    },
     image: null,
     boss: 3
   },
@@ -4087,6 +5760,13 @@
       "Kita harus bekerja sama demi kepentingan bersama."
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama demi kepentingan bersama.\"; opsi ini menyatakan \"Demi untuk kepentingan bersama, kita harus bekerja sama dan bergotong royong.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama demi kepentingan bersama.\"; opsi ini menyatakan \"Kita harus bekerja sama demi untuk kepentingan bersama dan bergotong royong.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama demi kepentingan bersama.\"; opsi ini menyatakan \"Demi untuk kepentingan bersama kita harus bekerja sama.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Kita harus bekerja sama demi kepentingan bersama.\"; opsi ini menyatakan \"Adalah merupakan tugas kita bekerja sama demi untuk kepentingan bersama.\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena perhatikan kalimat: 'Demi untuk kepentingan bersama, kita harus bekerja sama dan bergotong royong.' Kalimat yang paling efektif sebagai perbaikan kalimat tersebut adalah kita harus bekerja sama demi kepentingan bersama."
+    },
     image: null,
     boss: 3
   },
@@ -4104,6 +5784,13 @@
       "Keduanya benar, tetapi alasan (1) yang menentukan karena program lebih penting daripada prinsip pengabdian"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Hanya alasan (1) yang benar, karena alasan (2) tidak dapat diukur dan hanya slogan\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena program yang berhenti hanyalah akibat dari meninggalkan pengabdian demi keuntungan pribadi\".",
+      B: "Benar, karena sikap tersebut — keduanya benar, dan alasan (2) yang menentukan karena program yang berhenti hanyalah akibat dari meninggalkan pengabdian demi keuntungan pribadi — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena \"Hanya alasan (2) yang benar, karena program dapat diserahkan kepada siapa saja\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena program yang berhenti hanyalah akibat dari meninggalkan pengabdian demi keuntungan pribadi\".",
+      D: "Salah, karena \"Keduanya salah, karena beasiswa luar negeri selalu lebih bermanfaat bagi bangsa\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena program yang berhenti hanyalah akibat dari meninggalkan pengabdian demi keuntungan pribadi\".",
+      E: "Salah, karena \"Keduanya benar, tetapi alasan (1) yang menentukan karena program lebih penting daripada prinsip pengabdian\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena program yang berhenti hanyalah akibat dari meninggalkan pengabdian demi keuntungan pribadi\"."
+    },
     image: null,
     boss: 4
   },
@@ -4121,6 +5808,13 @@
       "Proklamasi dibacakan Soekarno-Hatta atas nama bangsa Indonesia, presiden pertama dipilih PPKI pada 18 Agustus 1945, dan PPKI dibentuk setelah BPUPKI dibubarkan — ketiganya bukan keputusan sidang BPUPKI"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Sidang BPUPKI hanya membahas pembentukan tentara nasional\" tidak sesuai dengan fakta yang ditanyakan soal; soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945.",
+      B: "Salah, karena \"Sidang BPUPKI hanya dihadiri oleh anggota PPKI\" tidak sesuai dengan fakta yang ditanyakan soal; soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945.",
+      C: "Salah, karena \"Sidang BPUPKI tidak pernah membahas dasar negara\" tidak sesuai dengan fakta yang ditanyakan soal; soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945.",
+      D: "Salah, karena \"Sidang BPUPKI dipimpin oleh Soekarno sebagai presiden\" tidak sesuai dengan fakta yang ditanyakan soal; soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945.",
+      E: "Benar, karena Soekarno adalah proklamator dan Presiden pertama RI serta penggagas Pancasila pada 1 Juni 1945."
+    },
     image: null,
     boss: 4
   },
@@ -4138,6 +5832,13 @@
       "Menyerang konten kreator itu dengan ujaran kebencian"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Mengikuti konten kreator itu karena budaya asing lebih menarik\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengapresiasi dan mempromosikan budaya Indonesia dengan bangga serta menunjukkan keunggulannya di ruang digital, tanpa membalas dengan ujaran…\".",
+      B: "Salah, karena \"Menertawakan budaya Indonesia bersama konten kreator itu\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengapresiasi dan mempromosikan budaya Indonesia dengan bangga serta menunjukkan keunggulannya di ruang digital, tanpa membalas dengan ujaran…\".",
+      C: "Benar, karena sikap tersebut — mengapresiasi dan mempromosikan budaya Indonesia dengan bangga serta menunjukkan keunggulannya di ruang digital, tanpa membalas dengan ujaran kebencian — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
+      E: "Salah, karena \"Menyerang konten kreator itu dengan ujaran kebencian\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengapresiasi dan mempromosikan budaya Indonesia dengan bangga serta menunjukkan keunggulannya di ruang digital, tanpa membalas dengan ujaran…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4155,6 +5856,13 @@
       "Pengusaha itu tidak memahami pasar global"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Pengusaha itu tidak memahami peluang bisnis\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mempertahankan aset penting bagi hajat hidup warga di atas keuntungan sesaat dan janji yang tidak terjamin, meski perusahaan sedang merugi\".",
+      B: "Salah, karena \"Pengusaha itu mencari tawaran yang lebih besar\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mempertahankan aset penting bagi hajat hidup warga di atas keuntungan sesaat dan janji yang tidak terjamin, meski perusahaan sedang merugi\".",
+      C: "Salah, karena \"Pengusaha itu tidak mampu mengelola keuangan perusahaan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mempertahankan aset penting bagi hajat hidup warga di atas keuntungan sesaat dan janji yang tidak terjamin, meski perusahaan sedang merugi\".",
+      D: "Benar, karena sikap tersebut — mempertahankan aset penting bagi hajat hidup warga di atas keuntungan sesaat dan janji yang tidak terjamin, meski perusahaan sedang merugi — merupakan wujud nasionalisme yang ditanyakan soal.",
+      E: "Salah, karena \"Pengusaha itu tidak memahami pasar global\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mempertahankan aset penting bagi hajat hidup warga di atas keuntungan sesaat dan janji yang tidak terjamin, meski perusahaan sedang merugi\"."
+    },
     image: null,
     boss: 4
   },
@@ -4172,6 +5880,13 @@
       "Linggarjati tidak mengakui wilayah mana pun, Renville mengakui Jawa, Roem-Royen mengakui Sumatra"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Linggarjati dan Renville mengakui wilayah yang sama, Roem-Royen tidak mengakui wilayah mana pun\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Linggarjati mengakui Jawa, Madura, dan Sumatra; Renville hanya Jawa Tengah, Yogyakarta, dan Sumatra; Roem-Royen memulihkan pemerintahan RI ke…\".",
+      B: "Benar, karena sikap tersebut — linggarjati mengakui Jawa, Madura, dan Sumatra; Renville hanya Jawa Tengah, Yogyakarta, dan Sumatra; Roem-Royen memulihkan pemerintahan RI ke Yogyakarta tanpa pengakuan wilayah baru — merupakan wujud nasionalisme yang ditanyakan soal.",
+      C: "Salah, karena \"Ketiganya mengakui seluruh wilayah Indonesia\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Linggarjati mengakui Jawa, Madura, dan Sumatra; Renville hanya Jawa Tengah, Yogyakarta, dan Sumatra; Roem-Royen memulihkan pemerintahan RI ke…\".",
+      D: "Salah, karena \"Linggarjati mengakui Jawa dan Madura saja, Renville mengakui Sumatra, Roem-Royen mengakui Kalimantan\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Linggarjati mengakui Jawa, Madura, dan Sumatra; Renville hanya Jawa Tengah, Yogyakarta, dan Sumatra; Roem-Royen memulihkan pemerintahan RI ke…\".",
+      E: "Salah, karena \"Linggarjati tidak mengakui wilayah mana pun, Renville mengakui Jawa, Roem-Royen mengakui Sumatra\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Linggarjati mengakui Jawa, Madura, dan Sumatra; Renville hanya Jawa Tengah, Yogyakarta, dan Sumatra; Roem-Royen memulihkan pemerintahan RI ke…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4189,6 +5904,13 @@
       "Mengikuti tren konten berbahasa daerah yang sedang populer"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Menggunakan media sosial untuk bersenang-senang\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memanfaatkan teknologi untuk menjaga warisan budaya bangsa agar tidak punah, dan membalas ejekan dengan edukasi, bukan kebencian\".",
+      B: "Salah, karena \"Meningkatkan jumlah pengikut di media sosial\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memanfaatkan teknologi untuk menjaga warisan budaya bangsa agar tidak punah, dan membalas ejekan dengan edukasi, bukan kebencian\".",
+      C: "Benar, karena sikap tersebut — memanfaatkan teknologi untuk menjaga warisan budaya bangsa agar tidak punah, dan membalas ejekan dengan edukasi, bukan kebencian — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena \"Menunjukkan kemampuan berbahasa daerah kepada orang lain\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memanfaatkan teknologi untuk menjaga warisan budaya bangsa agar tidak punah, dan membalas ejekan dengan edukasi, bukan kebencian\".",
+      E: "Salah, karena sekadar mengikuti tren, bukan pengabdian yang sadar demi bangsa."
+    },
     image: null,
     boss: 4
   },
@@ -4206,6 +5928,13 @@
       "Menolak uang itu karena pemberian tersebut tetap merupakan gratifikasi yang berkaitan dengan jabatannya, meski warga bersikeras dan petugas lain menerimanya"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Menerima uang itu karena nilainya kecil dan warga memberikannya dengan ikhlas\" berarti menerima imbalan yang berkaitan dengan jabatan; besar-kecilnya nilai tidak mengubah sifat gratifikasi, dan sikap yang benar adalah \"Menolak uang itu karena pemberian tersebut tetap merupakan gratifikasi yang berkaitan dengan jabatannya, meski warga bersikeras…\".",
+      B: "Salah, karena \"Menerima uang itu karena pelayanan itu memang sudah menjadi tugasnya\" berarti menerima imbalan yang berkaitan dengan jabatan; pemberian atas pelayanan yang memang sudah menjadi tugas tetap merupakan gratifikasi, dan sikap yang benar adalah \"Menolak uang itu karena pemberian tersebut tetap merupakan gratifikasi yang berkaitan dengan jabatannya, meski warga bersikeras…\".",
+      C: "Salah, karena \"Menerima uang itu asalkan tidak diketahui atasan\" berarti menerima imbalan yang berkaitan dengan jabatan; gratifikasi tetap dilarang meski tidak ada yang mengetahui, dan sikap yang benar adalah \"Menolak uang itu karena pemberian tersebut tetap merupakan gratifikasi yang berkaitan dengan jabatannya, meski warga bersikeras…\".",
+      D: "Salah, karena \"Menerima uang itu lalu membagikannya kepada rekan kerja\" berarti menerima imbalan yang berkaitan dengan jabatan; membagikannya kepada orang lain tidak menghapus sifat gratifikasi, dan sikap yang benar adalah \"Menolak uang itu karena pemberian tersebut tetap merupakan gratifikasi yang berkaitan dengan jabatannya, meski warga bersikeras…\".",
+      E: "Benar, karena sikap tersebut — menolak uang itu karena pemberian tersebut tetap merupakan gratifikasi yang berkaitan dengan jabatannya, meski warga bersikeras dan petugas lain menerimanya — merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: 4
   },
@@ -4223,6 +5952,13 @@
       "Meminta adiknya menyimpan hadiah itu agar tidak tercatat"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — menolak hadiah itu dan melaporkan percobaan pemberian tersebut, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali, termasuk keluarga, dan percobaan gratifikasi tetap harus dilaporkan — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena \"Menolak hadiah itu dan melupakannya karena hadiah tidak jadi diterima\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak hadiah itu dan melaporkan percobaan pemberian tersebut, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali,…\".",
+      C: "Salah, karena \"Menerima hadiah itu karena berasal dari keluarga, bukan dari rekanan\" berarti menerima imbalan yang berkaitan dengan jabatan; pemberian melalui keluarga tetap berkaitan dengan jabatan, dan sikap yang benar adalah \"Menolak hadiah itu dan melaporkan percobaan pemberian tersebut, karena integritas berarti kejujuran yang berlaku untuk semua…\".",
+      D: "Salah, karena \"Menolak hadiah pertama tetapi menerima yang kedua karena nilainya kecil\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak hadiah itu dan melaporkan percobaan pemberian tersebut, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali,…\".",
+      E: "Salah, karena \"Meminta adiknya menyimpan hadiah itu agar tidak tercatat\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak hadiah itu dan melaporkan percobaan pemberian tersebut, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali,…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4240,6 +5976,13 @@
       "Ketidaktahuan ASN itu tentang cara kerja birokrasi"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Ketidakmampuan ASN itu memanfaatkan peluang promosi\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau diiming-imingi keuntungan besar dan keuntungan bagi tim, karena kebenaran tidak dapat ditukar dengan…\".",
+      B: "Salah, karena \"Keinginan ASN itu dipuji atasannya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau diiming-imingi keuntungan besar dan keuntungan bagi tim, karena kebenaran tidak dapat ditukar dengan…\".",
+      C: "Salah, karena \"Sikap ASN itu yang berlebihan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau diiming-imingi keuntungan besar dan keuntungan bagi tim, karena kebenaran tidak dapat ditukar dengan…\".",
+      D: "Benar, karena sikap tersebut — integritas, yaitu kejujuran yang dijaga walau diiming-imingi keuntungan besar dan keuntungan bagi tim, karena kebenaran tidak dapat ditukar dengan keuntungan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena \"Ketidaktahuan ASN itu tentang cara kerja birokrasi\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau diiming-imingi keuntungan besar dan keuntungan bagi tim, karena kebenaran tidak dapat ditukar dengan…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4257,6 +6000,13 @@
       "Menerima uang itu asalkan tidak diketahui siapa pun"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — menolak uang itu dan melaporkan kebiasaan penerimaan uang serupa, karena pemberian yang berkaitan dengan jabatan tetap merupakan gratifikasi, meski disebut ucapan terima kasih dan sudah menjadi kebiasaan — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena \"Menerima uang itu karena nilainya kecil dan sopir memberikannya dengan ikhlas\" berarti menerima imbalan yang berkaitan dengan jabatan; besar-kecilnya nilai tidak mengubah sifat gratifikasi, dan sikap yang benar adalah \"Menolak uang itu dan melaporkan kebiasaan penerimaan uang serupa, karena pemberian yang berkaitan dengan jabatan tetap merupakan…\".",
+      C: "Salah, karena \"Menerima uang itu lalu membagikannya kepada rekan kerja\" berarti menerima imbalan yang berkaitan dengan jabatan; membagikannya kepada orang lain tidak menghapus sifat gratifikasi, dan sikap yang benar adalah \"Menolak uang itu dan melaporkan kebiasaan penerimaan uang serupa, karena pemberian yang berkaitan dengan jabatan tetap merupakan…\".",
+      D: "Salah, karena tindakan ini hanya sebagian dari yang diperlukan; yang tepat adalah melakukan keduanya, yaitu klarifikasi dengan bukti dan pelaporan.",
+      E: "Salah, karena \"Menerima uang itu asalkan tidak diketahui siapa pun\" berarti menerima imbalan yang berkaitan dengan jabatan; gratifikasi tetap dilarang meski tidak ada yang mengetahui, dan sikap yang benar adalah \"Menolak uang itu dan melaporkan kebiasaan penerimaan uang serupa, karena pemberian yang berkaitan dengan jabatan tetap merupakan…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4274,6 +6024,13 @@
       "Meminta rekan lain yang menandatangani dokumen itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Menandatangani dokumen itu dengan catatan keberatan, agar proyek tetap berjalan dan keberatannya tercatat\" berarti mengesahkan dokumen yang tidak sesuai fakta; sikap yang benar adalah \"Menolak menandatangani dan meminta penghitungan ulang harga serta mengusulkan pengadaan ulang dengan harga wajar, karena…\".",
+      B: "Benar, karena sikap tersebut — menolak menandatangani dan meminta penghitungan ulang harga serta mengusulkan pengadaan ulang dengan harga wajar, karena kejujuran dalam jabatan berarti menolak mengesahkan sesuatu yang tidak sesuai fakta sekaligus mencari jalan agar proyek tetap berjalan dengan benar — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"Menandatangani dokumen itu karena warga sudah menunggu fasilitas itu\" berarti menunggu orang lain menemukan kesalahan, bukan mengakui dan memperbaikinya; sikap yang benar adalah \"Menolak menandatangani dan meminta penghitungan ulang harga serta mengusulkan pengadaan ulang dengan harga wajar, karena…\".",
+      D: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      E: "Salah, karena \"Meminta rekan lain yang menandatangani dokumen itu\" berarti melempar tanggung jawab kepada orang lain, bukan mengakui kesalahan sendiri; sikap yang benar adalah \"Menolak menandatangani dan meminta penghitungan ulang harga serta mengusulkan pengadaan ulang dengan harga wajar, karena…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4291,6 +6048,13 @@
       "Integritas, yaitu kejujuran yang dijaga karena gratifikasi besar pasti ketahuan, sedangkan gratifikasi kecil tidak masalah"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Ketidakmampuan ASN itu memanfaatkan kesempatan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau tidak ada yang mengawasi dan didasari pemahaman atas aturan, bukan sekadar takut ketahuan, dan berlaku…\".",
+      B: "Salah, karena \"Keinginan ASN itu dipuji atasannya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau tidak ada yang mengawasi dan didasari pemahaman atas aturan, bukan sekadar takut ketahuan, dan berlaku…\".",
+      C: "Salah, karena \"Sikap ASN itu yang berlebihan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau tidak ada yang mengawasi dan didasari pemahaman atas aturan, bukan sekadar takut ketahuan, dan berlaku…\".",
+      D: "Benar, karena sikap tersebut — integritas, yaitu kejujuran yang dijaga walau tidak ada yang mengawasi dan didasari pemahaman atas aturan, bukan sekadar takut ketahuan, dan berlaku konsisten pada gratifikasi kecil maupun besar — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena \"Integritas, yaitu kejujuran yang dijaga karena gratifikasi besar pasti ketahuan, sedangkan gratifikasi kecil tidak masalah\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Integritas, yaitu kejujuran yang dijaga walau tidak ada yang mengawasi dan didasari pemahaman atas aturan, bukan sekadar takut ketahuan, dan berlaku…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4308,6 +6072,13 @@
       "Mengurangi jumlah pungutan liar di daerahnya"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena motif keuntungan materi pribadi, padahal bela negara yang ditanyakan dilakukan demi kepentingan bangsa.",
+      B: "Salah, karena \"Mendapatkan penghargaan dari pemerintah\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk memberantas praktik yang merugikan bangsa, termasuk saat ada ancaman terhadap dirinya\".",
+      C: "Benar, karena sikap tersebut — mengabdikan keahlian profesinya untuk memberantas praktik yang merugikan bangsa, termasuk saat ada ancaman terhadap dirinya — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      E: "Salah, karena \"Mengurangi jumlah pungutan liar di daerahnya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengabdikan keahlian profesinya untuk memberantas praktik yang merugikan bangsa, termasuk saat ada ancaman terhadap dirinya\"."
+    },
     image: null,
     boss: 4
   },
@@ -4325,6 +6096,13 @@
       "Bela negara hanya untuk warga negara laki-laki"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Bela negara dapat diwujudkan dengan pengabdian sesuai profesi dan kemampuan masing-masing\"; opsi ini menyatakan \"Bela negara hanya diwajibkan bagi anggota TNI\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — bela negara dapat diwujudkan dengan pengabdian sesuai profesi dan kemampuan masing-masing — merupakan wujud bela negara yang ditanyakan soal.",
+      C: "Salah, karena jawaban yang benar adalah \"Bela negara dapat diwujudkan dengan pengabdian sesuai profesi dan kemampuan masing-masing\"; opsi ini menyatakan \"Bela negara hanya berupa wajib militer\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Bela negara dapat diwujudkan dengan pengabdian sesuai profesi dan kemampuan masing-masing\"; opsi ini menyatakan \"Bela negara tidak diwajibkan oleh UUD 1945\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Bela negara dapat diwujudkan dengan pengabdian sesuai profesi dan kemampuan masing-masing\"; opsi ini menyatakan \"Bela negara hanya untuk warga negara laki-laki\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 4
   },
@@ -4342,6 +6120,13 @@
       "Menerima tawaran lisensi murah itu saja, karena lisensi sudah cukup menjaga harga dalam negeri"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena motif keuntungan materi pribadi, padahal bela negara yang ditanyakan dilakukan demi kepentingan bangsa.",
+      B: "Salah, karena fakta yang benar adalah \"Mengabdikan keahliannya untuk kesehatan dan ketahanan bangsa di atas keuntungan pribadi, dengan mempertahankan kendali…\", sedangkan opsi ini menyatakan hal yang berbeda dan tidak sesuai dengan yang ditanyakan soal.",
+      C: "Benar, karena sikap tersebut — mengabdikan keahliannya untuk kesehatan dan ketahanan bangsa di atas keuntungan pribadi, dengan mempertahankan kendali atas paten agar harga tetap terjangkau bagi rakyat — merupakan wujud bela negara yang ditanyakan soal.",
+      D: "Salah, karena sekadar membuktikan kemampuan diri, bukan pengabdian demi kepentingan bangsa.",
+      E: "Salah, karena menerima tawaran berarti menyetujui pungli atau suap yang ditawarkan petugas."
+    },
     image: null,
     boss: 4
   },
@@ -4359,6 +6144,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      E: "Benar, karena seorang warga negara menolak mengikuti organisasi yang bertujuan mengganti Pancasila dengan ideologi lain, meski organisasi itu menjanjikan bantuan ekonomi bagi keluarganya. Ia kemudian aktif dalam kegiatan yang memperkuat pemahaman Pancasila di lingkungannya. Sikap warga tersebut mencerminkan nilai dasar bela negara, yaitu setia pada Pancasila sebagai ideologi negara."
+    },
     image: null,
     boss: 4
   },
@@ -4376,6 +6168,13 @@
       "Semua warga negara otomatis menjadi komponen cadangan"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — warga biasa tanpa pelatihan militer termasuk komponen pendukung, bukan komponen cadangan, karena komponen cadangan mensyaratkan pelatihan dasar kemiliteran — merupakan wujud bela negara yang ditanyakan soal.",
+      B: "Salah, karena \"Warga biasa tanpa pelatihan militer bukan komponen pendukung maupun komponen cadangan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Warga biasa tanpa pelatihan militer termasuk komponen pendukung, bukan komponen cadangan, karena komponen cadangan mensyaratkan pelatihan dasar…\".",
+      C: "Salah, karena \"Komponen pendukung hanya anggota TNI aktif\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Warga biasa tanpa pelatihan militer termasuk komponen pendukung, bukan komponen cadangan, karena komponen cadangan mensyaratkan pelatihan dasar…\".",
+      D: "Salah, karena \"Komponen cadangan dibentuk dari pegawai negeri sipil saja\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Warga biasa tanpa pelatihan militer termasuk komponen pendukung, bukan komponen cadangan, karena komponen cadangan mensyaratkan pelatihan dasar…\".",
+      E: "Salah, karena \"Semua warga negara otomatis menjadi komponen cadangan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Warga biasa tanpa pelatihan militer termasuk komponen pendukung, bukan komponen cadangan, karena komponen cadangan mensyaratkan pelatihan dasar…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4393,6 +6192,13 @@
       "Membujuk temannya rehabilitasi saja sudah cukup, tanpa perlu melaporkan pengedarnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena motif popularitas, padahal pengabdian yang ditanyakan soal dilakukan demi bangsa, bukan demi sorotan.",
+      B: "Salah, karena \"Mendapatkan penghargaan dari kepala sekolah\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menjaga generasi bangsa dari ancaman non-militer yang merusak masa depan, termasuk saat ancaman itu datang dari lingkaran terdekatnya, dengan…\".",
+      C: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      D: "Benar, karena sikap tersebut — menjaga generasi bangsa dari ancaman non-militer yang merusak masa depan, termasuk saat ancaman itu datang dari lingkaran terdekatnya, dengan menolong korban sekaligus memutus mata rantai pengedarnya — merupakan pengamalan Pancasila sila ke-2 (Kemanusiaan yang Adil dan Beradab).",
+      E: "Salah, karena \"Membujuk temannya rehabilitasi saja sudah cukup, tanpa perlu melaporkan pengedarnya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menjaga generasi bangsa dari ancaman non-militer yang merusak masa depan, termasuk saat ancaman itu datang dari lingkaran terdekatnya, dengan…\"."
+    },
     image: null,
     boss: 4
   },
@@ -4410,6 +6216,13 @@
       "Musyawarah hanya membahas kepentingan kelompok mayoritas"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Musyawarah dipimpin oleh orang yang paling tua\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan).",
+      B: "Salah, karena \"Musyawarah hanya diikuti oleh wakil rakyat\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan).",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan).",
+      D: "Salah, karena \"Musyawarah selalu berakhir dengan pemungutan suara\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan).",
+      E: "Salah, karena \"Musyawarah hanya membahas kepentingan kelompok mayoritas\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan)."
+    },
     image: null,
     boss: 4
   },
@@ -4427,6 +6240,13 @@
       "Kebebasan berpendapat diatur Pasal 30 ayat (1) dan kebebasan beragama diatur Pasal 29 ayat (2)"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kebebasan berpendapat diatur Pasal 28E ayat (3) dan kebebasan beragama diatur Pasal 29 ayat (2)\"; opsi ini menyatakan \"Keduanya diatur Pasal 28E ayat (3)\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena kebebasan berpendapat diatur Pasal 28E ayat (3) dan kebebasan beragama diatur Pasal 29 ayat (2).",
+      C: "Salah, karena \"Kebebasan berpendapat diatur Pasal 27 ayat (1) dan kebebasan beragama diatur Pasal 28E ayat (3)\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kebebasan berpendapat diatur Pasal 28E ayat (3) dan kebebasan beragama diatur Pasal 29 ayat (2)\".",
+      D: "Salah, karena \"Keduanya diatur Pasal 27 ayat (1)\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kebebasan berpendapat diatur Pasal 28E ayat (3) dan kebebasan beragama diatur Pasal 29 ayat (2)\".",
+      E: "Salah, karena Pasal 30 ayat (1) UUD 1945 mengatur tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara, bukan ketentuan yang ditanyakan soal."
+    },
     image: null,
     boss: 4
   },
@@ -4444,6 +6264,13 @@
       "Kehendak masyarakat setempat tanpa aturan"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Asas otonomi dan tugas pembantuan\"; opsi ini menyatakan \"Perintah langsung dari pemerintah pusat\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Asas otonomi dan tugas pembantuan\"; opsi ini menyatakan \"Keputusan kepala daerah tanpa persetujuan DPRD\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Asas otonomi dan tugas pembantuan\"; opsi ini menyatakan \"Kebijakan partai politik yang berkuasa\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena pemerintah daerah mengatur urusan rumah tangganya berdasarkan asas otonomi dan tugas pembantuan.",
+      E: "Salah, karena jawaban yang benar adalah \"Asas otonomi dan tugas pembantuan\"; opsi ini menyatakan \"Kehendak masyarakat setempat tanpa aturan\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 4
   },
@@ -4461,6 +6288,13 @@
       "Pemekaran berarti daerah memisahkan diri dari NKRI"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Pemekaran dilakukan dan daerah baru diberi kewenangan penuh tanpa pengawasan pusat\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Salah, karena \"Pemekaran dilakukan tanpa memperkuat persatuan dan pemerataan pembangunan yang nyata bagi warga\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena \"Pemekaran hanya boleh dilakukan di daerah maju yang sudah sejahtera\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena \"Pemekaran berarti daerah memisahkan diri dari NKRI\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 4
   },
@@ -4478,6 +6312,13 @@
       "Membiarkan konflik itu selesai dengan sendirinya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Dialog antarumat beragama dan penegakan hukum yang adil, bukan pemungutan suara yang hanya memenangkan mayoritas\"; opsi ini menyatakan \"Memaksakan satu ajaran agama kepada semua kelompok\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena sikap tersebut — dialog antarumat beragama dan penegakan hukum yang adil, bukan pemungutan suara yang hanya memenangkan mayoritas — merupakan pengamalan Pancasila sila ke-1 (Ketuhanan Yang Maha Esa).",
+      C: "Salah, karena menghindari tanggung jawab atau persaingan, bukan mengabdi dengan sungguh-sungguh.",
+      D: "Salah, karena jawaban yang benar adalah \"Dialog antarumat beragama dan penegakan hukum yang adil, bukan pemungutan suara yang hanya memenangkan mayoritas\"; opsi ini menyatakan \"Menyerahkan penyelesaian kepada kelompok mayoritas\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur."
+    },
     image: null,
     boss: 4
   },
@@ -4495,6 +6336,13 @@
       "Keduanya benar, dan alasan (2) yang menentukan karena Pancasila sebagai sumber segala sumber hukum membuat peraturan yang bertentangan dengannya tidak boleh berlaku"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Hanya alasan (1) yang benar, karena Pancasila bukan sumber hukum negara\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena Pancasila sebagai sumber segala sumber hukum membuat peraturan yang bertentangan dengannya…\".",
+      B: "Salah, karena \"Hanya alasan (2) yang benar, karena sila pertama tidak mengatur kebebasan beribadah\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena Pancasila sebagai sumber segala sumber hukum membuat peraturan yang bertentangan dengannya…\".",
+      C: "Salah, karena \"Keduanya salah, karena peraturan daerah tidak dapat dibatalkan oleh siapa pun\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena Pancasila sebagai sumber segala sumber hukum membuat peraturan yang bertentangan dengannya…\".",
+      D: "Salah, karena \"Keduanya benar, tetapi yang menentukan adalah alasan (1) karena sila pertama lebih tinggi dari kedudukan hukum Pancasila\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Keduanya benar, dan alasan (2) yang menentukan karena Pancasila sebagai sumber segala sumber hukum membuat peraturan yang bertentangan dengannya…\".",
+      E: "Benar, karena sikap tersebut — keduanya benar, dan alasan (2) yang menentukan karena Pancasila sebagai sumber segala sumber hukum membuat peraturan yang bertentangan dengannya tidak boleh berlaku — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal."
+    },
     image: null,
     boss: 4
   },
@@ -4512,6 +6360,13 @@
       "sistem, operasional, dan pelayanan — seharusnya 'tata, operasi, dan servis'"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena \"praktik\" adalah bentuk baku sesuai KBBI.",
+      B: "Salah, karena jawaban yang benar adalah \"praktek, resiko, ijin, dan standart — seharusnya 'praktik, risiko, izin, dan standar'\"; opsi ini menyatakan \"memerlukan, cermat, dan mengelola — seharusnya 'membutuhkan, teliti, dan mengatur'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"praktek, resiko, ijin, dan standart — seharusnya 'praktik, risiko, izin, dan standar'\"; opsi ini menyatakan \"kegiatan, hasil, dan jadwal — seharusnya 'aktivitas, buah, dan agenda'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"praktek, resiko, ijin, dan standart — seharusnya 'praktik, risiko, izin, dan standar'\"; opsi ini menyatakan \"acuan, menyusun, dan baru — seharusnya 'patokan, membuat, dan anyar'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"praktek, resiko, ijin, dan standart — seharusnya 'praktik, risiko, izin, dan standar'\"; opsi ini menyatakan \"sistem, operasional, dan pelayanan — seharusnya 'tata, operasi, dan servis'\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 4
   },
@@ -4529,6 +6384,13 @@
       "Tidak ada kesalahan penulisan kata 'di' dalam paragraf tersebut"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — 'Diantara' dan 'diperpustakaan' — keduanya seharusnya ditulis terpisah: 'Di antara' dan 'di perpustakaan' — merupakan wujud nilai yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"'Diantara' dan 'diperpustakaan' — keduanya seharusnya ditulis terpisah: 'Di antara' dan 'di perpustakaan'\"; opsi ini menyatakan \"'kesekolah' saja — seharusnya 'ke sekolah'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"'Diantara' dan 'diperpustakaan' — keduanya seharusnya ditulis terpisah: 'Di antara' dan 'di perpustakaan'\"; opsi ini menyatakan \"'Diantara' saja — seharusnya 'Di antara'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"'Diantara' dan 'diperpustakaan' — keduanya seharusnya ditulis terpisah: 'Di antara' dan 'di perpustakaan'\"; opsi ini menyatakan \"'diperpustakaan' saja — seharusnya 'di perpustakaan'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"'Diantara' dan 'diperpustakaan' — keduanya seharusnya ditulis terpisah: 'Di antara' dan 'di perpustakaan'\"; opsi ini menyatakan \"Tidak ada kesalahan penulisan kata 'di' dalam paragraf tersebut\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 4
   },
@@ -4546,6 +6408,13 @@
       "Salah seluruhnya, karena pedagang menjual hasil bumi lainnya juga dan pengunjungnya datang dari berbagai daerah"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena kesimpulan \"Benar, karena bacaan menyebut pedagang menjual buah-buahan\" keliru: pedagang memang menjual buah-buahan, tetapi kesimpulan siswa salah seluruhnya — pedagang juga menjual sayur-sayuran dan hasil bumi lainnya, dan pengunjungnya datang dari berbagai daerah, bukan hanya warga setempat.",
+      B: "Salah, karena kesimpulan \"Benar, karena pasar itu sudah ada sejak ratusan tahun lalu\" keliru: pasar itu memang sudah ada sejak ratusan tahun lalu, tetapi kesimpulan siswa salah seluruhnya — pedagang tidak hanya menjual buah-buahan dan pengunjungnya bukan hanya warga setempat.",
+      C: "Salah, karena kesimpulan \"Salah sebagian, karena pedagang juga menjual sayur-sayuran, tetapi benar soal pengunjungnya\" keliru: bagian soal pengunjungnya juga salah — pengunjung pasar terapung datang dari berbagai daerah, bukan hanya warga setempat.",
+      D: "Salah, karena kesimpulan \"Salah sebagian, karena pengunjungnya dari berbagai daerah, tetapi benar soal dagangannya\" keliru: bagian soal dagangannya juga salah — pedagang tidak hanya menjual buah-buahan, tetapi juga sayur-sayuran dan hasil bumi lainnya.",
+      E: "Benar, karena sikap tersebut — salah seluruhnya, karena pedagang menjual hasil bumi lainnya juga dan pengunjungnya datang dari berbagai daerah — merupakan wujud nilai yang ditanyakan soal."
+    },
     image: null,
     boss: 4
   },
@@ -4563,6 +6432,13 @@
       "Kalimat (1) dan (3) saja, karena kalimat (2) salah menulis 'Kerjasama' dan kalimat (4) salah menulis 'tanggungjawab'"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kalimat (1) dan (3) saja, karena kalimat (2) salah menulis 'Kerjasama' dan kalimat (4) salah menulis 'tanggungjawab'\"; opsi ini menyatakan \"Kalimat (1), (2), dan (3)\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kalimat (1) dan (3) saja, karena kalimat (2) salah menulis 'Kerjasama' dan kalimat (4) salah menulis 'tanggungjawab'\"; opsi ini menyatakan \"Kalimat (1), (2), dan (4)\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kalimat (1) dan (3) saja, karena kalimat (2) salah menulis 'Kerjasama' dan kalimat (4) salah menulis 'tanggungjawab'\"; opsi ini menyatakan \"Kalimat (2) dan (4)\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Kalimat (1) dan (3) saja, karena kalimat (2) salah menulis 'Kerjasama' dan kalimat (4) salah menulis 'tanggungjawab'\"; opsi ini menyatakan \"Kalimat (1), (3), dan (4)\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — kalimat (1) dan (3) saja, karena kalimat (2) salah menulis 'Kerjasama' dan kalimat (4) salah menulis 'tanggungjawab' — merupakan wujud nilai yang ditanyakan soal."
+    },
     image: null,
     boss: 4
   },
@@ -4580,6 +6456,13 @@
       "(2) saja, karena peraturan adalah dokumen resmi"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — (1) dan (2), sedangkan pada (3) bahasa daerah atau bahasa sehari-hari dapat dipakai — merupakan wujud nilai yang ditanyakan soal.",
+      B: "Salah, karena jawaban yang benar adalah \"(1) dan (2), sedangkan pada (3) bahasa daerah atau bahasa sehari-hari dapat dipakai\"; opsi ini menyatakan \"(1) saja, sedangkan (2) dan (3) bebas memakai bahasa apa saja\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"(1) dan (2), sedangkan pada (3) bahasa daerah atau bahasa sehari-hari dapat dipakai\"; opsi ini menyatakan \"(3) saja, karena bahasa negara dipakai dalam kehidupan sehari-hari\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"(1) dan (2), sedangkan pada (3) bahasa daerah atau bahasa sehari-hari dapat dipakai\"; opsi ini menyatakan \"Ketiga situasi wajib memakai bahasa Indonesia\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"(1) dan (2), sedangkan pada (3) bahasa daerah atau bahasa sehari-hari dapat dipakai\"; opsi ini menyatakan \"(2) saja, karena peraturan adalah dokumen resmi\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 4
   },
@@ -4597,6 +6480,13 @@
       "Gotong royong adalah merupakan budaya bangsa Indonesia yang harus kita lestarikan."
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Gotong royong merupakan budaya bangsa Indonesia yang harus kita lestarikan demi kepentingan bersama.\"; opsi ini menyatakan \"Gotong royong adalah merupakan budaya bangsa Indonesia yang harus kita lestarikan demi untuk kepentingan bersama.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Gotong royong merupakan budaya bangsa Indonesia yang harus kita lestarikan demi kepentingan bersama.\"; opsi ini menyatakan \"Gotong royong adalah budaya bangsa Indonesia merupakan yang harus kita lestarikan.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Gotong royong merupakan budaya bangsa Indonesia yang harus kita lestarikan demi kepentingan bersama.\"; opsi ini menyatakan \"Gotong royong merupakan adalah budaya bangsa Indonesia yang harus kita lestarikan demi untuk kepentingan bersama.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — gotong royong merupakan budaya bangsa indonesia yang harus kita lestarikan demi kepentingan bersama. — merupakan pengamalan Pancasila sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia).",
+      E: "Salah, karena jawaban yang benar adalah \"Gotong royong merupakan budaya bangsa Indonesia yang harus kita lestarikan demi kepentingan bersama.\"; opsi ini menyatakan \"Gotong royong adalah merupakan budaya bangsa Indonesia yang harus kita lestarikan.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 4
   },
@@ -4614,6 +6504,13 @@
       "Ketidakmampuan ASN itu bernegosiasi dengan perusahaan asing"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — nasionalisme, yaitu mengutamakan kedaulatan dan kesejahteraan bangsa di atas keuntungan sesaat, termasuk saat tawaran itu menjanjikan upah besar bagi warga — merupakan wujud nasionalisme yang ditanyakan soal.",
+      B: "Salah, karena \"Ketidaktahuan ASN itu tentang nilai ekonomi lahan pertanian\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Nasionalisme, yaitu mengutamakan kedaulatan dan kesejahteraan bangsa di atas keuntungan sesaat, termasuk saat tawaran itu menjanjikan upah besar bagi…\".",
+      C: "Salah, karena \"Sikap ASN itu yang menghambat masuknya investasi asing\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Nasionalisme, yaitu mengutamakan kedaulatan dan kesejahteraan bangsa di atas keuntungan sesaat, termasuk saat tawaran itu menjanjikan upah besar bagi…\".",
+      D: "Salah, karena \"Keinginan ASN itu menguasai lahan pertanian warga\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Nasionalisme, yaitu mengutamakan kedaulatan dan kesejahteraan bangsa di atas keuntungan sesaat, termasuk saat tawaran itu menjanjikan upah besar bagi…\".",
+      E: "Salah, karena \"Ketidakmampuan ASN itu bernegosiasi dengan perusahaan asing\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Nasionalisme, yaitu mengutamakan kedaulatan dan kesejahteraan bangsa di atas keuntungan sesaat, termasuk saat tawaran itu menjanjikan upah besar bagi…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4631,6 +6528,13 @@
       "PPPI dan Budi Utomo adalah organisasi yang sama dengan nama berbeda dan keduanya dipimpin Tabrani"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Kongres Pemuda II dipelopori Budi Utomo dan dipimpin Soekarno, sedangkan Kongres Pemuda I dipimpin Soegondo\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kongres Pemuda II dipelopori PPPI dan dipimpin Soegondo, Budi Utomo didirikan pada 1908 oleh pelajar STOVIA, dan Kongres Pemuda I dipimpin Tabrani…\".",
+      B: "Salah, karena \"PPPI didirikan Soekarno pada 1908 dan Budi Utomo didirikan Tabrani pada 1926\" tidak sesuai dengan isi bacaan dan bukan pernyataan yang sesuai dengan isi teks; yang tepat adalah \"Kongres Pemuda II dipelopori PPPI dan dipimpin Soegondo, Budi Utomo didirikan pada 1908 oleh pelajar STOVIA, dan Kongres Pemuda I dipimpin Tabrani…\".",
+      C: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena tahun 1928 adalah tahun sumpah pemuda diikrarkan (28 oktober 1928), bukan tahun peristiwa yang ditanyakan soal.",
+      E: "Salah, karena fakta yang benar adalah \"Kongres Pemuda II dipelopori PPPI dan dipimpin Soegondo, Budi Utomo didirikan pada 1908 oleh pelajar STOVIA, dan…\", sedangkan opsi ini menyatakan hal yang berbeda dan tidak sesuai dengan yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -4648,6 +6552,13 @@
       "Mengabaikan video itu karena urusan pemilu bukan urusannya"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Membagikan video itu agar masyarakat waspada\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memeriksa kebenaran video itu melalui sumber resmi dan tidak menyebarkannya sebelum jelas, meski dibagikan tokoh yang dipercaya\".",
+      B: "Salah, karena \"Mempercayai video itu karena dibagikan tokoh yang dipercaya dan tampilannya sangat meyakinkan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memeriksa kebenaran video itu melalui sumber resmi dan tidak menyebarkannya sebelum jelas, meski dibagikan tokoh yang dipercaya\".",
+      C: "Benar, karena sikap tersebut — memeriksa kebenaran video itu melalui sumber resmi dan tidak menyebarkannya sebelum jelas, meski dibagikan tokoh yang dipercaya — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena \"Menambahkan komentar yang memperkeruh suasana\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Memeriksa kebenaran video itu melalui sumber resmi dan tidak menyebarkannya sebelum jelas, meski dibagikan tokoh yang dipercaya\".",
+      E: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi."
+    },
     image: null,
     boss: 5
   },
@@ -4665,6 +6576,13 @@
       "Menyampaikan sikap Indonesia hanya melalui media sosial"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Menyerah pada tekanan negara besar demi menjaga kerja sama ekonomi\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Membela kedaulatan bangsa tanpa gentar dengan bahasa diplomatik yang tegas sekaligus menjaga jalur diplomasi agar kerja sama tetap berjalan\".",
+      B: "Salah, karena \"Menyampaikan sikap tegas dan memutuskan kerja sama ekonomi itu sementara, agar negara besar itu menghormati kedaulatan Indonesia\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Membela kedaulatan bangsa tanpa gentar dengan bahasa diplomatik yang tegas sekaligus menjaga jalur diplomasi agar kerja sama tetap berjalan\".",
+      C: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
+      D: "Benar, karena sikap tersebut — membela kedaulatan bangsa tanpa gentar dengan bahasa diplomatik yang tegas sekaligus menjaga jalur diplomasi agar kerja sama tetap berjalan — merupakan wujud nasionalisme yang ditanyakan soal.",
+      E: "Salah, karena \"Menyampaikan sikap Indonesia hanya melalui media sosial\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Membela kedaulatan bangsa tanpa gentar dengan bahasa diplomatik yang tegas sekaligus menjaga jalur diplomasi agar kerja sama tetap berjalan\"."
+    },
     image: null,
     boss: 5
   },
@@ -4682,6 +6600,13 @@
       "PPKI mengesahkan UUD 1945, memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden, serta membentuk KNIP"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"PPKI mengesahkan UUD 1945, memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden, serta membentuk KNIP\"; opsi ini menyatakan \"PPKI mengesahkan UUD 1945 dan memilih presiden pada 17 Agustus 1945\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"PPKI mengesahkan UUD 1945, memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden, serta membentuk KNIP\"; opsi ini menyatakan \"BPUPKI yang mengesahkan UUD 1945 dan memilih presiden pertama\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"PPKI mengesahkan UUD 1945, memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden, serta membentuk KNIP\"; opsi ini menyatakan \"PPKI merumuskan dasar negara pada 1 Juni 1945\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"PPKI mengesahkan UUD 1945, memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden, serta membentuk KNIP\"; opsi ini menyatakan \"PPKI membubarkan BPUPKI sebelum proklamasi\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Benar, karena sikap tersebut — PPKI mengesahkan UUD 1945, memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden, serta membentuk KNIP — merupakan wujud nasionalisme yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -4699,6 +6624,13 @@
       "Menyerahkan urusan budaya palsu kepada pemerintah saja"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Menolak semua teknologi AI karena dianggap berbahaya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menggunakan AI secara kritis, memeriksa kebenaran konten budaya pada sumber tepercaya, dan mempromosikan budaya asli Indonesia, termasuk saat konten…\".",
+      B: "Salah, karena \"Menerima semua konten AI tanpa memeriksa kebenarannya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menggunakan AI secara kritis, memeriksa kebenaran konten budaya pada sumber tepercaya, dan mempromosikan budaya asli Indonesia, termasuk saat konten…\".",
+      C: "Benar, karena sikap tersebut — menggunakan AI secara kritis, memeriksa kebenaran konten budaya pada sumber tepercaya, dan mempromosikan budaya asli Indonesia, termasuk saat konten palsu itu memadukan unsur asli dan rekaan — merupakan wujud nasionalisme yang ditanyakan soal.",
+      D: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      E: "Salah, karena \"Menyerahkan urusan budaya palsu kepada pemerintah saja\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menggunakan AI secara kritis, memeriksa kebenaran konten budaya pada sumber tepercaya, dan mempromosikan budaya asli Indonesia, termasuk saat konten…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4716,6 +6648,13 @@
       "Salah sebagian: suap diberikan untuk memengaruhi keputusan pejabat, sedangkan gratifikasi adalah pemberian yang berkaitan dengan jabatan dan wajib dilaporkan; kasus (1) adalah suap dan kasus (2) adalah gratifikasi"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena kesimpulan \"Benar, karena keduanya pemberian kepada pejabat\" keliru: tidak semua pemberian kepada pejabat adalah suap — kasus (1) adalah suap karena uang diberikan untuk memengaruhi keputusan pejabat, sedangkan kasus (2) adalah gratifikasi karena berkaitan dengan jabatan tanpa memengaruhi keputusan.",
+      B: "Salah, karena kesimpulan \"Benar, karena keduanya berkaitan dengan jabatan pejabat\" keliru: berkaitan dengan jabatan saja tidak membuat keduanya suap — kasus (1) adalah suap karena uang diberikan agar pejabat memenangkan tendernya, sedangkan kasus (2) adalah gratifikasi.",
+      C: "Salah, karena kesimpulan \"Salah, karena keduanya adalah gratifikasi\" keliru: kasus (1) bukan gratifikasi, melainkan suap, karena uang diberikan agar pejabat memenangkan tendernya.",
+      D: "Salah, karena kesimpulan \"Salah sebagian, karena kasus (1) adalah gratifikasi dan kasus (2) adalah suap\" terbalik: kasus (1) adalah suap dan kasus (2) adalah gratifikasi, bukan sebaliknya.",
+      E: "Benar, karena sikap tersebut — salah sebagian: suap diberikan untuk memengaruhi keputusan pejabat, sedangkan gratifikasi adalah pemberian yang berkaitan dengan jabatan dan wajib dilaporkan; kasus (1) adalah suap dan kasus (2) adalah gratifikasi — merupakan wujud integritas yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -4733,6 +6672,13 @@
       "Meminta keluarga menyimpan uang itu agar tidak tercatat"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — menolak lagi dan melaporkan percobaan itu, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali, termasuk saat godaan datang melalui keluarga dan dalih kebiasaan — merupakan wujud integritas yang ditanyakan soal.",
+      B: "Salah, karena \"Menolak lagi dan melupakannya karena seleksi belum dipengaruhi\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak lagi dan melaporkan percobaan itu, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali, termasuk saat godaan…\".",
+      C: "Salah, karena menerima imbalan yang berkaitan dengan jabatan, padahal gratifikasi sekecil apa pun dilarang.",
+      D: "Salah, karena \"Menolak yang pertama tetapi menerima yang kedua karena melalui keluarga\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak lagi dan melaporkan percobaan itu, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali, termasuk saat godaan…\".",
+      E: "Salah, karena \"Meminta keluarga menyimpan uang itu agar tidak tercatat\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak lagi dan melaporkan percobaan itu, karena integritas berarti kejujuran yang berlaku untuk semua orang tanpa terkecuali, termasuk saat godaan…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4750,6 +6696,13 @@
       "Meminta rekan lain yang memperbaiki kesalahan itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Membiarkan kesalahan itu karena laporan sudah diaudit\" berarti membiarkan kesalahan, bukan mengakui dan memperbaikinya sesuai prosedur; sikap yang benar adalah \"Melaporkan dan memperbaiki kesalahan itu meskipun laporan sudah diaudit dan kesalahan itu menguntungkan instansi\".",
+      B: "Salah, karena \"Menyembunyikan kesalahan itu demi nama baik instansi\" berarti menyembunyikan kesalahan, bukan mengakui dan memperbaikinya sesuai prosedur; sikap yang benar adalah \"Melaporkan dan memperbaiki kesalahan itu meskipun laporan sudah diaudit dan kesalahan itu menguntungkan instansi\".",
+      C: "Salah, karena jawaban yang benar adalah \"Melaporkan dan memperbaiki kesalahan itu meskipun laporan sudah diaudit dan kesalahan itu menguntungkan instansi\"; opsi ini menyatakan \"Mengikuti kesalahan itu agar laporan tetap konsisten\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap tersebut — melaporkan dan memperbaiki kesalahan itu meskipun laporan sudah diaudit dan kesalahan itu menguntungkan instansi — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena jawaban yang benar adalah \"Melaporkan dan memperbaiki kesalahan itu meskipun laporan sudah diaudit dan kesalahan itu menguntungkan instansi\"; opsi ini menyatakan \"Meminta rekan lain yang memperbaiki kesalahan itu\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 5
   },
@@ -4767,6 +6720,13 @@
       "Menerima hadiah itu karena rekanan memberikannya dengan tulus"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Menerima hadiah itu karena proyek sudah selesai dan diaudit\" berarti menerima imbalan yang berkaitan dengan jabatan; pemberian tetap berkaitan dengan jabatan meski proyek sudah selesai, dan sikap yang benar adalah \"Menolak hadiah itu dan melaporkan pemberian itu, karena hadiah tetap berkaitan dengan jabatannya meski proyek sudah selesai dan…\".",
+      B: "Benar, karena sikap tersebut — menolak hadiah itu dan melaporkan pemberian itu, karena hadiah tetap berkaitan dengan jabatannya meski proyek sudah selesai dan diaudit — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"Menerima hadiah itu lalu membagikannya kepada tim proyek\" berarti menerima imbalan yang berkaitan dengan jabatan; membagikannya kepada orang lain tidak menghapus sifat gratifikasi, dan sikap yang benar adalah \"Menolak hadiah itu dan melaporkan pemberian itu, karena hadiah tetap berkaitan dengan jabatannya meski proyek sudah selesai dan…\".",
+      D: "Salah, karena tindakan ini hanya sebagian dari yang diperlukan; yang tepat adalah melakukan keduanya, yaitu klarifikasi dengan bukti dan pelaporan.",
+      E: "Salah, karena \"Menerima hadiah itu karena rekanan memberikannya dengan tulus\" berarti menerima imbalan yang berkaitan dengan jabatan; ketulusan pemberi tidak mengubah sifat gratifikasi yang berkaitan dengan jabatan, dan sikap yang benar adalah \"Menolak hadiah itu dan melaporkan pemberian itu, karena hadiah tetap berkaitan dengan jabatannya meski proyek sudah selesai dan…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4784,6 +6744,13 @@
       "Meminta rekan lain yang menandatangani laporan itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Menandatangani laporan itu karena pemindahan itu demi penyegaran\" berarti mengesahkan dokumen yang tidak sesuai fakta; sikap yang benar adalah \"Menolak menandatangani dan melaporkan kegiatan fiktif itu melalui jalur pengaduan, karena kejujuran dalam jabatan berarti menolak…\".",
+      B: "Benar, karena sikap tersebut — menolak menandatangani dan melaporkan kegiatan fiktif itu melalui jalur pengaduan, karena kejujuran dalam jabatan berarti menolak mengesahkan sesuatu yang tidak sesuai fakta walau ancaman dibungkus sebagai keputusan biasa — merupakan wujud integritas yang ditanyakan soal.",
+      C: "Salah, karena \"Menolak menandatangani dan menyebarkannya ke media sosial agar cepat ditangani\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menolak menandatangani dan melaporkan kegiatan fiktif itu melalui jalur pengaduan, karena kejujuran dalam jabatan berarti menolak mengesahkan sesuatu…\".",
+      D: "Salah, karena \"Menandatangani laporan itu dengan catatan kecil di bawah tanda tangannya\" berarti mengesahkan dokumen yang tidak sesuai fakta; sikap yang benar adalah \"Menolak menandatangani dan melaporkan kegiatan fiktif itu melalui jalur pengaduan, karena kejujuran dalam jabatan berarti menolak…\".",
+      E: "Salah, karena \"Meminta rekan lain yang menandatangani laporan itu\" berarti melempar tanggung jawab kepada orang lain, bukan mengakui kesalahan sendiri; sikap yang benar adalah \"Menolak menandatangani dan melaporkan kegiatan fiktif itu melalui jalur pengaduan, karena kejujuran dalam jabatan berarti menolak…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4801,6 +6768,13 @@
       "Menyebarkan bukti itu ke media sosial agar cepat ditangani"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena menutupi kesalahan, padahal kejujuran menuntut kesalahan diakui dan diperbaiki sesuai prosedur.",
+      B: "Salah, karena meminta bagian keuntungan dari pelanggaran justru ikut terlibat dalam pelanggaran itu.",
+      C: "Salah, karena \"Mengikuti perintah atasan agar tidak dimutasi\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Melaporkan temuan itu melalui jalur pengaduan yang berlaku meskipun ada risiko bagi dirinya, karena jalur itu melindungi pelapor dan kebenaran lebih…\".",
+      D: "Benar, karena sikap tersebut — melaporkan temuan itu melalui jalur pengaduan yang berlaku meskipun ada risiko bagi dirinya, karena jalur itu melindungi pelapor dan kebenaran lebih utama daripada keamanan jabatan — merupakan wujud integritas yang ditanyakan soal.",
+      E: "Salah, karena \"Menyebarkan bukti itu ke media sosial agar cepat ditangani\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Melaporkan temuan itu melalui jalur pengaduan yang berlaku meskipun ada risiko bagi dirinya, karena jalur itu melindungi pelapor dan kebenaran lebih…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4818,6 +6792,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      C: "Salah, karena \"Sadar berbangsa dan bernegara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"setia pada pancasila sebagai ideologi negara\".",
+      E: "Benar, karena seorang pemuda menolak tawaran bekerja untuk organisasi yang menyebarkan paham anti-Pancasila, meskipun gajinya sangat besar dan ia sedang membutuhkan uang untuk pengobatan ibunya. Ia kemudian mengajak teman-temannya mempelajari Pancasila dan melaporkan organisasi itu kepada pihak berwenang. Penolakan pemuda itu merupakan wujud nilai dasar bela negara setia pada Pancasila sebagai ideologi negara."
+    },
     image: null,
     boss: 5
   },
@@ -4835,6 +6816,13 @@
       "Keduanya hanya dapat membela negara melalui sumbangan uang"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — guru itu mengajar dengan sungguh-sungguh dan menanamkan nilai kebangsaan kepada muridnya, sedangkan programmer itu membuat aplikasi yang bermanfaat bagi masyarakat, karena bela negara diwujudkan melalui pengabdian sesuai kemampuan dan profesi — merupakan wujud bela negara yang ditanyakan soal.",
+      B: "Salah, karena \"Keduanya wajib mengikuti wajib militer tanpa pengecualian\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Guru itu mengajar dengan sungguh-sungguh dan menanamkan nilai kebangsaan kepada muridnya, sedangkan programmer itu membuat aplikasi yang bermanfaat…\".",
+      C: "Salah, karena \"Keduanya dibebaskan dari semua kewajiban negara\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Guru itu mengajar dengan sungguh-sungguh dan menanamkan nilai kebangsaan kepada muridnya, sedangkan programmer itu membuat aplikasi yang bermanfaat…\".",
+      D: "Salah, karena \"Keduanya harus menolak semua bentuk pengabdian\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Guru itu mengajar dengan sungguh-sungguh dan menanamkan nilai kebangsaan kepada muridnya, sedangkan programmer itu membuat aplikasi yang bermanfaat…\".",
+      E: "Salah, karena \"Keduanya hanya dapat membela negara melalui sumbangan uang\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Guru itu mengajar dengan sungguh-sungguh dan menanamkan nilai kebangsaan kepada muridnya, sedangkan programmer itu membuat aplikasi yang bermanfaat…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4852,6 +6840,13 @@
       "Setia pada Pancasila sebagai ideologi negara"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena \"Kemampuan awal bela negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      B: "Salah, karena \"Cinta tanah air\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      C: "Benar, karena seorang warga negara menolak ajakan untuk tidak membayar pajak dengan alasan pajak hanya menguntungkan pemerintah. Warga itu juga aktif dalam kerja bakti membersihkan lingkungan. Seorang siswa bertanya nilai dasar bela negara apa yang paling tampak dari penolakan membayar pajak itu. Jawaban yang tepat adalah sadar berbangsa dan bernegara.",
+      D: "Salah, karena \"Rela berkorban untuk bangsa dan negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\".",
+      E: "Salah, karena \"Setia pada Pancasila sebagai ideologi negara\" memang salah satu nilai dasar bela negara, tetapi bukan nilai yang digambarkan dalam soal; yang digambarkan adalah \"sadar berbangsa dan bernegara\"."
+    },
     image: null,
     boss: 5
   },
@@ -4869,6 +6864,13 @@
       "Mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari, seperti menghormati perbedaan dan bermusyawarah menyelesaikan masalah"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Mengucapkan Pancasila setiap hari tanpa mengamalkannya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari, seperti menghormati perbedaan dan bermusyawarah menyelesaikan masalah\".",
+      B: "Salah, karena \"Menyebarkan ujaran kebencian terhadap kelompok lain\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari, seperti menghormati perbedaan dan bermusyawarah menyelesaikan masalah\".",
+      C: "Salah, karena \"Menolak bermusyawarah dengan kelompok yang berbeda\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari, seperti menghormati perbedaan dan bermusyawarah menyelesaikan masalah\".",
+      D: "Salah, karena \"Membela Pancasila dengan kekerasan terhadap yang berbeda pendapat\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari, seperti menghormati perbedaan dan bermusyawarah menyelesaikan masalah\".",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan)."
+    },
     image: null,
     boss: 5
   },
@@ -4886,6 +6888,13 @@
       "Hanya melalui pendidikan di akademi militer"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — pendidikan kewarganegaraan yang disesuaikan dengan kemampuan dan kondisi warga, karena pendidikan kewarganegaraan adalah wujud pendidikan bela negara bagi warga sipil, sedangkan pelatihan dasar kemiliteran adalah syarat komponen cadangan — merupakan wujud bela negara yang ditanyakan soal.",
+      B: "Salah, karena \"Wajib militer tanpa pengecualian bagi semua warga\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Pendidikan kewarganegaraan yang disesuaikan dengan kemampuan dan kondisi warga, karena pendidikan kewarganegaraan adalah wujud pendidikan bela negara…\".",
+      C: "Salah, karena \"Pembebasan dari semua kewajiban negara\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Pendidikan kewarganegaraan yang disesuaikan dengan kemampuan dan kondisi warga, karena pendidikan kewarganegaraan adalah wujud pendidikan bela negara…\".",
+      D: "Salah, karena \"Pelatihan militer di luar negeri\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Pendidikan kewarganegaraan yang disesuaikan dengan kemampuan dan kondisi warga, karena pendidikan kewarganegaraan adalah wujud pendidikan bela negara…\".",
+      E: "Salah, karena \"Hanya melalui pendidikan di akademi militer\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Pendidikan kewarganegaraan yang disesuaikan dengan kemampuan dan kondisi warga, karena pendidikan kewarganegaraan adalah wujud pendidikan bela negara…\"."
+    },
     image: null,
     boss: 5
   },
@@ -4903,6 +6912,13 @@
       "Membuktikan bahwa ia hafal lagu kebangsaan"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Meningkatkan kemampuan menyanyi anak-anaknya\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menanamkan nilai kebangsaan dan cinta tanah air melalui pendidikan keluarga sebagai fondasi bela negara, yang tampak pada sikap anak-anaknya kemudian\".",
+      B: "Salah, karena \"Mendapatkan pujian dari tetangga\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menanamkan nilai kebangsaan dan cinta tanah air melalui pendidikan keluarga sebagai fondasi bela negara, yang tampak pada sikap anak-anaknya kemudian\".",
+      C: "Salah, karena motif sekunder yang tidak ada hubungannya dengan pengabdian kepada bangsa.",
+      D: "Benar, karena sikap tersebut — menanamkan nilai kebangsaan dan cinta tanah air melalui pendidikan keluarga sebagai fondasi bela negara, yang tampak pada sikap anak-anaknya kemudian — merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena \"Membuktikan bahwa ia hafal lagu kebangsaan\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Menanamkan nilai kebangsaan dan cinta tanah air melalui pendidikan keluarga sebagai fondasi bela negara, yang tampak pada sikap anak-anaknya kemudian\"."
+    },
     image: null,
     boss: 5
   },
@@ -4920,6 +6936,13 @@
       "Kebijakan (1), karena subsidi bagi masyarakat miskin adalah wujud keadilan sosial yang paling langsung bagi mereka yang paling membutuhkan"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena \"Kebijakan (2), karena perusahaan besar lebih banyak menyerap tenaga kerja\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Kebijakan (1), karena subsidi bagi masyarakat miskin adalah wujud keadilan sosial yang paling langsung bagi mereka yang paling membutuhkan\".",
+      B: "Salah, karena \"Tidak satu pun, karena sila kelima hanya tentang pemerataan pembangunan infrastruktur\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Kebijakan (1), karena subsidi bagi masyarakat miskin adalah wujud keadilan sosial yang paling langsung bagi mereka yang paling membutuhkan\".",
+      C: "Salah, karena \"Kebijakan (3), karena jalan tol mempercepat distribusi barang\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Kebijakan (1), karena subsidi bagi masyarakat miskin adalah wujud keadilan sosial yang paling langsung bagi mereka yang paling membutuhkan\".",
+      D: "Salah, karena \"Ketiganya sama-sama mencerminkan sila kelima secara setara\" bukan sikap yang ditanyakan soal; sikap yang benar adalah \"Kebijakan (1), karena subsidi bagi masyarakat miskin adalah wujud keadilan sosial yang paling langsung bagi mereka yang paling membutuhkan\".",
+      E: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia)."
+    },
     image: null,
     boss: 5
   },
@@ -4937,6 +6960,13 @@
       "Pasal 31 ayat (1) tentang hak atas pendidikan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena Pasal 27 ayat (1) UUD 1945 mengatur segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan, bukan ketentuan yang ditanyakan soal.",
+      B: "Benar, karena sikap tersebut — pasal 28d ayat (2) tentang hak atas imbalan dan perlakuan yang adil dan layak dalam hubungan kerja — merupakan pengamalan Pancasila sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia).",
+      C: "Salah, karena Pasal 27 ayat (2) UUD 1945 mengatur hak warga negara atas pekerjaan dan penghidupan yang layak bagi kemanusiaan, sedangkan ketentuan yang ditanyakan diatur dalam Pasal 28.",
+      D: "Salah, karena Pasal 28 UUD 1945 mengatur kemerdekaan berserikat dan berkumpul serta mengeluarkan pikiran lisan dan tulisan, bukan ketentuan yang ditanyakan soal.",
+      E: "Salah, karena ketentuan yang ditanyakan soal diatur dalam Pasal 27 ayat (2) UUD 1945 (hak warga negara atas pekerjaan dan penghidupan yang layak bagi kemanusiaan), bukan Pasal 31 ayat (1)."
+    },
     image: null,
     boss: 5
   },
@@ -4954,6 +6984,13 @@
       "Karena UUD tidak dapat diubah oleh lembaga mana pun setelah ditetapkan"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena \"Karena DPR hanya berwenang menguji undang-undang terhadap UUD, bukan mengubah UUD\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      B: "Salah, karena \"Karena Presiden melarang DPR mengubah UUD\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      C: "Salah, karena \"Karena Mahkamah Konstitusi yang mengubah UUD setelah menguji undang-undang\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      D: "Benar, karena sikap tersebut — karena mengubah dan menetapkan UUD adalah kewenangan MPR sebagai lembaga yang mewakili seluruh rakyat, sedangkan DPR berwenang membentuk undang-undang di bawah UUD dan Mahkamah Konstitusi hanya berwenang menguji undang-undang terhadap UUD — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      E: "Salah, karena \"Karena UUD tidak dapat diubah oleh lembaga mana pun setelah ditetapkan\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -4971,6 +7008,13 @@
       "Otonomi tanpa batas dan tanpa pengawasan dari pemerintah pusat"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — otonomi seluas-luasnya dalam bingkai NKRI, sedangkan negara federal terdiri atas negara-negara bagian yang berdaulat; daerah otonom hanya membuat peraturan daerah, bukan undang-undang dasar sendiri — merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      B: "Salah, karena \"Otonomi terbatas hanya untuk daerah tertentu dan daerah tidak boleh membuat peraturan\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      C: "Salah, karena \"Pemerintahan sentralistik tanpa otonomi dan daerah tidak memiliki kewenangan apa pun\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      D: "Salah, karena \"Pemerintahan federal dengan negara bagian yang masing-masing berdaulat penuh\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal.",
+      E: "Salah, karena \"Otonomi tanpa batas dan tanpa pengawasan dari pemerintah pusat\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud pengamalan empat konsensus kebangsaan yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -4988,6 +7032,13 @@
       "Keberagaman harus diseragamkan menjadi satu budaya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena \"Keberagaman memang sumber perpecahan yang harus dihilangkan\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      B: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      C: "Salah, karena \"Keberagaman adalah hambatan bagi pembangunan nasional\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      D: "Salah, karena \"Keberagaman adalah alasan untuk memisahkan diri dari NKRI\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena \"Keberagaman harus diseragamkan menjadi satu budaya\" tidak sesuai dengan fakta yang ditanyakan soal; sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia)."
+    },
     image: null,
     boss: 5
   },
@@ -5005,6 +7056,13 @@
       "Kelima sila merupakan satu kesatuan yang utuh dan tidak dapat dipisahkan, sehingga contoh itu justru menunjukkan sila kelima dilaksanakan bersama sila pertama dan keempat"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah, karena fakta yang benar adalah \"Kelima sila merupakan satu kesatuan yang utuh dan tidak dapat dipisahkan, sehingga contoh itu justru menunjukkan sila…\", sedangkan opsi ini menyatakan hal yang berbeda dan tidak sesuai dengan yang ditanyakan soal.",
+      B: "Salah, karena ini sila ke-1 (Ketuhanan Yang Maha Esa), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      C: "Salah, karena ini sila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      D: "Salah, karena ini sila ke-2 (Kemanusiaan yang Adil dan Beradab), bukan sila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang ditanyakan soal.",
+      E: "Benar, karena opsi ini menyebut sila ke-1 (Ketuhanan Yang Maha Esa), yaitu sila yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -5022,6 +7080,13 @@
       "'prosedur' seharusnya 'prosedure' dan 'divisi' seharusnya 'difisi'"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"'mempraktekkan' dan 'kerjasama' — seharusnya 'mempraktikkan' dan 'kerja sama'\"; opsi ini menyatakan \"Tidak ada kata yang belum baku\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"'mempraktekkan' dan 'kerjasama' — seharusnya 'mempraktikkan' dan 'kerja sama'\"; opsi ini menyatakan \"'berjalan' seharusnya 'ber-jalan' dan 'memerlukan' seharusnya 'membutuhkan'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena sikap tersebut — 'mempraktekkan' dan 'kerjasama' — seharusnya 'mempraktikkan' dan 'kerja sama' — merupakan wujud nilai yang ditanyakan soal.",
+      D: "Salah, karena jawaban yang benar adalah \"'mempraktekkan' dan 'kerjasama' — seharusnya 'mempraktikkan' dan 'kerja sama'\"; opsi ini menyatakan \"'memerlukan' seharusnya 'membutuhkan' dan 'berlaku' seharusnya 'ber-laku'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"'mempraktekkan' dan 'kerjasama' — seharusnya 'mempraktikkan' dan 'kerja sama'\"; opsi ini menyatakan \"'prosedur' seharusnya 'prosedure' dan 'divisi' seharusnya 'difisi'\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 5
   },
@@ -5039,6 +7104,13 @@
       "Tidak ada kesalahan ejaan pada kedua kalimat tersebut"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Penulisan 'Olah raga' pada kalimat (1) seharusnya 'Olahraga' dan 'Sekedar' pada kalimat (2) seharusnya 'Sekadar'\"; opsi ini menyatakan \"Penulisan 'pagi' seharusnya 'pagi-pagi' dan 'sore' seharusnya 'sore-sore'\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Benar, karena \"sekadar\" adalah bentuk baku sesuai KBBI.",
+      C: "Salah, karena jawaban yang benar adalah \"Penulisan 'Olah raga' pada kalimat (1) seharusnya 'Olahraga' dan 'Sekedar' pada kalimat (2) seharusnya 'Sekadar'\"; opsi ini menyatakan \"Penulisan 'menyehatkan' seharusnya 'menyehat-kan' dan 'kesehatan' seharusnya 'kesehat-an'\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Salah, karena jawaban yang benar adalah \"Penulisan 'Olah raga' pada kalimat (1) seharusnya 'Olahraga' dan 'Sekedar' pada kalimat (2) seharusnya 'Sekadar'\"; opsi ini menyatakan \"Penulisan 'badan' seharusnya 'ba-dan' dan 'baik' seharusnya 'ba-ik'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Penulisan 'Olah raga' pada kalimat (1) seharusnya 'Olahraga' dan 'Sekedar' pada kalimat (2) seharusnya 'Sekadar'\"; opsi ini menyatakan \"Tidak ada kesalahan ejaan pada kedua kalimat tersebut\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 5
   },
@@ -5056,6 +7128,13 @@
       "Salah seluruhnya, karena candi itu tidak dikunjungi wisatawan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah, karena kesimpulan \"Benar seluruhnya, karena bacaan menyebut abad ke-9, UNESCO, dan ribuan wisatawan\" keliru: bacaan memang menyebut ketiganya, tetapi kesimpulan siswa salah sebagian — UNESCO hanya mengakui Borobudur sebagai warisan budaya dunia, bukan membangunnya.",
+      B: "Benar, pernyataan ini tepat: candi itu memang dibangun pada abad ke-9 dan dikunjungi ribuan wisatawan, tetapi UNESCO hanya mengakuinya sebagai warisan budaya dunia, bukan membangunnya.",
+      C: "Salah, karena kesimpulan \"Salah seluruhnya, karena candi itu bukan candi Buddha\" keliru: Borobudur memang candi Buddha terbesar di dunia; kesimpulan siswa hanya salah sebagian (soal UNESCO yang membangun).",
+      D: "Pernyataan ini tidak benar: candi itu memang dibangun pada abad ke-9 dan dikunjungi ribuan wisatawan, tetapi UNESCO hanya mengakuinya sebagai warisan budaya dunia, bukan membangunnya.",
+      E: "Salah, karena kesimpulan \"Salah seluruhnya, karena candi itu tidak dikunjungi wisatawan\" keliru: setiap tahun ribuan wisatawan dari berbagai negara datang melihat Borobudur; kesimpulan siswa hanya salah sebagian (soal UNESCO yang membangun)."
+    },
     image: null,
     boss: 5
   },
@@ -5073,6 +7152,13 @@
       "Tidak ada kesalahan ejaan pada kalimat tersebut"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Penulisan 'apotik' seharusnya 'apotek' dan frasa 'sangat mahal sekali' seharusnya 'sangat mahal' atau 'mahal sekali'\"; opsi ini menyatakan \"Penulisan 'Obat' seharusnya 'obat-obatan' dan 'rumah sakit' seharusnya 'rumahsakit'\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Penulisan 'apotik' seharusnya 'apotek' dan frasa 'sangat mahal sekali' seharusnya 'sangat mahal' atau 'mahal sekali'\"; opsi ini menyatakan \"Penulisan 'mahal' seharusnya 'ma-hal' dan 'dekat' seharusnya 'de-kat'\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Benar, karena \"apotek\" adalah bentuk baku sesuai KBBI.",
+      D: "Salah, karena jawaban yang benar adalah \"Penulisan 'apotik' seharusnya 'apotek' dan frasa 'sangat mahal sekali' seharusnya 'sangat mahal' atau 'mahal sekali'\"; opsi ini menyatakan \"Penulisan 'dibeli' seharusnya 'di-beli' dan 'harganya' seharusnya 'harga-nya'\", yang tidak sesuai dengan fakta tersebut.",
+      E: "Salah, karena jawaban yang benar adalah \"Penulisan 'apotik' seharusnya 'apotek' dan frasa 'sangat mahal sekali' seharusnya 'sangat mahal' atau 'mahal sekali'\"; opsi ini menyatakan \"Tidak ada kesalahan ejaan pada kalimat tersebut\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 5
   },
@@ -5090,6 +7176,13 @@
       "Bahasa Indonesia menjadi bahasa resmi Mahkamah Internasional"
     ],
     k: "A",
+    expOpts: {
+      A: "Benar, karena sikap tersebut — bahasa Indonesia diakui sebagai bahasa resmi forum internasional UNESCO, yang memperkuat kedudukannya sebagai bahasa negara yang digunakan dalam forum resmi internasional, tetapi tidak otomatis menjadi bahasa resmi seluruh organisasi internasional — merupakan wujud nilai yang ditanyakan soal.",
+      B: "Salah, karena \"Bahasa Indonesia menjadi bahasa resmi seluruh negara anggota PBB\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal.",
+      C: "Salah, karena \"Bahasa Indonesia menggantikan bahasa Inggris di UNESCO\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal.",
+      D: "Salah, karena \"Bahasa Indonesia wajib dipakai dalam semua sidang ASEAN\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal.",
+      E: "Salah, karena \"Bahasa Indonesia menjadi bahasa resmi Mahkamah Internasional\" tidak sesuai dengan fakta yang ditanyakan soal; merupakan wujud nilai yang ditanyakan soal."
+    },
     image: null,
     boss: 5
   },
@@ -5107,6 +7200,13 @@
       "Seperti misalnya kerja bakti gotong royong itu penting bagi persatuan warga."
     ],
     k: "D",
+    expOpts: {
+      A: "Salah, karena jawaban yang benar adalah \"Kerja bakti, misalnya membersihkan selokan bersama, memperkuat persatuan warga demi kepentingan bersama.\"; opsi ini menyatakan \"Seperti misalnya kerja bakti, gotong royong itu penting bagi persatuan warga dan demi untuk kepentingan bersama.\", yang tidak sesuai dengan fakta tersebut.",
+      B: "Salah, karena jawaban yang benar adalah \"Kerja bakti, misalnya membersihkan selokan bersama, memperkuat persatuan warga demi kepentingan bersama.\"; opsi ini menyatakan \"Seperti kerja bakti misalnya, gotong royong itu penting bagi persatuan warga dan demi untuk kepentingan bersama.\", yang tidak sesuai dengan fakta tersebut.",
+      C: "Salah, karena jawaban yang benar adalah \"Kerja bakti, misalnya membersihkan selokan bersama, memperkuat persatuan warga demi kepentingan bersama.\"; opsi ini menyatakan \"Misalnya seperti kerja bakti, gotong royong itu penting bagi persatuan warga.\", yang tidak sesuai dengan fakta tersebut.",
+      D: "Benar, karena sikap/pernyataan tersebut merupakan pengamalan Pancasila sila ke-3 (Persatuan Indonesia).",
+      E: "Salah, karena jawaban yang benar adalah \"Kerja bakti, misalnya membersihkan selokan bersama, memperkuat persatuan warga demi kepentingan bersama.\"; opsi ini menyatakan \"Seperti misalnya kerja bakti gotong royong itu penting bagi persatuan warga.\", yang tidak sesuai dengan fakta tersebut."
+    },
     image: null,
     boss: 5
   }

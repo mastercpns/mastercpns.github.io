@@ -1135,6 +1135,71 @@
     { key: 'profesionalisme', name: 'Profesionalisme', cat: 'Profesionalisme' },
     { key: 'anti-radikalisme', name: 'Anti Radikalisme', cat: 'Anti Radikalisme' }
   ];
+  /* ---------- Bank Soal Training (menu baru Bos 2026-12-01) ----------
+     Bank TERPISAH dari bank level 1.080 (training-questions.js): 1.701 soal
+     yang lolos validasi penuh dari 1.867 soal bersih gabungan (166 tidak
+     masuk — lihat bank-soal-training/LAPORAN-BANK-SOAL-TRAINING.md).
+     Struktur: cakupan (TWK/TIU/TKP) -> sub-materi (21, urutan resmi kisi)
+     -> latihan per sub-materi. KOREKSI Bos 2026-12-01: satu sesi berisi
+     SEMUA soal sub-materi itu, berapapun jumlahnya (Empat Konsensus 492,
+     Silogisme 254, dst.) — JANGAN dipatok 30 soal per sesi, tidak
+     dipotong, tidak diganjil-genapkan; soal diacak tiap sesi. Terbuka
+     untuk semua pengguna (trial + berbayar) — bukan seperti Ranking
+     yang dikunci untuk trial. TIDAK memberi gelar, TIDAK mengubah
+     progres level/bos, TIDAK mencatat typeBest (progress level).
+     Soal yang salah masuk bank Soal yang Salah dengan scope
+     TRAINING / TWK:TRAINING / TKP:TRAINING. */
+  var TRAINING_TRACKS = [
+    { key: 'TWK', name: 'TWK', label: 'Tes Wawasan Kebangsaan' },
+    { key: 'TIU', name: 'TIU', label: 'Tes Intelegensi Umum' },
+    { key: 'TKP', name: 'TKP', label: 'Tes Karakteristik Pribadi' }
+  ];
+  var TRAINING_SUBS = {
+    TWK: [
+      { key: 'nasionalisme', name: 'Nasionalisme', cat: 'Nasionalisme' },
+      { key: 'integritas', name: 'Integritas', cat: 'Integritas' },
+      { key: 'bela-negara', name: 'Bela Negara', cat: 'Bela Negara' },
+      { key: 'empat-konsensus', name: 'Empat Konsensus Kebangsaan', cat: 'Empat Konsensus Kebangsaan' },
+      { key: 'bahasa-indonesia', name: 'Bahasa Indonesia', cat: 'Bahasa Indonesia' }
+    ],
+    TIU: [
+      { key: 'silogisme', name: 'Silogisme', cat: 'Silogisme' },
+      { key: 'induktif', name: 'Penalaran Induktif', cat: 'Penalaran Induktif' },
+      { key: 'analitis', name: 'Analitis', cat: 'Analitis' },
+      { key: 'berhitung', name: 'Berhitung', cat: 'Berhitung' },
+      { key: 'deret', name: 'Deret Angka', cat: 'Deret Angka' },
+      { key: 'perbandingan', name: 'Perbandingan Kuantitatif', cat: 'Perbandingan Kuantitatif' },
+      { key: 'cerita', name: 'Soal Cerita', cat: 'Soal Cerita' },
+      { key: 'serial', name: 'Serial', cat: 'Serial' },
+      { key: 'analogi', name: 'Analogi Gambar', cat: 'Analogi Gambar' },
+      { key: 'matriks', name: 'Penalaran Matriks', cat: 'Penalaran Matriks' }
+    ],
+    TKP: [
+      { key: 'pelayanan-publik', name: 'Pelayanan Publik', cat: 'Pelayanan Publik' },
+      { key: 'jejaring-kerja', name: 'Jejaring Kerja', cat: 'Jejaring Kerja' },
+      { key: 'sosial-budaya', name: 'Sosial Budaya', cat: 'Sosial Budaya' },
+      { key: 'adaptasi-tik', name: 'Adaptasi TIK', cat: 'Adaptasi terhadap perkembangan teknologi informasi dan komunikasi' },
+      { key: 'profesionalisme', name: 'Profesionalisme', cat: 'Profesionalisme' },
+      { key: 'anti-radikalisme', name: 'Anti Radikalisme', cat: 'Anti Radikalisme' }
+    ]
+  };
+  function trainingScopeOf(track) { return track === 'TIU' ? 'TRAINING' : track + ':TRAINING'; }
+  function trainingQuestionsOf(track, cat) {
+    return trainingBank().filter(function (q) { return q.sec === track && q.cat === cat; });
+  }
+  /* Jatah GRATIS Bank Soal Training (Bos 2026-12-01, dikunci): user
+     gratis/trial hanya dapat 20% soal per sub-materi, minimal 2 soal,
+     maksimal 10 soal. Jatahnya = soal PERTAMA di file (tetap — bukan
+     acakan tiap sesi, supaya soal di luar jatah tidak bisa dibuka
+     dengan masuk ulang). Pengguna berbayar dapat SEMUA soal. */
+  function trainingFreeQuota(n) { return Math.min(10, Math.max(2, Math.round(n * 0.2))); }
+  function trainingFreeSet(track, cat) {
+    var pool = trainingQuestionsOf(track, cat);
+    return pool.slice(0, trainingFreeQuota(pool.length));
+  }
+  function trainingCountOf(track) {
+    return trainingBank().filter(function (q) { return q.sec === track; }).length;
+  }
   function trackOrderOf(track) {
     if (track === 'TWK') return TWK_ORDER;
     if (track === 'TKP') return TKP_ORDER;
@@ -1209,6 +1274,10 @@
      (opsional; tanpa tb hanya skor terbaik lama yang dipakai). */
   function bossUnlocked(best, questions, tb, track) {
     track = track || 'TIU';
+    /* OPSI 2 (Try Out 350, Bos 2026-12-01): lulus Try Out ≥350
+       membuka semua bos sekaligus (hanya berbayar — tryoutUnlocked
+       sudah menolak trial). */
+    if (tryoutUnlocked()) return true;
     return trackOrderOf(track).every(function (m) {
       return levelPerfect(m.key, questions, best, tb, track);
     });
@@ -1220,6 +1289,14 @@
   var BOSS_TITLES = { 1: 'Ahli TIU', 2: 'Spesialis TIU', 3: 'Pakar TIU', 4: 'Guru TIU', 5: 'Master TIU' };
   var BOSS_TITLES_TWK = { 1: 'Ahli TWK', 2: 'Spesialis TWK', 3: 'Pakar TWK', 4: 'Guru TWK', 5: 'Master TWK' };
   var BOSS_TITLES_TKP = { 1: 'Ahli TKP', 2: 'Spesialis TKP', 3: 'Pakar TKP', 4: 'Guru TKP', 5: 'Master TKP' };
+  /* Bingkai BERTINGKAT (Bos 2026-12-01, dikunci): dipakai koleksi gelar
+     di Profil DAN kotak tingkat/bos di menu Ujian — makin tinggi tingkat,
+     makin mewah (garis makin tebal, glow makin kuat, hiasan bertambah).
+     LEVEL_FRAME memetakan 10 tingkat ke 5 jenjang bingkai bos (2 tingkat
+     per jenjang): tingkat 1-2 perunggu, 3-4 perak, 5-6 emas, 7-8 zamrud,
+     9-10 safir. */
+  var BOSS_FRAME = { 1: 'frame-bronze', 2: 'frame-silver', 3: 'frame-gold', 4: 'frame-emerald', 5: 'frame-sapphire' };
+  var LEVEL_FRAME = { 1: 'frame-bronze', 2: 'frame-bronze', 3: 'frame-silver', 4: 'frame-silver', 5: 'frame-gold', 6: 'frame-gold', 7: 'frame-emerald', 8: 'frame-emerald', 9: 'frame-sapphire', 10: 'frame-sapphire' };
   function bossTitlesFor(track) {
     if (track === 'TWK') return BOSS_TITLES_TWK;
     if (track === 'TKP') return BOSS_TITLES_TKP;
@@ -1246,6 +1323,9 @@
      Bos N (N>1) butuh Bos N-1 sempurna (semua soal benar). bossScores: {tier: skor}. */
   function bossUnlockedTier(tier, best, bossScores, questions, tb, track) {
     track = track || 'TIU';
+    /* OPSI 2 (Try Out 350, Bos 2026-12-01): lulus Try Out ≥350
+       membuka semua bos sekaligus, tanpa menunggu rantai bos. */
+    if (tryoutUnlocked()) return true;
     if (tier === 1) return bossUnlocked(best, questions, tb, track);
     if (tier < 2 || tier > 5) return false;
     var prev = (bossScores || {})[tier - 1];
@@ -1302,17 +1382,92 @@
   var SKD_SECONDS = 100 * 60;
   var SKD_BEST_LS_KEY = 'tiu_skd_best_v1';
   var SKD_PG = { TWK: 65, TIU: 80, TKP: 166 };
-  function loadSkdBest() {
+  function loadSkdBest(pkg) {
+    pkg = pkg || 1;
     try {
-      var raw = localStorage.getItem(SKD_BEST_LS_KEY);
+      var raw = localStorage.getItem(SKD_BEST_KEY[pkg] || SKD_BEST_KEY[1]);
       if (raw) { var o = JSON.parse(raw); if (o && typeof o.total === 'number') return o; }
     } catch (e) { /* abaikan */ }
     return null;
   }
-  function saveSkdBest(b) {
-    try { localStorage.setItem(SKD_BEST_LS_KEY, JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
+  function saveSkdBest(pkg, b) {
+    if (typeof pkg === 'object') { b = pkg; pkg = 1; } // kompatibel pemanggilan lama saveSkdBest(obj)
+    try { localStorage.setItem(SKD_BEST_KEY[pkg] || SKD_BEST_KEY[1], JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
   }
-  function skdGold() { var b = loadSkdBest(); return !!(b && b.total >= 500); }
+  function loadSkdBestAll(pkg) {
+    pkg = pkg || 1;
+    try {
+      var raw = localStorage.getItem(SKD_BEST_ALL_KEY[pkg] || SKD_BEST_ALL_KEY[1]);
+      if (raw) { var o = JSON.parse(raw); if (o && typeof o.total === 'number') return o; }
+    } catch (e) { /* abaikan */ }
+    return null;
+  }
+  function saveSkdBestAll(pkg, b) {
+    try { localStorage.setItem(SKD_BEST_ALL_KEY[pkg] || SKD_BEST_ALL_KEY[1], JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
+  }
+  /* Rantai buka paket — BARU (Bos 2026-12-01 ~22:07–22:14 WIB, dikunci,
+     menggantikan rantai lama "sempurna 550"):
+     (1) GERBANG BOS: Simulasi SKD 1 baru terbuka setelah SEMUA bos
+     dikalahkan — Bos 1–5 di ketiga jalur (TWK, TIU, TKP), masing-masing
+     dengan nilai penuh (skor = maks set bos itu).
+     (2) RANTAI PAKET: Paket 2 terbuka bila Paket 1 nilai TERBAIK lintas
+     percobaan total minimal 325 DAN ketiga bagian lulus passing grade
+     (TWK ≥65, TIU ≥80, TKP ≥166); Paket 3 terbuka bila Paket 2 nilai
+     terbaik total minimal 350 DAN ketiga bagian lulus. Boleh mengulang
+     (bukan percobaan pertama — Bos mengoreksi sendiri 22:10 WIB).
+     (3) OPSI 2 (Try Out 350) tetap mem-bypass gerbang bos dan rantai.
+     Gerbang trial tetap di luar (render + startSimSKD menolak trial). */
+  function skdSectionsPassed(b) {
+    if (!b || typeof b.total !== 'number') return false;
+    if (typeof b.twk !== 'number' || typeof b.tiu !== 'number' || typeof b.tkp !== 'number') {
+      /* Migrasi best-all LAMA (tanpa skor per bagian): total 550 berarti
+         ketiga bagian pasti maksimal (150+175+225), jadi pasti lulus;
+         total 325–549 tanpa skor per bagian dianggap BELUM lulus —
+         pengguna bisa mengulang, nilai terbaik baru yang dipakai. */
+      return b.total >= 550;
+    }
+    return b.twk >= SKD_PG.TWK && b.tiu >= SKD_PG.TIU && b.tkp >= SKD_PG.TKP;
+  }
+  function allBossesBeaten() {
+    if (typeof state === 'undefined' || !state || !state.qbank) return false;
+    var tracks = ['TWK', 'TIU', 'TKP'];
+    for (var i = 0; i < tracks.length; i++) {
+      var track = tracks[i];
+      var tqs = trackQuestionsOf(track);
+      var scores = (state.boss && state.boss[track]) || {};
+      for (var tier = 1; tier <= 5; tier++) {
+        var max = bossQuestionsOf(tqs, tier).length * 5;
+        if (max <= 0 || (scores[tier] || 0) < max) return false;
+      }
+    }
+    return true;
+  }
+  var SKD_CHAIN_MIN = { 2: 325, 3: 350 };
+  function skdUnlocked(pkg) {
+    /* OPSI 2 (Try Out 350, Bos 2026-12-01): lulus Try Out ≥350
+       membuka ketiga paket sekaligus, tanpa menunggu gerbang bos dan
+       rantai paket. Gerbang trial tetap di luar. */
+    if (tryoutUnlocked()) return true;
+    if (!allBossesBeaten()) return false;
+    if (pkg <= 1) return true;
+    var prev = loadSkdBestAll(pkg - 1);
+    return !!(prev && prev.total >= SKD_CHAIN_MIN[pkg] && skdSectionsPassed(prev));
+  }
+  /* Alasan paket terkunci — ditampilkan di kartu dan saat kartu diklik
+     (Bos 2026-12-01 ~22:14: keterangan di bawah tiap ujian). */
+  function skdLockReason(pkg) {
+    if (tryoutUnlocked()) return '';
+    if (!allBossesBeaten()) return 'Kalahkan semua Bos dulu (Bos 1–5 di TWK, TIU, dan TKP).';
+    if (pkg === 2) return 'Butuh Simulasi SKD 1 total minimal 325 dan TWK ≥65, TIU ≥80, TKP ≥166 (nilai terbaik).';
+    if (pkg === 3) return 'Butuh Simulasi SKD 2 total minimal 350 dan TWK ≥65, TIU ≥80, TKP ≥166 (nilai terbaik).';
+    return '';
+  }
+  function skdGold() {
+    /* Bingkai emas logo Beranda: total TERBAIK (ujian pertama) >= 500
+       di paket SKD MANA PUN. (Dulu hanya Paket 1 — sebelum Paket 2/3
+       ada.) */
+    return [1, 2, 3].some(function (pkg) { var b = loadSkdBest(pkg); return !!(b && b.total >= 500); });
+  }
   /* ---------- TRY OUT Nasional (110 soal, 100 menit) ----------
      Cermin Simulasi SKD, set soal sendiri dari tryout-questions.js
      (TRYOUT_QUESTIONS). TIDAK DIKUNCI (keputusan Bos 2026-11-30):
@@ -1333,6 +1488,42 @@
   }
   function saveTryoutBest(b) {
     try { localStorage.setItem(TRYOUT_BEST_LS_KEY, JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
+  }
+  /* OPSI BUKA KUNCI 2 — TRY OUT 350 (Bos 2026-12-01 ~20:30 WIB, dikunci):
+     bila pengguna LULUS Try Out Nasional (ketiga bagian lolos passing
+     grade TWK ≥65, TIU ≥80, TKP ≥166) DAN total ≥350, SEMUA tingkat +
+     SEMUA bos di ketiga jalur + ketiga paket Simulasi SKD terbuka
+     sekaligus. Nilai yang dipakai = nilai TERBAIK lintas percobaan
+     (bukan hanya percobaan pertama — ranking tetap percobaan pertama
+     saja, itu tidak berubah, dan tiu_tryout_best_v1 di atas TIDAK
+     disentuh). Yang disimpan di sini hanya percobaan yang LULUS
+     (ketiga bagian lolos), dengan total tertinggi — jadi syarat
+     "lulus ≥350" cukup tercapai sekali, kapan pun.
+     KOREKSI Bos 2026-12-01 ~20:31: opsi ini HANYA untuk pengguna
+     BERBAYAR — trial/gratis tetap terkunci walau lulus Try Out ≥350
+     (Try Out memang terbuka untuk trial, tapi buka kuncinya tidak
+     berlaku untuk mereka; begitu masa trial habis semuanya terkunci
+     lagi seperti biasa). */
+  var TRYOUT_BEST_ALL_LS_KEY = 'tiu_tryout_best_all_v1';
+  var TRYOUT_UNLOCK_TOTAL = 350;
+  function loadTryoutBestAll() {
+    try {
+      var raw = localStorage.getItem(TRYOUT_BEST_ALL_LS_KEY);
+      if (raw) { var o = JSON.parse(raw); if (o && typeof o.total === 'number') return o; }
+    } catch (e) { /* abaikan */ }
+    return null;
+  }
+  function saveTryoutBestAll(b) {
+    try { localStorage.setItem(TRYOUT_BEST_ALL_LS_KEY, JSON.stringify(b || {})); } catch (e) { /* abaikan */ }
+  }
+  function tryoutUnlockQualifies(best) {
+    if (!best || typeof best.total !== 'number') return false;
+    return best.total >= TRYOUT_UNLOCK_TOTAL &&
+      (best.twk || 0) >= SKD_PG.TWK && (best.tiu || 0) >= SKD_PG.TIU && (best.tkp || 0) >= SKD_PG.TKP;
+  }
+  function tryoutUnlocked() {
+    if (isTrialUser()) return false;
+    return tryoutUnlockQualifies(loadTryoutBestAll());
   }
   /* ---------- Bingkai Bos 5 (keputusan Bos 2026-11-28, dikunci) ----------
      Gelar Master CPNS lewat Bos 5 (mengalahkan Bos 5 ketiga jalur
@@ -1372,20 +1563,81 @@
     } catch (e) { /* abaikan */ }
     return [];
   }
+  /* ---------- Simulasi SKD — 3 PAKET (keputusan Bos 2026-12-01, dikunci)
+     Paket 1 = skd-questions.js (SKD_QUESTIONS), Paket 2 = skd2-questions.js
+     (SKD2_QUESTIONS), Paket 3 = skd3-questions.js (SKD3_QUESTIONS).
+     Masing-masing 110 soal BARU (TWK 30 / TIU 35 / TKP 45), 100 menit,
+     skor Kepmen maks 550. Kesulitan BERTINGKAT: P2 lebih susah dari P1,
+     P3 paling susah. Urutan soal TETAP: diacak sekali saat paket dibuat
+     (seed deterministik tercatat di manifest) dan ditulis ke file —
+     file = urutan tampil; JANGAN diacak ulang per sesi (lihat
+     startSkdLike). Rantai buka (BARU, Bos 2026-12-01 ~22:07–22:14):
+     gerbang bos dulu (semua Bos 1–5 di TWK/TIU/TKP dikalahkan) untuk
+     membuka Paket 1; P2 bila P1 total minimal 325 DAN ketiga bagian
+     lulus passing grade; P3 bila P2 total minimal 350 DAN ketiga
+     bagian lulus — memakai skor TERBAIK lintas percobaan (best-all,
+     bukan hanya ujian pertama; boleh mengulang). Ketiga paket + ranking KHUSUS BERBAYAR:
+     user gratis/trial tidak bisa membuka. Gelar per paket (first
+     attempt; syarat lulus SEMUA bagian dulu TWK>=65, TIU>=80, TKP>=166,
+     total pas-pasan 311; baru total menentukan gelar):
+     P1 >=325 Master CPNS Pemula, P2 >=400 Master CPNS Madya,
+     P3 >=450 Master CPNS Utama. */
+  function skd2Bank() {
+    try {
+      if (typeof SKD2_QUESTIONS !== 'undefined') return SKD2_QUESTIONS;
+    } catch (e) { /* abaikan */ }
+    return [];
+  }
+  function skd3Bank() {
+    try {
+      if (typeof SKD3_QUESTIONS !== 'undefined') return SKD3_QUESTIONS;
+    } catch (e) { /* abaikan */ }
+    return [];
+  }
+  function skdBankFor(pkg) {
+    if (pkg === 2) return skd2Bank();
+    if (pkg === 3) return skd3Bank();
+    return skdBank();
+  }
+  function skdPkgName(pkg) { return 'Simulasi SKD ' + pkg; }
+  var SKD_TIER = {
+    1: { min: 325, title: 'Master CPNS Pemula' },
+    2: { min: 400, title: 'Master CPNS Madya' },
+    3: { min: 450, title: 'Master CPNS Utama' }
+  };
+  var SKD_BEST_KEY = { 1: 'tiu_skd_best_v1', 2: 'tiu_skd2_best_v1', 3: 'tiu_skd3_best_v1' };
+  var SKD_PENDING_KEY = { 1: 'tiu_skd_pending_v1', 2: 'tiu_skd2_pending_v1', 3: 'tiu_skd3_pending_v1' };
+  /* Skor terbaik LINTAS percobaan (termasuk ulangan) — HANYA untuk rantai
+     buka paket berikutnya. Nilai/gelar/ranking tetap memakai ujian
+     PERTAMA (loadSkdBest). */
+  var SKD_BEST_ALL_KEY = { 1: 'tiu_skd_best_all_v1', 2: 'tiu_skd2_best_all_v1', 3: 'tiu_skd3_best_all_v1' };
+  function skdPkgOf(exam) { return (exam && exam.skdPkg) || 1; }
+  /* Bank Soal Training (menu baru Bos 2026-12-01): bank TERPISAH dari bank
+     level 1.080 — training-questions.js, 1.701 soal yang lolos validasi
+     penuh dari 1.867 soal bersih gabungan. [] bila file belum dimuat. */
+  function trainingBank() {
+    try {
+      if (typeof TRAINING_QUESTIONS !== 'undefined') return TRAINING_QUESTIONS;
+    } catch (e) { /* abaikan */ }
+    return [];
+  }
   /* ---------- Pengacakan urutan soal per peserta — SKD + Try Out
-     (keputusan Bos 2026-11-30, dikunci): berlaku untuk Simulasi SKD
-     DAN Try Out Nasional. Soal diacak DI DALAM tiap cakupan (TWK
-     sesama TWK, TIU sesama TIU, TKP sesama TKP); urutan cakupan
-     TETAP TWK -> TIU -> TKP (seperti ujian asli). Pilihan jawaban
-     (A-E) TIDAK diacak. Pengacakan dibuat SEKALI saat ujian dimulai
-     (seed = hash email peserta + waktu mulai) dan urutannya disimpan
-     di localStorage untuk attempt itu, supaya Prev/Next, Grid/LJK,
-     dan pindah soal TIDAK PERNAH mengacak ulang. Jawaban dipetakan
-     berdasarkan ID soal (bukan posisi), jadi nilai, passing grade,
-     first-attempt-only, gelar Master CPNS, bank Soal yang Salah, dan
-     pengiriman skor/ranking TIDAK berubah. Sesi perbaikan ("Lihat
-     Soal yang Salah") TIDAK diacak — ia memakai urutan bank soal
-     yang salah itu sendiri. */
+     TRY OUT Nasional (keputusan Bos 2026-11-30, dikunci): soal diacak
+     DI DALAM tiap cakupan (TWK sesama TWK, TIU sesama TIU, TKP sesama
+     TKP); urutan cakupan TETAP TWK -> TIU -> TKP (seperti ujian asli).
+     Pilihan jawaban (A-E) TIDAK diacak. Pengacakan dibuat SEKALI saat
+     ujian dimulai (seed = hash email peserta + waktu mulai) dan
+     urutannya disimpan di localStorage untuk attempt itu, supaya
+     Prev/Next, Grid/LJK, dan pindah soal TIDAK PERNAH mengacak ulang.
+     SIMULASI SKD — BERUBAH (keputusan Bos 2026-12-01 ~18:45 WIB,
+     dikunci): urutan soal diacak SEKALI saat paket dibuat dan TETAP
+     (file paket = urutan tampil); keluar-masuk tidak berubah. Kode
+     lama (seed waktu mulai) SUDAH diganti di startSkdLike — Paket 1
+     ikut diperbaiki. Jawaban dipetakan berdasarkan ID soal (bukan
+     posisi), jadi nilai, passing grade, first-attempt-only, gelar,
+     bank Soal yang Salah, dan pengiriman skor/ranking TIDAK berubah.
+     Sesi perbaikan ("Lihat Soal yang Salah") TIDAK diacak — ia memakai
+     urutan bank soal yang salah itu sendiri. */
   var SKD_ORDER_LS_KEY = 'tiu_skd_order_v1';
   var TRYOUT_ORDER_LS_KEY = 'tiu_tryout_order_v1';
   function examHashSeed(str) {
@@ -1425,17 +1677,27 @@
     try { localStorage.removeItem(examOrderKey(origin)); } catch (e) { /* abaikan */ }
   }
   function startSkdLike(bank, origin, extra) {
-    /* Satu pintu masuk ujian SKD-like (SKD + Try Out): acak per
-       cakupan, simpan urutan attempt ini, lalu mulai sesi dengan set
-       yang sudah diacak (set DAN fullSet sama-sama teracak — penilaian
-       memakai ID soal, jadi hasilnya identik dengan urutan bank). */
+    /* Satu pintu masuk ujian SKD-like (SKD + Try Out).
+       SIMULASI SKD (origin 'skd') — URUTAN TETAP (Bos 2026-12-01,
+       dikunci): urutan soal di file paket = urutan tampil; JANGAN
+       diacak ulang per sesi. File paket 1/2/3 sudah diacak sekali
+       saat dibuat (di dalam tiap cakupan; cakupan tetap TWK->TIU->TKP).
+       Keluar lalu masuk lagi urutannya sama persis.
+       TRY OUT (origin 'tryout') — tetap seperti sebelumnya: acak per
+       cakupan sekali saat ujian dimulai (seed = hash email + waktu
+       mulai), urutan disimpan di localStorage untuk attempt itu. */
+    if (origin === 'skd') {
+      var qs = bank.slice();
+      startSession(qs, qs, 'exam', origin, extra);
+      return;
+    }
     var email = (typeof Auth !== 'undefined' && Auth.session && Auth.session.email) ? Auth.session.email : '';
     var startedAt = Date.now();
     var seed = examHashSeed(email + '|' + startedAt);
     var order = shuffleSkdLikeOrder(bank, seed);
     saveExamOrder(origin, { seed: seed, startedAt: startedAt, email: email, order: order });
-    var qs = buildShuffledSet(bank, order);
-    startSession(qs, qs, 'exam', origin, extra);
+    var qs2 = buildShuffledSet(bank, order);
+    startSession(qs2, qs2, 'exam', origin, extra);
   }
   /* ---------- Ranking SKD (server-side) ----------
      Nilai dikirim ke server setelah simulasi selesai; server yang
@@ -1457,49 +1719,57 @@
     if (at <= 0) return '***';
     return e.charAt(0) + '***@' + e.slice(at + 1);
   }
-  function skdLoadPending() {
+  function skdLoadPending(pkg) {
+    pkg = pkg || 1;
     try {
-      var raw = localStorage.getItem(SKD_PENDING_LS_KEY);
+      var raw = localStorage.getItem(SKD_PENDING_KEY[pkg] || SKD_PENDING_KEY[1]);
       if (raw) { var o = JSON.parse(raw); if (o && typeof o === 'object') return o; }
     } catch (e) { /* abaikan */ }
     return null;
   }
-  function skdSavePending(answers) {
+  function skdSavePending(pkg, answers) {
+    if (typeof pkg === 'object') { answers = pkg; pkg = 1; } // kompatibel pemanggilan lama
+    pkg = pkg || 1;
     /* Hanya jawaban ujian PERTAMA yang boleh tertunda; jangan timpa
        jawaban pertama yang sedang menunggu dikirim. */
     try {
-      if (localStorage.getItem(SKD_PENDING_LS_KEY)) return;
-      localStorage.setItem(SKD_PENDING_LS_KEY, JSON.stringify(answers || {}));
+      if (localStorage.getItem(SKD_PENDING_KEY[pkg] || SKD_PENDING_KEY[1])) return;
+      localStorage.setItem(SKD_PENDING_KEY[pkg] || SKD_PENDING_KEY[1], JSON.stringify(answers || {}));
     } catch (e) { /* abaikan */ }
   }
-  function skdClearPending() {
-    try { localStorage.removeItem(SKD_PENDING_LS_KEY); } catch (e) { /* abaikan */ }
+  function skdClearPending(pkg) {
+    pkg = pkg || 1;
+    try { localStorage.removeItem(SKD_PENDING_KEY[pkg] || SKD_PENDING_KEY[1]); } catch (e) { /* abaikan */ }
   }
-  function mcSubmitSkd(answers) {
+  function skdSubmitEndpoint(pkg) { return pkg > 1 ? '/api/skd' + pkg + '/submit' : '/api/skd/submit'; }
+  function skdRankingEndpoint(pkg) { return pkg > 1 ? '/api/skd' + pkg + '/ranking' : '/api/skd/ranking'; }
+  function mcSubmitSkd(pkg, answers) {
+    if (typeof pkg === 'object') { answers = pkg; pkg = 1; } // kompatibel pemanggilan lama
+    pkg = pkg || 1;
     var note = $('skd-submit-note');
     function setNote(t) { if (note) note.textContent = t; }
     if (!Auth.session || !Auth.session.token) {
-      setNote('Login diperlukan untuk mengirim nilai ke Ranking SKD.');
+      setNote('Login diperlukan untuk mengirim nilai ke Ranking SKD' + (' ' + pkg) + '.');
       return;
     }
     if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-      skdSavePending(answers);
-      setNote('Kamu sedang offline \u2014 nilai belum terkirim ke Ranking SKD. Buka Ranking SKD saat online untuk mengirimnya.');
+      skdSavePending(pkg, answers);
+      setNote('Kamu sedang offline \u2014 nilai belum terkirim ke Ranking SKD' + (' ' + pkg) + '. Buka Ranking SKD' + (' ' + pkg) + ' saat online untuk mengirimnya.');
       return;
     }
-    mcApi('/api/skd/submit', 'POST', { token: Auth.session.token, answers: answers || {} }).then(function (d) {
-      skdClearPending();
-      setNote('Nilai terkirim ke Ranking SKD. Lihat peringkatmu di menu Ujian.');
+    mcApi(skdSubmitEndpoint(pkg), 'POST', { token: Auth.session.token, answers: answers || {} }).then(function (d) {
+      skdClearPending(pkg);
+      setNote('Nilai terkirim ke Ranking SKD' + (' ' + pkg) + '. Lihat peringkatmu di menu Ujian.');
     }).catch(function (err) {
       if (err && err.code === 'SESI_TIDAK_VALID') {
-        skdClearPending();
-        setNote('Sesi berakhir \u2014 login ulang untuk mengirim nilai ke Ranking SKD.');
+        skdClearPending(pkg);
+        setNote('Sesi berakhir \u2014 login ulang untuk mengirim nilai ke Ranking SKD' + (' ' + pkg) + '.');
       } else if (err && err.code === 'NETWORK') {
-        skdSavePending(answers);
-        setNote('Tidak dapat terhubung ke server ranking \u2014 nilai belum terkirim. Buka Ranking SKD saat online untuk mengirimnya.');
+        skdSavePending(pkg, answers);
+        setNote('Tidak dapat terhubung ke server ranking \u2014 nilai belum terkirim. Buka Ranking SKD' + (' ' + pkg) + ' saat online untuk mengirimnya.');
       } else {
-        skdSavePending(answers);
-        setNote('Ranking SKD belum tersedia \u2014 nilai akan dikirim saat kamu membuka Ranking SKD.');
+        skdSavePending(pkg, answers);
+        setNote('Ranking SKD' + (' ' + pkg) + ' belum tersedia \u2014 nilai akan dikirim saat kamu membuka Ranking SKD' + (' ' + pkg) + '.');
       }
     });
   }
@@ -1545,24 +1815,33 @@
      trial aktif — hanya trial HABIS yang ditolak).
      Akun berbayar membuka ranking seperti biasa, tanpa label/gembok. */
   function isTrialUser() { return !!(Auth.session && Auth.session.trial); }
-  var rankingLockedKind = 'skd'; // 'skd' | 'tryout'
+  var rankingLockedKind = 'skd'; // 'skd' | 'skd2' | 'skd3' | 'tryout'
   var rankingLockedReturn = 'mastery'; // layar kembali dari layar terkunci
   function showRankingLocked(kind, ret) {
-    rankingLockedKind = kind === 'tryout' ? 'tryout' : 'skd';
+    rankingLockedKind = (kind === 'tryout' || kind === 'skd2' || kind === 'skd3') ? kind : 'skd';
     rankingLockedReturn = ret || 'mastery';
     var t = $('ranking-locked-text');
-    if (t) t.textContent = (rankingLockedKind === 'tryout' ? 'Ranking Try Out' : 'Ranking SKD') +
+    if (t) t.textContent = (rankingLockedKind === 'tryout' ? 'Ranking Try Out' : 'Ranking SKD ' + (rankingLockedKind === 'skd' ? '1' : rankingLockedKind.slice(3))) +
       ' hanya bisa dilihat oleh pengguna berbayar (Rp59.000 sekali bayar untuk selamanya). Akun trial gratis 1 hari tetap bisa mengerjakan ujian — dan skormu tetap tercatat serta dihitung dalam peringkat nasional — tapi daftar peringkatnya baru bisa dilihat setelah kamu beralih ke akun berbayar.';
     showScreen('ranking-locked');
   }
-  function loadSkdRanking() {
+  /* Ranking SKD per paket (Bos 2026-12-01, dikunci): tiap paket punya
+     ranking SENDIRI (Ranking SKD 1/2/3, tidak digabung). pkg 1 memakai
+     layar + endpoint lama (/api/skd/ranking); pkg 2/3 memakai layar
+     ranking-skd2/ranking-skd3 + endpoint /api/skd2/ranking,
+     /api/skd3/ranking. Aturan lama berlaku per paket: hanya ujian
+     PERTAMA masuk ranking; trial tidak bisa melihat (layar terkunci). */
+  function loadSkdRanking(pkg) {
+    pkg = pkg || 1;
+    var suffix = pkg > 1 ? '-skd' + pkg : '';
+    var label = 'Ranking SKD' + (' ' + pkg);
     /* Trial: jangan muat daftar — tampilkan layar terkunci. Nilai yang
        tertunda TETAP dikirim dulu (skor trial tetap tercatat dan dihitung
        dalam peringkat), tanpa memuat daftar peringkatnya. */
-    if (isTrialUser()) { flushSkdPending(); showRankingLocked('skd', skdRankingReturn); return; }
-    var list = $('ranking-list');
-    var totalEl = $('ranking-total');
-    var note = $('ranking-note');
+    if (isTrialUser()) { flushSkdPending(pkg); showRankingLocked(pkg > 1 ? 'skd' + pkg : 'skd', skdRankingReturn); return; }
+    var list = $('ranking' + suffix + '-list');
+    var totalEl = $('ranking' + suffix + '-total');
+    var note = $('ranking' + suffix + '-note');
     if (!list) return;
     function setNote(t) {
       if (!note) return;
@@ -1573,9 +1852,9 @@
     if (totalEl) totalEl.textContent = '';
     setNote('');
     function fetchRanking() {
-      return mcApi('/api/skd/ranking', 'GET').then(function (d) {
+      return mcApi(skdRankingEndpoint(pkg), 'GET').then(function (d) {
         var rows = d.ranking || [];
-        if (totalEl) totalEl.textContent = d.total + ' peserta sudah mengikuti Simulasi SKD';
+        if (totalEl) totalEl.textContent = d.total + ' peserta sudah mengikuti ' + skdPkgName(pkg);
         list.innerHTML = '';
         if (rows.length === 0) {
           list.innerHTML = '<p class="muted">Belum ada peserta ranking. Jadilah yang pertama!</p>';
@@ -1601,21 +1880,21 @@
     }
     function failNote(err) {
       if (err && err.code === 'NETWORK') setNote('Ranking butuh internet. Periksa koneksimu lalu tekan Muat Ulang Ranking.');
-      else setNote('Ranking SKD belum tersedia di server. Coba lagi nanti.');
+      else setNote(label + ' belum tersedia di server. Coba lagi nanti.');
       list.innerHTML = '';
       /* Jujur: jumlah peserta nasional tidak diketahui saat offline —
          jangan tampilkan angka atau kosong tanpa keterangan. */
       if (totalEl) totalEl.textContent = 'Jumlah peserta nasional belum dapat dimuat — perlu internet.';
     }
     // Kirim dulu nilai yang tertunda (bila ada), baru muat ranking.
-    var pending = skdLoadPending();
+    var pending = skdLoadPending(pkg);
     var online = typeof navigator === 'undefined' || navigator.onLine !== false;
     if (pending && Auth.session && Auth.session.token && online) {
-      mcApi('/api/skd/submit', 'POST', { token: Auth.session.token, answers: pending }).then(function () {
-        skdClearPending();
+      mcApi(skdSubmitEndpoint(pkg), 'POST', { token: Auth.session.token, answers: pending }).then(function () {
+        skdClearPending(pkg);
         return fetchRanking();
       }).catch(function (err) {
-        if (err && err.code === 'SESI_TIDAK_VALID') skdClearPending();
+        if (err && err.code === 'SESI_TIDAK_VALID') skdClearPending(pkg);
         return fetchRanking();
       }).catch(failNote);
     } else {
@@ -1628,14 +1907,15 @@
      daftar peringkatnya terkunci. (Didefinisikan di sini, sesudah
      loadSkdRanking, supaya irisan statis mcSubmitTryout→loadSkdRanking
      di QA Fase 2 tetap bebas '/api/skd/'.) */
-  function flushSkdPending() {
-    var pending = skdLoadPending();
+  function flushSkdPending(pkg) {
+    pkg = pkg || 1;
+    var pending = skdLoadPending(pkg);
     var online = typeof navigator === 'undefined' || navigator.onLine !== false;
     if (pending && Auth.session && Auth.session.token && online) {
-      mcApi('/api/skd/submit', 'POST', { token: Auth.session.token, answers: pending }).then(function () {
-        skdClearPending();
+      mcApi(skdSubmitEndpoint(pkg), 'POST', { token: Auth.session.token, answers: pending }).then(function () {
+        skdClearPending(pkg);
       }).catch(function (err) {
-        if (err && err.code === 'SESI_TIDAK_VALID') skdClearPending();
+        if (err && err.code === 'SESI_TIDAK_VALID') skdClearPending(pkg);
       });
     }
   }
@@ -1869,6 +2149,9 @@
      (agregat per jenis atau skor terbaik lama — lihat levelPerfect). */
   function masteryUnlocked(best, idx, questions, tb, track) {
     track = track || 'TIU';
+    /* OPSI 2 (Try Out 350, Bos 2026-12-01): lulus Try Out ≥350
+       membuka semua tingkat sekaligus (hanya berbayar). */
+    if (tryoutUnlocked()) return true;
     if (idx === 0) return true;
     var prev = trackOrderOf(track)[idx - 1].key;
     return levelPerfect(prev, questions, best, tb, track);
@@ -2160,7 +2443,10 @@
       trackBank: trackBank, gradeSkd: gradeSkd, SKD_SECONDS: SKD_SECONDS, SKD_PG: SKD_PG,
       TRYOUT_SECONDS: TRYOUT_SECONDS, examHashSeed: examHashSeed,
       shuffleSkdLikeOrder: shuffleSkdLikeOrder, buildShuffledSet: buildShuffledSet,
-      WRONG_LS_KEY: WRONG_LS_KEY, TYPEBEST_LS_KEY: TYPEBEST_LS_KEY };
+      WRONG_LS_KEY: WRONG_LS_KEY, TYPEBEST_LS_KEY: TYPEBEST_LS_KEY,
+      tryoutUnlockQualifies: tryoutUnlockQualifies, tryoutUnlocked: tryoutUnlocked,
+      loadTryoutBestAll: loadTryoutBestAll, saveTryoutBestAll: saveTryoutBestAll,
+      TRYOUT_UNLOCK_TOTAL: TRYOUT_UNLOCK_TOTAL, TRYOUT_BEST_ALL_LS_KEY: TRYOUT_BEST_ALL_LS_KEY };
   }
 
   /* ---------- State ---------- */
@@ -2217,13 +2503,18 @@
   }
   function historyGroupName(level) {
     if (!level) return 'Lainnya';
-    if (level === 'SKD') return 'Simulasi SKD (110 soal)';
+    if (level === 'SKD') return 'Simulasi SKD 1 (110 soal)';
+    if (level === 'SKD2') return 'Simulasi SKD 2 (110 soal)';
+    if (level === 'SKD3') return 'Simulasi SKD 3 (110 soal)';
     var track = 'TIU', key = level;
     var parts = String(level).split(':');
     if (parts.length > 1 && TRACK_ORDER.indexOf(parts[0]) !== -1) { track = parts[0]; key = parts.slice(1).join(':'); }
     if (key === 'BOS') return track + ' · BOS — 5 Level Bos';
     if (key === 'latihan') return track + ' · Latihan per jenis soal';
     if (key === 'simulasi') return track + ' · Simulasi CAT';
+    /* Bank Soal Training (2026-12-01): scope TRAINING / TWK:TRAINING /
+       TKP:TRAINING — tampil dengan nama itu di Riwayat Latihan. */
+    if (key === 'TRAINING') return 'Bank Soal Training · ' + track;
     var order = trackOrderOf(track);
     var m = order.filter(function (x) { return x.key === key; })[0];
     if (m) return track + ' · Tingkat ' + (order.indexOf(m) + 1) + ' · ' + m.name;
@@ -2247,6 +2538,8 @@
       order.push(tr === 'TIU' ? 'simulasi' : tr + ':simulasi');
     });
     order.push('SKD');
+    order.push('SKD2');
+    order.push('SKD3');
     order.push('');
     order.forEach(function (lv) {
       var items = h.filter(function (e) { return (e.level || '') === lv; });
@@ -2324,8 +2617,15 @@
       scopes.push({ key: tr === 'TIU' ? 'latihan' : tr + ':latihan', name: tr + ' · Latihan per jenis soal' });
       scopes.push({ key: tr === 'TIU' ? 'simulasi' : tr + ':simulasi', name: tr + ' · Simulasi CAT ' + tr });
     });
-    scopes.push({ key: 'SKD', name: 'Simulasi SKD (110 soal)' });
+    scopes.push({ key: 'SKD', name: 'Simulasi SKD 1 (110 soal)' });
+    scopes.push({ key: 'SKD2', name: 'Simulasi SKD 2 (110 soal)' });
+    scopes.push({ key: 'SKD3', name: 'Simulasi SKD 3 (110 soal)' });
     scopes.push({ key: 'TRYOUT', name: 'Try Out Nasional (110 soal)' });
+    /* Bank Soal Training (2026-12-01): soal yang salah dari latihan
+       training masuk dengan scope sendiri, per cakupan. */
+    scopes.push({ key: 'TRAINING', name: 'Bank Soal Training · TIU' });
+    scopes.push({ key: 'TWK:TRAINING', name: 'Bank Soal Training · TWK' });
+    scopes.push({ key: 'TKP:TRAINING', name: 'Bank Soal Training · TKP' });
     scopes.forEach(function (s) {
       var ids = wb[s.key] || [];
       if (ids.length === 0) return;
@@ -2356,7 +2656,16 @@
     if (scope === 'SKD') {
       var skdQs = skdBank().filter(function (q) { return ids.indexOf(q.id) !== -1; });
       if (skdQs.length === 0) return;
-      startSession(skdQs, skdQs, 'repair', 'skd', { track: 'TIU' });
+      startSession(skdQs, skdQs, 'repair', 'skd', { track: 'TIU', skdPkg: 1 });
+      return;
+    }
+    /* Simulasi SKD Paket 2 / 3: bank sendiri (id 1-110 bertabrakan antar
+       paket, seperti Try Out) — scope terpisah SKD2 / SKD3. */
+    if (scope === 'SKD2' || scope === 'SKD3') {
+      var pkg = scope === 'SKD2' ? 2 : 3;
+      var skdPQ = skdBankFor(pkg).filter(function (q) { return ids.indexOf(q.id) !== -1; });
+      if (skdPQ.length === 0) return;
+      startSession(skdPQ, skdPQ, 'repair', 'skd', { track: 'SKD', skdPkg: pkg });
       return;
     }
     /* Try Out Nasional: soalnya dari bank Try Out sendiri (nomor
@@ -2366,6 +2675,16 @@
       var toQs = tryoutBank().filter(function (q) { return ids.indexOf(q.id) !== -1; });
       if (toQs.length === 0) return;
       startSession(toQs, toQs, 'repair', 'tryout', { track: 'TRYOUT' });
+      return;
+    }
+    /* Bank Soal Training: soalnya dari bank training sendiri (id 1-1588),
+       bukan dari bank level TIU/TWK/TKP. Perbaikan memakai sesi repair
+       asal training supaya dinilai dengan gradeFor jalur itu. */
+    if (scope === 'TRAINING' || scope === 'TWK:TRAINING' || scope === 'TKP:TRAINING') {
+      var trk = scope === 'TRAINING' ? 'TIU' : scope.split(':')[0];
+      var tQs = trainingBank().filter(function (q) { return q.sec === trk && ids.indexOf(q.id) !== -1; });
+      if (tQs.length === 0) return;
+      startSession(tQs, tQs, 'repair', 'training', { track: trk });
       return;
     }
     var bank = trackQuestionsOf(track);
@@ -2434,7 +2753,9 @@
     if (name === 'profile') renderProfile();
     if (name === 'mastery') renderMasteryList();
     if (name === 'guide') { showGuidePicker(); }
-    if (name === 'ranking') loadSkdRanking();
+    if (name === 'ranking') loadSkdRanking(1);
+    if (name === 'ranking-skd2') loadSkdRanking(2);
+    if (name === 'ranking-skd3') loadSkdRanking(3);
     if (name === 'ranking-tryout') loadTryoutRanking();
     if (name === 'wrongbank') renderWrongBank();
     if (name === 'riwayat') renderHistory();
@@ -3114,15 +3435,38 @@
       var earned = {};
       state.titles.forEach(function (t) { earned[t.title] = t; });
       var html = '';
+      /* Bingkai koleksi gelar di Profil (Bos 2026-12-01, dikunci):
+         bingkai BERTINGKAT — makin tinggi tingkatannya, makin mewah
+         (garis makin tebal, glow makin kuat, hiasan bertambah: B3/B4
+         bintang, B5 berlian; SKD: Pemula polos, Madya garis ganda +
+         bintang, Utama mahkota + glow kuat, Master CPNS paling wow).
+         Yang belum diraih tetap menampilkan jenjangnya, tapi redup
+         + gembok (CSS .title-item:not(.earned)). BOSS_FRAME dipakai
+         bersama menu Ujian (lihat LEVEL_FRAME di atas). */
       TRACK_ORDER.forEach(function (tr) {
         for (var tier = 1; tier <= 5; tier++) {
           var nm = bossTitleFor(tr, tier);
           var got = earned[nm];
-          html += '<li class="title-item' + (got ? ' earned' : '') + '"><span class="title-ico">' + (got ? '&#10003;' : '&#128274;') + '</span><span class="title-tx"><b>' + esc(nm) + '</b><small>' + (got ? 'Diraih ' + new Date(got.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Kalahkan Bos ' + tier + ' ' + tr + ' dengan nilai sempurna') + '</small></span></li>';
+          html += '<li class="title-item ' + BOSS_FRAME[tier] + (got ? ' earned' : '') + '"><span class="title-ico">' + (got ? '&#10003;' : '&#128274;') + '</span><span class="title-tx"><b>' + esc(nm) + '</b><small>' + (got ? 'Diraih ' + new Date(got.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Kalahkan Bos ' + tier + ' ' + tr + ' dengan nilai sempurna') + '</small></span><span class="title-pin">' + tier + '</span></li>';
         }
       });
+      /* Gelar tingkat SKD — di bawah gelar bos, sebelum Master CPNS. */
+      [1, 2, 3].forEach(function (pkg) {
+        var st = SKD_TIER[pkg];
+        var got = earned[st.title];
+        var ico = got ? (pkg === 1 ? '&#10003;' : pkg === 2 ? '&#11088;' : '&#128081;') : '&#128274;';
+        html += '<li class="title-item frame-skd' + pkg + (got ? ' earned' : '') + '"><span class="title-ico">' + ico + '</span><span class="title-tx"><b>' + esc(st.title) + '</b><small>' + (got ? 'Diraih ' + new Date(got.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Lulus Simulasi SKD Paket ' + pkg + ' (ketiga passing grade) dengan total \u2265 ' + st.min) + '</small></span><span class="title-pin">' + ['I', 'II', 'III'][pkg - 1] + '</span></li>';
+      });
       var mc = earned['Master CPNS'];
-      html += '<li class="title-item master' + (mc ? ' earned' : '') + '"><span class="title-ico">' + (mc ? '&#127942;' : '&#128274;') + '</span><span class="title-tx"><b>Master CPNS</b><small>' + (mc ? 'Diraih ' + new Date(mc.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Kalahkan Bos 5 ketiga jalur, atau lulus Simulasi SKD (ketiga passing grade) / total \u2265 500') + '</small></span></li>';
+      /* Bingkai Master CPNS memakai yang SUDAH ADA: gold-frame bila via
+         SKD >= 500, boss-frame bila via Bos 5 — paling wow di koleksi.
+         (Aturan lama "bila LULUS" sudah dihapus Bos 2026-12-01;
+         teks usang "atau lulus Simulasi SKD" di bawah ini juga diperbaiki.) */
+      /* Bila belum diraih, tampilkan bingkai emas (redup) supaya latar
+         emasnya kelihatan — Bos 2026-12-01: latar jangan menyatu dengan
+         halaman seperti transparan. */
+      var mcFrame = mc ? homeFrame() : 'gold';
+      html += '<li class="title-item master' + (mc ? ' earned' : '') + (mcFrame === 'gold' ? ' gold-frame' : mcFrame === 'boss' ? ' boss-frame' : '') + '"><span class="title-ico">' + (mc ? '&#127942;' : '&#128274;') + '</span><span class="title-tx"><b>Master CPNS</b><small>' + (mc ? 'Diraih ' + new Date(mc.t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Kalahkan Bos 5 ketiga jalur, atau total Simulasi SKD \u2265 500') + '</small></span><span class="title-pin">&#128081;</span></li>';
       list.innerHTML = html;
       var emp = $('profile-titles-empty');
       if (emp) emp.style.display = state.titles.length ? 'none' : 'block';
@@ -3134,6 +3478,8 @@
   function renderMasteryList() {
     var box = $('mastery-list');
     box.innerHTML = '';
+    var mpEl = $('mastery-progress');
+    if (mpEl) mpEl.style.display = '';
     var trackBack = $('btn-mastery-track-back');
     /* Pemilih menu: kartu berlapis (TWK / TIU / TKP / Ujian Simulasi SKD),
        lalu Riwayat Latihan dan Soal yang Salah. TWK, TIU dan TKP punya
@@ -3141,14 +3487,20 @@
        Ujian Simulasi SKD berisi Simulasi SKD dan Ranking SKD. */
     if (!state.trackSel) {
       if (trackBack) trackBack.style.display = 'none';
-      $('mastery-progress').textContent = 'Pilih satu menu — TWK, TIU, TKP, Ujian Simulasi SKD, atau TRY OUT Nasional. Tiap jalur punya tingkat, bos, dan simulasi sendiri; Ujian Simulasi SKD berisi Simulasi SKD 110 soal dan Ranking SKD; TRY OUT Nasional berisi Try Out 110 soal dan Ranking Try Out.';
-      /* URUTAN BARU menu Ujian (dikunci Bos 2026-11-30, "Iya tata ulang"):
-         TWK, TIU, TKP, Ujian Simulasi SKD, TRY OUT Nasional, Riwayat
-         Latihan, Soal yang Salah (PALING TERAKHIR). Menggantikan aturan
-         2026-11-28 yang menaruh Soal yang Salah & Riwayat paling atas.
-         TRY OUT Nasional ditambah 2026-11-30 tepat di bawah kartu SKD.
-         Hanya urutan tampilan kartu; aturan main dan urutan soal SKD
-         TIDAK berubah. */
+      /* Teks pengantar "Pilih satu menu ..." DIHAPUS (Bos 2026-12-01 ~21:00):
+         terlalu ramai di atas menu Ujian. Elemen disembunyikan di menu
+         utama; di submenu teks kontekstualnya tetap tampil (display
+         direset di awal renderMasteryList). Keterangan merah 2 opsi
+         buka kunci (unlock-note) TIDAK dihapus — itu elemen terpisah. */
+      $('mastery-progress').style.display = 'none';
+      /* URUTAN BARU menu Ujian (dikunci Bos 2026-11-30, "Iya tata ulang",
+         ditambah Bank Soal Training paling atas oleh Bos 2026-12-01):
+         Bank Soal Training, TWK, TIU, TKP, Ujian Simulasi SKD,
+         TRY OUT Nasional, Riwayat Latihan, Soal yang Salah (PALING
+         TERAKHIR). Menggantikan aturan 2026-11-28 yang menaruh Soal
+         yang Salah & Riwayat paling atas. TRY OUT Nasional ditambah
+         2026-11-30 tepat di bawah kartu SKD. Hanya urutan tampilan
+         kartu; aturan main dan urutan soal SKD TIDAK berubah. */
       var wbTotal = wrongBankTotal();
       var wbCard = document.createElement('button');
       wbCard.className = 'menu-card mastery-card';
@@ -3169,6 +3521,33 @@
         '<span class="prog">Semua percobaan latihan, simulasi, dan bos — dikelompokkan per tingkat, lengkap dengan skor dan tanggal.</span></span>' +
         '<span class="chev">›</span>';
       histCard.addEventListener('click', function () { showScreen('riwayat'); });
+      /* Kartu Bank Soal Training (menu baru Bos 2026-12-01): PALING ATAS
+         di menu Ujian, di atas kartu TWK. Diklik membuka daftar cakupan
+         (TWK/TIU/TKP) lalu sub-materi — bukan langsung mulai ujian.
+         Terbuka untuk semua pengguna (trial + berbayar). */
+      var trTotal = trainingBank().length;
+      var trainingCard = document.createElement('button');
+      trainingCard.className = 'menu-card mastery-card trk-training';
+      trainingCard.innerHTML =
+        '<span class="mnum">&#128218;</span>' +
+        '<span class="tx"><b>Bank Soal Training</b>' +
+        '<span>' + trTotal.toLocaleString('id-ID') + ' soal &middot; TWK ' + trainingCountOf('TWK') + ' + TIU ' + trainingCountOf('TIU') + ' + TKP ' + trainingCountOf('TKP') + '</span>' +
+        '<span class="prog">Latihan per sub-materi &middot; soal diacak tiap sesi &middot; ada pembahasan sesudah selesai.</span></span>' +
+        '<span class="chev">›</span>';
+      trainingCard.addEventListener('click', function () {
+        state.trackSel = 'TRAINING'; renderMasteryList();
+      });
+      /* Keterangan 2 opsi buka kunci (Bos 2026-12-01 ~20:32, dikunci):
+         di ATAS menu Ujian, sebelum kartu Bank Soal Training. Tampil
+         untuk SEMUA pengguna (penjelasan aturan); bila sudah terbuka
+         lewat opsi 2, berubah jadi penanda sukses. */
+      var unlockNote = document.createElement('div');
+      unlockNote.className = 'unlock-note' + (tryoutUnlocked() ? ' unlocked' : '');
+      unlockNote.textContent = tryoutUnlocked()
+        ? '✅ Semua kunci terbuka — lulus Try Out ≥350'
+        : '🔓 Cara membuka semua kunci — ada 2 opsi: Opsi 1: tiap tingkat nilainya harus 100 untuk membuka tingkat berikutnya. Setelah semua Bos (Bos 1–5 di TWK, TIU, TKP) dikalahkan, Simulasi SKD terbuka. Opsi 2: lulus Try Out Nasional (TWK ≥65, TIU ≥80, TKP ≥166) dengan total minimal 350 — semua tingkat, bos, dan paket Simulasi SKD langsung terbuka. Opsi 2 khusus pengguna berbayar.';
+      box.appendChild(unlockNote);
+      box.appendChild(trainingCard);
       ['TWK', 'TIU', 'TKP'].forEach(function (tr) {
         var order = trackOrderOf(tr);
         var qs = trackQuestionsOf(tr);
@@ -3240,38 +3619,77 @@
       trackBack.onclick = function () { state.trackSel = null; renderMasteryList(); };
     }
     if (track === 'SKD') {
-      /* Submenu Ujian Simulasi SKD: isinya dua kartu — Simulasi SKD, lalu
-         Ranking SKD di bawahnya. Tombol kembali ke pilihan menu. */
-      $('mastery-progress').textContent = 'Ujian Simulasi SKD: Simulasi SKD 110 soal, 100 menit. Nilai dihitung server.';
-      var simSkdCard = document.createElement('button');
-      simSkdCard.className = 'menu-card mastery-card skd-card trk-skd';
-      simSkdCard.innerHTML =
-        '<span class="mnum">SKD</span>' +
-        '<span class="tx"><b>Simulasi SKD</b>' +
-        '<span>110 soal baru &middot; 100 menit &middot; TWK 1&ndash;30, TIU 31&ndash;65, TKP 66&ndash;110</span>' +
-        '<span class="prog">Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span></span>' +
-        '<span class="chev">›</span>';
-      simSkdCard.addEventListener('click', function () { startSimSKD(); });
-      box.appendChild(simSkdCard);
-      var rankSkdCard = document.createElement('button');
-      var skdRankTrial = isTrialUser();
-      rankSkdCard.className = 'menu-card mastery-card trk-skd' + (skdRankTrial ? ' locked' : '');
-      rankSkdCard.innerHTML =
-        '<span class="mnum">&#127942;</span>' +
-        '<span class="tx"><b>Ranking SKD</b>' +
-        '<span>Peringkat semua peserta Simulasi SKD</span>' +
-        '<span class="prog">Butuh internet &middot; nilai dihitung server dari jawaban.</span>' +
-        (skdRankTrial ? '<span class="paid-badge">&#128274; Khusus Berbayar &middot; Rp59.000 sekali bayar untuk selamanya</span>' : '') + '</span>' +
-        '<span class="chev">›</span>';
-      rankSkdCard.addEventListener('click', function () { skdRankingReturn = 'mastery'; showScreen('ranking'); });
-      box.appendChild(rankSkdCard);
+      /* Submenu Ujian Simulasi SKD — 3 PAKET (Bos 2026-12-01, dikunci):
+         Paket 1/2/3 (kesulitan bertingkat), lalu Ranking SKD 1/2/3
+         (terpisah, tidak digabung). Ketiga paket + ranking KHUSUS
+         BERBAYAR (trial tidak bisa membuka). Rantai buka (BARU, Bos
+         2026-12-01 ~22:07–22:14): gerbang bos dulu (semua Bos 1–5 di
+         TWK/TIU/TKP) untuk Paket 1; Paket 2 bila Paket 1 total minimal
+         325 + ketiga bagian lulus; Paket 3 bila Paket 2 total minimal
+         350 + ketiga bagian lulus (nilai terbaik, boleh mengulang).
+         Keterangan di bawah tiap paket: syarat buka + syarat lulus
+         tiap bagian + total minimal gelarnya. */
+      $('mastery-progress').textContent = 'Ujian Simulasi SKD: 3 paket, 110 soal tiap paket, 100 menit. Nilai dihitung server. Simulasi SKD terbuka setelah semua Bos (Bos 1–5 di TWK, TIU, dan TKP) dikalahkan. Paket 2 terbuka bila Paket 1 total minimal 325 dan ketiga bagian lulus; Paket 3 terbuka bila Paket 2 total minimal 350 dan ketiga bagian lulus (nilai terbaik, boleh mengulang). Atau ketiganya sekaligus bila lulus Try Out Nasional dengan total ≥350 (khusus berbayar).' + (tryoutUnlocked() ? ' Ketiga paket sudah terbuka — lulus Try Out ≥350.' : '');
+      var SKD_PKG_INFO = [
+        { pkg: 1, diff: '', gelar: 'Total \u2265325 = gelar Master CPNS Pemula.', rantai: 'Terbuka setelah semua Bos (Bos 1–5 di TWK, TIU, TKP) dikalahkan.' },
+        { pkg: 2, diff: ' · lebih susah dari Paket 1', gelar: 'Total \u2265400 = gelar Master CPNS Madya.', rantai: 'Terbuka bila Simulasi SKD 1 total minimal 325 dan TWK \u226565, TIU \u226580, TKP \u2265166 lulus (nilai terbaik), atau lulus Try Out Nasional total \u2265350.' },
+        { pkg: 3, diff: ' · paling susah', gelar: 'Total \u2265450 = gelar Master CPNS Utama.', rantai: 'Terbuka bila Simulasi SKD 2 total minimal 350 dan TWK \u226565, TIU \u226580, TKP \u2265166 lulus (nilai terbaik), atau lulus Try Out Nasional total \u2265350.' }
+      ];
+      SKD_PKG_INFO.forEach(function (info) {
+        var pkg = info.pkg;
+        var trial = isTrialUser();
+        var chainLocked = !trial && !skdUnlocked(pkg);
+        var locked = trial || chainLocked;
+        /* Pin lencana kartu SKD (Bos 2026-12-01 ~21:06, dikunci; tempat
+           SELALU ada sejak ~21:21): slot pin selalu dirender — menyala
+           penuh bila gelar paket itu sudah diraih (lulus: ketiga passing
+           grade + total ≥ minimum gelarnya), redup (class dim) bila
+           belum. Isi angka Romawi paket. */
+        var skdTitleEarned = (state.titles || []).some(function (t) { return t.title === SKD_TIER[pkg].title; });
+        var card = document.createElement('button');
+        card.className = 'menu-card mastery-card skd-card trk-skd' + (locked ? ' locked' : '');
+        card.innerHTML =
+          '<span class="mnum">SKD</span>' +
+          '<span class="tx"><b>' + skdPkgName(pkg) + '</b>' +
+          '<span>110 soal baru &middot; 100 menit &middot; TWK 1&ndash;30, TIU 31&ndash;65, TKP 66&ndash;110' + info.diff + '</span>' +
+          '<span class="prog">Passing grade: TWK 65 &middot; TIU 80 &middot; TKP 166</span>' +
+          '<span class="prog">Lulus bila ketiga materi mencapai passing grade-nya. ' + info.gelar + (info.rantai ? ' ' + info.rantai : '') + '</span>' +
+          (chainLocked ? '<span class="prog lock-reason">' + esc(skdLockReason(pkg)) + '</span>' : '') +
+          (trial ? '<span class="paid-badge">&#128274; Khusus Berbayar &middot; Rp59.000 sekali bayar untuk selamanya</span>' : '') +
+          (chainLocked ? '<span class="badge lock">Terkunci</span>' : '') + '</span>' +
+          '<span class="card-pin skd-pin' + (skdTitleEarned ? '' : ' dim') + '">' + ['I', 'II', 'III'][pkg - 1] + '</span>' +
+          '<span class="chev">›</span>';
+        card.addEventListener('click', function () {
+          if (isTrialUser()) { mcShowPayUpgrade(); return; }
+          if (!skdUnlocked(pkg)) {
+            $('mastery-progress').textContent = skdPkgName(pkg) + ' masih terkunci — ' + skdLockReason(pkg);
+            return;
+          }
+          startSimSKD(pkg);
+        });
+        box.appendChild(card);
+      });
+      [1, 2, 3].forEach(function (pkg) {
+        var rankCard = document.createElement('button');
+        var rankTrial = isTrialUser();
+        rankCard.className = 'menu-card mastery-card trk-skd' + (rankTrial ? ' locked' : '');
+        rankCard.innerHTML =
+          '<span class="mnum">&#127942;</span>' +
+          '<span class="tx"><b>Ranking SKD' + (' ' + pkg) + '</b>' +
+          '<span>Peringkat semua peserta ' + skdPkgName(pkg) + '</span>' +
+          '<span class="prog">Butuh internet &middot; nilai dihitung server dari jawaban.</span>' +
+          (rankTrial ? '<span class="paid-badge">&#128274; Khusus Berbayar &middot; Rp59.000 sekali bayar untuk selamanya</span>' : '') + '</span>' +
+          '<span class="chev">›</span>';
+        rankCard.addEventListener('click', function () { skdRankingReturn = 'mastery'; showScreen(pkg > 1 ? 'ranking-skd' + pkg : 'ranking'); });
+        box.appendChild(rankCard);
+      });
       return;
     }
     if (track === 'TRYOUT') {
       /* Submenu TRY OUT Nasional: isinya dua kartu — Try Out Nasional,
          lalu Ranking Try Out PALING BAWAH. Tombol kembali ke pilihan
          menu. TANPA gate apa pun (§8 BLUEPRINT — tidak dikunci). */
-      $('mastery-progress').textContent = 'TRY OUT Nasional: Try Out 110 soal, 100 menit. Nilai dihitung dari jawabanmu.';
+      $('mastery-progress').textContent = 'TRY OUT Nasional: Try Out 110 soal, 100 menit. Nilai dihitung dari jawabanmu. Lulus Try Out dengan total ≥350 (ketiga bagian lolos passing grade) membuka semua tingkat, bos, dan ketiga paket Simulasi SKD sekaligus — khusus pengguna berbayar.' + (tryoutUnlocked() ? ' Syarat sudah tercapai — semua kunci sudah terbuka.' : '');
       var tryoutCard = document.createElement('button');
       tryoutCard.className = 'menu-card mastery-card tryout-card trk-tryout';
       tryoutCard.innerHTML =
@@ -3296,6 +3714,54 @@
       box.appendChild(rankTryoutCard);
       return;
     }
+    if (track === 'TRAINING') {
+      /* Bank Soal Training: pilih cakupan (TWK/TIU/TKP). */
+      $('mastery-progress').textContent = 'Bank Soal Training: pilih satu cakupan — TWK, TIU, atau TKP — lalu pilih sub-materi untuk berlatih.';
+      TRAINING_TRACKS.forEach(function (tr) {
+        var n = trainingCountOf(tr.key);
+        var card = document.createElement('button');
+        card.className = 'menu-card mastery-card trk-' + tr.key.toLowerCase();
+        card.innerHTML =
+          '<span class="mnum">' + esc(tr.key) + '</span>' +
+          '<span class="tx"><b>Bank Soal Training &middot; ' + esc(tr.key) + '</b>' +
+          '<span>' + esc(tr.label) + ' &middot; ' + n + ' soal</span>' +
+          '<span class="prog">Latihan per sub-materi &middot; soal diacak tiap sesi.</span></span>' +
+          '<span class="chev">›</span>';
+        card.addEventListener('click', function () { state.trackSel = 'TRAINING-' + tr.key; renderMasteryList(); });
+        box.appendChild(card);
+      });
+      return;
+    }
+    if (track === 'TRAINING-TWK' || track === 'TRAINING-TIU' || track === 'TRAINING-TKP') {
+      /* Bank Soal Training: daftar sub-materi satu cakupan. Tombol
+         kembali mengarah ke daftar cakupan (bukan ke menu Ujian). */
+      var trk = track.split('-')[1];
+      var subs = TRAINING_SUBS[trk];
+      $('mastery-progress').textContent = 'Bank Soal Training · ' + trk + ': pilih satu sub-materi untuk berlatih.';
+      if (trackBack) {
+        trackBack.style.display = 'block';
+        trackBack.onclick = function () { state.trackSel = 'TRAINING'; renderMasteryList(); };
+      }
+      subs.forEach(function (s, idx) {
+        var qs = trainingQuestionsOf(trk, s.cat);
+        var free = isTrialUser();
+        var quota = free ? trainingFreeQuota(qs.length) : qs.length;
+        var card = document.createElement('button');
+        card.className = 'menu-card mastery-card trk-' + trk.toLowerCase();
+        card.innerHTML =
+          '<span class="mnum">' + (idx + 1) + '</span>' +
+          '<span class="tx"><b>' + esc(s.name) + '</b>' +
+          (free
+            ? '<span>' + qs.length + ' soal &middot; paket gratis ' + quota + ' soal &middot; 1 menit per soal</span>' +
+              '<span class="prog">Paket gratis ' + quota + ' soal pertama &middot; sisanya terkunci (khusus berbayar) &middot; diacak tiap sesi.</span>'
+            : '<span>' + qs.length + ' soal &middot; 1 menit per soal</span>' +
+              '<span class="prog">Sesi latihan ' + qs.length + ' soal (semua soal sub-materi ini) &middot; diacak tiap sesi.</span>') + '</span>' +
+          '<span class="chev">›</span>';
+        card.addEventListener('click', function () { showTrainingDetail(trk, s.key); });
+        box.appendChild(card);
+      });
+      return;
+    }
     order.forEach(function (m, idx) {
       var qs = trackLevelQuestions(track, m.key);
       var max = qs.length * 5;
@@ -3307,13 +3773,24 @@
       var progText = lp.tried === 0 ? 'Progress: Belum dikerjakan'
         : 'Progress: ' + lp.pct + '% — benar ' + lp.correct + ' dari ' + lp.total + ' soal';
       var card = document.createElement('button');
-      card.className = 'menu-card mastery-card trk-' + track.toLowerCase() + (unlocked ? '' : ' locked');
+      /* Bingkai kotak tingkat (Bos 2026-12-01 19:50, dikunci): HANYA bila
+         tingkat itu sudah selesai dengan nilai sempurna (done100, skor
+         terbaik 100). Bingkai makin mewah seiring tingkat (LEVEL_FRAME:
+         1-2 perunggu … 9-10 safir). Kotak yang belum sempurna tanpa
+         bingkai. Logika unlock/skor tidak diubah. */
+      card.className = 'menu-card mastery-card trk-' + track.toLowerCase() + (unlocked ? '' : ' locked') + (done100 ? ' ' + LEVEL_FRAME[idx + 1] : '');
       card.innerHTML =
         '<span class="mnum">' + (idx + 1) + '</span>' +
         '<span class="tx"><b>Tingkat ' + (idx + 1) + ' · ' + esc(m.name) + '</b>' +
         '<span>' + qs.length + ' soal · Skor terbaik: ' +
         (best === undefined || best === null ? '—' : best + ' / ' + max + ' (' + Math.round(best / max * 100) + '%)') + '</span>' +
         '<span class="prog' + (lp.pct === 100 ? ' done' : '') + '">' + progText + '</span></span>' +
+        /* Pin lencana kartu tingkat (Bos 2026-12-01 ~21:03, dikunci;
+           tempat SELALU ada sejak ~21:21): slot pin selalu dirender —
+           menyala penuh bila tingkat itu lolos nilai 100 (sama syaratnya
+           dengan bingkai), redup (class dim) bila belum. Di kanan dalam
+           kartu, sebelum label status. */
+        '<span class="card-pin' + (done100 ? '' : ' dim') + '">' + (idx + 1) + '</span>' +
         '<span class="badge ' + (done100 ? 'pass' : (unlocked ? 'open' : 'lock')) + '">' +
         (unlocked ? status : 'Terkunci') + '</span>';
       card.addEventListener('click', function () { showMasteryDetail(m.key); });
@@ -3337,7 +3814,7 @@
        soal baru (B4 = 23); bos TWK/TKP tetap 30 soal baru. */
     var bossDesc = track === 'TIU' ? 'soal baru · 30 menit · Passing grade 80'
       : track === 'TWK' ? '30 soal baru · 30 menit · Passing grade 65 · 6 soal per sub-materi'
-      : '30 soal baru · 30 menit · Lulus hanya nilai sempurna 150 · 5 soal per sub-materi';
+      : '30 soal baru · 30 menit · Lulus hanya bila nilainya 100 (150) · 5 soal per sub-materi';
     [1, 2, 3, 4, 5].forEach(function (tier) {
       var bossOpen = bossUnlockedTier(tier, state.best, (state.boss[track] || {}), tqs, state.typeBest, track);
       var earned = hasTitle(state.titles, tier, track);
@@ -3353,11 +3830,21 @@
         bossDescTier = bqs.length + ' soal baru · 30 menit · Passing grade 80 · Verbal ' + bv + ' / Numerik ' + bn + ' / Figural ' + bf;
       }
       var card = document.createElement('button');
-      card.className = 'menu-card mastery-card boss-card trk-' + track.toLowerCase() + (bossOpen ? '' : ' locked');
+      /* Bingkai kotak BOS (Bos 2026-12-01 19:50, dikunci): HANYA bila bos
+         itu sudah dikalahkan (gelar diraih, earned). Warna/ornamen per
+         tingkat bos sama seperti koleksi gelar di Profil (BOSS_FRAME:
+         B1 perunggu … B5 safir, makin tinggi makin mewah). */
+      card.className = 'menu-card mastery-card boss-card trk-' + track.toLowerCase() + (bossOpen ? '' : ' locked') + (earned ? ' ' + BOSS_FRAME[tier] : '');
       card.innerHTML =
         '<span class="mnum boss">🏆</span>' +
         '<span class="tx"><b>BOS ' + tier + ' · Tingkat ' + tier + '</b>' +
         '<span>' + bossDescTier + (bossScore !== undefined && bossScore !== null ? ' · Skor terbaik: ' + bossScore + ' / ' + bossMax : '') + '</span></span>' +
+        /* Pin lencana kartu bos (Bos 2026-12-01 ~21:03, dikunci; tempat
+           SELALU ada sejak ~21:21): slot pin selalu dirender — menyala
+           penuh bila bos itu sudah dikalahkan (gelar diraih, sama
+           syaratnya dengan bingkai), redup (class dim) bila belum.
+           Di kanan dalam kartu, sebelum label status. */
+        '<span class="card-pin' + (earned ? '' : ' dim') + '">' + tier + '</span>' +
         '<span class="badge ' + (earned ? 'pass' : (bossOpen ? 'open' : 'lock')) + '">' +
         (earned ? '👑 ' + esc(bossTitlesFor(track)[tier]) : (bossOpen ? 'Terbuka' : 'Terkunci')) + '</span>';
       if (bossOpen) {
@@ -3375,6 +3862,7 @@
     }).length;
     $('mastery-progress').textContent = track + ': ' + done + ' dari ' + order.length + ' level lulus 100.' +
       (bossUnlockedTier(1, state.best, (state.boss[track] || {}), tqs, state.typeBest, track) ? ' Level BOS 1 sudah terbuka!' : ' Selesaikan semua level sampai 100 untuk membuka level BOS 1.') +
+      (tryoutUnlocked() ? ' Semua tingkat dan bos di jalur ini sudah terbuka — lulus Try Out Nasional total ≥350.' : '') +
       ' Setiap bos yang dikalahkan dengan nilai sempurna memberi gelar (BOS 1: ' + bossTitlesFor(track)[1] + ', BOS 2: ' + bossTitlesFor(track)[2] + ', BOS 3: ' + bossTitlesFor(track)[3] + ', BOS 4: ' + bossTitlesFor(track)[4] + ', BOS 5: ' + bossTitlesFor(track)[5] + ').';
   }
 
@@ -3391,6 +3879,7 @@
       var groupsL = typeGroupsOf(track, key);
       var htmlL = '<div class="card"><h2>' + esc(track) + ' · Tingkat ' + (idx + 1) + ' · ' + esc(m.name) + ' 🔒</h2>' +
         '<p class="muted">Level ini masih terkunci. Selesaikan Tingkat ' + idx + ' (' + esc(order[idx - 1].name) + ') dengan nilai 100 untuk membukanya.</p>' +
+        '<p class="muted">Atau: lulus Try Out Nasional dengan total ≥350 (ketiga bagian lolos passing grade) untuk membuka semua tingkat sekaligus (khusus berbayar).</p>' +
         '<p class="muted">' + qsL.length + ' soal latihan · 1 menit per soal.</p></div>' +
         '<div class="card"><h2>Jenis Soal di Level Ini</h2>' +
         '<p class="muted">Yang akan dipelajari di level ini:</p>';
@@ -3474,9 +3963,57 @@
         if (q0) startPractice(q0.cat, q0.type);
       });
     });
+    $('btn-start-mastery').textContent = 'Mulai Latihan Sub-Materi Ini';
     $('btn-start-mastery').onclick = function () { startMastery(track, key); };
     $('btn-mastery-back').onclick = function () { showScreen('mastery'); };
     showScreen('mastery-detail');
+  }
+
+  /* ---------- Bank Soal Training: detail sub-materi + mulai latihan ----------
+     Memakai layar detail yang sama dengan level (screen-mastery-detail)
+     tapi TANPA kunci/gerbang level: semua sub-materi selalu terbuka. */
+  function showTrainingDetail(track, subKey) {
+    var sub = TRAINING_SUBS[track].filter(function (s) { return s.key === subKey; })[0];
+    if (!sub) return;
+    var qs = trainingQuestionsOf(track, sub.cat);
+    var n = qs.length;
+    var withExp = qs.filter(function (q) { return q.exp; }).length;
+    var free = isTrialUser();
+    var quota = free ? trainingFreeQuota(n) : n;
+    var box = $('mastery-detail-content');
+    var html = '<div class="card"><h2>Bank Soal Training &middot; ' + esc(track) + ' &middot; ' + esc(sub.name) + '</h2>' +
+      (free
+        ? '<p class="muted">Paket gratis: ' + quota + ' soal pertama dari ' + n + ' soal sub-materi ini &middot; 1 menit per soal &middot; soal diacak tiap sesi.</p>' +
+          '<p class="muted">Sisa ' + (n - quota) + ' soal sub-materi ini terkunci untuk akun trial. Beralih ke berbayar (Rp59.000 sekali bayar untuk selamanya) untuk membuka semua soal.</p>'
+        : '<p class="muted">' + qs.length + ' soal &middot; satu sesi berisi SEMUA ' + n + ' soal sub-materi ini &middot; 1 menit per soal &middot; soal diacak tiap sesi.</p>') +
+      '<p class="muted">Kunci jawaban tidak ditampilkan saat latihan. Sesudah selesai, tampil pembahasan untuk soal yang salah' +
+      (withExp === qs.length ? '.' : ' (' + withExp + ' dari ' + qs.length + ' soal punya pembahasan; sisanya menampilkan jawaban benar tanpa penjelasan).') + '</p>' +
+      '<p class="muted">Soal yang salah otomatis masuk bank Soal yang Salah.</p></div>';
+    box.innerHTML = html;
+    $('btn-start-mastery').style.display = 'block';
+    $('btn-start-mastery').textContent = 'Mulai Latihan ' + sub.name;
+    $('btn-start-mastery').onclick = function () { startTraining(track, subKey); };
+    $('btn-mastery-back').onclick = function () { state.trackSel = 'TRAINING-' + track; showScreen('mastery'); };
+    showScreen('mastery-detail');
+  }
+
+  function startTraining(track, subKey) {
+    var sub = TRAINING_SUBS[track].filter(function (s) { return s.key === subKey; })[0];
+    if (!sub) return;
+    var pool = trainingQuestionsOf(track, sub.cat);
+    if (pool.length === 0) return;
+    /* Jatah gratis (Bos 2026-12-01): trial hanya memainkan jatah
+       gratisnya (soal pertama di file, jumlah 20%/min 2/maks 10) —
+       soal di luar jatah TIDAK masuk sesi. Berbayar memainkan semua. */
+    var free = isTrialUser();
+    var subset = free ? pool.slice(0, trainingFreeQuota(pool.length)) : pool;
+    var rnd = mulberry32((Date.now() % 2147483647) || 1);
+    /* Koreksi Bos 2026-12-01: JANGAN mematok 30 soal per sesi — satu sesi
+       berisi SEMUA soal sub-materi itu (atau semua soal jatah gratis
+       untuk trial), berapapun jumlahnya; soal diacak tiap sesi, tidak
+       dipotong, tidak diganjil-genapkan. */
+    var set = shuffleWith(subset, rnd);
+    startSession(set, set, 'practice', 'training', { practiceKey: { cat: sub.cat, subtype: sub.name, prefix: null }, track: track });
   }
 
   /* ---------- Ujian (satu mesin untuk CAT, latihan jenis, penguasaan, perbaikan) ---------- */
@@ -3496,6 +4033,7 @@
       if (extra.practiceKey) state.exam.practiceKey = extra.practiceKey;
       if (extra.simSet) state.exam.simSet = extra.simSet;
       if (extra.bossTier) state.exam.bossTier = extra.bossTier;
+      if (extra.skdPkg) state.exam.skdPkg = extra.skdPkg;
       if (extra.track) state.exam.track = extra.track;
       if (extra.seconds) state.exam.secondsLeft = extra.seconds;
     }
@@ -3560,11 +4098,19 @@
 
   /* Simulasi SKD (110 soal baru, 100 menit): TWK 1-30, TIU
      31-65, TKP 66-110, sesuai ujian asli. Langsung masuk ujian seperti
-     kartu BOS / simulasi CAT — tanpa layar intro perantara. */
-  function startSimSKD() {
-    var qs = skdBank().slice();
+     kartu BOS / simulasi CAT — tanpa layar intro perantara.
+     3 PAKET (Bos 2026-12-01): pkg 1/2/3 memakai bank sendiri
+     (skd/skd2/skd3-questions.js) dengan urutan file tetap. KHUSUS
+     BERBAYAR: trial tidak bisa mulai (gerbang di sini + di kartu). */
+  function startSimSKD(pkg) {
+    pkg = pkg || 1;
+    if (isTrialUser()) { mcShowPayUpgrade(); return; }
+    /* Penjaga rantai (gerbang bos + 325/350 + lulus bagian): kartu
+       sudah memeriksa skdUnlocked, tapi start langsung juga dijaga. */
+    if (!skdUnlocked(pkg)) return;
+    var qs = skdBankFor(pkg).slice();
     if (qs.length < 110) return;
-    startSkdLike(qs, 'skd', { simSet: 'skd', bossTier: null, track: 'SKD', seconds: SKD_SECONDS });
+    startSkdLike(qs, 'skd', { simSet: 'skd' + pkg, bossTier: null, track: 'SKD', skdPkg: pkg, seconds: SKD_SECONDS });
   }
 
   /* TRY OUT Nasional (110 soal baru, 100 menit): TWK 1-30, TIU
@@ -3653,7 +4199,11 @@
       var origL = letters()[origIdx];
       var b = document.createElement('button');
       b.className = 'opt' + (state.exam.answers[q.id] === origL ? ' sel' : '');
-      b.innerHTML = '<span class="letter">' + L + '</span><span class="otx">' + esc(q.options[origIdx]) + '</span>';
+      // Soal figural training: tiap opsi punya gambar SVG sendiri (optImages,
+      // indeks huruf ASLI). Teks opsi tetap tampil di samping gambar — untuk
+      // TR-F07 opsi D dan A hampir sama, teks yang membedakannya.
+      var optImg = (q.optImages && q.optImages[origIdx]) ? '<img class="opt-img" src="' + esc(q.optImages[origIdx]) + '" alt="Gambar opsi ' + origL + '">' : '';
+      b.innerHTML = '<span class="letter">' + L + '</span><span class="otx">' + esc(q.options[origIdx]) + optImg + '</span>';
       b.addEventListener('click', function () {
         if (!state.exam.running) return;
         state.exam.answers[q.id] = origL;
@@ -3756,7 +4306,9 @@
      kembali). Keluar di tengah ujian = percobaan ditinggalkan, jawaban
      pada percobaan ini hilang — konsisten dengan aturan progres hilang
      bila keluar di tengah percobaan. Kembali ke daftar bos/level jalur
-     yang sedang dikerjakan. */
+     yang sedang dikerjakan; untuk training kembali ke daftar sub-materi
+     cakupan yang sama (trackSel 'TRAINING-<cakupan>' dipertahankan
+     selama sesi — satu tingkat ke belakang, bukan Beranda). */
   $('btn-exam-back').addEventListener('click', function () {
     if (!state.exam || !state.exam.running) return;
     if (!window.confirm('Keluar dari ujian? Jawaban pada percobaan ini hilang dan tidak disimpan.')) return;
@@ -3826,27 +4378,63 @@
     }
     state.exam.running = false;
     state.exam.lastResult = res;
-    /* Gelar Master CPNS lewat Simulasi SKD: lulus ketiga passing grade
-       ATAU total >= 500. Simpan juga nilai terbaik simulasi (bingkai emas
-       logo hanya bila total terbaik >= 500). */
+    /* Gelar Simulasi SKD — 3 PAKET (Bos 2026-12-01, dikunci).
+       REKONSILIASI DENGAN ATURAN LAMA (lihat LAPORAN-SIMULASI-3-PAKET.md
+       §5 — Bos menilai di preview): aturan lama "Master CPNS bila LULUS
+       atau total >= 500" DISESUAIKAN — cabang LULUS digantikan tangga
+       gelar tingkat (Pemula/Madya/Utama), karena bila LULUS saja sudah
+       memberi gelar "Master CPNS" (nama tertinggi), tangga gelar jadi
+       tidak bermakna. Yang dipertahankan dari aturan lama: "Master
+       CPNS" bila total >= 500 (first attempt, paket mana pun) + bingkai
+       emas logo bila total terbaik >= 500. Bila Bos ingin cabang LULUS
+       kembali, kembalikan kondisi (res.pass || res.score >= 500) di
+       bawah — satu baris.
+       KUNCI (Bos 2026-11-28): hanya ujian PERTAMA yang dipakai — nilai
+       terbaik, gelar, dan ranking. Pengulangan tidak mengubah apa pun,
+       supaya murni dan tidak ada kecurangan. Sesi perbaikan juga tidak.
+       PENGECUALIAN: skor terbaik LINTAS percobaan (best-all) dicatat
+       terpisah HANYA untuk rantai buka paket berikutnya (P2 butuh P1
+       total minimal 325 + ketiga bagian lulus, P3 butuh P2 total
+       minimal 350 + ketiga bagian lulus) — meniru sistem level/bos
+       yang bisa diulang sampai 100. */
     if (state.exam.origin === 'skd' && state.exam.mode !== 'repair') {
-      var prevBest = loadSkdBest();
-      /* KUNCI (Bos 2026-11-28): hanya ujian PERTAMA yang dipakai — nilai
-         terbaik, gelar, dan ranking. Pengulangan tidak mengubah apa pun,
-         supaya murni dan tidak ada kecurangan. Sesi perbaikan juga tidak. */
+      var pkg = skdPkgOf(state.exam);
+      var prevBest = loadSkdBest(pkg);
       state.exam.isFirstSkd = !prevBest;
-      if (!prevBest) saveSkdBest({ total: res.score, t: Date.now() });
-      if (state.exam.isFirstSkd && (res.pass || res.score >= 500) && !hasMasterCpns(state.titles)) {
+      if (!prevBest) saveSkdBest(pkg, { total: res.score, t: Date.now() });
+      var prevAll = loadSkdBestAll(pkg);
+      /* Best-all menyimpan juga skor per bagian (dipakai rantai buka:
+         P2/P3 butuh total minimal + ketiga bagian lulus passing
+         grade). res di sini hasil gradeSkd, jadi res.twk/tiu/tkp
+         selalu ada (skor per bagian). */
+      if (!prevAll || res.score > prevAll.total) saveSkdBestAll(pkg, { total: res.score, twk: res.twk.score, tiu: res.tiu.score, tkp: res.tkp.score, t: Date.now() });
+      /* Gelar tingkat per paket: hanya ujian PERTAMA; syarat lulus
+         SEMUA bagian dulu (res.pass: TWK>=65, TIU>=80, TKP>=166), baru
+         total menentukan gelar (P1>=325 Pemula, P2>=400 Madya,
+         P3>=450 Utama). */
+      if (state.exam.isFirstSkd && res.pass) {
+        var tier = SKD_TIER[pkg];
+        if (tier && res.score >= tier.min && !state.titles.some(function (t) { return t.title === tier.title; })) {
+          state.titles.push({ title: tier.title, boss: 5, track: 'SKD' + pkg, t: Date.now() });
+          saveTitles(state.titles);
+          state.exam.newlyTitled = true;
+          state.exam.newTitle = { title: tier.title, boss: 5, track: 'SKD' + pkg };
+        }
+      }
+      /* Gelar Master CPNS lewat simulasi: HANYA bila total >= 500
+         (first attempt, paket mana pun). Jalur simulasi: TIDAK
+         menyetel flag jalur bos — bingkai safir hanya untuk Master
+         CPNS lewat Bos 5. Bila gelar tingkat + Master CPNS diraih
+         sekaligus, yang ditampilkan di layar perayaan = Master CPNS. */
+      if (state.exam.isFirstSkd && res.score >= 500 && !hasMasterCpns(state.titles)) {
         state.titles.push({ title: 'Master CPNS', boss: 5, track: 'SKD', t: Date.now() });
         saveTitles(state.titles);
-        /* Jalur simulasi: TIDAK menyetel flag jalur bos — bingkai
-           safir hanya untuk Master CPNS lewat Bos 5. */
         state.exam.newlyTitled = true;
         state.exam.newTitle = { title: 'Master CPNS', boss: 5, track: 'SKD' };
       }
-      /* Attempt selesai: urutan acak attempt ini dihapus (attempt
-         berikutnya diacak baru). */
-      clearExamOrder('skd');
+      /* Urutan SKD kini TETAP dari file — tidak ada lagi urutan attempt
+         yang disimpan/dihapus (clearExamOrder('skd') dihapus; Try Out
+         tetap memakai mekanisme urutan attempt). */
     }
     /* TRY OUT Nasional — first-attempt-only (cermin SKD): hanya ujian
        PERTAMA yang disimpan sebagai best (dengan rincian per cakupan,
@@ -3862,6 +4450,17 @@
       if (!prevTryoutBest) {
         saveTryoutBest({ total: res.score, twk: res.twk.score, tiu: res.tiu.score, tkp: res.tkp.score, t: Date.now() });
         tryoutSavePending(state.exam.answers);
+      }
+      /* OPSI BUKA KUNCI 2 (Bos 2026-12-01): simpan percobaan LULUS
+         TERBAIK lintas percobaan — hanya percobaan yang lolos ketiga
+         passing grade yang dicatat, dengan total tertinggi. Ranking
+         tetap memakai ujian pertama (saveTryoutBest di atas tidak
+         berubah). */
+      if (res.pass) {
+        var prevToAll = loadTryoutBestAll();
+        if (!prevToAll || res.score > prevToAll.total) {
+          saveTryoutBestAll({ total: res.score, twk: res.twk.score, tiu: res.tiu.score, tkp: res.tkp.score, t: Date.now() });
+        }
       }
       /* Attempt selesai: urutan acak attempt ini dihapus (attempt
          berikutnya diacak baru). */
@@ -3922,8 +4521,9 @@
     // cakupan 'SKD' sendiri (bukan bagian level mana pun) — tombol
     // "Lihat Soal yang Salah" di layar hasil SKD membukanya untuk belajar.
     // Nilai SKD tetap dari ujian pertama; bank hanya untuk belajar.
-    var wbScope = state.exam.origin === 'skd' ? 'SKD'
+    var wbScope = state.exam.origin === 'skd' ? (skdPkgOf(state.exam) > 1 ? 'SKD' + skdPkgOf(state.exam) : 'SKD')
       : state.exam.origin === 'tryout' ? 'TRYOUT'
+      : state.exam.origin === 'training' ? trainingScopeOf(state.exam.track || 'TIU')
       : wrongBankScopeOf(state.exam.origin, state.exam.masteryKey, state.exam.track || 'TIU');
     var wb = loadWrongBank();
     updateWrongBank(wb, wbScope, state.exam.fullSet.map(function (q) { return q.id; }), res.wrongIds);
@@ -3931,16 +4531,18 @@
     // Pelacak jawaban benar terbaik per JENIS soal (progress kartu jenis +
     // buka level otomatis): dicatat dari SEMUA mode yang dinilai — latihan
     // jenis, level penuh, perbaikan soal salah, simulasi campuran.
-    // KECUALI Simulasi SKD dan Try Out Nasional: soal simulasi/try out
-    // bukan soal level/bank mana pun.
-    if (state.exam.origin !== 'skd' && state.exam.origin !== 'tryout') {
+    // KECUALI Simulasi SKD, Try Out Nasional, dan Bank Soal Training:
+    // soal simulasi/try out bukan soal level/bank mana pun, dan soal
+    // training adalah bank terpisah yang tidak boleh mengubah progres level.
+    if (state.exam.origin !== 'skd' && state.exam.origin !== 'tryout' && state.exam.origin !== 'training') {
       state.typeBest = recordTypeBest(state.exam.fullSet, state.exam.answers, state.typeBest, state.exam.track || 'TIU');
     }
     var trkLabel = state.exam.track || 'TIU';
-    var label = state.exam.origin === 'skd' ? 'Simulasi SKD (110 soal)'
+    var label = state.exam.origin === 'skd' ? skdPkgName(skdPkgOf(state.exam)) + ' (110 soal)'
       : state.exam.origin === 'tryout' ? 'Try Out Nasional (110 soal)'
       : state.exam.origin === 'exam' ? trkLabel + ' Simulasi BOS ' + (state.exam.bossTier || 1) + ' (Set Soal Baru)'
       : state.exam.origin === 'sim' ? trkLabel + ' Simulasi CAT ' + trkLabel + ' (' + state.exam.fullSet.length + ' soal)'
+      : state.exam.origin === 'training' ? 'Bank Soal Training · ' + trkLabel + ' · ' + (state.exam.practiceKey ? state.exam.practiceKey.subtype : '')
       : state.exam.origin === 'practice' ? trkLabel + ' Latihan: ' + (state.exam.practiceKey ? state.exam.practiceKey.subtype : '')
       : trkLabel + ' Ujian: ' + (trackOrderOf(trkLabel).filter(function (x) { return x.key === state.exam.masteryKey; })[0] || {}).name;
     if (state.exam.mode === 'repair') label += ' (perbaiki soal salah)';
@@ -3982,6 +4584,9 @@
     } else if (origin === 'practice') {
       v.textContent = 'SELESAI';
       v.className = 'verdict neutral';
+    } else if (origin === 'training') {
+      v.textContent = 'SELESAI';
+      v.className = 'verdict neutral';
     } else if (origin === 'skd') {
       if (state.exam.mode === 'repair') {
         v.textContent = 'SELESAI';
@@ -4010,13 +4615,15 @@
         note = 'Try Out Nasional \u2014 110 soal, 100 menit. Lulus Try Out hanya bila ketiga materi mencapai passing grade-nya (TWK \u2265 65, TIU \u2265 80, TKP \u2265 166). ' +
           (res.pass ? 'Ketiga passing grade tercapai \u2014 lulus Try Out!' : 'Belum lulus Try Out \u2014 ada materi yang belum mencapai passing grade-nya.');
         if (!state.exam.isFirstTryout) note += ' Ini percobaan ulang \u2014 nilai yang dipakai untuk ranking tetap dari ujian pertama.';
+        if (res.pass && res.score >= TRYOUT_UNLOCK_TOTAL && !isTrialUser()) note += ' Semua tingkat, bos, dan ketiga paket Simulasi SKD kini terbuka \u2014 lulus Try Out total \u2265 350!';
       }
     } else if (origin === 'skd') {
       if (state.exam.mode === 'repair') {
-        note = 'Perbaikan soal salah Simulasi SKD \u2014 untuk belajar dari soal yang keliru. Nilai, gelar, dan ranking tetap memakai ujian pertama; perbaikan ini tidak mengubahnya.';
+        note = 'Perbaikan soal salah ' + skdPkgName(skdPkgOf(state.exam)) + ' \u2014 untuk belajar dari soal yang keliru. Nilai, gelar, dan ranking tetap memakai ujian pertama; perbaikan ini tidak mengubahnya.';
       } else {
-        note = 'Simulasi SKD \u2014 110 soal, 100 menit. Lulus SKD hanya bila ketiga materi mencapai passing grade-nya (TWK \u2265 65, TIU \u2265 80, TKP \u2265 166). ' +
+        note = skdPkgName(skdPkgOf(state.exam)) + ' \u2014 110 soal, 100 menit. Lulus SKD hanya bila ketiga materi mencapai passing grade-nya (TWK \u2265 65, TIU \u2265 80, TKP \u2265 166). ' +
           (res.pass ? 'Ketiga passing grade tercapai \u2014 lulus SKD!' : 'Belum lulus SKD \u2014 ada materi yang belum mencapai passing grade-nya.');
+        if (state.exam.newlyTitled && state.exam.newTitle) note += ' Gelar \u2018' + state.exam.newTitle.title + '\u2019 diraih!';
         if (res.score >= 500 && state.exam.isFirstSkd) note += ' Nilai 500 ke atas: logo Beranda kini berbingkai emas.';
         if (!state.exam.isFirstSkd) note += ' Ini percobaan ulang \u2014 nilai yang dipakai untuk ranking tetap dari ujian pertama.';
       }
@@ -4053,6 +4660,12 @@
           }
         }
       }
+    } else if (origin === 'training') {
+      /* Kartu hasil menyebut cakupan + sub-materi sesi ini (2026-12-01,
+         UX navigasi) supaya hasil tidak terasa generik. */
+      note = 'Bank Soal Training · ' + (state.exam.track || 'TIU') +
+        (state.exam.practiceKey && state.exam.practiceKey.subtype ? ' · ' + state.exam.practiceKey.subtype : '') +
+        ' — latihan per sub-materi, 1 menit per soal, tanpa passing grade. Soal diacak tiap sesi; ulangi untuk urutan baru. Soal yang salah masuk bank Soal yang Salah.';
     } else if (origin === 'sim') {
       var trkSim = state.exam.track || 'TIU';
       note = 'Simulasi CAT ' + trkSim + ' — ' + state.exam.fullSet.length + ' soal. Passing grade ' + trkSim + ': ' + TRACKS[trkSim].passing + ' (maks ' + res.max + ').';
@@ -4087,7 +4700,7 @@
          kurang dari 550). */
       if ((origin === 'skd' || origin === 'tryout') && state.exam.mode !== 'repair' && res.twk && res.tiu && res.tkp) {
         skdBox.style.display = 'block';
-        skdBox.innerHTML = skdResultHtml(res, origin === 'tryout' ? 'Try Out' : 'SKD');
+        skdBox.innerHTML = skdResultHtml(res, origin === 'tryout' ? 'Try Out' : (skdPkgOf(state.exam) > 1 ? 'SKD ' + skdPkgOf(state.exam) : 'SKD'));
       } else {
         skdBox.style.display = 'none';
         skdBox.innerHTML = '';
@@ -4099,10 +4712,10 @@
        — layar hasil tidak diblokir. */
     var skdNote = $('skd-submit-note');
     if (origin === 'skd' && state.exam.mode !== 'repair' && state.exam.isFirstSkd) {
-      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Mengirim nilai ke Ranking SKD\u2026'; }
-      mcSubmitSkd(state.exam.answers);
+      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Mengirim nilai ke Ranking SKD' + (skdPkgOf(state.exam) > 1 ? ' ' + skdPkgOf(state.exam) : '') + '\u2026'; }
+      mcSubmitSkd(skdPkgOf(state.exam), state.exam.answers);
     } else if (origin === 'skd' && state.exam.mode !== 'repair' && !state.exam.isFirstSkd) {
-      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Percobaan ulang \u2014 nilai tidak dikirim ke Ranking SKD; yang dipakai tetap ujian pertama.'; }
+      if (skdNote) { skdNote.style.display = 'block'; skdNote.textContent = 'Percobaan ulang \u2014 nilai tidak dikirim ke Ranking SKD' + (skdPkgOf(state.exam) > 1 ? ' ' + skdPkgOf(state.exam) : '') + '; yang dipakai tetap ujian pertama.'; }
     } else if (origin === 'tryout' && state.exam.mode !== 'repair' && state.exam.isFirstTryout) {
       /* FASE 2: kirim jawaban pertama ke Ranking Try Out (server).
          Bila offline/gagal, mcSubmitTryout menyimpan sebagai tertunda
@@ -4114,6 +4727,13 @@
     } else {
       if (skdNote) { skdNote.style.display = 'none'; skdNote.textContent = ''; }
     }
+    /* Nomor chip = NOMOR POSISI SESI (1..N — posisi soal di set sesi
+       yang sudah diacak + 1), SAMA dengan nomor "Soal N" di layar
+       Pembahasan (showReview: posById dari fullSet). Dulu memakai id
+       bank ('No. ' + id) yang membingungkan: untuk training itu
+       1..1704, bukan nomor soal yang baru dikerjakan. */
+    var posById = {};
+    (state.exam.fullSet || []).forEach(function (q, i) { posById[q.id] = i + 1; });
     var list = $('res-wrong-list');
     list.innerHTML = '';
     if (res.wrongIds.length === 0) {
@@ -4124,7 +4744,7 @@
     } else {
       res.wrongIds.forEach(function (id) {
         var chip = document.createElement('span');
-        chip.textContent = 'No. ' + id;
+        chip.textContent = 'No. ' + (posById[id] || id);
         list.appendChild(chip);
       });
     }
@@ -4132,35 +4752,97 @@
        Simulasi SKD (keputusan Bos 2026-11-28) — untuk belajar dari
        soal yang keliru. Nilai ujian pertama tidak berubah. */
     $('btn-repair').style.display = res.wrongIds.length > 0 ? 'block' : 'none';
-    $('btn-repair').textContent = (origin === 'skd' || origin === 'tryout') ? 'Lihat Soal yang Salah' : 'Perbaiki soal yang salah';
-    /* Pembahasan (keputusan Bos 2026-11-30): HANYA untuk hasil ujian
-       SKD / Try Out asli (bukan perbaikan, bukan latihan/bos) dan
-       hanya bila ada soal salah — mengesampingkan aturan lama "kunci
-       tidak pernah ditampilkan", khusus layar pembahasan ini. */
+    /* Label training: "Jawab ulang soal yang salah" — kata biasa, tanpa
+       jargon "perbaiki". SKD / Try Out / bank lama TIDAK berubah. */
+    $('btn-repair').textContent = (origin === 'skd' || origin === 'tryout') ? 'Lihat Soal yang Salah'
+      : origin === 'training' ? 'Jawab ulang soal yang salah' : 'Perbaiki soal yang salah';
+    /* Pembahasan (keputusan Bos 2026-11-30, diperluas 2026-12-01): untuk
+       hasil ujian SKD / Try Out / Bank Soal Training DAN bank lama
+       (mastery/practice/exam) — mengesampingkan aturan lama "kunci tidak
+       pernah ditampilkan", khusus layar pembahasan ini. Tampil begitu
+       pengerjaan SELESAI (submit), walau 0 soal salah — isinya SEMUA soal
+       yang baru dikerjakan (bukan hanya yang salah), supaya peserta bisa
+       melihat mana benar mana salah + alasan tiap opsi. Simulasi CAT
+       (sim) DICABUT dari pembahasan (keputusan Bos 2026-12-01 ~15:41).
+       ATURAN BARU (keputusan Bos 2026-12-01 ~16:14, diperluas ke bank
+       lama 2026-12-01 butir 9): untuk Training / SKD / Try Out DAN bank
+       lama (mastery/practice/exam), tombol HANYA tampil bila SEMUA soal
+       sesi itu sudah dijawab (res.blank === 0 — blank dihitung
+       gradeFor/gradeSkd dari jawaban yang kosong/undefined/''). Bila
+       dikumpulkan dengan soal kosong, layar hasil tetap tampil normal
+       (nilai, chip soal salah, tombol lain) — hanya tombol pembahasan
+       yang disembunyikan. Pengumpulan TIDAK diblokir. Nilai sempurna
+       (0 salah, semua dijawab) tetap menampilkan tombol karena
+       blank === 0. Aturan ini TIDAK berlaku untuk sesi PERBAIKAN (mode
+       repair — tombol tetap tampil bila ada set perbaikan, karena yang
+       dinilai jawaban gabungan).
+       Di SESI PERBAIKAN tombol tetap tampil bila ada set perbaikan,
+       supaya peserta bisa melihat soal yang diperbaikinya tampil HIJAU
+       di pembahasan — pembahasan perbaikan tidak boleh menampilkan
+       jawaban lama yang sudah diganti (lihat showReview: jawaban
+       gabungan + fullSet). */
     var rvBtn = $('btn-review');
-    if (rvBtn) rvBtn.style.display = ((origin === 'skd' || origin === 'tryout') && state.exam.mode !== 'repair' && res.wrongIds.length > 0) ? 'block' : 'none';
+    var gated = origin === 'skd' || origin === 'tryout' || origin === 'training' ||
+                origin === 'mastery' || origin === 'practice' || origin === 'exam';
+    var rvShow = gated &&
+                 (state.exam.mode !== 'repair'
+                   ? res.blank === 0
+                   : (state.exam.set && state.exam.set.length > 0));
+    if (rvBtn) rvBtn.style.display = rvShow ? 'block' : 'none';
     if (origin === 'exam') {
       $('btn-retry').textContent = state.exam.bossTier ? 'Ulangi BOS ' + state.exam.bossTier : 'Ulangi simulasi dari awal';
     } else if (origin === 'skd') {
-      $('btn-retry').textContent = 'Ulangi Simulasi SKD';
+      $('btn-retry').textContent = 'Ulangi ' + skdPkgName(skdPkgOf(state.exam));
     } else if (origin === 'tryout') {
       $('btn-retry').textContent = 'Ulangi Try Out Nasional';
     } else if (origin === 'sim') {
       $('btn-retry').textContent = 'Ulangi Simulasi CAT ' + (state.exam.track || 'TIU');
     } else if (origin === 'practice') {
       $('btn-retry').textContent = 'Ulangi latihan ini';
+    } else if (origin === 'training') {
+      $('btn-retry').textContent = 'Ulangi latihan ini (soal diacak baru)';
     } else {
       $('btn-retry').textContent = 'Ulangi latihan sub-materi ini';
     }
-    $('btn-back-home').textContent = (origin === 'mastery' || origin === 'exam' || origin === 'practice') ? 'Kembali ke Ujian' : 'Kembali ke Beranda';
+    /* Tujuan + label kembali KHUSUS training: ke daftar sub-materi
+       cakupan yang sama (bukan Beranda) — lihat handler btn-back-home.
+       Sesi perbaikan training dari bank Soal yang Salah (tanpa
+       sub-materi) kembali ke bank itu. SKD / Try Out / bank lama
+       TIDAK berubah. */
+    $('btn-back-home').textContent = origin === 'training'
+      ? (state.exam.practiceKey ? 'Kembali ke daftar sub-materi' : 'Kembali ke Soal yang Salah')
+      : ((origin === 'mastery' || origin === 'exam' || origin === 'practice') ? 'Kembali ke Ujian' : 'Kembali ke Beranda');
+    /* Kelompok menu hasil (satu kartu #result-menu, lihat index.html):
+       class 'training' HANYA untuk origin training — CSS mengurutkan
+       ulang tombolnya (Pembahasan, Jawab ulang, Ulangi, Kembali) dan
+       Pembahasan jadi tombol UTAMA (paling menonjol, class 'btn'),
+       sedangkan Ulangi jadi sekunder. Origin lain memakai urutan +
+       penekanan seperti sebelumnya. */
+    var rmenu = $('result-menu');
+    if (rmenu) rmenu.classList.toggle('training', origin === 'training');
+    var retryBtn = $('btn-retry');
+    if (origin === 'training') {
+      retryBtn.className = 'btn secondary';
+      $('btn-review').className = 'btn';
+      /* Ulangi latihan di sesi training tanpa sub-materi (perbaikan
+         dari bank Soal yang Salah) tidak ada yang bisa diulang —
+         sembunyikan tombolnya di situ. */
+      if (!state.exam.practiceKey) retryBtn.style.display = 'none';
+    } else {
+      retryBtn.className = 'btn';
+      $('btn-review').className = 'btn secondary';
+      retryBtn.style.display = 'block';
+    }
     var tb = $('res-title');
     if (tb) {
-      /* Lencana di layar hasil simulasi yang memberi gelar Master CPNS:
-         HANYA tulisan "Master CPNS" dengan mahkota — tanpa kata lain. */
-      if (origin === 'skd' && state.exam.newlyTitled && state.exam.newTitle && state.exam.newTitle.title === 'Master CPNS') {
+      /* Lencana di layar hasil simulasi yang memberi gelar: HANYA
+         tulisan gelar baru dengan mahkota — tanpa kata lain. Bingkai
+         emas HANYA bila gelar barunya "Master CPNS" (total >= 500);
+         gelar tingkat (Pemula/Madya/Utama) tampil tanpa bingkai emas. */
+      if (origin === 'skd' && state.exam.newlyTitled && state.exam.newTitle) {
         tb.style.display = 'block';
-        tb.innerHTML = '&#128081; Master CPNS';
-        tb.classList.add('gold-frame');
+        tb.innerHTML = '&#128081; ' + esc(state.exam.newTitle.title);
+        tb.classList.toggle('gold-frame', state.exam.newTitle.title === 'Master CPNS');
         tb.classList.remove('boss-frame');
       } else if (state.titles.length > 0) { tb.style.display = 'block'; tb.innerHTML = '&#127942; Gelar: <b>' + esc(state.titles.map(function (t) { return t.title; }).join(' · ')) + '</b>';
         /* Bingkai lencana hasil: emas bila simulasi >= 500 (menang bila
@@ -4177,35 +4859,83 @@
     showScreen('exam');
   }
 
-  /* Layar Pembahasan (SKD / Try Out, sesudah submit): daftar soal yang
-     SALAH saja, diurutkan mengikuti nomor tampil peserta (posisi di set
-     ujian yang sudah diacak + 1). Pilihan peserta yang salah = MERAH,
-     jawaban benar = HIJAU, penjelasan singkat di bawah jawaban benar.
-     Soal kosong (tidak dijawab) tampil tanpa pilihan merah. Hanya bisa
-     dibuka dari layar hasil — tidak pernah saat ujian berjalan. */
+  /* Layar Pembahasan (SKD / Try Out / Bank Soal Training / bank lama,
+     sesudah submit): daftar SEMUA soal yang baru dikerjakan, diurutkan
+     mengikuti nomor tampil peserta (posisi di set ujian yang sudah
+     diacak + 1). Pilihan peserta yang salah = MERAH, jawaban benar =
+     HIJAU, penjelasan singkat di bawah jawaban benar + alasan tiap opsi
+     (expOpts). Soal kosong (tidak dijawab) tampil tanpa pilihan merah.
+     Hanya bisa dibuka dari layar hasil — tidak pernah saat ujian
+     berjalan. Simulasi CAT (sim) TIDAK punya pembahasan (keputusan Bos
+     2026-12-01 ~15:41).
+     SESI PERBAIKAN (2026-12-01, temuan Bos): daftarnya = soal-soal yang
+     diperbaiki (set perbaikan) + soal yang masih salah, dinilai dari
+     JAWABAN GABUNGAN (state.exam.answers sudah digabung di submitExam:
+     jawaban perbaikan menimpa jawaban lama) dan posisi/nomor dari
+     fullSet — jadi soal yang sudah diperbaiki jadi benar tampil HIJAU
+     ("sudah diperbaiki"), tanpa merah untuk jawaban lama yang sudah
+     diganti; soal yang masih salah tetap MERAH.
+     ALASAN PER OPSI (2026-12-01): bila soal punya q.expOpts {A..E},
+     alasan tiap opsi tampil di bawah opsi itu; bila tidak ada, tampilkan
+     `exp` lama seperti sebelumnya. */
   function showReview() {
     if (!state.exam || !state.exam.lastResult) return;
     var res = state.exam.lastResult;
     var origin = state.exam.origin;
-    if (origin !== 'skd' && origin !== 'tryout') return;
-    if (state.exam.mode === 'repair') return;
-    if (!res.wrongIds || res.wrongIds.length === 0) return;
+    if (origin !== 'skd' && origin !== 'tryout' && origin !== 'training' &&
+        origin !== 'mastery' && origin !== 'practice' && origin !== 'exam') return;
+    var isRepair = state.exam.mode === 'repair';
+    /* 2026-12-01 (keputusan Bos ~15:41): pembahasan tampil walau 0 soal
+       salah — isinya semua soal sesi, bukan hanya yang salah. */
     var list = $('review-list');
     var sub = $('review-sub');
-    var set = state.exam.set || [];
+    /* fullSet = seluruh soal yang dinilai (di sesi perbaikan LEBIH BESAR
+       dari set yang dikerjakan: set hanya soal yang diperbaiki). Posisi
+       dan lookup soal selalu dari fullSet supaya nomor tampil sama
+       dengan nomor di sesi asal dan soal yang masih salah di luar set
+       perbaikan (mis. jawaban awal hilang) tidak hilang dari daftar. */
+    var fullSet = state.exam.fullSet || state.exam.set || [];
     var posById = {};
     var byId = {};
-    set.forEach(function (q, i) { posById[q.id] = i + 1; byId[q.id] = q; });
-    var ids = res.wrongIds.slice().sort(function (a, b) { return (posById[a] || 0) - (posById[b] || 0); });
-    if (sub) sub.textContent = (origin === 'tryout' ? 'Try Out Nasional' : 'Simulasi SKD') + ' — ' + ids.length + ' soal salah dari ' + set.length + ' soal. Merah = jawabanmu yang salah, hijau = jawaban benar.';
+    fullSet.forEach(function (q, i) { posById[q.id] = i + 1; byId[q.id] = q; });
+    var ids;
+    if (isRepair) {
+      /* Gabungan: semua soal yang diperbaiki di sesi ini + soal yang
+         masih salah sesudah perbaikan (keduanya dari jawaban gabungan).
+         Soal yang sudah diperbaiki jadi benar ikut tampil — HIJAU. */
+      var seen = {};
+      ids = [];
+      (state.exam.set || []).forEach(function (q) { if (!seen[q.id]) { seen[q.id] = true; ids.push(q.id); } });
+      (res.wrongIds || []).forEach(function (id) { if (!seen[id]) { seen[id] = true; ids.push(id); } });
+    } else {
+      /* 2026-12-01 (keputusan Bos ~15:41): SEMUA soal sesi (fullSet,
+         urutan sesi), bukan hanya yang salah. */
+      ids = fullSet.map(function (q) { return q.id; });
+    }
+    ids = ids.sort(function (a, b) { return (posById[a] || 0) - (posById[b] || 0); });
+    if (ids.length === 0) return;
+    var originLabel = origin === 'tryout' ? 'Try Out Nasional'
+      : origin === 'training' ? 'Bank Soal Training'
+      : origin === 'skd' ? skdPkgName(skdPkgOf(state.exam))
+      : origin === 'mastery' ? (state.exam.track || 'TIU') + ' Ujian'
+      : origin === 'practice' ? (state.exam.track || 'TIU') + ' Latihan'
+      : origin === 'exam' ? 'BOS ' + (state.exam.track || 'TIU')
+      : 'Latihan';
+    if (sub) sub.textContent = isRepair
+      ? originLabel + ' — ' + ids.length + ' soal diperbaiki dari ' + fullSet.length + ' soal. Hijau = jawaban benar (termasuk yang sudah diperbaiki), merah = jawabanmu yang masih salah.'
+      : originLabel + ' — ' + fullSet.length + ' soal. Hijau = jawaban benar, merah = jawabanmu yang salah.';
     list.innerHTML = '';
     ids.forEach(function (id) {
       var q = byId[id];
       if (!q) return;
+      /* state.exam.answers di sesi perbaikan SUDAH jawaban gabungan
+         (submitExam menimpanya dengan merged) — jangan pernah memakai
+         baseAnswers / jawaban sesi asal di sini. */
       var picked = state.exam.answers[q.id];
+      var fixed = isRepair && picked && picked === q.k;
       var item = document.createElement('div');
       item.className = 'card rev-item';
-      var h = '<div class="rev-head"><b>Soal ' + posById[id] + '</b><span class="muted">' + esc(q.sec) + ' &middot; ' + esc(q.cat) + '</span>' + (picked ? '' : '<span class="rev-blank">tidak dijawab</span>') + '</div>' +
+      var h = '<div class="rev-head"><b>Soal ' + posById[id] + '</b><span class="muted">' + esc(q.sec) + ' &middot; ' + esc(q.cat) + '</span>' + (picked ? (fixed ? '<span class="rev-blank">sudah diperbaiki</span>' : '') : '<span class="rev-blank">tidak dijawab</span>') + '</div>' +
         '<p class="rev-q">' + esc(q.q) + '</p>';
       if (q.image) h += '<div class="rev-img"><img src="' + esc(q.image) + '" alt="Gambar soal"></div>';
       h += '<div class="rev-opts">';
@@ -4215,7 +4945,17 @@
         var tag = '';
         if (L === q.k) { cls += ' rev-correct'; tag = '<span class="rev-tag">Jawaban benar</span>'; }
         else if (picked && L === picked) { cls += ' rev-wrong'; tag = '<span class="rev-tag">Jawabanmu</span>'; }
-        h += '<div class="' + cls + '"><span class="letter">' + L + '</span><span class="otx">' + esc(opt) + '</span>' + tag + '</div>';
+        /* Alasan per opsi (hanya bila expOpts ada untuk soal ini):
+           tampil di bawah teks opsi itu; tanpa expOpts tidak ada
+           tambahan apa pun di sini (pembahasan umum di bawah tetap
+           memakai `exp` lama). Gaya inline supaya tidak perlu
+           mengubah style.css — tampilan hanya ada di layar pembahasan,
+           tidak pernah saat ujian berjalan. */
+        var reason = '';
+        if (q.expOpts && typeof q.expOpts[L] === 'string' && q.expOpts[L].trim()) {
+          reason = '<span class="rev-opt-reason" style="display:block;margin-top:6px;font-size:14px;line-height:1.5;"><b>Alasan:</b> ' + esc(q.expOpts[L]) + '</span>';
+        }
+        h += '<div class="' + cls + '"><span class="letter">' + L + '</span><span class="otx">' + esc(opt) + ((q.optImages && q.optImages[i]) ? '<img class="opt-img" src="' + esc(q.optImages[i]) + '" alt="Gambar opsi ' + L + '">' : '') + reason + '</span>' + tag + '</div>';
       });
       h += '</div>';
       h += '<div class="rev-exp"><b>Pembahasan:</b> ' + esc(q.exp || 'Pembahasan belum tersedia untuk soal ini.') + '</div>';
@@ -4231,7 +4971,7 @@
     var ct = $('cel-title');
     if (ct) ct.textContent = nt ? nt.title : 'Master TIU';
     var cs = $('cel-sub');
-    if (cs) cs.textContent = nt ? (nt.track === 'SKD' ? 'Kamu meraih gelar Master CPNS lewat Simulasi SKD!' : (nt.title === 'Master CPNS' ? 'Kamu menaklukkan BOS 5 di TIU, TWK, dan TKP dengan nilai sempurna!' : 'Kamu mengalahkan BOS ' + nt.boss + ' (' + (nt.track || 'TIU') + ') dengan nilai sempurna!')) : 'Kamu mengalahkan level BOS dengan nilai sempurna!';
+    if (cs) cs.textContent = nt ? ((nt.track === 'SKD' || (nt.track || '').indexOf('SKD') === 0) ? (nt.title === 'Master CPNS' ? 'Kamu meraih gelar Master CPNS lewat Simulasi SKD!' : 'Kamu meraih gelar ' + nt.title + ' lewat ' + (nt.track === 'SKD' ? 'Simulasi SKD 1' : 'Simulasi SKD ' + nt.track.replace('SKD', '')) + '!') : (nt.title === 'Master CPNS' ? 'Kamu menaklukkan BOS 5 di TIU, TWK, dan TKP dengan nilai sempurna!' : 'Kamu mengalahkan BOS ' + nt.boss + ' (' + (nt.track || 'TIU') + ') dengan nilai sempurna!')) : 'Kamu mengalahkan level BOS dengan nilai sempurna!';
     $('cel-date').textContent = nt
       ? new Date(state.titles.filter(function (t) { return t.title === nt.title; })[0].t).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
       : '';
@@ -4248,9 +4988,18 @@
   $('btn-retry').addEventListener('click', function () {
     var o = state.exam ? state.exam.origin : 'exam';
     if (o === 'skd') {
-      startSimSKD();
+      startSimSKD(state.exam.skdPkg || 1);
     } else if (o === 'tryout') {
       startTryout();
+    } else if (o === 'training' && state.exam.practiceKey) {
+      /* Ulangi latihan training (2026-12-01, UX navigasi): mulai lagi
+         sub-materi yang sama dengan acakan BARU (startTraining
+         mengacak ulang seluruh pool). Dulu tidak ada cabang training di
+         sini — tombol jatuh ke startExam (BOS 1) yang diam-diam tidak
+         jalan bila bos belum terbuka. */
+      var trk = state.exam.track || 'TIU';
+      var sub = TRAINING_SUBS[trk].filter(function (s) { return s.cat === state.exam.practiceKey.cat; })[0];
+      if (sub) startTraining(trk, sub.key);
     } else if (o === 'practice' && state.exam.practiceKey) {
       startPractice(state.exam.track || 'TIU', state.exam.practiceKey.cat, state.exam.practiceKey.subtype, state.exam.practiceKey.prefix);
     } else if (o === 'mastery' && state.exam.masteryKey) {
@@ -4266,11 +5015,20 @@
     }
   });
   $('btn-back-home').addEventListener('click', function () {
-    var backToMastery = state.exam && (state.exam.origin === 'mastery' || state.exam.origin === 'exam' || state.exam.origin === 'practice');
+    /* Tujuan kembali SATU tingkat (2026-12-01, UX navigasi training):
+       training -> daftar sub-materi cakupan yang sama (trackSel
+       'TRAINING-<cakupan>'); perbaikan training dari bank Soal yang
+       Salah (tanpa sub-materi) -> bank itu. Dulu training jatuh ke
+       Beranda karena backToMastery tidak mencakup origin training. */
+    var ex = state.exam;
+    var backToMastery = ex && (ex.origin === 'mastery' || ex.origin === 'exam' || ex.origin === 'practice');
+    var backToTrainingList = ex && ex.origin === 'training' && ex.practiceKey;
+    var backToWrongBank = ex && ex.origin === 'training' && !ex.practiceKey;
+    if (backToTrainingList) state.trackSel = 'TRAINING-' + (ex.track || 'TIU');
     $('exam-result').style.display = 'none';
     $('exam-intro').style.display = 'block';
     state.exam = null;
-    showScreen(backToMastery ? 'mastery' : 'home');
+    showScreen(backToWrongBank ? 'wrongbank' : (backToMastery || backToTrainingList ? 'mastery' : 'home'));
   });
   $('btn-repair').addEventListener('click', function () {
     /* SKD boleh diperbaiki untuk BELAJAR (asal skd): sesi repair asal
@@ -4286,7 +5044,8 @@
                    masteryKey: state.exam.masteryKey, practiceKey: state.exam.practiceKey,
                    simSet: state.exam.simSet, bossTier: state.exam.bossTier, optOrder: null,
                    baseAnswers: baseAnswers, prevScore: res.score, running: true, lastResult: null,
-                   newlyTitled: false, newTitle: null, track: state.exam.track || 'TIU' };
+                   newlyTitled: false, newTitle: null, track: state.exam.track || 'TIU',
+                   skdPkg: state.exam.skdPkg || 1 };
     attachRepairShuffle(state.exam);
     $('exam-result').style.display = 'none';
     $('exam-run').style.display = 'block';
@@ -4331,7 +5090,12 @@
   $('btn-riwayat-back').addEventListener('click', function () { showScreen('mastery'); });
   /* Ranking SKD: hanya dari kartu di menu Ujian (keputusan Bos item 9). */
   $('btn-ranking-back').addEventListener('click', function () { showScreen(skdRankingReturn); });
-  $('btn-ranking-refresh').addEventListener('click', function () { loadSkdRanking(); });
+  $('btn-ranking-refresh').addEventListener('click', function () { loadSkdRanking(1); });
+  /* Ranking SKD 2 / SKD 3 — layar terpisah per paket (Bos 2026-12-01). */
+  $('btn-ranking-skd2-back').addEventListener('click', function () { showScreen(skdRankingReturn); });
+  $('btn-ranking-skd2-refresh').addEventListener('click', function () { loadSkdRanking(2); });
+  $('btn-ranking-skd3-back').addEventListener('click', function () { showScreen(skdRankingReturn); });
+  $('btn-ranking-skd3-refresh').addEventListener('click', function () { loadSkdRanking(3); });
   /* Ranking Try Out: hanya dari kartu di submenu Try Out; kembali ke
      submenu Try Out (bukan ke Ranking SKD / pemilih menu). */
   $('btn-ranking-tryout-back').addEventListener('click', function () { showScreen(tryoutRankingReturn); });

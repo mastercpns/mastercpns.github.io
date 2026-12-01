@@ -35,7 +35,7 @@
           <img class="logo-big" src="logo.png" alt="Logo Master CPNS">
           <h2>Master CPNS</h2>
           <p class="auth-by">by Ardico Rianto</p>
-          <p class="auth-sub">Latihan soal SKD CPNS 2026/2027 &middot; 1.080 soal &middot; 21 sub-materi</p>
+          <p class="auth-sub">Latihan soal SKD CPNS 2026/2027 &middot; 3.221 soal &middot; 21 sub-materi</p>
         </div>
         <div class="auth-tabs">
           <button type="button" id="auth-tab-login" class="on">Masuk</button>
@@ -331,8 +331,9 @@
         <img class="logo-big" src="logo.png" alt="Logo Master CPNS">
         <h2>Master CPNS</h2>
         <p class="muted">by Ardico Rianto</p>
-        <p class="muted">Versi 2.9</p>
+        <p class="muted">Versi 3.0</p>
         <p>Aplikasi latihan soal SKD CPNS 2026/2027: TIU, TWK, dan TKP. Materi belajar per jenis soal, ujian level sampai nilai 100, dan level BOS bertingkat; gelar bertingkat untuk nilai sempurna di tiap bos.</p>
+        <p class="muted">Total 3.221 soal latihan &mdash; TIU 1.195, TWK 1.143, TKP 883: bank level 1.080 soal, Bank Soal Training 1.701 soal, Simulasi SKD 3 paket &times; 110 soal, Try Out Nasional 110 soal.</p>
         <p class="muted">Aplikasi berjalan sepenuhnya offline. TIU/TWK: jawaban benar &times; 5. TKP: tiap jawaban dinilai 1&ndash;5 sesuai pilihan.</p>
         <p class="muted" id="about-email"></p>
         <button class="btn danger-ghost" type="button" id="btn-logout">Keluar</button>
@@ -435,15 +436,20 @@
           <h2 style="font-size:17px;margin-bottom:8px">Soal yang salah</h2>
           <div class="wrong-chips" id="res-wrong-list"></div>
         </div>
-        <button class="btn" id="btn-retry">Ulangi simulasi dari awal</button>
-        <div style="height:12px"></div>
-        <button class="btn secondary" id="btn-repair">Perbaiki soal yang salah</button>
-        <div style="height:12px"></div>
-        <button class="btn secondary" id="btn-review">Lihat Pembahasan</button>
-        <div style="height:12px"></div>
         <p class="muted" id="skd-submit-note" style="display:none"></p>
-        <div style="height:12px"></div>
-        <button class="btn btn-back" id="btn-back-home">Kembali ke Beranda</button>
+        <!-- Menu hasil: SATU kelompok menyatu (2026-12-01, UX navigasi
+             training) — keempat tombol dalam satu kartu, bukan terpencar.
+             Urutan DOM dipertahankan seperti sebelumnya (Ulangi, Jawab
+             ulang, Pembahasan, Kembali) supaya SKD / Try Out / bank lama
+             tidak berubah; urutan visual KHUSUS training diatur CSS lewat
+             class 'training' pada kartu ini (lihat style.css + showResult). -->
+        <div class="card result-menu" id="result-menu">
+          <h2>Apa selanjutnya?</h2>
+          <button class="btn" id="btn-retry">Ulangi simulasi dari awal</button>
+          <button class="btn secondary" id="btn-repair">Perbaiki soal yang salah</button>
+          <button class="btn secondary" id="btn-review">Lihat Pembahasan</button>
+          <button class="btn btn-back" id="btn-back-home">Kembali ke Beranda</button>
+        </div>
       </div>
     </section>
 
@@ -464,9 +470,9 @@
     <!-- ============ RANKING SKD ============ -->
     <section class="screen" id="screen-ranking">
       <div class="card">
-        <h2>Ranking SKD</h2>
-        <p class="muted">Peringkat semua peserta Simulasi SKD (110 soal). Nilai dihitung server dari jawaban yang dikirim — bukan dari klaim aplikasi.</p>
-        <p class="muted">Nilai ranking memakai ujian pertama tiap peserta. Kalau mengulangi Simulasi SKD, nilai ulangan tidak dipakai dan tidak mengubah peringkat.</p>
+        <h2>Ranking SKD 1</h2>
+        <p class="muted">Peringkat semua peserta Simulasi SKD 1 (110 soal). Nilai dihitung server dari jawaban yang dikirim — bukan dari klaim aplikasi.</p>
+        <p class="muted">Nilai ranking memakai ujian pertama tiap peserta. Kalau mengulangi Simulasi SKD 1, nilai ulangan tidak dipakai dan tidak mengubah peringkat.</p>
         <p class="muted" id="ranking-total"></p>
         <p class="muted" id="ranking-note" style="display:none"></p>
       </div>
@@ -495,6 +501,42 @@
       <button class="btn secondary" id="btn-ranking-tryout-refresh">Muat Ulang Ranking</button>
       <div style="height:12px"></div>
       <button class="btn btn-back" id="btn-ranking-tryout-back">Kembali</button>
+    </section>
+
+    <!-- ============ RANKING SKD 2 / SKD 3 (3 paket, Bos 2026-12-01) ============ -->
+    <!-- Terpisah per paket, cermin layar Ranking SKD: GET /api/skd2/ranking
+         dan /api/skd3/ranking + kirim pending via POST /api/skd2/submit dan
+         /api/skd3/submit (pola loadSkdRanking). Endpoint server disiapkan
+         saat go-live; sampai saat itu layar menampilkan catatan jujur bila
+         server belum menyediakan endpointnya. -->
+    <section class="screen" id="screen-ranking-skd2">
+      <div class="card">
+        <h2>Ranking SKD 2</h2>
+        <p class="muted">Peringkat semua peserta Simulasi SKD 2 (110 soal). Nilai dihitung server dari jawaban yang dikirim — bukan dari klaim aplikasi.</p>
+        <p class="muted">Nilai ranking memakai ujian pertama tiap peserta. Kalau mengulangi Simulasi SKD 2, nilai ulangan tidak dipakai dan tidak mengubah peringkat.</p>
+        <p class="muted" id="ranking-skd2-total"></p>
+        <p class="muted" id="ranking-skd2-note" style="display:none"></p>
+      </div>
+      <div id="ranking-skd2-list"></div>
+      <div style="height:12px"></div>
+      <button class="btn secondary" id="btn-ranking-skd2-refresh">Muat Ulang Ranking</button>
+      <div style="height:12px"></div>
+      <button class="btn btn-back" id="btn-ranking-skd2-back">Kembali</button>
+    </section>
+
+    <section class="screen" id="screen-ranking-skd3">
+      <div class="card">
+        <h2>Ranking SKD 3</h2>
+        <p class="muted">Peringkat semua peserta Simulasi SKD 3 (110 soal). Nilai dihitung server dari jawaban yang dikirim — bukan dari klaim aplikasi.</p>
+        <p class="muted">Nilai ranking memakai ujian pertama tiap peserta. Kalau mengulangi Simulasi SKD 3, nilai ulangan tidak dipakai dan tidak mengubah peringkat.</p>
+        <p class="muted" id="ranking-skd3-total"></p>
+        <p class="muted" id="ranking-skd3-note" style="display:none"></p>
+      </div>
+      <div id="ranking-skd3-list"></div>
+      <div style="height:12px"></div>
+      <button class="btn secondary" id="btn-ranking-skd3-refresh">Muat Ulang Ranking</button>
+      <div style="height:12px"></div>
+      <button class="btn btn-back" id="btn-ranking-skd3-back">Kembali</button>
     </section>
 
     <!-- ============ RANKING TERKUNCI (khusus pengguna berbayar) ============ -->
@@ -549,7 +591,10 @@
 <script src="twk-questions.js"></script>
 <script src="tkp-questions.js"></script>
 <script src="skd-questions.js"></script>
+<script src="skd2-questions.js"></script>
+<script src="skd3-questions.js"></script>
 <script src="tryout-questions.js"></script>
+<script src="training-questions.js"></script>
 <script src="materi.js"></script>
 <script src="materi-twk-tkp.js"></script>
 <script src="app.js"></script>

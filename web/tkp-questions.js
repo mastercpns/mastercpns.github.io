@@ -25,6 +25,13 @@
       "Meminta rekan lain menangani ibu itu supaya Anda tidak terganggu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Meminta maaf dengan tenang, menjelaskan penyebab antrean dan perkiraan waktu tunggu, lalu mendahulukan ibu itu… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      B: "Kurang tepat (skor 2): Menyuruh ibu itu bersabar tanpa penjelasan apa pun — meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Meminta ibu itu pulang dan kembali besok pagi — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Cukup (skor 3): Memproses berkas ibu itu diam-diam tanpa antrean agar ia cepat pergi — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta rekan lain menangani ibu itu supaya Anda tidak terganggu — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menghindari tanggung jawab dan melemparkan masalah kepada orang lain sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -49,6 +56,13 @@
       "Menyuruh bapak itu menunggu di luar sampai antrean selesai"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan keributan itu karena bukan tugas Anda menenangkan warga — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Paling tepat (skor 5): Menemui bapak itu dengan sopan, memeriksa urutan nomor antrean bersama-sama, menjelaskan hasilnya dengan tenang,… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Kurang tepat (skor 2): Memarahi warga yang ikut ribut agar suasana kembali tenang — reaksi emosional yang justru memperburuk suasana dan merusak hubungan dengan pihak lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Memberi nomor baru kepada bapak itu tanpa memeriksa urutan antrean — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Baik (skor 4): Menyuruh bapak itu menunggu di luar sampai antrean selesai — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -73,6 +87,13 @@
       "Meminta warga itu mengadu ke atasan Anda sendiri"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyalahkan petugas sebelumnya di depan warga itu — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menyuruh warga itu datang besok karena sudah telanjur terlambat — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Paling tepat (skor 5): Meminta maaf atas kekeliruan informasi itu, menjelaskan jam layanan yang benar, lalu tetap melayani urusannya… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      D: "Cukup (skor 3): Melayani warga itu tetapi tanpa meminta maaf atau menjelaskan apa pun — meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Meminta warga itu mengadu ke atasan Anda sendiri — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -97,12 +118,19 @@
       "Meminta warga yang protes untuk pulang saja"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menyuruh warga bersabar karena petugas juga berhak istirahat — bersikap pasif: merespons warga tetapi tidak memberi solusi atau langkah penyelesaian, sehingga masalah tidak terselesaikan; hanya layak di tengah karena tidak merugikan warga secara langsung.",
+      B: "Paling tidak tepat (skor 1): Membiarkan antrean itu karena pengaturan jadwal bukan urusan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Baik (skor 4): Membuka loket tambahan sendiri tanpa memberi tahu siapa pun — langkah ini baik karena benar-benar membuka layanan tambahan sehingga antrean terurai, tetapi kurang lengkap karena dilakukan tanpa koordinasi sehingga dapat menimbulkan kebingungan; tidak ada permintaan maaf dan usulan perbaikan jadwal seperti opsi terbaik.",
+      D: "Paling tepat (skor 5): Meminta maaf kepada warga, segera berkoordinasi agar loket tambahan dibuka, dan mengusulkan pengaturan jadwal… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      E: "Kurang tepat (skor 2): Meminta warga yang protes untuk pulang saja — mengusir warga tanpa solusi apa pun; sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik."
+    },
     scores: {
-      A: 2,
+      A: 3,
       B: 1,
-      C: 3,
+      C: 4,
       D: 5,
-      E: 4
+      E: 2
     },
     image: null,
     boss: null
@@ -121,6 +149,13 @@
       "Menjelaskan dengan sabar bagian mana yang buram dan mengapa harus jelas, menunjukkan tempat fotokopi terdekat, dan memintanya kembali ke loket tanpa antre dari awal bila sudah lengkap."
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Menyuruh warga itu antre lagi dari awal setelah fotokopi ulang — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      B: "Kurang tepat (skor 2): Memproses berkas buram itu agar warga tidak marah — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menolak berkas itu tanpa menjelaskan letak kekurangannya — menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Meminta rekan Anda yang menjelaskan kepada warga itu — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menjelaskan dengan sabar bagian mana yang buram dan mengapa harus jelas, menunjukkan tempat fotokopi terdekat, dan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -145,6 +180,13 @@
       "Mengabaikan keluhannya dan tetap melayani seperti biasa"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mendahulukan pengemudi itu tanpa antrean karena ia sedang bekerja — melanggar keadilan dan aturan yang berlaku sama bagi semua orang, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menyuruh pengemudi itu menunggu dengan sabar tanpa penjelasan — meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Paling tepat (skor 5): Menjelaskan perkiraan waktu tunggu dengan jujur, menawarkan pilihan layanan yang tersedia sesuai aturan, dan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Cukup (skor 3): Meminta pengemudi itu mengurus suratnya di hari lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Baik (skor 4): Mengabaikan keluhannya dan tetap melayani seperti biasa — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -169,6 +211,13 @@
       "Menjelaskan alasan antrean tetapi tidak melaporkan kondisi itu ke atasan"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Meminta warga itu menghapus videonya dengan nada mengancam — reaksi emosional yang justru memperburuk suasana dan merusak hubungan dengan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Kurang tepat (skor 2): Membiarkan warga itu merekam tanpa melakukan apa pun — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Berhenti melayani sampai warga itu berhenti merekam — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      D: "Paling tepat (skor 5): Tetap melayani dengan ramah dan profesional, menjelaskan upaya yang sedang dilakukan untuk mempercepat antrean,… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Menjelaskan alasan antrean tetapi tidak melaporkan kondisi itu ke atasan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -193,6 +242,13 @@
       "Memberi perkiraan waktu tunggu yang jujur, menyarankan tempat duduk yang tersedia, dan memastikan nomor antreannya tetap terpantau agar tidak terlewat."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh warga itu pulang dan kembali di hari yang sepi — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Memberi kepastian waktu yang tidak Anda ketahui hanya agar ia tenang — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Paling tidak tepat (skor 1): Mengabaikan keluhannya karena semua warga juga menunggu — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Meminta warga itu menanyakan sendiri ke petugas lain — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melemparkan warga kepada orang lain tanpa arahan yang jelas sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tepat (skor 5): Memberi perkiraan waktu tunggu yang jujur, menyarankan tempat duduk yang tersedia, dan memastikan nomor antreannya… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena memberi kepastian waktu yang jujur sehingga pihak yang menunggu bisa mengatur diri."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -217,6 +273,13 @@
       "Meminta warga di belakangnya menunggu sementara Anda mengurus warga itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menjelaskan dengan bahasa sederhana dokumen yang kurang dan alasannya, lalu menawarkan pengiriman susulan melalui… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Menolak berkasnya mentah-mentah tanpa penjelasan — meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Kurang tepat (skor 2): Menerima berkas tanpa surat keterangan lahir agar ia tidak kecewa — menerima berkas yang tidak lengkap demi menghindari konflik, padahal aturan harus ditegakkan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menyuruhnya melengkapi dulu tanpa memberi tahu cara termudahnya — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta warga di belakangnya menunggu sementara Anda mengurus warga itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -241,6 +304,13 @@
       "Meminta pemuda itu kembali besok tanpa penjelasan"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak permohonannya karena syarat tidak lengkap — menolak permohonan tanpa membimbing warga memperbaiki kekurangannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Menjelaskan syarat yang diperlukan, lalu membantu mencarikan pengganti yang sah menurut aturan, misalnya surat… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Menerima permohonan tanpa syarat apa pun agar ia cepat selesai — memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Cukup (skor 3): Menyuruhnya mencari sendiri pengganti syarat itu tanpa arahan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Baik (skor 4): Meminta pemuda itu kembali besok tanpa penjelasan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -265,6 +335,13 @@
       "Menjelaskan dengan sopan mengapa foto terbaru diperlukan untuk keamanan datanya, lalu mengarahkan ke tempat foto terdekat dan memastikan berkasnya tetap diproses begitu foto baru tersedia."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima foto lama itu agar tidak terjadi perdebatan — menerima berkas yang tidak lengkap demi menghindari konflik, padahal aturan harus ditegakkan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menolak dengan kasar dan menyuruhnya pulang — menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Cukup (skor 3): Memproses berkasnya tetapi mencatat foto itu sebagai masalah — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      D: "Baik (skor 4): Membiarkan warga itu menunggu tanpa kejelasan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Paling tepat (skor 5): Menjelaskan dengan sopan mengapa foto terbaru diperlukan untuk keamanan datanya, lalu mengarahkan ke tempat foto… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -289,6 +366,13 @@
       "Meminta ibu itu bertanya ke petugas lain"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menjelaskan bahwa legalisasi diperlukan, menunjukkan tempat dan langkah legalisasi yang paling dekat, dan mencatat… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Menolak berkasnya dan menyuruhnya mencari tahu sendiri — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Kurang tepat (skor 2): Menerima berkas tanpa legalisasi karena kasihan — memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menyuruhnya kembali tanpa menjelaskan apa itu legalisasi — Memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta ibu itu bertanya ke petugas lain — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melemparkan warga kepada orang lain tanpa arahan yang jelas sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -313,6 +397,13 @@
       "Meminta warga itu mengurus denah di lain waktu tanpa kepastian"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak permohonan izin itu karena denahnya belum ada — menolak permohonan tanpa membimbing warga memperbaiki kekurangannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Menjelaskan isi denah yang diperlukan dengan contoh sederhana, membantu menggambar sketsa dasar bersama warga itu,… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Menerima permohonan tanpa denah agar tenggatnya tidak terlewat — memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Cukup (skor 3): Menyuruh warga itu menyewa jasa gambar tanpa memberi contoh — memberi contoh dan teladan yang baik bagi orang lain, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Meminta warga itu mengurus denah di lain waktu tanpa kepastian — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -337,6 +428,13 @@
       "Meminta mahasiswa itu mengurus sendiri tanpa arahan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Memproses surat itu tanpa tanda tangan karena waktunya mendesak — memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menolak mentah-mentah tanpa memberi solusi — menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Paling tepat (skor 5): Menjelaskan bahwa tanda tangan itu wajib, lalu menghubunginya dengan pilihan yang sah, seperti meminta tanda… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Cukup (skor 3): Menyuruhnya menunggu dosennya tanpa alternatif lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Baik (skor 4): Meminta mahasiswa itu mengurus sendiri tanpa arahan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melemparkan warga kepada orang lain tanpa arahan yang jelas sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -361,6 +459,13 @@
       "Meminta warga itu menunggu sampai ada petugas lain yang sempat"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Memproses surat pindah itu tanpa memperbarui kartu keluarga — memproses tanpa mengikuti prosedur yang benar, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menolak dan menyuruhnya pulang tanpa penjelasan urutannya — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Cukup (skor 3): Menyuruhnya mengurus sendiri tanpa daftar langkah — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      D: "Paling tepat (skor 5): Menjelaskan urutan pengurusan yang benar dengan bahasa yang mudah dipahami, membantu memeriksa data yang perlu… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Meminta warga itu menunggu sampai ada petugas lain yang sempat — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -385,6 +490,13 @@
       "Meminta petani itu bertanya ke petugas lain"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak berkasnya karena fotokopinya buram — menolak permohonan tanpa membimbing warga memperbaiki kekurangannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Menjelaskan bagian nomor yang sulit dibaca, membantunya memeriksa nomor itu melalui data yang tersedia di kantor… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Menerima berkas buram itu tanpa memeriksa nomornya — menerima berkas tanpa memeriksa kelengkapan dan kebenarannya. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Cukup (skor 3): Menyuruh petani itu pulang untuk fotokopi ulang tanpa bantuan apa pun — Mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta petani itu bertanya ke petugas lain — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melemparkan warga kepada orang lain tanpa arahan yang jelas sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -409,6 +521,13 @@
       "Meminta pengusaha itu menyerahkan uang itu kepada atasan Anda"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menerima uang itu karena layanan sudah selesai — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Kurang tepat (skor 2): Menerima lalu membagikannya kepada rekan satu loket — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak uang itu dengan sopan, menjelaskan bahwa pelayanan tidak memerlukan imbalan apa pun, dan mengembalikan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Cukup (skor 3): Menerima tetapi berjanji tidak akan mengulanginya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Baik (skor 4): Meminta pengusaha itu menyerahkan uang itu kepada atasan Anda — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi meminta imbalan dari warga, yang melanggar integritas sebagai pelayan publik sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -433,6 +552,13 @@
       "Meminta warga itu memberikan makanan itu kepada petugas lain"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima makanan itu karena nilainya kecil dan bukan uang — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menerima lalu membagikannya kepada rekan kerja — Menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tidak tepat (skor 1): Menerima karena tidak enak menolak pemberian warga — menerima pemberian dengan berbagai alasan pembenar, padahal gratifikasi tetap melanggar integritas. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Paling tepat (skor 5): Menolak dengan halus dan sopan, menjelaskan bahwa membantu warga adalah tugas Anda, dan mengucapkan terima kasih… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Meminta warga itu memberikan makanan itu kepada petugas lain — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -457,6 +583,13 @@
       "Menolak tawaran itu dengan tegas namun sopan, tetap melayani sesuai urutan antrean, dan melaporkan tawaran calo itu kepada atasan sesuai prosedur."
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menerima tawaran itu karena tidak ada yang tahu — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Cukup (skor 3): Menolak tawaran itu tetapi diam saja tanpa melapor — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Kurang tepat (skor 2): Mendahulukan satu berkas saja sebagai percobaan — memproses tanpa mengikuti prosedur yang benar, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Meminta calo itu menaikkan komisinya lebih dulu — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi meminta imbalan dari warga, yang melanggar integritas sebagai pelayan publik sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Menolak tawaran itu dengan tegas namun sopan, tetap melayani sesuai urutan antrean, dan melaporkan tawaran calo… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -481,6 +614,13 @@
       "Meminta warga itu mentraktir seluruh petugas loket"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak traktir itu dengan sopan, menjelaskan bahwa pelayanan cepat itu memang sudah menjadi tugas Anda, dan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Menerima traktir itu karena bukan uang tunai — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menerima traktir itu tetapi hanya sekali — Menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tidak tepat (skor 1): Menerima karena urusannya memang sudah selesai — menerima pemberian dengan berbagai alasan pembenar, padahal gratifikasi tetap melanggar integritas. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      E: "Baik (skor 4): Meminta warga itu mentraktir seluruh petugas loket — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi meminta imbalan dari warga, yang melanggar integritas sebagai pelayan publik sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -505,6 +645,13 @@
       "Meminta pengembang itu menitipkan bingkisan itu kepada atasan"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menerima bingkisan itu tetapi tetap memproses sesuai antrean — Menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Menerima bingkisan itu dan memprioritaskan izinnya — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Kurang tepat (skor 2): Menerima bingkisan itu lalu memberikannya kepada rekan — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Menolak bingkisan itu dengan sopan, menjelaskan bahwa semua permohonan diproses sesuai urutan dan aturan, lalu… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Meminta pengembang itu menitipkan bingkisan itu kepada atasan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi meminta imbalan dari warga, yang melanggar integritas sebagai pelayan publik sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -529,6 +676,13 @@
       "Menolak amplop itu dengan sopan di tempat itu juga dan menjelaskan bahwa pelayanan tidak boleh disertai imbalan dalam bentuk apa pun."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima amplop itu karena diberikan di luar loket — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menerima karena jumlahnya kecil dan hanya ongkos bensin — menerima pemberian dengan berbagai alasan pembenar, padahal gratifikasi tetap melanggar integritas. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Cukup (skor 3): Menerima lalu menyumbangkannya ke kas kantor — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      D: "Baik (skor 4): Meminta warga itu memberikan amplop itu kepada petugas keamanan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi meminta imbalan dari warga, yang melanggar integritas sebagai pelayan publik sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Paling tepat (skor 5): Menolak amplop itu dengan sopan di tempat itu juga dan menjelaskan bahwa pelayanan tidak boleh disertai imbalan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -553,6 +707,13 @@
       "Meminta warga itu menawarkan diskon itu kepada semua petugas"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak tawaran itu dengan sopan, menjelaskan bahwa setiap warga dilayani dengan standar yang sama, dan tetap… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Menerima tawaran itu karena hanya diskon bengkel, bukan uang — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menerima tawaran itu tetapi berjanji tidak memprioritaskan berkasnya — Menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tidak tepat (skor 1): Menerima karena ia pelanggan tetap loket Anda — menerima pemberian dengan berbagai alasan pembenar, padahal gratifikasi tetap melanggar integritas. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      E: "Baik (skor 4): Meminta warga itu menawarkan diskon itu kepada semua petugas — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -577,6 +738,13 @@
       "Meminta warga mengisi formulir di rumah dengan bantuan keluarga"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh warga membaca sendiri petunjuk yang tertempel di dinding — melemparkan warga kepada orang lain tanpa arahan yang jelas, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Meminta maaf atas ketidaknyamanan itu, menyederhanakan penjelasan pengisian formulir dengan contoh yang sudah… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      C: "Paling tidak tepat (skor 1): Mengabaikan keluhan itu karena formulirnya sudah sesuai aturan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Menjelaskan cara mengisi formulir itu satu per satu kepada warga yang bertanya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak diawali permintaan maaf yang menenangkan.",
+      E: "Cukup (skor 3): Meminta warga mengisi formulir di rumah dengan bantuan keluarga — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -601,6 +769,13 @@
       "Menutup pendaftaran sampai aplikasi pulih"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Meminta warga mendaftar ulang besok — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Kurang tepat (skor 2): Melayani warga yang datang duluan saja tanpa nomor antrean — melayani tanpa mengikuti antrean sehingga menimbulkan ketidakadilan bagi warga lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menjelaskan kendala itu, memberi nomor antrean manual sementara sesuai urutan kedatangan, mendata kontak warga,… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Cukup (skor 3): Menyuruh warga bersabar tanpa memberi nomor sementara — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menutup pendaftaran sampai aplikasi pulih — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menutup layanan dan membiarkan warga tidak terlayani sama sekali sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -625,12 +800,19 @@
       "Menutup loket sampai jaringan kembali"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menjelaskan kondisi jaringan kepada warga, melayani hal-hal yang masih bisa dilakukan tanpa verifikasi daring,… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Baik (skor 4): Meminta warga pulang dan kembali saat jaringan pulih — memberi warga arahan yang jelas dengan titik kembali yang pasti selama gangguan berlangsung, tetapi kurang lengkap karena tidak melayani hal-hal yang masih bisa dilakukan secara manual dan tidak mencatat data yang tertunda seperti opsi terbaik.",
+      C: "Paling tidak tepat (skor 1): Memproses semua berkas tanpa verifikasi apa pun — memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Cukup (skor 3): Menyuruh warga menunggu tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Kurang tepat (skor 2): Menutup loket sampai jaringan kembali — menghentikan layanan total dan membiarkan warga tidak terlayani sama sekali, padahal layanan manual masih bisa jalan; sikap ini bertentangan dengan pelayanan prima dan tanggung jawab."
+    },
     scores: {
       A: 5,
-      B: 2,
+      B: 4,
       C: 1,
       D: 3,
-      E: 4
+      E: 2
     },
     image: null,
     boss: null
@@ -649,6 +831,13 @@
       "Meminta warga itu mengisi sendiri tanpa contoh"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyalahkan warga karena tidak membaca petunjuk — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Paling tepat (skor 5): Meminta maaf atas kebingungan itu, menjelaskan cara mengisi formulir dengan contoh, lalu mencatat keluhan itu dan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      C: "Kurang tepat (skor 2): Membiarkan formulir itu karena sudah lama dipakai — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menjelaskan cara mengisi tetapi tidak mencatat keluhannya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak diawali permintaan maaf yang menenangkan, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Meminta warga itu mengisi sendiri tanpa contoh — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melemparkan warga kepada orang lain tanpa arahan yang jelas sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -673,12 +862,19 @@
       "Menutup loket dan pulang lebih awal"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Meminta semua warga pulang tanpa pendataan — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Cukup (skor 3): Menyuruh warga menunggu dalam gelap tanpa penjelasan — bersikap pasif: warga tetap berada dalam antrean tetapi tanpa penjelasan dan tanpa kepastian, sehingga masalah tidak terselesaikan; hanya layak di tengah karena tidak mengusir warga.",
+      C: "Paling tepat (skor 5): Menjelaskan keadaan itu dengan tenang, memberi perkiraan waktu, melayani hal yang masih bisa dilakukan secara… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Memproses berkas di luar sistem agar cepat selesai — langkah ini baik karena warga tetap terlayani di tengah listrik padam, tetapi kurang lengkap karena dilakukan di luar sistem tanpa pendataan dan pelaporan resmi seperti opsi terbaik.",
+      E: "Kurang tepat (skor 2): Menutup loket dan pulang lebih awal — meninggalkan warga tanpa layanan sama sekali; sikap ini bertentangan dengan pelayanan prima, empati, dan tanggung jawab."
+    },
     scores: {
       A: 1,
-      B: 2,
+      B: 3,
       C: 5,
-      D: 3,
-      E: 4
+      D: 4,
+      E: 2
     },
     image: null,
     boss: null
@@ -697,6 +893,13 @@
       "Meminta warga itu mengadu ke bagian humas sendiri"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan perbedaan itu karena bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Kurang tepat (skor 2): Menyalahkan warga yang membaca media sosial — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menjelaskan jam yang benar tetapi tidak melaporkan perbedaan itu — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak diawali permintaan maaf yang menenangkan, sehingga hanya mendapat skor tengah.",
+      D: "Paling tepat (skor 5): Meminta maaf kepada warga yang terdampak, menjelaskan jam layanan yang benar, lalu segera melaporkan perbedaan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      E: "Baik (skor 4): Meminta warga itu mengadu ke bagian humas sendiri — memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -721,6 +924,13 @@
       "Mendengarkan keluhan itu dengan serius, memeriksa jadwal layanan yang berlaku, melayani warga yang masih dalam jam layanan, dan melaporkan keluhan itu ke atasan sebagai bahan evaluasi."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membela petugas loket tanpa memeriksa jadwal — membela tanpa memeriksa fakta terlebih dahulu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengabaikan keluhan itu karena sudah sering terdengar — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Cukup (skor 3): Melayani warga itu tetapi tidak melaporkan keluhannya — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Menyuruh warga itu datang lebih pagi besok — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Mendengarkan keluhan itu dengan serius, memeriksa jadwal layanan yang berlaku, melayani warga yang masih dalam jam… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -745,6 +955,13 @@
       "Melaporkan kebuntuan jadwal itu ke atasan dan menunggu arahan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengundang perwakilan kedua unit untuk duduk bersama, menyatukan jadwal yang berbenturan, dan menyepakati… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      B: "Kurang tepat (skor 2): Membiarkan masing-masing unit menjalankan pelatihannya sendiri-sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Memaksakan jadwal unit Anda dan meminta unit lain menyesuaikan diri — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Mengusulkan jadwal gabungan lewat surat ke kedua unit tanpa mengajak mereka berdiskusi dulu — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Cukup (skor 3): Melaporkan kebuntuan jadwal itu ke atasan dan menunggu arahan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -769,6 +986,13 @@
       "Meminta atasan Anda yang memutuskan semuanya"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menunggu dinas kesehatan yang mengatur semuanya — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Paling tepat (skor 5): Mengusulkan pertemuan koordinasi secepatnya, membawa daftar tugas yang perlu dibagi, dan menyepakati pembagian… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Kurang tepat (skor 2): Menjalankan posko sendiri tanpa koordinasi — bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Mengirim surat pembagian tugas sepihak tanpa diskusi — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Meminta atasan Anda yang memutuskan semuanya — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -793,6 +1017,13 @@
       "Menjalankan pelatihan tanpa narasumber"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membatalkan pelatihan karena tidak ada narasumber — memutus atau membatalkan secara sepihak tanpa mencari tahu akar masalahnya atau alternatif pengganti, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menunggu balai pelatihan menghubungi Anda — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Paling tepat (skor 5): Mempelajari program balai pelatihan itu, menghubungi pihak balai untuk memperkenalkan program Anda, lalu… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      D: "Cukup (skor 3): Mengirim surat permintaan tanpa perkenalan program Anda — Bertindak tanpa perkenalan lebih dulu sehingga terkesan tidak sopan dan peluang kerja sama mengecil; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Menjalankan pelatihan tanpa narasumber — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -817,6 +1048,13 @@
       "Menyuruh rekan lain yang menyiapkan datanya"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengirim data dalam format lama tanpa memberi tahu — bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menolak menyediakan data karena formatnya berbeda — menolak berbagi data yang dibutuhkan tim tanpa mencari jalan tengah. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Meminta unit itu menyesuaikan dengan format Anda — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      D: "Paling tepat (skor 5): Menghubungi unit peminta data untuk menyamakan format dan batas waktu, lalu menyiapkan data dalam format yang… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena langsung menjawab inti masalah dalam soal dan memberi solusi yang adil bagi semua pihak yang terlibat.",
+      E: "Baik (skor 4): Menyuruh rekan lain yang menyiapkan datanya — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya memeriksa atau memverifikasi sebelum bertindak."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -841,6 +1079,13 @@
       "Menghubungi koordinator kecamatan lain, membahas kebutuhan masing-masing, lalu menyepakati jadwal bergilir yang adil dan mencatat kesepakatan itu bersama."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Memakai mobil itu sepihak pada hari yang bentrok — memakai fasilitas bersama sepihak tanpa kesepakatan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan bentrok itu tanpa dibicarakan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Melaporkan kecamatan lain ke atasan tanpa diskusi dulu — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Membatalkan layanan keliling pada hari itu — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membatalkan layanan sehingga warga tidak terlayani sama sekali sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Paling tepat (skor 5): Menghubungi koordinator kecamatan lain, membahas kebutuhan masing-masing, lalu menyepakati jadwal bergilir yang… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -865,6 +1110,13 @@
       "Menunda pengumuman sampai ada yang mengalah"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerbitkan draf versi tim Anda sendiri — menerbitkan versi sendiri tanpa menyepakati bersama tim, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan kedua versi terbit berbeda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Paling tepat (skor 5): Mengajak tim humas menyamakan draf itu dalam satu pertemuan singkat, menyepakati isi dan waktu terbitnya, lalu… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya.",
+      D: "Cukup (skor 3): Meminta atasan memilih salah satu draf tanpa diskusi — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menunda pengumuman sampai ada yang mengalah — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -889,6 +1141,13 @@
       "Membatalkan sebagian jadwal vaksinasi"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menjalankan vaksinasi tanpa pencatatan yang rapi — bekerja tanpa pencatatan sehingga tidak bisa dipertanggungjawabkan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menunggu puskesmas yang menyediakan semua pencatat — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Meminta relawan bekerja tanpa pembagian tugas yang jelas — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      D: "Paling tepat (skor 5): Berkoordinasi dengan puskesmas dan relawan untuk membagi tugas pencatatan, menawarkan petugas dari unit Anda, dan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      E: "Baik (skor 4): Membatalkan sebagian jadwal vaksinasi — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -913,6 +1172,13 @@
       "Mendatangi atau menghubungi langsung penanggung jawab unit itu, menanyakan kendalanya, menawarkan bantuan menyelesaikan bagiannya, dan menyepakati batas waktu pengiriman yang baru."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyelesaikan laporan tanpa bagian unit itu dan tanpa catatan — bekerja tanpa pencatatan sehingga tidak bisa dipertanggungjawabkan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Melaporkan unit itu ke pimpinan tanpa mencoba menghubungi — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Paling tidak tepat (skor 1): Menunggu tanpa batas waktu yang jelas — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Meminta unit lain mengerjakan bagian yang tertinggal — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tepat (skor 5): Mendatangi atau menghubungi langsung penanggung jawab unit itu, menanyakan kendalanya, menawarkan bantuan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -937,6 +1203,13 @@
       "Menunda rapat persiapan sampai mereka berdamai sendiri"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengajak keduanya menguji kedua metode pada sebagian kecil data, membandingkan hasilnya bersama, lalu menyepakati… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      B: "Kurang tepat (skor 2): Membiarkan mereka berdebat sampai salah satu menyerah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Memutuskan sendiri metode yang dipakai tanpa mendengar keduanya — memutuskan sendiri tanpa mendengarkan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Meminta keduanya menyampaikan kelebihan dan kekurangan metodenya, lalu mengusulkan tim mencoba aplikasi baru pada… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Cukup (skor 3): Menunda rapat persiapan sampai mereka berdamai sendiri — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -961,6 +1234,13 @@
       "Melaporkan rekan itu ke atasan sebagai pemalas"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengabaikan sikapnya karena itu masalah pribadi — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Paling tepat (skor 5): Mengajak rekan itu bicara secara pribadi, mendengarkan keluhannya, lalu mengusulkan peninjauan pembagian tugas… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      C: "Kurang tepat (skor 2): Menyindir rekan itu di depan tim agar ia sadar — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Membagi ulang tugas sepihak tanpa bertanya ke tim — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Melaporkan rekan itu ke atasan sebagai pemalas — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -985,6 +1265,13 @@
       "Menenangkan suasana, merangkum kelebihan masing-masing metode, lalu mengusulkan uji coba singkat pada sebagian data dan memutuskan bersama berdasarkan hasilnya."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Keluar dari rapat karena suasana memanas — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Memaksakan metode yang Anda sukai — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Memutuskan dengan voting tanpa mendengar penjelasan keduanya — Memutuskan sendiri tanpa mendengarkan pihak lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Menunda rapat tanpa jadwal lanjutan yang jelas — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Paling tepat (skor 5): Menenangkan suasana, merangkum kelebihan masing-masing metode, lalu mengusulkan uji coba singkat pada sebagian… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1009,6 +1296,13 @@
       "Melaporkan tuduhan itu ke atasan tanpa klarifikasi"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mempertemukan keduanya untuk mengklarifikasi pembagian tugas yang sebenarnya, menjelaskan letak miskomunikasinya,… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Membiarkan tuduhan itu karena bukan urusan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Kurang tepat (skor 2): Memihak rekan yang menuduh karena ia lebih dulu bicara — memihak satu kelompok tanpa menilai masalahnya secara adil, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menyalahkan keduanya di depan tim — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Melaporkan tuduhan itu ke atasan tanpa klarifikasi — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -1033,6 +1327,13 @@
       "Meminta atasan membubarkan tim itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan kedua kelompok bekerja sendiri-sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Mengajak kedua kelompok berdiskusi bersama, mendengarkan keberatan masing-masing, lalu menyusun jadwal piket baru… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Memihak kelompok yang jumlahnya lebih banyak — memihak satu kelompok tanpa menilai masalahnya secara adil. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Cukup (skor 3): Menyusun jadwal baru sepihak tanpa diskusi — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Meminta atasan membubarkan tim itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -1057,6 +1358,13 @@
       "Melaporkan keduanya ke atasan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan perselisihan itu reda sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Memihak rekan lama karena ia lebih berpengalaman — memihak satu kelompok tanpa menilai masalahnya secara adil. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Paling tepat (skor 5): Menjadi penengah dengan mendengarkan keduanya secara bergiliran, menjelaskan maksud saran itu tanpa menyalahkan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Cukup (skor 3): Menyuruh rekan baru berhenti memberi saran — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Melaporkan keduanya ke atasan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1081,6 +1389,13 @@
       "Meminta anggota itu mengadu langsung ke pimpinan"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengabaikan protes itu karena honor sudah ditetapkan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengubah pembagian honor sepihak tanpa persetujuan tim — mengubah kesepakatan sepihak tanpa persetujuan tim. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Menyindir anggota itu karena mempermasalahkan uang — Menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tepat (skor 5): Mengajak anggota itu bicara, menjelaskan dasar pembagian honor yang berlaku, lalu mengusulkan evaluasi pembagian… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Meminta anggota itu mengadu langsung ke pimpinan — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1105,6 +1420,13 @@
       "Menyindir rekan itu karena tidak membaca pengumuman"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkannya karena bukan tugas Anda memberitahu — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Paling tepat (skor 5): Memberi tahu rekan itu tentang perubahan jadwalnya, menjelaskan dampaknya pada tugasnya, dan menemaninya… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Cukup (skor 3): Memberi tahu saja tanpa membantu menyesuaikan tugasnya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Kurang tepat (skor 2): Melaporkan ke atasan bahwa rekan itu ketinggalan info — melaporkan kekurangan rekan ke atasan tanpa menegur atau membantunya terlebih dahulu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menyindir rekan itu karena tidak membaca pengumuman — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -1129,6 +1451,13 @@
       "Menertawakan kesulitannya di depan rekan lain"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkannya karena itu bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Cukup (skor 3): Mengerjakan arsipnya tanpa menjelaskan caranya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Paling tepat (skor 5): Meluangkan waktu untuk memandu rekan itu langkah demi langkah, lalu memberinya catatan singkat agar ia bisa… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      D: "Kurang tepat (skor 2): Menyuruhnya bertanya ke petugas IT — melemparkan warga kepada orang lain tanpa arahan yang jelas, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menertawakan kesulitannya di depan rekan lain — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -1153,6 +1482,13 @@
       "Menunggu atasan yang membagikan panduan itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyimpan panduan itu untuk diri sendiri agar pekerjaan Anda lebih cepat — menyimpan ilmu untuk diri sendiri demi keuntungan pribadi, bukan berbagi dengan tim. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Cukup (skor 3): Membagikan panduan itu tanpa penjelasan apa pun — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Kurang tepat (skor 2): Memberi tahu hanya rekan yang dekat dengan Anda — berbagi informasi secara pilih kasih hanya kepada rekan yang dekat, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Membagikan panduan itu ke seluruh tim, menjelaskan bagian yang berubah, dan menawarkan bantuan bila ada yang… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Menunggu atasan yang membagikan panduan itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -1177,6 +1513,13 @@
       "Menghubungi rekan itu seperlunya untuk meminta penjelasan singkat, mempelajari berkas yang ditinggalkan, dan menyelesaikan tugas itu lalu melaporkannya saat ia kembali."
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan tugas itu sampai rekan itu kembali dari cuti — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Kurang tepat (skor 2): Mengerjakan tugas itu seadanya tanpa bertanya — mengerjakan seadanya tanpa bertanya sehingga hasilnya tidak maksimal, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Melempar tugas itu ke rekan lain tanpa penjelasan — Menghindari tanggung jawab dan melemparkan masalah kepada orang lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Mengeluh ke atasan bahwa Anda dititipi tugas orang lain — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Menghubungi rekan itu seperlunya untuk meminta penjelasan singkat, mempelajari berkas yang ditinggalkan, dan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -1201,6 +1544,13 @@
       "Mengerjakan formulirnya tanpa menjelaskan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengenalkan alur pengajuan itu, mendampingi pengisian pertamanya, membuatkan panduan singkat, dan menanyakan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      B: "Kurang tepat (skor 2): Membiarkannya belajar sendiri dari panduan tertulis — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Melaporkan ke atasan bahwa rekan baru itu lambat — melaporkan kekurangan rekan ke atasan tanpa menegur atau membantunya terlebih dahulu. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Cukup (skor 3): Memberi tahu caranya sekali saja tanpa mendampingi — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Mengerjakan formulirnya tanpa menjelaskan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -1225,6 +1575,13 @@
       "Mengirim surat protes resmi ke unit lain itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkannya karena informasi itu akhirnya sampai juga — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menyalahkan unit lain karena tidak memberi tahu — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Memberi tahu hanya sebagian rekan yang Anda temui — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Paling tepat (skor 5): Menyampaikan informasi terbaru itu ke seluruh tim, mengoreksi informasi lama yang sudah diberikan kepada warga,… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      E: "Baik (skor 4): Mengirim surat protes resmi ke unit lain itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1249,6 +1606,13 @@
       "Menawarkan bantuan secara sukarela, mengambil sebagian tugasnya yang paling mendesak, dan berkoordinasi agar pekerjaan tim tetap selesai tepat waktu."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyelesaikan tugas sendiri lalu pulang lebih awal — menutup layanan dan membiarkan warga tidak terlayani sama sekali, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan rekan itu karena itu bukan tanggung jawab Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Menawarkan bantuan tetapi hanya lewat pesan tanpa bertindak — menawarkan bantuan secara sukarela sehingga beban terbagi dan pekerjaan tim tetap selesai, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Melaporkan kondisi tim ke atasan tanpa menawarkan bantuan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menawarkan bantuan secara sukarela, mengambil sebagian tugasnya yang paling mendesak, dan berkoordinasi agar… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena berkoordinasi aktif dengan pihak terkait agar tugas terbagi jelas dan pekerjaan selesai tepat waktu."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1273,6 +1637,13 @@
       "Menunggu atasan meminta Anda berbagi trik itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menunjukkan trik itu kepada rekan-rekan dengan contoh nyata, menjelaskan langkah-langkahnya, dan mendampingi… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Menyimpan trik itu agar Anda terlihat paling cepat — menyimpan ilmu untuk diri sendiri demi keuntungan pribadi, bukan berbagi dengan tim. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Memberi tahu trik itu sekilas tanpa contoh — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Kurang tepat (skor 2): Mengejek rekan yang masih memakai cara lama — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menunggu atasan meminta Anda berbagi trik itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -1297,6 +1668,13 @@
       "Menjalankan program itu sendiri tanpa dukungan siapa pun"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menunggu lembaga itu menghubungi Anda duluan — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Paling tepat (skor 5): Mempelajari program dan kebutuhan lembaga itu, lalu mengusulkan pertemuan awal untuk memperkenalkan program dan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Kurang tepat (skor 2): Langsung meminta dukungan tanpa perkenalan lebih dulu — bertindak tanpa perkenalan lebih dulu sehingga terkesan tidak sopan dan peluang kerja sama mengecil, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Meminta atasan mengurus semuanya tanpa Anda terlibat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Menjalankan program itu sendiri tanpa dukungan siapa pun — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -1321,12 +1699,19 @@
       "Pulang lebih awal karena tidak mengenal siapa pun"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Duduk diam sepanjang pertemuan tanpa berkenalan — bersikap pasif dan tidak berupaya membangun hubungan dengan orang lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Cukup (skor 3): Hanya berbicara dengan rekan dari instansi sendiri — bersikap pasif terhadap jejaring baru: tetap berinteraksi tetapi tidak berupaya berkenalan dengan peserta lain, sehingga peluang kerja sama terlewat; hanya layak di tengah karena tidak merugikan siapa pun.",
+      C: "Paling tepat (skor 5): Memperkenalkan diri dengan sopan kepada peserta lain, menanyakan program dan kebutuhan instansi mereka, dan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka.",
+      D: "Baik (skor 4): Langsung meminta bantuan tanpa memperkenalkan diri — langkah ini baik karena berupaya menjalin kerja sama dengan peserta lain dan mengejar tujuan pertemuan, tetapi kurang lengkap karena melewatkan perkenalan yang sopan sebagai dasar hubungan kerja seperti opsi terbaik.",
+      E: "Kurang tepat (skor 2): Pulang lebih awal karena tidak mengenal siapa pun — meninggalkan acara jejaring tanpa upaya berkenalan sama sekali; sikap ini bertentangan dengan kerja sama dan komunikasi."
+    },
     scores: {
       A: 1,
-      B: 2,
+      B: 3,
       C: 5,
-      D: 3,
-      E: 4
+      D: 4,
+      E: 2
     },
     image: null,
     boss: null
@@ -1345,6 +1730,13 @@
       "Menolak menjelaskan karena itu rahasia kantor"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menyambutnya dengan ramah, menjelaskan sistem pelayanan Anda secara terbuka, dan menawarkan pertukaran pengalaman… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Membiarkannya menunggu tanpa pendampingan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Menjelaskan sistem itu sekilas tanpa memberi kesempatan bertanya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Kurang tepat (skor 2): Menyuruhnya membaca sendiri dokumen yang tersedia — menyuruh pihak lain mencari tahu sendiri tanpa pendampingan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menolak menjelaskan karena itu rahasia kantor — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -1369,6 +1761,13 @@
       "Menjalankan program tanpa dukungan tokoh masyarakat"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menunggu tokoh itu datang sendiri menawarkan bantuan — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Paling tepat (skor 5): Mempelajari peran tokoh itu di masyarakat, mendatangi dan memperkenalkan program Anda dengan sopan, lalu… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka.",
+      C: "Kurang tepat (skor 2): Langsung meminta dukungan tanpa menjelaskan program Anda — langsung meminta dukungan tanpa membangun hubungan atau menjelaskan program terlebih dahulu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Meminta atasan yang menemui tokoh itu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Menjalankan program tanpa dukungan tokoh masyarakat — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -1393,6 +1792,13 @@
       "Meminta pindah kembali ke unit lama"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menunggu rekan baru yang menyapa Anda lebih dulu — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Kurang tepat (skor 2): Bekerja sendiri tanpa berkenalan dengan siapa pun — bekerja sendiri tanpa membangun hubungan dengan rekan baru, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Memperkenalkan diri kepada rekan-rekan baru, menanyakan cara kerja tim itu, dan menawarkan bantuan pada tugas… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka.",
+      D: "Cukup (skor 3): Hanya berkenalan dengan pimpinan unit itu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Meminta pindah kembali ke unit lama — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -1417,6 +1823,13 @@
       "Meminta atasan mengurus semuanya"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengirim surat permintaan tanpa perkenalan lebih dulu — bertindak tanpa perkenalan lebih dulu sehingga terkesan tidak sopan dan peluang kerja sama mengecil, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menunggu universitas yang menawarkan kerja sama — bersikap pasif dan menunggu pihak lain bertindak, tanpa inisiatif apa pun. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Menjalankan program magang tanpa mitra universitas — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      D: "Paling tepat (skor 5): Mempelajari program magang yang dibutuhkan, menghubungi bagian kerja sama universitas untuk memperkenalkan diri,… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka.",
+      E: "Baik (skor 4): Meminta atasan mengurus semuanya — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1441,6 +1854,13 @@
       "Menyapa petugas stan sebelah, memperkenalkan program instansi Anda, dan mengusulkan pertukaran materi serta kerja sama promosi layanan kepada pengunjung."
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengabaikan stan sebelah sepanjang pameran — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Kurang tepat (skor 2): Bersaing merebut pengunjung stan sebelah — bersaing secara tidak sehat dengan merebut pengunjung pihak lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Hanya membagikan brosur tanpa menyapa siapa pun — membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Meminta petugas stan sebelah yang datang lebih dulu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tepat (skor 5): Menyapa petugas stan sebelah, memperkenalkan program instansi Anda, dan mengusulkan pertukaran materi serta kerja… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -1465,6 +1885,13 @@
       "Meminta panitia memberi kesempatan tarian itu ditampilkan di sesi penutup dan mengajak pegawai yang berasal dari daerah itu menjelaskan maknanya"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menjelaskan bahwa setiap tarian daerah adalah kekayaan budaya yang patut dihormati, lalu mengusulkan tarian itu… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Membiarkan keputusan panitia begitu saja karena Anda tidak ingin berdebat soal selera acara — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Ikut setuju agar tarian itu tidak ditampilkan supaya acara cepat selesai — ikut-ikutan bersikap negatif demi diterima lingkungan, bukan bersikap sesuai prinsip. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Cukup (skor 3): Mengusulkan tarian itu diganti dengan tarian lain yang lebih populer tanpa menjelaskan alasannya kepada pegawai… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Meminta panitia memberi kesempatan tarian itu ditampilkan di sesi penutup dan mengajak pegawai yang berasal dari… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -1489,6 +1916,13 @@
       "Menyindir rekan yang meminta perubahan jadwal"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak permintaan itu agar tidak ada yang keberatan — menolak demi menghindari konflik, bukan karena pertimbangan yang tepat, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Mengajak rekan-rekan berdiskusi dengan tenang, menjelaskan kebutuhan ibadah itu, dan menyepakati pengaturan jadwal… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Memaksa semua rekan menyetujui tanpa diskusi — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Cukup (skor 3): Membiarkan perdebatan itu tanpa penengah — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Menyindir rekan yang meminta perubahan jadwal — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -1513,6 +1947,13 @@
       "Menyindir warga yang menolak itu di depan umum"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak izin itu agar tidak ada keributan — menolak demi menghindari konflik, bukan karena pertimbangan yang tepat, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Memberi izin tanpa menjelaskan aturannya kepada warga yang menolak — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      C: "Paling tepat (skor 5): Menjelaskan dengan tenang bahwa aula itu fasilitas bersama yang dapat dipakai semua warga sesuai aturan, lalu… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Paling tidak tepat (skor 1): Membiarkan warga yang menolak memutuskan sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      E: "Baik (skor 4): Menyindir warga yang menolak itu di depan umum — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -1537,12 +1978,19 @@
       "Mengabaikan masalah itu karena bukan urusan Anda"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkan saja karena panitia sudah berusaha — bersikap pasif: tidak merugikan siapa pun secara langsung tetapi membiarkan masalah berjalan tanpa penyelesaian, sehingga rekan yang berpantangan tetap tidak terlayani.",
+      B: "Paling tidak tepat (skor 1): Menyalahkan panitia di depan semua rekan — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Baik (skor 4): Meminta rekan yang berpantangan membawa makanan sendiri — langkah ini baik karena memberi solusi praktis agar rekan tetap bisa makan, tetapi kurang lengkap karena membebankan solusi kepada pihak yang terdampak dan tidak memperbaiki pilihan panitia seperti opsi terbaik.",
+      D: "Paling tepat (skor 5): Mengingatkan panitia dengan sopan, mengusulkan penambahan pilihan makanan yang sesuai untuk semua, dan memastikan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      E: "Kurang tepat (skor 2): Mengabaikan masalah itu karena bukan urusan Anda — mengabaikan masalah yang bisa diingatkan dengan sopan; sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman."
+    },
     scores: {
-      A: 2,
+      A: 3,
       B: 1,
-      C: 3,
+      C: 4,
       D: 5,
-      E: 4
+      E: 2
     },
     image: null,
     boss: null
@@ -1561,6 +2009,13 @@
       "Menyambut tetangga itu dengan baik, mengenalkannya kepada warga lain, dan mengajak warga berkenalan agar ia merasa diterima di lingkungan itu."
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut mengucilkan agar diterima warga lama — ikut-ikutan bersikap negatif demi diterima lingkungan, bukan bersikap sesuai prinsip. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Membiarkan saja karena itu urusan masing-masing — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menyarankan tetangga itu menyesuaikan diri sepenuhnya dengan warga lama — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Baik (skor 4): Melaporkan tetangga itu ke ketua lingkungan karena berbeda — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menyambut tetangga itu dengan baik, mengenalkannya kepada warga lain, dan mengajak warga berkenalan agar ia merasa… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -1585,6 +2040,13 @@
       "Keluar dari grup tanpa berkata apa-apa"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut menertawakan lelucon itu — ikut-ikutan bersikap negatif demi diterima lingkungan, bukan bersikap sesuai prinsip. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Membiarkan saja karena hanya lelucon — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Mengingatkan dengan sopan bahwa lelucon itu merendahkan suku lain, lalu mengajak anggota grup menjaga percakapan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      D: "Cukup (skor 3): Membalas dengan lelucon yang merendahkan suku pengirim — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      E: "Baik (skor 4): Keluar dari grup tanpa berkata apa-apa — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menghindari tanggung jawab dan melemparkan masalah kepada orang lain sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada upaya mengingatkan atau berbagi dengan pihak terkait."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -1609,6 +2071,13 @@
       "Menegur rekan yang berkomentar dengan kasar"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut menganggap pakaian itu aneh — ikut-ikutan bersikap negatif demi diterima lingkungan, bukan bersikap sesuai prinsip. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Membiarkan komentar itu tanpa menanggapi — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menyuruh rekan itu tidak memakai pakaian adat lagi — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Paling tepat (skor 5): Mengapresiasi pakaian adat itu, menjelaskan maknanya bila ada yang bertanya, dan mengajak rekan lain menghargai… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Menegur rekan yang berkomentar dengan kasar — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -1633,6 +2102,13 @@
       "Mengajak warga dengan santun, menjelaskan bahwa jalan yang aman melindungi anak-anak, memberi contoh dengan ikut bekerja langsung, dan menyusun pembagian tugas bersama."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Memaksa semua warga ikut memperbaiki jalan itu — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan jalan itu rusak karena bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Melaporkan warga yang tidak mendaftar ke ketua lingkungan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Memperbaiki jalan itu sendiri tanpa mengajak warga lain — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Paling tepat (skor 5): Mengajak warga dengan santun, menjelaskan bahwa jalan yang aman melindungi anak-anak, memberi contoh dengan ikut… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1657,6 +2133,13 @@
       "Melaporkan kondisi itu ke ketua lingkungan tanpa membantu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengajak warga sekitar membantu memperbaiki atap itu bersama-sama, membagi tugas sesuai kemampuan, dan memastikan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      B: "Paling tidak tepat (skor 1): Membiarkan tetangga itu mengurus sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Memberi uang saja tanpa membantu memperbaiki — mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      D: "Kurang tepat (skor 2): Menyuruh tetangga itu menyewa tukang sendiri — melemparkan masalah kepada pihak lain tanpa membantu mencarikan solusi, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Melaporkan kondisi itu ke ketua lingkungan tanpa membantu — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -1681,6 +2164,13 @@
       "Membersihkan semuanya sendiri tanpa mengajak warga lain"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan sampah itu karena bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Paling tepat (skor 5): Mengajak warga menjaga kebersihan sementara, mengusulkan jadwal pengangkutan darurat bersama ketua lingkungan, dan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      C: "Kurang tepat (skor 2): Membuang sampah Anda sembarangan juga karena sudah menumpuk — ikut membuang sampah sembarangan, bukan memberi contoh yang baik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Memarahi warga yang membuang sampah sembarangan — Reaksi emosional yang justru memperburuk suasana dan merusak hubungan dengan pihak lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Membersihkan semuanya sendiri tanpa mengajak warga lain — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -1705,6 +2195,13 @@
       "Mengajak warga berdiskusi terbuka tentang kebutuhan dana, mengusulkan iuran bertahap yang ringan, dan memberi contoh dengan ikut menyumbang serta bekerja membangun pos itu."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membatalkan pembangunan pos ronda itu — membatalkan pembangunan fasilitas bersama tanpa mencari solusi pengganti, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Memaksa semua warga membayar iuran penuh saat itu juga — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Membangun pos itu sendiri tanpa melibatkan warga lain — Bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Membiarkan rencana itu tanpa tindak lanjut — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tepat (skor 5): Mengajak warga berdiskusi terbuka tentang kebutuhan dana, mengusulkan iuran bertahap yang ringan, dan memberi… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1729,6 +2226,13 @@
       "Meminta keluarga itu mengajukan bantuan resmi tanpa pendampingan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengabarkan kondisi itu kepada warga dengan izin keluarganya, mengajak warga membantu sesuai kemampuan, dan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      B: "Paling tidak tepat (skor 1): Membiarkan keluarga itu mengurus sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Memberi bantuan sendiri tanpa mengabari warga lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Kurang tepat (skor 2): Menyebarkan kabar itu tanpa izin keluarganya — melanggar keadilan dan aturan yang berlaku sama bagi semua orang, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Meminta keluarga itu mengajukan bantuan resmi tanpa pendampingan — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -1753,6 +2257,13 @@
       "Meminta pemerintah yang memperbaiki tanpa inisiatif warga"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan taman itu rusak karena bukan milik Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Paling tepat (skor 5): Mengusulkan kerja bakti merawat taman itu, mengajak warga dan anak-anak ikut menjaga, dan menyusun jadwal… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengelola waktu dan prioritas dengan baik sehingga semua tugas tetap tertangani.",
+      C: "Cukup (skor 3): Memperbaiki taman itu sendiri tanpa melibatkan warga — Bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Kurang tepat (skor 2): Melarang anak-anak bermain di taman itu — melarang tanpa mencari solusi bersama yang adil bagi semua pihak, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Meminta pemerintah yang memperbaiki tanpa inisiatif warga — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -1777,6 +2288,13 @@
       "Menunggu pemerintah datang memperbaiki"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut mengeluh tanpa bertindak — ikut-ikutan bersikap negatif demi diterima lingkungan, bukan bersikap sesuai prinsip. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Cukup (skor 3): Membersihkan saluran itu sendiri tanpa mengajak warga — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      C: "Paling tepat (skor 5): Mengajak warga membersihkan saluran air bersama, mencatat titik genangan yang paling parah, dan mengusulkan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengusulkan perbaikan sistem agar masalah serupa tidak terulang di kemudian hari.",
+      D: "Kurang tepat (skor 2): Menyalahkan warga lain karena tidak peduli — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menunggu pemerintah datang memperbaiki — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -1801,6 +2319,13 @@
       "Menunggu keluarga itu yang meminta bantuan lebih dulu"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan keluarga itu karena tidak dekat dengan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Cukup (skor 3): Mengirim pesan singkat saja tanpa mendatangi — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      C: "Kurang tepat (skor 2): Membicarakan kabar duka itu ke warga lain tanpa izin — melanggar keadilan dan aturan yang berlaku sama bagi semua orang, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Mendatangi keluarga itu untuk menyampaikan belasungkawa, menawarkan bantuan yang dibutuhkan, dan mengajak warga… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menawarkan bantuan secara sukarela sehingga beban terbagi dan pekerjaan tim tetap selesai.",
+      E: "Baik (skor 4): Menunggu keluarga itu yang meminta bantuan lebih dulu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -1825,6 +2350,13 @@
       "Mengkritik ritme kerja setempat sebagai tidak disiplin"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Tetap memakai jadwal lama dan mengabaikan kebiasaan setempat — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Paling tepat (skor 5): Mempelajari ritme kerja setempat, menghormati kebiasaan itu, dan menyesuaikan jadwal pelayanan Anda tanpa… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      C: "Kurang tepat (skor 2): Menarik diri dari pergaulan di tempat baru — menarik diri dari lingkungan, bukan berupaya beradaptasi dan membangun hubungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Meminta pindah kembali ke daerah asal — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      E: "Baik (skor 4): Mengkritik ritme kerja setempat sebagai tidak disiplin — menunjukkan kedisiplinan dan tanggung jawab terhadap waktu. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -1849,6 +2381,13 @@
       "Meminta warga mengikuti cara Anda tanpa penyesuaian"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak mengikuti musyawarah karena bukan prosedur kantor — menolak mengikuti musyawarah sehingga pendapatnya tidak tersampaikan dan keputusan diambil tanpa dirinya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengabaikan musyawarah itu dan bekerja dengan cara Anda sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Paling tepat (skor 5): Mengikuti musyawarah itu dengan sopan, mendengarkan aspirasi warga, dan menyesuaikan cara kerja Anda dengan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      D: "Cukup (skor 3): Mengkritik kebiasaan musyawarah itu sebagai pemborosan waktu — Mengkritik di depan orang lain sehingga menyinggung perasaan dan merusak hubungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta warga mengikuti cara Anda tanpa penyesuaian — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1873,6 +2412,13 @@
       "Menunda pelayanan sampai warga itu bisa berbahasa Indonesia"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Memaksa warga memakai bahasa Indonesia yang baku — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menghindari warga yang tidak fasih berbahasa Indonesia — menghindari tanggung jawab dan melemparkan masalah kepada orang lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Mengeluh tentang penempatan itu kepada rekan lama — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Paling tepat (skor 5): Mempelajari beberapa kata dan ungkapan bahasa setempat, memakai bahasa Indonesia yang sederhana dan jelas, serta… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      E: "Baik (skor 4): Menunda pelayanan sampai warga itu bisa berbahasa Indonesia — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1897,6 +2443,13 @@
       "Mengikuti gotong royong itu dengan sukarela, bertanya tentang tata caranya kepada warga, dan berpartisipasi secara rutin agar cepat diterima lingkungan."
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengabaikan gotong royong itu karena bukan kewajiban kantor — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Mengirim uang saja tanpa ikut hadir — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      C: "Paling tidak tepat (skor 1): Mengkritik kebiasaan itu karena mengganggu waktu kerja — mengkritik di depan orang lain sehingga menyinggung perasaan dan merusak hubungan. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Menunggu diundang secara resmi baru mau ikut — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tepat (skor 5): Mengikuti gotong royong itu dengan sukarela, bertanya tentang tata caranya kepada warga, dan berpartisipasi secara… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena berpartisipasi aktif dalam kegiatan bersama sehingga memperkuat kebersamaan dan diterima lingkungan."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -1921,6 +2474,13 @@
       "Meminta pindah kembali ke tempat lama"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mempelajari cara kerja tim baru itu, memahami alasannya, dan mengajukan saran perbaikan secara sopan bila ada yang… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      B: "Paling tidak tepat (skor 1): Memaksakan cara lama Anda kepada tim baru — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Kurang tepat (skor 2): Mengkritik cara kerja tim baru di depan mereka — mengkritik di depan orang lain sehingga menyinggung perasaan dan merusak hubungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menarik diri dan bekerja sendiri dengan cara lama — Menarik diri dari lingkungan, bukan berupaya beradaptasi dan membangun hubungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta pindah kembali ke tempat lama — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -1945,6 +2505,13 @@
       "Meminta pindah ke daerah yang dekat keluarga"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menutup diri dan hanya berinteraksi di kantor — menarik diri dari lingkungan, bukan berupaya beradaptasi dan membangun hubungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menunggu warga sekitar yang menyapa Anda lebih dulu — bersikap pasif menunggu pihak lain bertindak lebih dulu, tanpa inisiatif apa pun. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Mengeluh tentang kesepian itu kepada atasan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Paling tepat (skor 5): Memperkenalkan diri kepada tetangga sekitar, mengikuti kegiatan lingkungan, dan membangun hubungan baik secara… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena membangun hubungan kerja yang baik sejak awal dengan sikap ramah dan terbuka.",
+      E: "Baik (skor 4): Meminta pindah ke daerah yang dekat keluarga — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -1969,6 +2536,13 @@
       "Bertanya dengan sopan kepada tokoh adat tentang tata caranya, mengikuti upacara itu dengan menghormati aturan yang berlaku, dan belajar dari pengalaman itu."
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengabaikan upacara itu karena Anda pendatang — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Cukup (skor 3): Mengikuti upacara itu tanpa bertanya sehingga salah tata cara — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      C: "Kurang tepat (skor 2): Mengkritik upacara itu sebagai tidak relevan — mengkritik di depan orang lain sehingga menyinggung perasaan dan merusak hubungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Meminta warga mengubah tata caranya agar Anda mudah mengikuti — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tepat (skor 5): Bertanya dengan sopan kepada tokoh adat tentang tata caranya, mengikuti upacara itu dengan menghormati aturan yang… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -1993,6 +2567,13 @@
       "Membatalkan kegiatan itu karena berbeda pendapat"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mendengarkan alasan kedua pihak dengan tenang, membuka rincian dana yang tersedia, lalu mengusulkan musyawarah… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      B: "Paling tidak tepat (skor 1): Memaksakan pilihan Anda karena Anda pengurus — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Kurang tepat (skor 2): Meninggalkan musyawarah itu — meninggalkan forum pembahasan sehingga masalah tidak terselesaikan bersama, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Memutuskan dengan voting tanpa membuka rincian dana — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      E: "Baik (skor 4): Membatalkan kegiatan itu karena berbeda pendapat — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -2017,6 +2598,13 @@
       "Membatalkan rencana itu tanpa diskusi"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membalas dengan nada tinggi juga — membalas dengan nada tinggi sehingga konflik makin memanas. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Paling tepat (skor 5): Mendengarkan keberatan rekan itu dengan tenang, menanyakan alasan dan usulannya, lalu membahas bersama tim untuk… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      C: "Kurang tepat (skor 2): Mengabaikan keberatan itu karena rencana sudah diputuskan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menyindir rekan itu di depan tim — Menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Membatalkan rencana itu tanpa diskusi — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -2041,11 +2629,18 @@
       "Memutuskan sepihak tanpa mendengar semua pihak"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memihak pihak yang paling dekat dengan Anda — memihak satu kelompok tanpa menilai masalahnya secara adil. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Cukup (skor 3): Meninggalkan diskusi itu — bersikap pasif dengan menarik diri dari forum: tidak memperburuk keadaan secara langsung tetapi juga tidak ikut mencari kesepakatan, sehingga masalah tidak terselesaikan bersama.",
+      C: "Paling tepat (skor 5): Mengajak semua pihak berbicara bergiliran dengan tenang, merangkum keinginan masing-masing, dan mengusulkan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      D: "Kurang tepat (skor 2): Memaksakan pembagian menurut pendapat Anda — memaksakan kehendak tanpa mendengarkan pihak lain sehingga konflik makin tajam; sikap ini bertentangan dengan toleransi, empati, dan penyelesaian masalah secara musyawarah.",
+      E: "Baik (skor 4): Memutuskan sepihak tanpa mendengar semua pihak — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi memutuskan sendiri tanpa mendengarkan pihak lain sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
-      B: 2,
+      B: 3,
       C: 5,
-      D: 3,
+      D: 2,
       E: 4
     },
     image: null,
@@ -2065,6 +2660,13 @@
       "Menunda keputusan tanpa jadwal pembahasan lanjutan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Memfasilitasi pertemuan kedua kelompok, mendengarkan alasan masing-masing, lalu mengusulkan kajian bersama tentang… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      B: "Kurang tepat (skor 2): Memihak kelompok yang lebih banyak anggotanya — memihak satu kelompok tanpa menilai masalahnya secara adil, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Memutuskan lokasi itu sendiri tanpa mendengar keduanya — memutuskan sendiri tanpa mendengarkan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Cukup (skor 3): Membiarkan kedua kelompok bertengkar — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Menunda keputusan tanpa jadwal pembahasan lanjutan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -2089,6 +2691,13 @@
       "Keluar dari rapat karena suasana memanas"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memaksakan besaran iuran menurut pendapat Anda — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Paling tepat (skor 5): Mendengarkan alasan kedua pihak, membuka rincian penggunaan iuran secara transparan, lalu mengusulkan musyawarah… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Kurang tepat (skor 2): Membiarkan perdebatan tanpa data yang jelas — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Memutuskan dengan voting tanpa membuka rincian iuran — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      E: "Baik (skor 4): Keluar dari rapat karena suasana memanas — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menghindari tanggung jawab dan melemparkan masalah kepada orang lain sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -2113,6 +2722,13 @@
       "Membela kebijakan itu tanpa menjelaskan faktanya"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membalas kritik itu dengan makian di media sosial — reaksi emosional yang justru memperburuk suasana dan merusak hubungan dengan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Mengabaikan kritik itu begitu saja — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Membaca kritik itu dengan tenang, menanggapi dengan sopan dan menjelaskan fakta kebijakannya, lalu mencatat… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Cukup (skor 3): Meminta warga itu menghapus unggahannya dengan ancaman — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      E: "Baik (skor 4): Membela kebijakan itu tanpa menjelaskan faktanya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2137,6 +2753,13 @@
       "Memutuskan sendiri tanpa berdiskusi"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memaksakan pendapat Anda karena Anda penanggung jawab — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Menyerah tanpa menyampaikan alasan Anda — menyerah tanpa menyampaikan alasan sehingga pendapatnya tidak dipertimbangkan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Membatalkan acara itu karena berbeda pendapat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Paling tepat (skor 5): Mendengarkan alasan rekan itu, menyampaikan alasan Anda dengan tenang, lalu mencari format acara yang memadukan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      E: "Baik (skor 4): Memutuskan sendiri tanpa berdiskusi — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2161,6 +2784,13 @@
       "Mendengarkan kekhawatiran warga yang menolak, menjelaskan rencana ganti rugi dan manfaat jalan itu, lalu mengusulkan musyawarah lanjutan dengan data yang lengkap."
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memaksakan pembangunan jalan itu segera — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Membatalkan pembangunan tanpa mendengar pendukungnya — membatalkan pembangunan fasilitas bersama tanpa mencari solusi pengganti, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Membiarkan kedua pihak bertengkar tanpa penengah — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Memutuskan berdasarkan suara terbanyak tanpa penjelasan — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Paling tepat (skor 5): Mendengarkan kekhawatiran warga yang menolak, menjelaskan rencana ganti rugi dan manfaat jalan itu, lalu… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2185,6 +2815,13 @@
       "Tetap memakai tanda tangan basah dan mengabaikan ketentuan TTE"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mempelajari panduan TTE, mencoba pada surat uji coba, lalu memakai TTE untuk surat hari ini dan mencatat… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      B: "Baik (skor 4): Mempelajari panduan TTE dan memakai TTE untuk surat hari ini, lalu meminta rekan memeriksa hasilnya — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Cukup (skor 3): Meminta rekan mendampingi Anda memakai TTE untuk surat itu sambil Anda memperhatikan langkahnya — mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Kurang tepat (skor 2): Menunda penandatanganan sampai ada pelatihan resmi, meski surat harus keluar hari ini — menunda pekerjaan yang mendesak dengan alasan menunggu pelatihan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tidak tepat (skor 1): Tetap memakai tanda tangan basah dan mengabaikan ketentuan TTE — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 4,
@@ -2209,6 +2846,13 @@
       "Menolak tugas itu karena menganggap pemindaian bukan pekerjaan Anda"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Memindai arsip seadanya dan mengunggah tanpa memeriksa hasilnya — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      B: "Paling tepat (skor 5): Membuat jadwal pemindaian per tahun, memeriksa hasil pindaian, memberi nama berkas yang rapi, lalu mengunggahnya… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan.",
+      C: "Kurang tepat (skor 2): Memindai hanya arsip tahun terakhir dan mengabaikan sisanya karena terlalu banyak — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Memindai arsip secara bertahap, memeriksa hasilnya, dan meminta rekan membantu bagian yang tertinggal agar selesai… — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Menolak tugas itu karena menganggap pemindaian bukan pekerjaan Anda — menolak tugas dengan alasan bukan pekerjaannya, padahal sebagai pelayan publik harus siap membantu di luar kebiasaan. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -2233,6 +2877,13 @@
       "Meminta rekan mengisikan e-kinerja Anda sambil Anda memperhatikan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengisi asal-asalan agar cepat selesai — mengisi asal-asalan sehingga datanya tidak dapat dipercaya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Baik (skor 4): Membaca panduan aplikasi, mencoba mengisi satu sasaran, lalu meminta atasan memeriksa sebelum mengisi sisanya — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      C: "Paling tepat (skor 5): Mempelajari panduan dan video tutorial aplikasi, mengisi sasaran kinerja dengan teliti, lalu menyimpan bukti dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      D: "Paling tidak tepat (skor 1): Tidak mengisi e-kinerja dan berharap penilaian memakai cara lama — tidak mengikuti sistem baru dan berharap cara lama tetap dipakai. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      E: "Cukup (skor 3): Meminta rekan mengisikan e-kinerja Anda sambil Anda memperhatikan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 2,
       B: 4,
@@ -2257,6 +2908,13 @@
       "Mempelajari aplikasi itu semalam sebelum rapat dan mencoba fitur utamanya"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Meminta rekan lain menjadi operator tanpa mencoba belajar — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      B: "Kurang tepat (skor 2): Membiarkan rapat berjalan tanpa operator dan berharap tidak ada kendala — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menolak menjadi operator karena belum pernah memakai aplikasinya — menolak tugas hanya karena belum pernah melakukannya, tanpa mau belajar. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Paling tepat (skor 5): Mempelajari fitur aplikasi sebelum rapat, melakukan uji coba dengan rekan, menyiapkan cadangan tautan rapat, dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      E: "Baik (skor 4): Mempelajari aplikasi itu semalam sebelum rapat dan mencoba fitur utamanya — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -2281,6 +2939,13 @@
       "Menjelajahi tampilan baru, memperbarui data hari ini juga, lalu membuat catatan letak menu baru dan membagikannya ke grup unit agar rekan lain tidak kebingungan"
     ],
     k: "E",
+    expOpts: {
+      A: "Baik (skor 4): Menjelajahi tampilan baru, menemukan menu yang dibutuhkan, dan memperbarui data hari ini juga — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak membagikan catatan atau caranya kepada rekan lain.",
+      B: "Cukup (skor 3): Meminta rekan menunjukkan letak menu baru sambil Anda mencatatnya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      C: "Kurang tepat (skor 2): Mengeluh kepada rekan tentang tampilan baru dan menunda pembaruan data — hanya mengeluh dan menunda pekerjaan, bukan berupaya beradaptasi, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tidak tepat (skor 1): Mengabaikan pembaruan data karena tampilannya berubah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      E: "Paling tepat (skor 5): Menjelajahi tampilan baru, memperbarui data hari ini juga, lalu membuat catatan letak menu baru dan membagikannya… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama."
+    },
     scores: {
       A: 4,
       B: 3,
@@ -2305,6 +2970,13 @@
       "Meminta petugas anggaran memperbaiki pengajuan Anda"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengirim pengajuan lewat surel ke bendahara agar tetap masuk tenggat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan pengajuan itu dan berharap ada perpanjangan tenggat — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Paling tepat (skor 5): Membaca pesan kesalahan sistem, memperbaiki format lampiran sesuai petunjuk, menguji unggah ulang, dan menghubungi… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menyelesaikan masalah teknis secara sistematis: membaca petunjuk, memperbaiki, menguji, lalu meminta bantuan bila masih gagal.",
+      D: "Baik (skor 4): Memperbaiki format lampiran sesuai petunjuk lalu mengunggah ulang pengajuan — menyelesaikan masalah teknis secara sistematis: membaca petunjuk, memperbaiki, menguji, lalu meminta bantuan bila masih gagal. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Meminta petugas anggaran memperbaiki pengajuan Anda — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -2329,6 +3001,13 @@
       "Menyiapkan tablet di loket, memandu warga mengisi survei langkah demi langkah, dan mencatat masukan warga yang kesulitan memakai aplikasi untuk perbaikan survei berikutnya"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Memberikan tautan survei kepada warga tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Kurang tepat (skor 2): Tetap memakai formulir kertas karena warga lansia tidak bisa memakai aplikasi — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Menjelaskan cara mengisi survei daring kepada warga dan membantu yang kesulitan saat itu juga — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Paling tidak tepat (skor 1): Mengisi survei itu sendiri atas nama warga agar datanya lengkap — mengisi data atas nama orang lain, yang berarti memalsukan data. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      E: "Paling tepat (skor 5): Menyiapkan tablet di loket, memandu warga mengisi survei langkah demi langkah, dan mencatat masukan warga yang… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -2353,6 +3032,13 @@
       "Menolak memakai perangkat baru sampai ada pelatihan resmi dari kantor"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mempelajari sistem operasi baru dari panduan resmi, memindahkan berkas penting dengan aman, mencoba fitur yang… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      B: "Kurang tepat (skor 2): Memakai laptop lama secara diam-diam agar pekerjaan cepat selesai — melanggar keadilan dan aturan yang berlaku sama bagi semua orang, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Mempelajari sistem operasi baru dan memindahkan berkas penting, lalu mulai bekerja seperti biasa — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Cukup (skor 3): Meminta rekan memindahkan semua berkas dan mengatur perangkat baru itu untuk Anda — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      E: "Paling tidak tepat (skor 1): Menolak memakai perangkat baru sampai ada pelatihan resmi dari kantor — menolak memakai perangkat baru dan menunggu pelatihan, tanpa mau mencoba belajar sendiri. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -2377,6 +3063,13 @@
       "Tidak mengklik tautan dan menghapus surel itu, lalu mengingatkan rekan di unit Anda agar waspada terhadap surel serupa"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Menghapus surel itu tanpa memberi tahu siapa pun — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Tidak mengklik tautan apa pun, memeriksa alamat pengirim dan keaslian surel ke bank melalui kanal resmi, lalu… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Paling tidak tepat (skor 1): Mengklik tautan dan memasukkan kata sandi karena surel itu terlihat resmi — mengklik tautan dan memasukkan kata sandi sehingga rentan phising dan kebocoran data. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Kurang tepat (skor 2): Meneruskan surel itu ke rekan agar mereka juga berhati-hati — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Tidak mengklik tautan dan menghapus surel itu, lalu mengingatkan rekan di unit Anda agar waspada terhadap surel… — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -2401,6 +3094,13 @@
       "Mengingatkan rekan itu agar menghapus pesan itu dan tidak menyebarkan data pribadi di grup"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyimpan data itu dan membagikannya lagi ke grup lain — menyebarkan data ke grup lain tanpa izin, yang melanggar keamanan data. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Mengabaikannya karena bukan Anda yang mengirim — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengingatkan rekan itu secara pribadi agar tidak mengulangi dan menghapus pesan itu bila memungkinkan — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      D: "Paling tepat (skor 5): Mengingatkan rekan itu agar segera menghapus pesan itu, melaporkan kejadian itu ke atasan atau petugas data, dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Mengingatkan rekan itu agar menghapus pesan itu dan tidak menyebarkan data pribadi di grup — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2425,6 +3125,13 @@
       "Memeriksa kebenarannya ke kanal resmi dan tidak membagikannya sebelum jelas"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membagikan kabar itu ke grup keluarga agar mereka tahu lebih awal — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Tidak membagikan kabar itu, memeriksa kebenarannya ke humas atau kanal resmi instansi, lalu memberi tahu rekan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Memercayai kabar itu dan mengajak rekan protes ke atasan — bertindak berdasarkan kabar yang belum terbukti benar dan memprovokasi orang lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Cukup (skor 3): Mengabaikan kabar itu tanpa memeriksa kebenarannya — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Memeriksa kebenarannya ke kanal resmi dan tidak membagikannya sebelum jelas — memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -2449,6 +3156,13 @@
       "Segera mengganti kata sandi dan memberitahukan perubahan itu kepada rekan satu unit"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Tetap memakai kata sandi itu karena menggantinya merepotkan — tetap memakai kata sandi lama demi kemudahan, padahal mengabaikan keamanan data. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Cukup (skor 3): Mengganti kata sandi sendiri tanpa memberi tahu siapa pun — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Kurang tepat (skor 2): Menyalahkan rekan yang membocorkan kata sandi itu — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Segera mengganti kata sandi, memberitahukan perubahan itu hanya kepada yang berwenang, melaporkan kebocoran itu ke… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Segera mengganti kata sandi dan memberitahukan perubahan itu kepada rekan satu unit — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -2473,6 +3187,13 @@
       "Menolak dengan tegas dan sopan, menjelaskan prosedur resmi yang harus dilalui, menyimpan bukti pesan itu, dan melaporkannya ke atasan sesuai aturan gratifikasi"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengabaikan pesan itu tanpa penjelasan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menerima tawaran itu karena dilakukan lewat akun pribadi — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Cukup (skor 3): Menolak tawaran itu dan memintanya mengurus lewat loket resmi — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      D: "Baik (skor 4): Menolak dengan sopan, menjelaskan bahwa semua urusan harus lewat prosedur resmi, dan menyarankan ia datang ke loket — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Menolak dengan tegas dan sopan, menjelaskan prosedur resmi yang harus dilalui, menyimpan bukti pesan itu, dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -2497,6 +3218,13 @@
       "Mengunggah foto itu dan membiarkan siapa pun memperbesar dokumennya"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Memeriksa foto itu dengan teliti, menutupi atau mengambil ulang foto tanpa dokumen berisi data pribadi, lalu… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena langsung menjawab inti masalah dalam soal dan memberi solusi yang adil bagi semua pihak yang terlibat.",
+      B: "Kurang tepat (skor 2): Mengunggah foto itu apa adanya karena dokumennya tidak terbaca jelas — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Memilih foto lain yang tidak menampilkan dokumen dan mengunggah foto itu saja — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya memeriksa atau memverifikasi sebelum bertindak.",
+      D: "Cukup (skor 3): Mengunggah foto itu setelah memotong bagian yang menampilkan dokumen — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      E: "Paling tidak tepat (skor 1): Mengunggah foto itu dan membiarkan siapa pun memperbesar dokumennya — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -2521,6 +3249,13 @@
       "Meminjamkan laptop Anda yang sudah masuk ke akun agar ia bisa menyelesaikan laporannya"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memberikan kata sandi Anda karena ia rekan satu tim — memberikan kata sandi kepada orang lain, yang melanggar keamanan data. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Memberikan kata sandi sementara lalu memintanya mengganti setelah selesai — memberikan kata sandi kepada orang lain, yang melanggar keamanan data, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak memberikan kata sandi, membantunya menghubungi petugas sistem untuk membuka akunnya, dan menemaninya… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      D: "Baik (skor 4): Menolak memberikan kata sandi dan menyarankan ia menghubungi petugas sistem — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi memberikan kata sandi kepada orang lain, yang melanggar keamanan data sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Cukup (skor 3): Meminjamkan laptop Anda yang sudah masuk ke akun agar ia bisa menyelesaikan laporannya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2545,6 +3280,13 @@
       "Segera melaporkan unggahan itu ke humas instansi, meminta warga tidak mempercayainya lewat kanal resmi, dan melaporkan akun itu ke platform agar diturunkan"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membagikan unggahan itu agar warga tahu ada investasi baru — membagikan unggahan penipuan sehingga warga lain ikut tertipu. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Mengabaikannya karena bukan tugas Anda mengurus media sosial — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Melaporkan unggahan itu ke platform media sosial — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Melaporkan unggahan itu ke humas instansi agar ditindaklanjuti — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Segera melaporkan unggahan itu ke humas instansi, meminta warga tidak mempercayainya lewat kanal resmi, dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2569,6 +3311,13 @@
       "Menyerahkan berkas-berkas itu apa adanya ke atasan tanpa direkap"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menggabungkan data itu dengan lembar kerja digital, memakai rumus untuk merekap otomatis, memeriksa hasilnya, lalu… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan.",
+      B: "Cukup (skor 3): Menyalin data satu per satu secara manual sampai selesai — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      C: "Kurang tepat (skor 2): Meminta setiap unit mengirim rekapnya sendiri tanpa Anda memeriksa — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Menggabungkan data dengan lembar kerja digital dan memakai rumus untuk merekap otomatis — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya memeriksa atau memverifikasi sebelum bertindak.",
+      E: "Paling tidak tepat (skor 1): Menyerahkan berkas-berkas itu apa adanya ke atasan tanpa direkap — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 3,
@@ -2593,6 +3342,13 @@
       "Membuat presentasi dengan grafik dari data laporan bulanan"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membacakan laporan bulanan satu per satu dalam rapat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menolak membuat presentasi karena datanya tersebar — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Cukup (skor 3): Membuat ringkasan tertulis dari laporan-laporan itu tanpa visual — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      D: "Paling tepat (skor 5): Mengolah data dari laporan bulanan menjadi grafik dan ringkasan yang mudah dipahami, memeriksa angka-angkanya,… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena langsung menjawab inti masalah dalam soal dan memberi solusi yang adil bagi semua pihak yang terlibat.",
+      E: "Baik (skor 4): Membuat presentasi dengan grafik dari data laporan bulanan — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya memeriksa atau memverifikasi sebelum bertindak."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -2617,6 +3373,13 @@
       "Menjawab pertanyaan warga satu per satu seperti biasa"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mematikan telepon loket agar tidak terganggu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Menyuruh warga datang langsung saja tanpa memberi info lewat telepon — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Mengusulkan pembuatan daftar pertanyaan yang sering ditanyakan di situs dan media sosial instansi, menyiapkan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mengusulkan perbaikan sistem agar masalah serupa tidak terulang di kemudian hari.",
+      D: "Baik (skor 4): Menyiapkan jawaban baku atas pertanyaan yang sering ditanyakan dan membagikannya ke rekan loket — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Cukup (skor 3): Menjawab pertanyaan warga satu per satu seperti biasa — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2641,6 +3404,13 @@
       "Mendata aset dengan formulir digital dan memeriksa hasilnya sebelum menyerahkan laporan"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Mendata aset secara manual seperti tahun lalu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      B: "Paling tepat (skor 5): Mengusulkan pendataan dengan kode batang dan formulir digital, membuat jadwal pendataan per ruangan, memeriksa… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan.",
+      C: "Paling tidak tepat (skor 1): Menolak tugas itu karena pendataan manual terlalu lama — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Kurang tepat (skor 2): Mendata aset seadanya dan menyerahkan hasilnya tanpa pemeriksaan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Mendata aset dengan formulir digital dan memeriksa hasilnya sebelum menyerahkan laporan — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -2665,6 +3435,13 @@
       "Mengusulkan rapat daring dan mengirim bahan rapat lebih dulu kepada peserta"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membatalkan rapat koordinasi itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Menjadwalkan rapat tatap muka dan membiarkan peserta yang jauh tidak hadir — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengirim bahan rapat lewat surel dan meminta tanggapan tertulis dari peserta — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      D: "Paling tepat (skor 5): Mengusulkan rapat daring dengan jadwal yang disepakati bersama, mengirim bahan rapat lebih dulu, dan membuat… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      E: "Baik (skor 4): Mengusulkan rapat daring dan mengirim bahan rapat lebih dulu kepada peserta — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2689,6 +3466,13 @@
       "Meminta rekan mengarsipkan surat-surat itu"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyimpan surat-surat itu dalam kardus seperti tahun lalu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan surat menumpuk di meja sampai ada yang mencari — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Paling tepat (skor 5): Memindai surat masuk, memberi nama berkas dan kata kunci yang konsisten, menyimpannya dalam folder digital yang… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama.",
+      D: "Baik (skor 4): Memindai surat masuk dan menyimpannya dalam folder digital — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Cukup (skor 3): Meminta rekan mengarsipkan surat-surat itu — mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -2713,6 +3497,13 @@
       "Menjelaskan cara memakai layanan pengaduan daring kepada warga yang datang dan memberi panduan tertulisnya"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menutup layanan pengaduan daring karena tidak dipakai warga — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Paling tepat (skor 5): Membuat panduan bergambar tentang cara memakai layanan pengaduan daring, menampilkannya di loket dan media sosial,… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      C: "Kurang tepat (skor 2): Menyuruh warga belajar sendiri memakai layanan itu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Memberikan alamat situs layanan pengaduan kepada warga yang datang — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      E: "Baik (skor 4): Menjelaskan cara memakai layanan pengaduan daring kepada warga yang datang dan memberi panduan tertulisnya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -2737,6 +3528,13 @@
       "Mendampingi rekan itu mengirim lampiran langkah demi langkah, lalu membuat catatan bergambar agar ia bisa melakukannya sendiri lain kali"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengirim lampiran itu dari surel Anda tanpa menjelaskan caranya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Memberi tahu rekan itu tombol mana yang ditekan tanpa mendampingi — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Paling tidak tepat (skor 1): Menyuruh rekan itu meminta bantuan petugas IT — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Baik (skor 4): Mendampingi rekan itu mengirim lampiran langkah demi langkah sampai terkirim — mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Mendampingi rekan itu mengirim lampiran langkah demi langkah, lalu membuat catatan bergambar agar ia bisa… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -2761,6 +3559,13 @@
       "Membiarkan mereka karena memakai aplikasi itu adalah tanggung jawab masing-masing"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Membuat panduan singkat bergambar, mengadakan latihan singkat sebelum rapat, dan mendampingi rekan yang masih… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      B: "Baik (skor 4): Membuat panduan singkat dan membagikannya ke grup unit — mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Kurang tepat (skor 2): Mengusulkan rapat kembali tatap muka saja — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Membantu rekan yang kesulitan pada saat rapat berlangsung — mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Paling tidak tepat (skor 1): Membiarkan mereka karena memakai aplikasi itu adalah tanggung jawab masing-masing — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 4,
@@ -2785,6 +3590,13 @@
       "Menunjukkan cara menyimpan berkas di penyimpanan awan dan membantunya mengatur foldernya"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkannya karena itu urusannya sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Paling tepat (skor 5): Menunjukkan cara menyimpan dan mengatur folder di penyimpanan awan, membantunya memindahkan berkas penting, dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      C: "Cukup (skor 3): Memberi tahu nama folder penyimpanan awan yang benar — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      D: "Kurang tepat (skor 2): Menyimpan berkas rekan itu ke penyimpanan awan untuknya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menunjukkan cara menyimpan berkas di penyimpanan awan dan membantunya mengatur foldernya — mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -2809,6 +3621,13 @@
       "Menenangkan rekan itu, menunjukkan cara memakai aplikasi dengan aman termasuk cara mencadangkan data, lalu mendampinginya mencoba pada data latihan sampai ia percaya diri"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengejek ketakutannya agar ia berani mencoba — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkannya memakai cara lama saja — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Cukup (skor 3): Memintanya mencoba aplikasi itu sendiri secara perlahan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      D: "Baik (skor 4): Menenangkan rekan itu dan menunjukkan tombol mana yang aman ditekan — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menenangkan rekan itu, menunjukkan cara memakai aplikasi dengan aman termasuk cara mencadangkan data, lalu… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -2833,6 +3652,13 @@
       "Meminta atasan menunjuk pelatih lain yang lebih berpengalaman"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menolak melatih karena Anda juga baru belajar — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Melatih rekan seadanya tanpa persiapan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Mempelajari kembali sistem itu sampai yakin, menyiapkan bahan latihan dan contoh tugas, lalu melatih rekan secara… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      D: "Baik (skor 4): Menyiapkan bahan latihan lalu melatih rekan memakai sistem itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Cukup (skor 3): Meminta atasan menunjuk pelatih lain yang lebih berpengalaman — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2857,6 +3683,13 @@
       "Menolak mengajarinya karena Anda sibuk dengan tugas sendiri"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengajarinya dengan sabar langkah demi langkah, memberinya catatan tertulis yang mudah diikuti, dan menanyakan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      B: "Cukup (skor 3): Membuatkan tabel untuk laporan bulan ini tanpa mengajarinya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      C: "Kurang tepat (skor 2): Menyuruhnya menonton video tutorial sendiri — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Mengajarinya langkah demi langkah dan memberinya catatan tertulis — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tidak tepat (skor 1): Menolak mengajarinya karena Anda sibuk dengan tugas sendiri — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 3,
@@ -2881,6 +3714,13 @@
       "Mendampingi rekan itu berlatih memakai sistem antrean digital sebelum dipakai"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Meyakinkan rekan itu bahwa sistem baru itu mudah tanpa menunjukkan caranya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      B: "Kurang tepat (skor 2): Membiarkan rekan itu tetap memakai cara manual — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Melaporkan kekhawatiran rekan itu ke atasan sebagai penolakan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Paling tepat (skor 5): Menjelaskan manfaat sistem antrean digital dengan contoh nyata, mendampingi rekan itu berlatih sebelum sistem… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Mendampingi rekan itu berlatih memakai sistem antrean digital sebelum dipakai — mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -2905,6 +3745,13 @@
       "Mengingatkan rekan itu dan mencatat kejadian itu, lalu melaporkannya bila ia mengulangi"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menerima tawaran berbagi keuntungan dan ikut diam — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Paling tepat (skor 5): Menolak tawaran itu, mengumpulkan bukti yang ada, dan melaporkan penyimpangan itu melalui saluran pengaduan resmi… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Membiarkannya karena bukan Anda yang melakukan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Mengingatkan rekan itu agar tidak mengulangi tanpa melapor — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Mengingatkan rekan itu dan mencatat kejadian itu, lalu melaporkannya bila ia mengulangi — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -2929,6 +3776,13 @@
       "Meminta waktu untuk mencari kwitansi yang hilang sebelum memberi keterangan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membuat kwitansi pengganti agar berkas terlihat lengkap — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengaku tidak tahu apa-apa tentang dana itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Paling tepat (skor 5): Menjelaskan keadaan sebenarnya, menunjukkan bukti lain yang masih ada seperti catatan dan foto kegiatan, dan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Menjelaskan keadaan sebenarnya dan menunjukkan bukti lain yang masih ada — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Meminta waktu untuk mencari kwitansi yang hilang sebelum memberi keterangan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -2953,6 +3807,13 @@
       "Menolak hadiah itu dengan sopan dan menjelaskan bahwa lelang berjalan sesuai aturan"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menerima hadiah itu karena lelang belum diputuskan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Menerima hadiah itu lalu tetap menilai lelang secara adil — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menolak hadiah itu tetapi tidak melaporkannya kepada siapa pun — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Paling tepat (skor 5): Menolak hadiah itu dengan tegas, mencatat tawaran itu, dan melaporkannya ke atasan atau unit pengendalian… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Menolak hadiah itu dengan sopan dan menjelaskan bahwa lelang berjalan sesuai aturan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -2977,6 +3838,13 @@
       "Mengumpulkan bukti yang dapat dipertanggungjawabkan lalu melaporkannya melalui saluran pengaduan resmi sesuai prosedur yang berlaku"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkannya karena ia atasan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Ikut memakai kendaraan dinas untuk keperluan pribadi — ikut melakukan pelanggaran, bukan menghentikan atau memperbaikinya. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Cukup (skor 3): Mengingatkan atasan secara pribadi agar tidak mengulangi — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Menyampaikan keberatan secara langsung kepada atasan dan memintanya menghentikan pemakaian kendaraan dinas untuk… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Mengumpulkan bukti yang dapat dipertanggungjawabkan lalu melaporkannya melalui saluran pengaduan resmi sesuai… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -3001,6 +3869,13 @@
       "Menolak menandatangani dan menyarankan rekan itu meminta izin resmi bila berhalangan hadir"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak menandatangani karena Anda tidak hadir, dan menjelaskan bahwa daftar hadir harus sesuai kenyataan menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Menandatangani karena hanya daftar hadir rapat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menandatangani lalu meminta rekan membalas budi — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Cukup (skor 3): Menolak menandatangani tetapi tidak menjelaskan alasannya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menolak menandatangani dan menyarankan rekan itu meminta izin resmi bila berhalangan hadir — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -3025,6 +3900,13 @@
       "Mengingatkan rekan itu dan mencatat praktik itu untuk dilaporkan bila berlanjut"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut meminta bagian dari uang itu — meminta imbalan dari warga, yang melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena ia rekan dekat Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengingatkan rekan itu secara pribadi agar berhenti menerima uang dari warga — Menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tepat (skor 5): Mengingatkan rekan itu agar berhenti, dan melaporkan praktik itu melalui saluran resmi karena sudah merugikan warga menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Mengingatkan rekan itu dan mencatat praktik itu untuk dilaporkan bila berlanjut — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3049,6 +3931,13 @@
       "Menyampaikan laporan sesuai fakta dan menjelaskan penyebab target tidak tercapai"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak mengubah data, menyampaikan laporan sesuai fakta, dan mengusulkan rencana perbaikan agar target berikutnya… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena mengusulkan perbaikan sistem agar masalah serupa tidak terulang di kemudian hari.",
+      B: "Paling tidak tepat (skor 1): Mengubah angka target seperti saran atasan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Kurang tepat (skor 2): Mengubah sebagian angka agar tidak terlalu jauh dari kenyataan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menunda penyampaian laporan sampai data terlihat lebih baik — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      E: "Baik (skor 4): Menyampaikan laporan sesuai fakta dan menjelaskan penyebab target tidak tercapai — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -3073,6 +3962,13 @@
       "Melaporkan selisih itu kepada atasan dan menelusuri catatan pengeluaran"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menutup selisih itu dengan uang pribadi tanpa memberi tahu siapa pun — bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Melaporkan selisih itu kepada atasan, menelusuri catatan pengeluaran bersama, dan mengusulkan perbaikan pencatatan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Paling tidak tepat (skor 1): Mengubah catatan pengeluaran agar selisih itu hilang — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Cukup (skor 3): Menunggu sampai bulan berikutnya dengan harapan selisih itu tertutup sendiri — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      E: "Baik (skor 4): Melaporkan selisih itu kepada atasan dan menelusuri catatan pengeluaran — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -3097,6 +3993,13 @@
       "Menyelesaikan laporan kedua dengan kualitas terjaga, memberi catatan tertulis kepada atasan tentang urutan penyelesaian dan kendalanya, lalu meminta arahan bila ada perbaikan"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyerahkan satu laporan saja dan mengabaikan yang lain — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Mengerjakan keduanya asal selesai tanpa memeriksa isinya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menyelesaikan laporan kedua seadanya dan memberitahu atasan setelah rapat selesai — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Baik (skor 4): Menyelesaikan laporan kedua sebaik mungkin dan memberi catatan kepada atasan tentang kendala waktu yang Anda hadapi — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tepat (skor 5): Menyelesaikan laporan kedua dengan kualitas terjaga, memberi catatan tertulis kepada atasan tentang urutan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena langsung menjawab inti masalah dalam soal dan memberi solusi yang adil bagi semua pihak yang terlibat."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3121,6 +4024,13 @@
       "Meminta rekan menggantikan Anda di panitia tanpa memberi tahu panitia"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membatalkan janji ke panitia tanpa memberi tahu — bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengabaikan tugas atasan dan tetap membantu panitia — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Paling tepat (skor 5): Menghubungi panitia dan atasan, menjelaskan bentrokan jadwal, dan mencari pengganti atau mengatur ulang pembagian… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Memberi tahu panitia bahwa Anda tidak bisa hadir dan menawarkan bantuan di hari lain — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Meminta rekan menggantikan Anda di panitia tanpa memberi tahu panitia — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -3145,6 +4055,13 @@
       "Menghubungi penanggung jawab tiga unit itu, menawarkan bantuan menyelesaikan kendalanya, menyepakati jam pengiriman, dan menyiapkan laporan dengan catatan data yang masih ditunggu"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengumpulkan data tanpa tiga unit itu dan menyalahkan mereka di laporan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Menunggu sampai tiga unit itu mengirim tanpa mengingatkan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengirim pengingat tertulis ke tiga unit itu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Baik (skor 4): Menghubungi penanggung jawab tiga unit itu, mengingatkan tenggatnya, dan menawarkan bantuan bila ada kendala — berkoordinasi aktif dengan pihak terkait agar tugas terbagi jelas dan pekerjaan selesai tepat waktu. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menghubungi penanggung jawab tiga unit itu, menawarkan bantuan menyelesaikan kendalanya, menyepakati jam… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3169,6 +4086,13 @@
       "Menanggapi atasan dan menjelaskan letak dokumen itu dengan jelas"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mematikan telepon dan menikmati cuti Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Paling tepat (skor 5): Menanggapi atasan, menjelaskan letak dokumen itu dengan jelas, dan memastikan rekan yang menggantikan Anda bisa… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Kurang tepat (skor 2): Meminta atasan mencari sendiri dokumen itu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Memberi tahu letak dokumen itu secara singkat tanpa memastikan rekan bisa mengaksesnya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menanggapi atasan dan menjelaskan letak dokumen itu dengan jelas — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3193,6 +4117,13 @@
       "Meminta atasan menunda jadwal sosialisasi"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menunda penyusunan sampai semua bahan lengkap tanpa memberi tahu atasan — menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Menyusun materi seadanya dari bahan yang ada tanpa memeriksa kekurangannya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menyusun kerangka materi dari bahan yang ada, meminta bahan yang kurang ke pihak terkait dengan tenggat yang… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Menyusun kerangka materi dan meminta bahan yang kurang ke pihak terkait — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Cukup (skor 3): Meminta atasan menunda jadwal sosialisasi — memberi kepastian baru lewat penjadwalan ulang, bukan membiarkan janji menggantung tanpa kejelasan, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3217,6 +4148,13 @@
       "Membantu acara mendadak itu dan melanjutkan laporan tahunan setelahnya dengan memberi tahu atasan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menanyakan prioritas kepada atasan, menyusun rencana penyelesaian keduanya, dan memberi tahu pihak terkait bila… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Meninggalkan laporan tahunan dan mengerjakan acara mendadak itu saja — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menolak membantu acara itu karena laporan tahunan belum selesai — menolak membantu tanpa alasan yang jelas, padahal pelayanan adalah tugas utama. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Cukup (skor 3): Mengerjakan keduanya bergantian tanpa memberi tahu siapa pun tentang risikonya — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Membantu acara mendadak itu dan melanjutkan laporan tahunan setelahnya dengan memberi tahu atasan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -3241,6 +4179,13 @@
       "Mengajak rekan itu bicara dan menyepakati pembagian tugas serta tenggat bersama"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengerjakan semua tugas rekan itu sendiri agar tim tidak terlambat — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena itu tanggung jawab rekan tersebut — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Melaporkan rekan itu ke atasan tanpa berbicara dengannya lebih dulu — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah.",
+      D: "Paling tepat (skor 5): Mengajak rekan itu bicara, mencari tahu kendalanya, menyepakati pembagian dan tenggat kecil bersama, lalu memantau… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Mengajak rekan itu bicara dan menyepakati pembagian tugas serta tenggat bersama — mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3265,6 +4210,13 @@
       "Menolak dengan sopan dan menjelaskan bahwa soal seleksi bersifat rahasia jabatan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak dengan tegas dan sopan, menjelaskan bahwa soal seleksi bersifat rahasia dan membocorkannya melanggar… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Memberikan soal itu karena ia kerabat sendiri — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Kurang tepat (skor 2): Memberikan kisi-kisi soal itu saja, bukan soalnya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menolak tetapi tidak menjelaskan alasannya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menolak dengan sopan dan menjelaskan bahwa soal seleksi bersifat rahasia jabatan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -3289,6 +4241,13 @@
       "Mengarahkan wartawan itu ke humas instansi"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memberikan komentar dan membocorkan isi kebijakan itu — membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Memberikan komentar pribadi tanpa menyebut nama — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menolak berkomentar tanpa mengarahkan ke pihak yang berwenang — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Paling tepat (skor 5): Menolak berkomentar tentang kebijakan yang belum diumumkan dan mengarahkan wartawan itu ke humas atau pejabat yang… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya.",
+      E: "Baik (skor 4): Mengarahkan wartawan itu ke humas instansi — memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3313,6 +4272,13 @@
       "Mengingatkan rekan itu bahwa dokumen itu rahasia, memintanya menghapus foto itu, dan melaporkan kejadian itu ke atasan bila ia tetap membagikannya"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Meminta rekan itu mengirimkan foto itu kepada Anda juga — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena itu urusan rekan tersebut — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengingatkan rekan itu agar tidak membagikan foto itu — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Mengingatkan rekan itu bahwa dokumen rapat tertutup tidak boleh disebarkan dan memintanya menghapus foto itu — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Mengingatkan rekan itu bahwa dokumen itu rahasia, memintanya menghapus foto itu, dan melaporkan kejadian itu ke… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3337,6 +4303,13 @@
       "Memberi tahu atasan tentang hubungan keluarga itu dan meminta arahan"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Tetap menjadi panitia dan membantu perusahaan saudara Anda menang — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Paling tepat (skor 5): Menyampaikan adanya konflik kepentingan kepada atasan, meminta diganti dari kepanitiaan lelang itu, dan memastikan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menyatakan konflik kepentingan secara terbuka dan mundur dari proses agar keputusan tetap adil.",
+      C: "Kurang tepat (skor 2): Tetap menjadi panitia tetapi berjanji menilai secara adil — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menjadi panitia tetapi tidak ikut dalam penilaian perusahaan saudara Anda — menegakkan prinsip dengan tegas tanpa terprovokasi atau ikut arus yang salah, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Memberi tahu atasan tentang hubungan keluarga itu dan meminta arahan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3361,6 +4334,13 @@
       "Meminta warga itu menanyakan langsung ke pengadu yang bersangkutan"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memberikan salinan berkas itu karena ia berniat membantu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Memberikan ringkasan isi pengaduan itu secara lisan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak memberikan berkas pengaduan itu, menjelaskan bahwa data pengadu dilindungi, dan mengarahkan warga itu ke… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Menolak memberikan berkas itu dan menjelaskan bahwa data pengadu dilindungi kerahasiaannya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Meminta warga itu menanyakan langsung ke pengadu yang bersangkutan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3385,6 +4365,13 @@
       "Menceritakan temuan audit itu hanya kepada rekan dekat"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membocorkan hasil audit itu ke media agar publik tahu — membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Menyimpan hasil audit itu rapat-rapat dan mengabaikan penyimpangannya — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menjaga kerahasiaan dokumen audit sesuai aturan, tetapi tetap mendorong tindak lanjut perbaikan melalui jalur… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menjaga kerahasiaan dokumen audit dan mengingatkan atasan agar temuan itu ditindaklanjuti — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Cukup (skor 3): Menceritakan temuan audit itu hanya kepada rekan dekat — Membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3409,6 +4396,13 @@
       "Segera mengamankan berkas itu, menyerahkannya ke bagian kepegawaian atau pemiliknya, dan mengingatkan agar data sensitif tidak ditinggalkan sembarangan"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memotret berkas itu dan membagikannya ke rekan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Membiarkan berkas itu di ruang rapat — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Membawa berkas itu ke meja Anda dan menyimpannya sampai ada yang mencari — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Baik (skor 4): Menyerahkan berkas itu ke bagian kepegawaian dan memberi tahu pemiliknya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya mengingatkan atau berbagi dengan pihak terkait.",
+      E: "Paling tepat (skor 5): Segera mengamankan berkas itu, menyerahkannya ke bagian kepegawaian atau pemiliknya, dan mengingatkan agar data… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3433,6 +4427,13 @@
       "Meminta izin atasan lebih dulu dan menerima hanya bila atasan menyetujui dan tidak ada konflik kepentingan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak tawaran itu karena menimbulkan konflik kepentingan dengan tugas Anda, dan menjelaskan alasannya dengan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Paling tidak tepat (skor 1): Menerima tawaran itu karena dilakukan di luar jam kerja — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Kurang tepat (skor 2): Menerima tawaran itu dengan syarat tidak diketahui atasan — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menerima tawaran itu tetapi hanya untuk pekerjaan yang tidak terkait instansi — Menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Meminta izin atasan lebih dulu dan menerima hanya bila atasan menyetujui dan tidak ada konflik kepentingan — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -3457,6 +4458,13 @@
       "Mengikuti kursus itu dan mencatat materi pentingnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Tidak mengikuti kursus itu karena di luar jam kerja — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Mendaftar tetapi tidak pernah mengikuti sesinya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengikuti sebagian sesi kursus itu bila sempat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Paling tepat (skor 5): Mengikuti kursus itu dengan sungguh-sungguh, mencatat materi pentingnya, dan menerapkan ilmunya dalam pengelolaan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena belajar dengan sungguh-sungguh dan menerapkan ilmunya dalam pekerjaan.",
+      E: "Baik (skor 4): Mengikuti kursus itu dan mencatat materi pentingnya — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3481,6 +4489,13 @@
       "Menerima saran itu dan mempelajari analisis data secara mandiri"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengabaikan saran itu karena menganggap penilaian atasan tidak adil — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Paling tepat (skor 5): Menerima saran itu, mempelajari analisis data dari pelatihan dan latihan mandiri, lalu meminta atasan menilai… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      C: "Kurang tepat (skor 2): Menyalahkan rekan yang memberi data kepada Anda — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Berjanji akan belajar tetapi tidak melakukan apa pun — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menerima saran itu dan mempelajari analisis data secara mandiri — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3505,6 +4520,13 @@
       "Mempelajari bidang itu dari peraturan dan panduan yang ada, lalu mulai mengerjakan tugas"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Meminta pindah tugas karena bidang itu bukan keahlian Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Mengerjakan tugas itu seadanya tanpa belajar lebih dulu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Meminta atasan menunda tugas itu sampai Anda siap — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Paling tepat (skor 5): Mempelajari bidang itu dari peraturan, panduan, dan sumber terpercaya, berkonsultasi dengan unit terkait, dan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      E: "Baik (skor 4): Mempelajari bidang itu dari peraturan dan panduan yang ada, lalu mulai mengerjakan tugas — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3529,6 +4551,13 @@
       "Mengikuti komunitas itu dan mendengarkan pembahasan peraturan terbaru"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menolak karena menganggap belajar peraturan itu membosankan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Paling tepat (skor 5): Mengikuti komunitas itu secara aktif, berbagi pemahaman dengan rekan, dan menerapkan peraturan terbaru dalam… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena bertindak sesuai aturan dan prosedur yang berlaku.",
+      C: "Kurang tepat (skor 2): Mengikuti sekali saja lalu tidak pernah datang lagi — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Mengikuti komunitas itu bila tidak ada pekerjaan lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      E: "Baik (skor 4): Mengikuti komunitas itu dan mendengarkan pembahasan peraturan terbaru — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3553,6 +4582,13 @@
       "Mengevaluasi bagian yang gagal dan menyusun rencana belajar untuk ujian ulang"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengevaluasi bagian yang gagal, menyusun rencana belajar, mengikuti bimbingan atau latihan tambahan, dan mendaftar… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      B: "Kurang tepat (skor 2): Menyalahkan soal ujian yang terlalu sulit — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Berhenti mencoba dan menganggap sertifikasi itu tidak penting — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Cukup (skor 3): Mendaftar ujian ulang tanpa mengubah cara belajar — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama, tetapi belum selengkap opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Mengevaluasi bagian yang gagal dan menyusun rencana belajar untuk ujian ulang — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -3577,6 +4613,13 @@
       "Meminta waktu lama untuk berpikir tanpa memberi kepastian"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menolak rotasi karena takut tidak bisa beradaptasi — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Menerima rotasi tetapi tetap mengerjakan tugas lama Anda — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menerima rotasi itu, mempelajari tugas di unit baru sebelum pindah, dan memanfaatkan kesempatan itu untuk menambah… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      D: "Baik (skor 4): Menerima rotasi itu dan mempelajari tugas di unit baru — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Meminta waktu lama untuk berpikir tanpa memberi kepastian — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3601,6 +4644,13 @@
       "Menerima dengan senang hati, menyusun rencana pendampingan yang terukur, membimbing pegawai baru itu secara bertahap, dan mengevaluasi perkembangannya bersama atasan"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menolak menjadi mentor karena beban kerja Anda tinggi — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Kurang tepat (skor 2): Menerima tetapi membiarkan pegawai baru itu belajar sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menerima dan memberi pegawai baru itu panduan tertulis saja — mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya, tetapi belum selengkap opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Menerima, mengatur jadwal pendampingan yang tidak mengganggu tugas pokok, dan membimbing pegawai baru itu secara… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan.",
+      E: "Paling tepat (skor 5): Menerima dengan senang hati, menyusun rencana pendampingan yang terukur, membimbing pegawai baru itu secara… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena tidak hanya menyelesaikan saat itu juga, tetapi menjadikan kejadian ini bahan evaluasi dan perbaikan ke depan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3625,6 +4675,13 @@
       "Menolak undangan itu dengan alasan sedang sibuk"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menghadiri seminar itu karena penasaran dengan gagasannya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Menghadiri seminar itu sekali untuk mengetahui isinya, lalu diam — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak undangan itu dengan santun, menjelaskan bahwa sebagai ASN Anda setia pada Pancasila, dan memberi tahu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Menolak undangan itu dengan santun dan menjelaskan kesetiaan Anda pada Pancasila — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Menolak undangan itu dengan alasan sedang sibuk — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3649,6 +4706,13 @@
       "Menolak pamflet itu dan menjelaskan mengapa ajakan itu bertentangan dengan konstitusi"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut membagikan pamflet itu agar tidak dianggap berbeda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkan pamflet itu karena itu urusan pribadi rekan tersebut — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menolak pamflet itu dan membuangnya diam-diam — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tepat (skor 5): Menolak pamflet itu, menjelaskan dengan santun bahwa ajakan itu bertentangan dengan konstitusi, dan melaporkannya… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Menolak pamflet itu dan menjelaskan mengapa ajakan itu bertentangan dengan konstitusi — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3673,6 +4737,13 @@
       "Menolak ajakan itu dengan santun, mengajak warga tetap taat pada aturan yang berlaku, dan melaporkan ajakan itu kepada ketua lingkungan atau pihak berwenang"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Bergabung dengan kelompok itu karena diajak tetangga sendiri — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena bukan urusan Anda sebagai pegawai — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menolak ajakan itu tetapi tidak melakukan apa pun — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      D: "Baik (skor 4): Menolak ajakan itu dan mengajak warga lain untuk tidak ikut bergabung — menegakkan prinsip dengan tegas tanpa terprovokasi atau ikut arus yang salah. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Menolak ajakan itu dengan santun, mengajak warga tetap taat pada aturan yang berlaku, dan melaporkan ajakan itu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3697,6 +4768,13 @@
       "Menolak ajakan itu dan menjelaskan bahwa ajaran itu bertentangan dengan kerukunan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak ajakan itu dengan tegas namun santun, menjelaskan bahwa ajaran itu bertentangan dengan nilai Pancasila dan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Paling tidak tepat (skor 1): Mengikuti pengajian itu karena diajak rekan dekat — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Menghadiri pengajian itu sekali untuk melihat sendiri isinya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menolak ajakan itu dengan alasan sedang sibuk — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Menolak ajakan itu dan menjelaskan bahwa ajaran itu bertentangan dengan kerukunan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -3721,6 +4799,13 @@
       "Mengingatkan pengirim dengan santun agar tidak menyebarkan video serupa"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Meneruskan video itu ke grup lain agar banyak yang menonton — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Paling tepat (skor 5): Tidak menonton apalagi meneruskan video itu, mengingatkan pengirim dengan santun bahwa isinya bertentangan dengan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Mengabaikan video itu begitu saja — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menghapus video itu dari ponsel Anda tanpa melakukan apa pun — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Mengingatkan pengirim dengan santun agar tidak menyebarkan video serupa — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3745,6 +4830,13 @@
       "Menjelaskan dengan santun bahwa upacara bendera adalah kewajiban sebagai ASN dan bentuk penghormatan pada negara, lalu melaporkan selebaran itu kepada atasan sesuai prosedur"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut menolak upacara bendera agar tidak berbeda dengan rekan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkan selebaran itu karena takut berkonflik — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Melepas selebaran itu diam-diam tanpa memberi tahu siapa pun — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Menjelaskan kepada rekan bahwa upacara bendera adalah bentuk penghormatan pada negara dan mengajaknya tetap… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Menjelaskan dengan santun bahwa upacara bendera adalah kewajiban sebagai ASN dan bentuk penghormatan pada negara,… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3769,6 +4861,13 @@
       "Menolak tawaran itu dan menjelaskan kesetiaan Anda pada Pancasila"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menerima tawaran itu karena imbalannya besar — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Paling tepat (skor 5): Menolak tawaran itu dengan tegas dan santun, menjelaskan kesetiaan Anda pada Pancasila, dan melaporkan ajakan itu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Menolak tawaran itu tetapi tetap menyebarkan gagasannya secara diam-diam — melanggar keadilan dan aturan yang berlaku sama bagi semua orang, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menolak tawaran itu dengan alasan tidak tertarik — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Menolak tawaran itu dan menjelaskan kesetiaan Anda pada Pancasila — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3793,6 +4892,13 @@
       "Menenangkan pedagang itu dan menyarankannya melapor ke pihak berwenang"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Tidak ikut memaksa, menenangkan pedagang dan warga sekitar, dan segera melaporkan kejadian itu kepada pihak… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Paling tidak tepat (skor 1): Ikut memaksa pedagang itu agar tidak dimusuhi kelompok tersebut — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Membiarkannya karena takut ikut menjadi sasaran — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Meminta pedagang itu menutup lapaknya sementara agar keadaan tenang — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      E: "Baik (skor 4): Menenangkan pedagang itu dan menyarankannya melapor ke pihak berwenang — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -3817,6 +4923,13 @@
       "Diam saja sampai rapat selesai"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyetujui pendapatnya karena takut dipermalukan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Keluar dari rapat agar tidak terlibat — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak pemaksaan itu dengan tenang, mengusulkan agar setiap pendapat didengar melalui musyawarah, dan melaporkan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menolak pemaksaan itu dan mengusulkan musyawarah untuk mendengar semua pendapat — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Cukup (skor 3): Diam saja sampai rapat selesai — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3841,6 +4954,13 @@
       "Menegur rekan yang memaksa itu dan menjelaskan bahwa keyakinan tidak boleh dipaksakan"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mendukung pemaksaan itu karena niatnya baik — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena itu urusan keyakinan mereka — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Meminta rekan yang dipaksa itu mengalah saja demi kerukunan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      D: "Paling tepat (skor 5): Menegur rekan yang memaksa itu dengan santun, menjelaskan bahwa keyakinan tidak boleh dipaksakan, dan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Menegur rekan yang memaksa itu dan menjelaskan bahwa keyakinan tidak boleh dipaksakan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3865,6 +4985,13 @@
       "Segera melaporkan kejadian itu kepada pihak berwenang"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menjaga jarak demi keselamatan, menenangkan warga sekitar, dan segera melaporkan kejadian itu kepada pihak… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Paling tidak tepat (skor 1): Ikut merusak karena takut dianggap tidak setia kawan — ikut pada ajakan yang bertentangan dengan Pancasila hanya karena takut dikucilkan. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Merekam kejadian itu lalu menyebarkannya ke media sosial — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menghadapi kelompok itu sendiri agar mereka berhenti — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Segera melaporkan kejadian itu kepada pihak berwenang — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya menenangkan suasana terlebih dahulu."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -3889,6 +5016,13 @@
       "Menghindar dari orang itu tanpa melapor kepada siapa pun"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengikuti aksi itu karena takut diancam — ikut pada ajakan yang bertentangan dengan Pancasila hanya karena takut dikucilkan. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membalas ancaman itu dengan ancaman yang lebih keras — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak dengan tegas namun santun, menjaga diri tetap tenang, mengamankan diri, dan segera melaporkan ancaman itu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menolak ancaman itu dan segera melaporkannya kepada pihak berwenang — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Menghindar dari orang itu tanpa melapor kepada siapa pun — Menghindari tanggung jawab dan melemparkan masalah kepada orang lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3913,6 +5047,13 @@
       "Mengingatkan rekan agar tidak membagikan ajakan kekerasan itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut membagikan ajakan itu agar tidak ketinggalan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Paling tepat (skor 5): Tidak ikut membagikan ajakan itu, menjelaskan kepada rekan bahwa protes harus disampaikan secara damai dan sesuai… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Membiarkannya karena itu hanya ajakan di media sosial — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menghapus akun media sosial Anda agar tidak terseret — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Mengingatkan rekan agar tidak membagikan ajakan kekerasan itu — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -3937,6 +5078,13 @@
       "Menenangkan warga itu dan menjelaskan aturan antrean berlaku untuk semua"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mendahulukan urusan warga itu agar tidak terjadi keributan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membalas ancaman warga itu dengan nada keras — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Meminta warga lain mengalah dan membiarkan warga itu dilayani lebih dulu — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tepat (skor 5): Menenangkan warga itu, menjelaskan aturan antrean berlaku untuk semua, dan meminta bantuan keamanan atau atasan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Menenangkan warga itu dan menjelaskan aturan antrean berlaku untuk semua — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3961,6 +5109,13 @@
       "Menolak intimidasi itu, mendukung guru-guru menjalankan kurikulum sesuai aturan, dan melaporkan intimidasi itu kepada pihak berwenang dan dinas terkait"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mendukung tuntutan kelompok itu karena mereka mayoritas di daerah itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena bukan urusan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Meminta guru-guru mengalah sementara agar keadaan tenang — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Mendukung guru-guru dan mengajak warga menolak intimidasi itu — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Menolak intimidasi itu, mendukung guru-guru menjalankan kurikulum sesuai aturan, dan melaporkan intimidasi itu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -3985,6 +5140,13 @@
       "Menghormati pilihannya berorganisasi dan tetap bekerja sama secara profesional"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menjauhi rekan itu karena berbeda organisasi — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Paling tepat (skor 5): Menghormati pilihannya berorganisasi, tetap bekerja sama secara profesional, dan tidak mencampur urusan organisasi… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak.",
+      C: "Kurang tepat (skor 2): Memaksanya keluar dari organisasi itu dan bergabung dengan organisasi Anda — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Tetap bekerja sama tetapi sering menyindir organisasinya — Menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Menghormati pilihannya berorganisasi dan tetap bekerja sama secara profesional — menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -4009,6 +5171,13 @@
       "Mendengarkan pandangannya dengan terbuka, mendiskusikan persamaan dan perbedaannya secara santun, dan tetap menjaga hubungan kerja yang baik"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyatakan pandangan rekan itu salah dan tidak boleh disampaikan lagi — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Keluar dari diskusi karena tidak setuju — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mendengarkan pandangannya tetapi menolak membahasnya lebih lanjut — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Mendengarkan pandangannya dengan terbuka dan menyampaikan pendapat Anda secara santun — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Mendengarkan pandangannya dengan terbuka, mendiskusikan persamaan dan perbedaannya secara santun, dan tetap… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4033,6 +5202,13 @@
       "Menghargai perbedaan cara pandang itu dan mendengarkan semua pihak"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memaksakan cara pandang Anda sebagai yang paling benar — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Mengabaikan pendapat warga yang berbeda dengan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengikuti pendapat mayoritas tanpa mendengar pendapat lain — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      D: "Paling tepat (skor 5): Menghargai perbedaan cara pandang itu, mendengarkan semua pihak, dan mengusulkan musyawarah untuk mencapai… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      E: "Baik (skor 4): Menghargai perbedaan cara pandang itu dan mendengarkan semua pihak — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4057,6 +5233,13 @@
       "Menghormati keyakinannya dan tetap bekerja sama secara profesional"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menghormati keyakinannya, tetap berteman dan bekerja sama dengan baik, dan tidak mempermasalahkan perbedaan itu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak.",
+      B: "Paling tidak tepat (skor 1): Menjauhi rekan itu karena berbeda keyakinan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Melaporkan rekan itu ke atasan karena berbeda keyakinan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Tetap bekerja sama tetapi membatasi pergaulan dengannya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Menghormati keyakinannya dan tetap bekerja sama secara profesional — menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -4081,6 +5264,13 @@
       "Meminta warga yang diejek itu mengalah saja"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut mengejek warga yang pilihannya berbeda — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkan ejekan itu karena itu urusan mereka — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Mengingatkan warga itu dengan santun bahwa perbedaan pilihan adalah hal yang wajar, mengajak semua pihak… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      D: "Baik (skor 4): Mengingatkan warga itu agar tidak mengejek pilihan orang lain — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Cukup (skor 3): Meminta warga yang diejek itu mengalah saja — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4105,6 +5295,13 @@
       "Menghargai haknya mengkritik dan tetap bekerja sama secara profesional"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Melaporkan rekan itu sebagai anti-pemerintah — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Menjauhi rekan itu agar tidak dianggap sependapat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Memintanya berhenti mengkritik kebijakan pemerintah — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      D: "Paling tepat (skor 5): Menghargai haknya menyampaikan kritik secara berdasar, mendiskusikannya secara sehat bila perlu, dan tetap bekerja… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      E: "Baik (skor 4): Menghargai haknya mengkritik dan tetap bekerja sama secara profesional — menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4129,6 +5326,13 @@
       "Menghargai kebiasaannya dan tetap bekerja sama dengannya"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menghargai kebiasaannya, belajar memahami latar belakangnya, dan membangun kerja sama yang harmonis dengannya menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      B: "Paling tidak tepat (skor 1): Memintanya menyesuaikan diri sepenuhnya dengan kebiasaan Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Mengabaikan rekan itu dan bekerja sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menerima kehadirannya tetapi tidak mau berinteraksi dengannya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Menghargai kebiasaannya dan tetap bekerja sama dengannya — menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -4153,6 +5357,13 @@
       "Mengumpulkan bukti penyebarannya, menegur rekan itu dengan santun, dan melaporkannya kepada atasan atau unit yang berwenang sesuai prosedur"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut mendengarkan ajaran itu karena penasaran — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena bukan Anda yang disasar — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menegur rekan itu sekali tanpa tindak lanjut — Menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Menegur rekan itu dan memberitahukan atasan tentang penyebarannya — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Mengumpulkan bukti penyebarannya, menegur rekan itu dengan santun, dan melaporkannya kepada atasan atau unit yang… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4177,6 +5388,13 @@
       "Melaporkan temuan buku itu kepada pengelola perpustakaan"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membagikan buku-buku itu kepada rekan agar banyak yang membaca — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Paling tepat (skor 5): Tidak menyebarkan buku itu, mengamankan temuan itu, dan melaporkannya kepada atasan atau pengelola perpustakaan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Membiarkan buku itu di perpustakaan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Membuang buku itu diam-diam tanpa melapor — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Melaporkan temuan buku itu kepada pengelola perpustakaan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -4201,6 +5419,13 @@
       "Meminta warga itu melapor sendiri ke pihak berwenang"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menyebarkan informasi itu ke media sosial agar warga waspada — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Mengabaikan informasi itu karena belum terverifikasi — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menenangkan warga itu, mencatat informasi yang disampaikannya, dan segera meneruskannya kepada pihak berwenang… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      D: "Baik (skor 4): Meneruskan informasi itu kepada pihak berwenang — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya menenangkan suasana terlebih dahulu.",
+      E: "Cukup (skor 3): Meminta warga itu melapor sendiri ke pihak berwenang — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak ada upaya menenangkan suasana terlebih dahulu, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4225,6 +5450,13 @@
       "Tidak mengklik tautan itu, mengingatkan anggota grup agar tidak ikut, dan melaporkan penyebar tautan itu kepada admin grup serta pihak berwenang sesuai prosedur"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengklik tautan itu dan mendaftar karena penasaran — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Keluar dari grup agar tidak terseret — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menghapus tautan itu dari ponsel Anda tanpa melakukan apa pun — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      D: "Baik (skor 4): Mengingatkan anggota grup agar tidak mengklik tautan itu — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Tidak mengklik tautan itu, mengingatkan anggota grup agar tidak ikut, dan melaporkan penyebar tautan itu kepada… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4249,6 +5481,13 @@
       "Menceritakan isi laporan itu hanya kepada rekan dekat"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membocorkan laporan itu ke media agar publik tahu — membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Menyimpan laporan itu dan mengabaikan penyebarannya — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menjaga kerahasiaan dokumen itu sesuai aturan, tetapi tetap memastikan laporan itu diteruskan ke pihak yang… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menjaga kerahasiaan dokumen itu dan mengingatkan atasan agar segera menindaklanjutinya — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Cukup (skor 3): Menceritakan isi laporan itu hanya kepada rekan dekat — Membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4273,6 +5512,13 @@
       "Melaporkan coretan itu kepada atasan agar dihapus"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan coretan itu karena bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Menghapus coretan itu diam-diam tanpa melapor — melanggar keadilan dan aturan yang berlaku sama bagi semua orang, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Memotret coretan itu dan membagikannya ke media sosial — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      D: "Paling tepat (skor 5): Memotret coretan itu sebagai bukti, melaporkannya kepada atasan atau bagian keamanan, dan mengusulkan agar coretan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Melaporkan coretan itu kepada atasan agar dihapus — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4297,6 +5543,13 @@
       "Mengapresiasi keberaniannya dan mengingatkannya agar waspada"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menuduh pegawai baru itu sebagai anggota kelompok radikal — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Paling tepat (skor 5): Mengapresiasi keberaniannya menolak ajakan itu, mengingatkannya agar waspada bila ajakan serupa muncul, dan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Mengabaikan cerita itu karena kejadiannya di tempat lain — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menyuruh pegawai baru itu merahasiakan ceritanya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Mengapresiasi keberaniannya dan mengingatkannya agar waspada — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -4321,6 +5574,13 @@
       "Menyimpan bukti pesan itu dan melaporkannya kepada atasan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Tidak menanggapi pesan itu, menyimpan bukti pesannya, dan segera melaporkannya kepada atasan dan pihak berwenang… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Paling tidak tepat (skor 1): Membalas pesan itu dan menyatakan bersedia bergabung karena takut — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Menghapus pesan itu tanpa melakukan apa pun — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Meneruskan pesan itu ke rekan agar mereka waspada — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      E: "Baik (skor 4): Menyimpan bukti pesan itu dan melaporkannya kepada atasan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -4345,6 +5605,13 @@
       "Menyuruh warga pindah antre ke loket baru tanpa penjelasan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Meminta maaf atas ketidaknyamanan itu, mengarahkan warga ke loket baru dengan nomor antrean prioritas menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      B: "Kurang tepat (skor 2): Menyuruh warga membaca sendiri pengumuman yang tertempel di dinding — menyuruh pihak lain mencari tahu sendiri tanpa pendampingan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Mengabaikan warga itu karena pemindahan loket bukan kesalahan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Meminta maaf dan mengarahkan warga ke loket baru, lalu memintanya mengambil nomor antrean baru seperti warga… — meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Menyuruh warga pindah antre ke loket baru tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -4369,6 +5636,13 @@
       "Menolak berkas itu dengan sopan sambil memberi daftar syarat lengkap dan memastikan ia tidak perlu antre dari awal bila sudah lengkap, meski ia harus pulang dulu hari ini"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menolak berkasnya dan menyuruhnya kembali besok tanpa penjelasan tertulis — Mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Menerima berkas tanpa syarat itu agar warga tidak kecewa — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Kurang tepat (skor 2): Menyuruh warga itu mengurus sendiri syarat yang kurang tanpa arahan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Menjelaskan syarat yang kurang, membantu mencarikan pengganti yang sah, dan mencatat berkasnya agar bisa… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Menolak berkas itu dengan sopan sambil memberi daftar syarat lengkap dan memastikan ia tidak perlu antre dari awal… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -4393,6 +5667,13 @@
       "Menolak parsel itu dengan sopan, menjelaskan bahwa pelayanan tidak memerlukan imbalan, dan mencatat penolakan itu untuk dilaporkan ke atasan"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima parsel itu karena nilainya kecil dan sudah menjadi tradisi — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menerima parsel itu diam-diam dan tidak menceritakannya kepada siapa pun — melanggar keadilan dan aturan yang berlaku sama bagi semua orang. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Baik (skor 4): Menolak parsel itu dengan sopan dan menjelaskan bahwa pelayanan tidak memerlukan imbalan, tetapi tanpa mencatat… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Cukup (skor 3): Menolak parsel itu dengan kasar agar pedagang itu tidak mengulangi — Menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Paling tepat (skor 5): Menolak parsel itu dengan sopan, menjelaskan bahwa pelayanan tidak memerlukan imbalan, dan mencatat penolakan itu… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -4417,6 +5698,13 @@
       "Menjelaskan kendala dengan sopan dan memberi surat keterangan sementara kepada warga, tanpa memberi tahu atasan tentang langkah yang sudah diambil itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Meminta warga datang kembali besok tanpa kepastian — Mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Kurang tepat (skor 2): Menyuruh warga bersabar tanpa penjelasan — meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menutup layanan sampai mesin kembali normal — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Paling tepat (skor 5): Menjelaskan kendala dengan sopan, memberi surat keterangan sementara, mencatat nomor kontak warga, menghubungi… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Baik (skor 4): Menjelaskan kendala dengan sopan dan memberi surat keterangan sementara kepada warga, tanpa memberi tahu atasan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -4441,6 +5729,13 @@
       "Meminta maaf dan memberi warga itu nomor antrean baru di urutan akhir, agar antrean warga lain tetap adil dan tidak terganggu, meski warga itu sudah menunggu lama karena kesalahan pemanggilan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Meminta maaf, memeriksa nomor antreannya bersama-sama, lalu melayaninya segera karena kesalahan ada di pihak… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      B: "Kurang tepat (skor 2): Menyuruh warga itu antre lagi dari awal tanpa penjelasan — meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Membiarkan warga itu marah karena bukan Anda yang salah memanggil nomor — reaksi emosional yang justru memperburuk suasana dan merusak hubungan dengan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Cukup (skor 3): Memberi warga itu nomor baru tanpa memeriksa apakah nomornya memang terlewat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Baik (skor 4): Meminta maaf dan memberi warga itu nomor antrean baru di urutan akhir, agar antrean warga lain tetap adil dan… — meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -4465,6 +5760,13 @@
       "Melaporkan kebuntuan format itu ke atasan dan menunggu arahan"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan masing-masing unit memakai formatnya sendiri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Mengundang perwakilan unit lain untuk menyatukan format yang dipakai bersama, menyepakati isi panduan, dan membagi… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Memaksakan format unit Anda dan meminta unit lain menyesuaikan diri — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Mengusulkan format gabungan lewat surat tanpa mengajak unit lain berdiskusi dulu, tetapi tidak menindaklanjuti… — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Cukup (skor 3): Melaporkan kebuntuan format itu ke atasan dan menunggu arahan — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -4489,6 +5791,13 @@
       "Menunda pembahasan jadwal piket sampai keduanya tidak lagi emosi"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan kedua rekan itu menyelesaikan sendiri tanpa penengah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Memfasilitasi diskusi keduanya, menyusun jadwal piket yang disepakati bersama, dan memantau pelaksanaannya menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Memihak rekan yang lebih senior agar konflik cepat reda — memihak satu kelompok tanpa menilai masalahnya secara adil. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Menyusun sendiri jadwal piket yang Anda anggap paling adil, lalu memintakan persetujuan keduanya tanpa diskusi… — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Cukup (skor 3): Menunda pembahasan jadwal piket sampai keduanya tidak lagi emosi — memberi kepastian baru lewat penjadwalan ulang, bukan membiarkan janji menggantung tanpa kejelasan, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -4513,6 +5822,13 @@
       "Sengaja tidak memberi tahu agar rekan itu terlambat"
     ],
     k: "D",
+    expOpts: {
+      A: "Baik (skor 4): Memberi tahu rekan itu tentang perubahan jam layanan tersebut, tanpa memastikan pihak lain benar-benar memahami… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Cukup (skor 3): Menulis perubahan itu di grup kantor tanpa memastikan rekan itu membacanya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      C: "Kurang tepat (skor 2): Membiarkannya karena memberi tahu rekan bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Memberi tahu rekan itu segera, menjelaskan dampak perubahan pada tugasnya, dan membantunya menyesuaikan papan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Paling tidak tepat (skor 1): Sengaja tidak memberi tahu agar rekan itu terlambat — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 4,
       B: 3,
@@ -4537,6 +5853,13 @@
       "Mempelajari kegiatan karang taruna dan kebutuhan warga setempat, lalu mengusulkan pertemuan awal untuk memperkenalkan program penyuluhan dan menyepakati peran masing-masing yang saling menguntungkan"
     ],
     k: "E",
+    expOpts: {
+      A: "Baik (skor 4): Menghubungi pengurus karang taruna dan mengajak mereka bertemu untuk membahas penyuluhan itu, tetapi… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik.",
+      B: "Kurang tepat (skor 2): Menunggu pengurus karang taruna menghubungi kantor Anda duluan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menjalankan penyuluhan itu sendiri tanpa melibatkan karang taruna — bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Cukup (skor 3): Meminta atasan memperkenalkan Anda kepada pengurus karang taruna, lalu Anda yang melanjutkan pembahasannya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Paling tepat (skor 5): Mempelajari kegiatan karang taruna dan kebutuhan warga setempat, lalu mengusulkan pertemuan awal untuk… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama."
+    },
     scores: {
       A: 4,
       B: 2,
@@ -4561,6 +5884,13 @@
       "Mengirim pengingat tertulis ke tim IT itu dan menunggu balasan, tanpa memeriksa kembali hasilnya sebelum langkah itu dianggap selesai dan dilaporkan"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Meminta rekan lain yang menghubungi tim IT itu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      B: "Paling tepat (skor 5): Menghubungi tim IT itu secara langsung, menjelaskan urgensi gangguan, lalu menawarkan jadwal kunjungan dan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Kurang tepat (skor 2): Melaporkan tim IT itu ke atasan tanpa menghubungi mereka lebih dulu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tidak tepat (skor 1): Membiarkan jaringan tetap bermasalah sampai ada yang memperbaikinya — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      E: "Baik (skor 4): Mengirim pengingat tertulis ke tim IT itu dan menunggu balasan, tanpa memeriksa kembali hasilnya sebelum langkah… — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -4585,6 +5915,13 @@
       "Mengirimkan bingkisan sebagai ganti kehadiran tanpa datang ke acaranya"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mendatangi syukuran itu, mencicipi hidangan dengan terbuka, dan mengajak warga lain untuk menghargai kekayaan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak.",
+      B: "Kurang tepat (skor 2): Tidak datang dan membiarkan saja karena itu pilihan masing-masing warga — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Ikut menolak datang dan menyarankan warga itu menyesuaikan hidangannya dengan selera warga setempat — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Mendatangi syukuran itu dan mengobrol dengan warga baru itu tentang daerah asalnya, tetapi tanpa mendokumentasikan… — mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Mengirimkan bingkisan sebagai ganti kehadiran tanpa datang ke acaranya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -4609,6 +5946,13 @@
       "Mengerjakan perbaikan pagar itu sendiri tanpa mengajak siapa pun"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memaksa orang tua lain datang dengan ancaman denda — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Kurang tepat (skor 2): Membiarkan saja karena itu urusan panitia sekolah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Mengajak orang tua lain dengan santun untuk ikut kerja bakti, tanpa memberi tahu pihak yang terdampak tentang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      D: "Paling tepat (skor 5): Mengajak orang tua lain dengan santun, menjelaskan manfaat pagar yang aman bagi anak-anak, dan memberi contoh… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Cukup (skor 3): Mengerjakan perbaikan pagar itu sendiri tanpa mengajak siapa pun — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -4633,6 +5977,13 @@
       "Meminta semua warga memakai bahasa Indonesia selama musyawarah agar Anda bisa mengikuti, lalu mencatat keputusan yang disepakati bersama"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Meminta warga mengulang dengan bahasa Indonesia tanpa menjelaskan alasan — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      B: "Paling tepat (skor 5): Mempelajari frasa penting bahasa setempat dan meminta tokoh masyarakat membantu menerjemahkan saat musyawarah menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      C: "Paling tidak tepat (skor 1): Menunda musyawarah sampai ada penerjemah resmi dari kabupaten — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Kurang tepat (skor 2): Membiarkan musyawarah berjalan tanpa memahami isi pembicaraannya — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Meminta semua warga memakai bahasa Indonesia selama musyawarah agar Anda bisa mengikuti, lalu mencatat keputusan… — mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -4657,10 +6008,17 @@
       "Mendengarkan semua pihak dengan tenang, merangkum titik temu dari pendapat yang ada, lalu mengusulkan musyawarah untuk mencapai kesepakatan bersama"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memutuskan penggunaan dana itu sepihak tanpa rapat — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Cukup (skor 3): Keluar dari rapat karena perdebatan semakin memanas — bersikap pasif dengan menarik diri dari forum: tidak memperburuk keadaan secara langsung tetapi juga tidak ikut mencari kesepakatan, sehingga masalah tidak terselesaikan bersama.",
+      C: "Kurang tepat (skor 2): Memaksakan pendapat Anda sendiri tentang penggunaan dana itu — memaksakan kehendak tanpa mendengarkan pihak lain sehingga konflik makin tajam; sikap ini bertentangan dengan toleransi, empati, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Mendengarkan semua pihak lalu memutuskan sendiri berdasarkan suara terbanyak, tetapi menunda bagian tersulitnya… — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Mendengarkan semua pihak dengan tenang, merangkum titik temu dari pendapat yang ada, lalu mengusulkan musyawarah… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin."
+    },
     scores: {
       A: 1,
-      B: 2,
-      C: 3,
+      B: 3,
+      C: 2,
       D: 4,
       E: 5
     },
@@ -4681,6 +6039,13 @@
       "Membiarkan keluarga itu memakai aula tanpa memberi tahu warga lain"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Memfasilitasi dialog antara keluarga itu dan warga, menjelaskan bahwa aula desa untuk semua warga, lalu… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Baik (skor 4): Menjelaskan kepada warga bahwa aula desa boleh dipakai semua warga, tanpa menyiapkan rencana cadangan bila langkah… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      C: "Kurang tepat (skor 2): Menolak permintaan keluarga itu agar tidak ada keributan — menolak demi menghindari konflik, bukan karena pertimbangan yang tepat, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tidak tepat (skor 1): Membiarkan warga yang menolak itu mengusir keluarga tersebut — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      E: "Cukup (skor 3): Membiarkan keluarga itu memakai aula tanpa memberi tahu warga lain — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 4,
@@ -4705,6 +6070,13 @@
       "Mempelajari aplikasi itu secara aktif, mencoba pada arsip yang tidak mendesak lebih dulu"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Memakai cara lama diam-diam sambil sesekali mencoba aplikasi baru — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Baik (skor 4): Mempelajari aplikasi itu secara aktif sampai Anda bisa memakainya sendiri, tetapi tanpa mencatat langkah itu… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Paling tidak tepat (skor 1): Menolak memakai aplikasi pengarsipan digital itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Kurang tepat (skor 2): Menyalahkan aplikasi baru itu tanpa mencoba memakainya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tepat (skor 5): Mempelajari aplikasi itu secara aktif, mencoba pada arsip yang tidak mendesak lebih dulu menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama."
+    },
     scores: {
       A: 3,
       B: 4,
@@ -4729,6 +6101,13 @@
       "Mengingatkan rekan itu agar menghapus foto itu dari grup, tanpa memberi tahu atasan tentang langkah yang sudah diambil itu"
     ],
     k: "C",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkannya karena foto itu sudah terlanjur tersebar — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Meneruskan foto itu ke grup lain agar lebih banyak yang tahu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Paling tepat (skor 5): Mengingatkan rekan itu agar segera menghapus foto itu, menjelaskan risiko penyalahgunaan data pribadi menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Kurang tepat (skor 2): Menyimpan foto itu untuk keperluan Anda sendiri — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Mengingatkan rekan itu agar menghapus foto itu dari grup, tanpa memberi tahu atasan tentang langkah yang sudah… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -4753,6 +6132,13 @@
       "Mempelajari fitur itu dan memakainya untuk rekap kehadiran Anda sendiri, tetapi tidak menindaklanjuti hasilnya setelah langkah pertama itu selesai dikerjakan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Langsung memakai fitur itu untuk rekap resmi tanpa latihan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Tetap memakai cara lama karena takut salah memakai fitur baru — mengikuti perkembangan teknologi yang sudah ditetapkan, meski perlu waktu untuk beradaptasi, tetapi belum selengkap opsi terbaik karena tidak membagikan catatan atau caranya kepada rekan lain, sehingga hanya mendapat skor tengah.",
+      C: "Paling tepat (skor 5): Mempelajari fitur itu melalui panduan, mencobanya pada data contoh lebih dulu, lalu memakainya untuk rekap… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      D: "Paling tidak tepat (skor 1): Mengabaikan fitur itu karena cara lama sudah cukup — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      E: "Baik (skor 4): Mempelajari fitur itu dan memakainya untuk rekap kehadiran Anda sendiri, tetapi tidak menindaklanjuti hasilnya… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, kurang optimal dibanding opsi terbaik karena tidak membagikan catatan atau caranya kepada rekan lain."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -4777,6 +6163,13 @@
       "Meminta rekan itu menonton video tutorial sistem itu sendirian"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh rekan itu belajar sendiri dari panduan tertulis — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengerjakan semua tugas sistem itu atas nama rekan tersebut — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Paling tepat (skor 5): Mendampingi rekan itu berlatih pada data contoh sampai ia berani mencoba sendiri, lalu memberinya catatan langkah… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      D: "Baik (skor 4): Mengerjakan tugas sistem itu untuk rekan tersebut hari ini agar tenggat terpenuhi, sambil berjanji akan… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Cukup (skor 3): Meminta rekan itu menonton video tutorial sistem itu sendirian — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -4801,6 +6194,13 @@
       "Menolak memakai aplikasi pengajuan cuti daring itu"
     ],
     k: "C",
+    expOpts: {
+      A: "Baik (skor 4): Mempelajari aplikasi itu sampai Anda bisa mengajukan cuti sendiri, tanpa memastikan pihak lain benar-benar… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Kurang tepat (skor 2): Tetap mengajukan cuti dengan surat kertas seperti biasa — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Mempelajari aplikasi itu melalui panduan, mencoba mengajukan cuti contoh, lalu membantu rekan yang juga kesulitan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      D: "Cukup (skor 3): Meminta rekan mengajukan cuti untuk Anda setiap kali — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      E: "Paling tidak tepat (skor 1): Menolak memakai aplikasi pengajuan cuti daring itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 4,
       B: 2,
@@ -4825,6 +6225,13 @@
       "Membiarkannya karena itu bukan urusan Anda"
     ],
     k: "C",
+    expOpts: {
+      A: "Baik (skor 4): Melaporkan penyalahgunaan itu ke atasan tanpa mengingatkan rekan itu lebih dulu, tetapi mengerjakannya sendiri… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik.",
+      B: "Paling tidak tepat (skor 1): Ikut memakai kendaraan dinas untuk keperluan pribadi Anda — ikut melakukan pelanggaran, bukan menghentikan atau memperbaikinya. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Paling tepat (skor 5): Mengingatkan rekan itu bahwa kendaraan dinas hanya untuk keperluan tugas, dan bila berlanjut melaporkan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Kurang tepat (skor 2): Menceritakan hal itu ke rekan kerja lain — membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Membiarkannya karena itu bukan urusan Anda — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -4849,6 +6256,13 @@
       "Mengerjakan kedua tugas itu sendiri sampai selesai meski harus lembur, tanpa memeriksa kembali hasilnya sebelum langkah itu dianggap selesai dan dilaporkan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menyusun prioritas bersama atasan, mengerjakan tugas yang paling mendesak lebih dulu dengan kualitas terjaga, dan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menyusun prioritas bersama atasan dan mengerjakan yang paling mendesak dengan kualitas terjaga.",
+      B: "Paling tidak tepat (skor 1): Menolak tugas tambahan itu karena bukan tanggung jawab Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Cukup (skor 3): Mengerjakan tugas Anda sendiri dan menunda tugas rekan itu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Kurang tepat (skor 2): Menerima kedua tugas lalu mengerjakannya seadanya tanpa memperhatikan kualitas — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Mengerjakan kedua tugas itu sendiri sampai selesai meski harus lembur, tanpa memeriksa kembali hasilnya sebelum… — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -4873,6 +6287,13 @@
       "Memberikan daftar nilai itu karena mereka keluarga sendiri"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak dengan sopan dan menjelaskan bahwa hasil seleksi bersifat rahasia sampai diumumkan resmi, lalu menawarkan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Memberi tahu sebagian hasilnya saja — membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Memberi tahu hasilnya secara lisan saja, bukan dokumennya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Menolak dengan sopan tanpa menjelaskan alasan kerahasiaannya, tetapi tanpa mendokumentasikan kesepakatan itu — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Memberikan daftar nilai itu karena mereka keluarga sendiri — membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -4897,6 +6318,13 @@
       "Mengikuti kursus itu dengan sungguh-sungguh dan menerapkan keterampilan barunya dalam pekerjaan sehari-hari"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Mengikuti kursus itu hanya demi sertifikat keikutsertaan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      B: "Paling tidak tepat (skor 1): Mendaftar tetapi tidak pernah mengikuti sesinya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Kurang tepat (skor 2): Menolak mengikuti karena kursus itu diadakan di luar jam kerja — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Mengikuti kursus itu dan mencatat materinya untuk dipelajari nanti, tanpa memberi tahu pihak yang terdampak… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tepat (skor 5): Mengikuti kursus itu dengan sungguh-sungguh dan menerapkan keterampilan barunya dalam pekerjaan sehari-hari menunjukkan integritas, tanggung jawab, dan profesionalisme, karena belajar dengan sungguh-sungguh dan menerapkan ilmunya dalam pekerjaan."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -4921,6 +6349,13 @@
       "Menandatangani dengan catatan kecil di samping tanda tangan Anda"
     ],
     k: "C",
+    expOpts: {
+      A: "Baik (skor 4): Menolak menandatangani kwitansi kosong itu, tetapi menunda bagian tersulitnya sampai tenggat hampir habis dan baru… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      B: "Kurang tepat (skor 2): Menandatangani karena bendahara itu rekan yang Anda percaya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menolak menandatangani kwitansi kosong, meminta rincian kegiatan dan jumlahnya ditulis lebih dulu, dan melaporkan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Paling tidak tepat (skor 1): Menandatangani kwitansi kosong itu tanpa bertanya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      E: "Cukup (skor 3): Menandatangani dengan catatan kecil di samping tanda tangan Anda — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata."
+    },
     scores: {
       A: 4,
       B: 2,
@@ -4945,6 +6380,13 @@
       "Tidak ikut menyebarkan selebaran itu, mengingatkan warga dengan santun agar tidak terpengaruh, dan melaporkan selebaran itu kepada ketua RT atau aparat setempat"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkannya karena itu bukan urusan Anda — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Ikut menyebarkan selebaran itu ke warga lain — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Baik (skor 4): Tidak ikut menyebarkan selebaran itu dan mengingatkan warga agar tidak terpengaruh, tanpa menyiapkan rencana… — menegakkan prinsip dengan tegas tanpa terprovokasi atau ikut arus yang salah. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      D: "Kurang tepat (skor 2): Menyimpan selebaran itu tanpa melakukan apa pun — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tepat (skor 5): Tidak ikut menyebarkan selebaran itu, mengingatkan warga dengan santun agar tidak terpengaruh, dan melaporkan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -4969,6 +6411,13 @@
       "Tidak ikut ajakan itu dan menjelaskan dengan santun mengapa pemaksaan itu salah, tetapi tanpa mencatat langkah itu sehingga sulit dilacak bila ada pihak yang menanyakan kemudian"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Keluar dari media sosial itu agar tidak terseret — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Tidak ikut ajakan itu, menjelaskan dengan santun bahwa pemaksaan kehendak bertentangan dengan Pancasila, dan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Cukup (skor 3): Membiarkannya karena itu urusan orang lain — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tidak tepat (skor 1): Ikut menyebarkan ajakan itu agar terlihat berani — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      E: "Baik (skor 4): Tidak ikut ajakan itu dan menjelaskan dengan santun mengapa pemaksaan itu salah, tetapi tanpa mencatat langkah itu… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -4993,6 +6442,13 @@
       "Melaporkan warga itu ke atasan karena berbeda pandangan"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mendebat warga itu agar mengikuti pandangan Anda — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Baik (skor 4): Menghormati pandangannya dan tetap melayaninya seperti biasa, tanpa memberi tahu atasan tentang langkah yang sudah… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      C: "Cukup (skor 3): Menghindari warga itu karena berbeda pandangan — Menghindari tanggung jawab dan melemparkan masalah kepada orang lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tepat (skor 5): Menghormati pandangannya, tetap melayani warga itu dengan baik dan profesional, dan tidak mencampur urusan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena tetap melayani dengan baik meski sedang sibuk, sehingga kebutuhan warga tetap terpenuhi tanpa mengorbankan tugas.",
+      E: "Paling tidak tepat (skor 1): Melaporkan warga itu ke atasan karena berbeda pandangan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan."
+    },
     scores: {
       A: 2,
       B: 4,
@@ -5017,6 +6473,13 @@
       "Membiarkannya karena itu urusan tetangga tersebut"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut menyebarkan ajaran itu karena takut diancam — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Menyebarkan kabar itu ke media sosial agar banyak yang tahu — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Tidak ikut ajaran itu dan mengingatkan tetangga itu dengan santun, tetapi tidak menindaklanjuti hasilnya setelah… — menegakkan prinsip dengan tegas tanpa terprovokasi atau ikut arus yang salah. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      D: "Paling tepat (skor 5): Tidak ikut ajaran itu, mengingatkan tetangga itu dengan santun, dan melaporkan hasutan itu kepada ketua RT atau… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Cukup (skor 3): Membiarkannya karena itu urusan tetangga tersebut — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -5041,6 +6504,13 @@
       "Mengabaikan ajakan itu tanpa menjawab apa-apa"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Mengikuti sekali saja untuk mengetahui isi kajiannya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      B: "Paling tepat (skor 5): Menolak ajakan itu dengan santun, menjelaskan kesetiaan pada Pancasila, dan melaporkannya sesuai prosedur menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Paling tidak tepat (skor 1): Ikut kajian itu agar tidak dikucilkan rekan tersebut — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      D: "Baik (skor 4): Menolak ajakan itu dengan halus tanpa menjelaskan alasan dan tanpa melaporkannya, agar hubungan kerja dengan rekan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Kurang tepat (skor 2): Mengabaikan ajakan itu tanpa menjawab apa-apa — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5065,6 +6535,13 @@
       "Membantu warga itu mengambil foto baru yang jelas di tempat, lalu memproses berkasnya tanpa antre ulang"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh warga itu pulang dan kembali lain hari tanpa solusi — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menerima foto buram itu tanpa memeriksa apakah sistem akan menolaknya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      C: "Paling tidak tepat (skor 1): Menolak permohonan itu karena foto tidak memenuhi syarat — menolak permohonan tanpa membimbing warga memperbaiki kekurangannya. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Membantu warga itu mengambil foto baru yang jelas di tempat, tetapi memintanya antre ulang dari awal karena foto… — mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Membantu warga itu mengambil foto baru yang jelas di tempat, lalu memproses berkasnya tanpa antre ulang menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -5089,6 +6566,13 @@
       "Menolak uang itu tetapi tetap mendahulukan berkasnya karena kasihan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak dengan sopan, menjelaskan bahwa semua warga dilayani sesuai urutan antrean, melayani berkasnya sesuai… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Paling tidak tepat (skor 1): Menerima uang itu dan mendahulukan berkasnya — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Baik (skor 4): Menolak uang itu dengan sopan lalu melayani berkasnya sesuai urutan antrean, tanpa menjelaskan kepada warga itu… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      D: "Kurang tepat (skor 2): Menerima uang itu karena jumlahnya kecil — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Menolak uang itu tetapi tetap mendahulukan berkasnya karena kasihan — Menolak permohonan tanpa membimbing warga memperbaiki kekurangannya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -5113,6 +6597,13 @@
       "Menolak bukti transfer itu dan menyuruh warga pulang"
     ],
     k: "B",
+    expOpts: {
+      A: "Baik (skor 4): Memverifikasi bukti transfer itu dan memberi tanda terima manual kepada warga, tetapi mengerjakannya sendiri tanpa… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      B: "Paling tepat (skor 5): Memverifikasi bukti transfer itu, mencatatnya dan memberi tanda terima manual sesuai prosedur, melaporkan gangguan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Cukup (skor 3): Meminta warga menunggu sampai sistem pulih tanpa kepastian — Membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Kurang tepat (skor 2): Menyuruh warga membayar lagi karena sistem belum mencatat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tidak tepat (skor 1): Menolak bukti transfer itu dan menyuruh warga pulang — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik."
+    },
     scores: {
       A: 4,
       B: 5,
@@ -5137,6 +6628,13 @@
       "Menyuruh warga itu mengurus berkas pengganti sendiri ke bagian lain"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Meminta warga itu menunggu sementara Anda mencari berkasnya tanpa kepastian waktu — Membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Meminta maaf, menelusuri letak tertukarnya berkas, memperbaikinya, dan mengusulkan perbaikan penataan arsip menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      C: "Paling tidak tepat (skor 1): Menyalahkan warga itu karena tidak memeriksa berkasnya saat diterima — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Langsung membuatkan berkas pengganti yang baru agar warga cepat selesai, tanpa menelusuri di mana letak… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak diawali permintaan maaf yang menenangkan.",
+      E: "Kurang tepat (skor 2): Menyuruh warga itu mengurus berkas pengganti sendiri ke bagian lain — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5161,6 +6659,13 @@
       "Menolak berkasnya tanpa penjelasan"
     ],
     k: "C",
+    expOpts: {
+      A: "Baik (skor 4): Menjelaskan syarat yang kurang dan meminta warga memperbaruinya sendiri, tanpa memeriksa kembali hasilnya sebelum… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Kurang tepat (skor 2): Memproses izin itu dengan surat keterangan yang sudah kedaluwarsa — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Menjelaskan syarat yang kurang, mengarahkan warga ke puskesmas terdekat untuk memperbarui surat itu, dan memberi… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Cukup (skor 3): Memberi daftar persyaratan tertulis lalu meminta warga kembali lain hari — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      E: "Paling tidak tepat (skor 1): Menolak berkasnya tanpa penjelasan — meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik."
+    },
     scores: {
       A: 4,
       B: 2,
@@ -5185,6 +6690,13 @@
       "Menghubungi warga itu bersama rekan tersebut, mengoreksi informasinya, dan membantunya mengurus sampai selesai"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyalahkan rekan itu di depan warga yang terdampak — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan warga itu pulang tanpa koreksi informasi — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Cukup (skor 3): Memberi tahu warga itu bahwa informasi sebelumnya salah, tanpa membantu mengurus lanjutannya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Meminta rekan itu sendiri yang menghubungi dan mengoreksi warga, karena kesalahan informasi itu bukan tanggung… — menunjukkan keberanian mengakui dan bertanggung jawab atas kesalahan, bukan menyalahkan orang lain. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Paling tepat (skor 5): Menghubungi warga itu bersama rekan tersebut, mengoreksi informasinya, dan membantunya mengurus sampai selesai menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena meluruskan informasi yang keliru agar warga mendapat kabar yang benar."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -5209,6 +6721,13 @@
       "Menjalankan program kebersihan itu sendiri tanpa dukungan komunitas"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mempelajari kegiatan dan kebutuhan komunitas itu, lalu mengusulkan pertemuan awal untuk memperkenalkan program dan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      B: "Baik (skor 4): Mengirim surat permintaan kerja sama langsung ke komunitas itu, tetapi tanpa mendokumentasikan kesepakatan itu — mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Paling tidak tepat (skor 1): Menunggu komunitas itu menghubungi kantor Anda duluan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Kurang tepat (skor 2): Meminta atasan mengurus semuanya tanpa Anda terlibat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Menjalankan program kebersihan itu sendiri tanpa dukungan komunitas — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata."
+    },
     scores: {
       A: 5,
       B: 4,
@@ -5233,6 +6752,13 @@
       "Mengirim surat permohonan penandatanganan dan menunggu balasan, tanpa memberi tahu pihak yang terdampak tentang perubahan yang sudah terjadi itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Menjalankan program itu tanpa pengesahan pejabat tersebut — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      B: "Paling tepat (skor 5): Menghubungi staf pejabat itu, menjelaskan keperluan dan tenggatnya, menyiapkan berkas yang sudah lengkap untuk… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Menunggu saja sampai pejabat itu sempat menandatangani — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Kurang tepat (skor 2): Melaporkan pejabat itu ke atasan tanpa menghubungi stafnya lebih dulu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Mengirim surat permohonan penandatanganan dan menunggu balasan, tanpa memberi tahu pihak yang terdampak tentang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5257,6 +6783,13 @@
       "Membiarkan perselisihan itu sampai mengganggu pelayanan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengusulkan uji coba kedua metode pada sebagian kecil tugas, lalu memutuskan bersama berdasarkan hasilnya menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mengusulkan uji coba dan memutuskan berdasarkan bukti, bukan sekadar pendapat.",
+      B: "Kurang tepat (skor 2): Memutuskan sendiri metode yang dipakai tanpa mendengar penjelasan keduanya — memutuskan sendiri tanpa mendengarkan pihak lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menunda keputusan sampai salah satu pihak mengalah — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      D: "Baik (skor 4): Memutuskan metode yang dipakai lewat pemungutan suara anggota tim, agar keputusan terasa adil bagi semua pihak… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Paling tidak tepat (skor 1): Membiarkan perselisihan itu sampai mengganggu pelayanan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -5281,6 +6814,13 @@
       "Menyindir rekan itu di depan tim karena tidak mengikuti grup"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Sengaja tidak memberi tahu agar rekan itu ketinggalan rapat — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Cukup (skor 3): Membiarkannya karena rekan itu seharusnya bergabung ke grup tersebut — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Baik (skor 4): Memberi tahu rekan itu langsung tentang rapat tersebut, tetapi menunda bagian tersulitnya sampai tenggat hampir… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Paling tepat (skor 5): Memberi tahu rekan itu langsung, mengirim undangan rapat kepadanya, dan mengusulkan satu grup komunikasi resmi… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Kurang tepat (skor 2): Menyindir rekan itu di depan tim karena tidak mengikuti grup — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -5305,6 +6845,13 @@
       "Mendonor sendiri tanpa mengajak pegawai lain"
     ],
     k: "C",
+    expOpts: {
+      A: "Baik (skor 4): Menjelaskan manfaat donor darah dan mengajak pegawai untuk ikut serta, tanpa menyiapkan rencana cadangan bila… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Paling tidak tepat (skor 1): Memaksa pegawai ikut donor dengan ancaman sanksi — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Paling tepat (skor 5): Menjelaskan manfaat donor darah bagi yang membutuhkan, mengajak pegawai dengan santun tanpa paksaan, dan memberi… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Kurang tepat (skor 2): Membiarkan saja karena donor darah urusan masing-masing — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Mendonor sendiri tanpa mengajak pegawai lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -5329,6 +6876,13 @@
       "Mempelajari tata cara upacara itu dari tokoh masyarakat, lalu hadir dan mengikuti dengan sopan sebagai bentuk penghormatan"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak hadir karena takut melakukan kesalahan adat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menghadiri upacara itu tanpa mempelajari tata caranya lebih dulu — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Paling tidak tepat (skor 1): Meminta warga menyesuaikan upacara itu dengan kebiasaan Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Mengirimkan bingkisan dan salam hormat lewat perwakilan, agar warga tahu Anda menghormati adat meski Anda tidak… — menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Mempelajari tata cara upacara itu dari tokoh masyarakat, lalu hadir dan mengikuti dengan sopan sebagai bentuk… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -5353,6 +6907,13 @@
       "Mengambil inisiatif mengajak warga dan membagi tugas yang jelas, tetapi tanpa mencatat langkah itu sehingga sulit dilacak bila ada pihak yang menanyakan kemudian"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memaksa warga bekerja dengan ancaman denda — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      B: "Cukup (skor 3): Mengerjakan perbaikan itu sendiri tanpa mengajak warga lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      C: "Kurang tepat (skor 2): Membiarkan fasilitas itu rusak karena tidak ada yang mau memulai — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Mengambil inisiatif mengajak tokoh masyarakat, membagi tugas yang jelas kepada warga, memberi contoh dengan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena tidak hanya menyelesaikan saat itu juga, tetapi menjadikan kejadian ini bahan evaluasi dan perbaikan ke depan.",
+      E: "Baik (skor 4): Mengambil inisiatif mengajak warga dan membagi tugas yang jelas, tetapi tanpa mencatat langkah itu sehingga sulit… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -5377,6 +6938,13 @@
       "Ikut mengejek perayaan hari besar keagamaan rekan itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengingatkan rekan-rekan itu dengan sopan bahwa keyakinan setiap orang patut dihormati, lalu memfasilitasi agar… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      B: "Kurang tepat (skor 2): Meminta rekan yang merayakan itu menghentikan perayaannya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Membiarkan saja karena itu hanya perbedaan pendapat biasa — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Mengingatkan rekan-rekan itu dengan sopan agar menghormati keyakinan rekan tersebut, tanpa memberi tahu atasan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tidak tepat (skor 1): Ikut mengejek perayaan hari besar keagamaan rekan itu — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -5401,6 +6969,13 @@
       "Membiarkan saja karena itu urusan ketua RT"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menjadi panitia sendiri tanpa mengajak warga lain — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      B: "Paling tidak tepat (skor 1): Memaksa warga menjadi panitia dengan ancaman denda — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Baik (skor 4): Mengajak warga dengan santun untuk menjadi panitia kegiatan itu, tetapi tidak menindaklanjuti hasilnya setelah… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak.",
+      D: "Paling tepat (skor 5): Mengajak warga dengan santun, menjelaskan manfaat kegiatan bagi lingkungan, membagi tugas yang ringan dan jelas,… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Kurang tepat (skor 2): Membiarkan saja karena itu urusan ketua RT — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -5425,6 +7000,13 @@
       "Kembali memakai cara lama secara diam-diam agar pelayanan tetap lancar, tanpa melaporkan error sistem itu kepada siapa pun, meski atasan sudah menginstruksikan memakai sistem baru"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Terus memakai sistem itu meski error dan membiarkan warga menunggu lama — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Kurang tepat (skor 2): Menyalahkan petugas IT setiap kali sistem error di depan warga — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menolak memakai sistem baru itu sama sekali — menolak perubahan yang sudah ditetapkan hanya karena belum terbiasa, tanpa mau beradaptasi. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Paling tepat (skor 5): Mencatat kapan error itu terjadi, melaporkannya ke IT dan atasan, dan memakai cara manual sementara yang tercatat menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Kembali memakai cara lama secara diam-diam agar pelayanan tetap lancar, tanpa melaporkan error sistem itu kepada… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melanggar keadilan dan aturan yang berlaku sama bagi semua orang sehingga kurang optimal dibanding opsi terbaik."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -5449,10 +7031,17 @@
       "Membiarkan warga tertipu karena itu bukan urusan Anda"
     ],
     k: "D",
+    expOpts: {
+      A: "Baik (skor 4): Melaporkan akun palsu itu ke platform media sosial, tanpa memastikan pihak lain benar-benar memahami penjelasan… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya memeriksa atau memverifikasi sebelum bertindak.",
+      B: "Cukup (skor 3): Meneruskan informasi akun itu tanpa verifikasi — meneruskan peringatan tentang akun palsu sehingga warga lain bisa waspada, tetapi tanpa verifikasi sehingga informasinya belum tentu akurat; hanya layak di tengah karena ada upaya memperingatkan meski caranya belum tepat.",
+      C: "Kurang tepat (skor 2): Mengabaikan akun itu karena bukan akun resmi instansi — mengabaikan akun penipuan yang seharusnya dilaporkan, sehingga warga tetap berisiko tertipu; sikap ini bertentangan dengan tanggung jawab dan literasi digital.",
+      D: "Paling tepat (skor 5): Memverifikasi akun itu, melaporkannya ke platform media sosial dan ke atasan, lalu mengumumkan kepada warga… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Paling tidak tepat (skor 1): Membiarkan warga tertipu karena itu bukan urusan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 4,
-      B: 2,
-      C: 3,
+      B: 3,
+      C: 2,
       D: 5,
       E: 1
     },
@@ -5473,6 +7062,13 @@
       "Mempelajari fitur itu melalui panduan, mengaktifkannya pada tugas contoh lebih dulu, lalu memakainya untuk mengingatkan tenggat dan membagikan caranya ke rekan"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Tetap mengandalkan ingatan dan catatan kertas untuk tenggat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      B: "Baik (skor 4): Mempelajari fitur itu dan mengaktifkannya untuk tugas Anda sendiri, tetapi mengerjakannya sendiri tanpa melibatkan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada upaya mengingatkan atau berbagi dengan pihak terkait.",
+      C: "Kurang tepat (skor 2): Langsung mengaktifkan fitur itu untuk semua tugas penting tanpa latihan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tidak tepat (skor 1): Mengabaikan fitur itu karena cara lama sudah cukup — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      E: "Paling tepat (skor 5): Mempelajari fitur itu melalui panduan, mengaktifkannya pada tugas contoh lebih dulu, lalu memakainya untuk… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama."
+    },
     scores: {
       A: 3,
       B: 4,
@@ -5497,6 +7093,13 @@
       "Meluangkan waktu sejenak untuk memandu rekan itu mengunggah dokumen langkah demi langkah, lalu memberinya catatan singkat agar ia bisa melakukannya sendiri besok"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh rekan itu bertanya ke petugas IT — melemparkan warga kepada orang lain tanpa arahan yang jelas, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menolak membantu karena Anda juga sedang sibuk — menolak membantu tanpa alasan yang jelas, padahal pelayanan adalah tugas utama. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Cukup (skor 3): Mengunggah dokumen itu untuk rekan tersebut tanpa menjelaskan caranya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Meluangkan waktu sejenak untuk memandu rekan itu mengunggah dokumen tersebut, tanpa memeriksa kembali hasilnya… — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Meluangkan waktu sejenak untuk memandu rekan itu mengunggah dokumen langkah demi langkah, lalu memberinya catatan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -5521,6 +7124,13 @@
       "Menolak memakai sistem pengarsipan berbasis cloud itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menyimpan arsip dengan cara lama dan sesekali mencoba sistem baru — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      B: "Baik (skor 4): Mempelajari sistem itu secara aktif sampai Anda bisa memakainya sendiri, tetapi tanpa mendokumentasikan… — mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Kurang tepat (skor 2): Menyalahkan sistem baru itu tanpa mencoba memakainya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Mempelajari sistem itu secara aktif, mencoba menyimpan dan mencari arsip contoh, lalu membuat panduan singkat… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      E: "Paling tidak tepat (skor 1): Menolak memakai sistem pengarsipan berbasis cloud itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 3,
       B: 4,
@@ -5545,6 +7155,13 @@
       "Meminta rapat diundur sambil menyiapkan presentasi dengan data yang sudah ada dan memberi tahu pimpinan alasannya, tanpa memberi tahu pihak yang terdampak tentang perubahan yang sudah terjadi itu"
     ],
     k: "C",
+    expOpts: {
+      A: "Cukup (skor 3): Membatalkan presentasi tanpa memberi tahu pimpinan — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Mempresentasikan laporan itu dengan data yang dikarang agar terlihat lengkap — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Paling tepat (skor 5): Menghubungi bagian pengirim berkas untuk meminta data yang kurang, menyiapkan presentasi dengan data yang sudah… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Kurang tepat (skor 2): Mempresentasikan laporan itu dengan data yang ada tanpa menjelaskan kekurangannya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Meminta rapat diundur sambil menyiapkan presentasi dengan data yang sudah ada dan memberi tahu pimpinan alasannya,… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -5569,6 +7186,13 @@
       "Memberikan seluruh data itu agar warga tidak marah"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menolak dengan sopan, menjelaskan bahwa data itu rahasia jabatan, dan mengarahkannya ke jalur resmi bila ia berhak menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Kurang tepat (skor 2): Memberikan data itu karena warga itu mengaku masih keluarga — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menyuruh warga itu bertanya langsung ke tetangganya tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Memberikan sebagian kecil data itu saja, karena menurut Anda bagian itu tidak terlalu sensitif dan warga itu… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tidak tepat (skor 1): Memberikan seluruh data itu agar warga tidak marah — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -5593,6 +7217,13 @@
       "Mengajukan diri untuk mengikuti pelatihan itu, tetapi menunda bagian tersulitnya sampai tenggat hampir habis dan baru dikerjakan terburu-buru"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Tidak mengajukan diri karena merasa belum senior — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Mengajukan diri dengan alasan yang relevan, menyiapkan diri dengan sungguh-sungguh, dan bila tidak terpilih tetap… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      C: "Paling tidak tepat (skor 1): Meminta rekan senior mengalah agar Anda yang terpilih — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Cukup (skor 3): Menunggu ditunjuk atasan tanpa mengajukan diri — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      E: "Baik (skor 4): Mengajukan diri untuk mengikuti pelatihan itu, tetapi menunda bagian tersulitnya sampai tenggat hampir habis dan… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -5617,6 +7248,13 @@
       "Menceritakan permintaan itu ke rekan kerja lain"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menandatangani saja karena selisihnya kecil — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menandatangani lalu meminta bagian dari selisih itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Paling tepat (skor 5): Menolak menandatangani, menjelaskan bahwa berita acara harus sesuai fakta, dan meminta rekan itu memperbaiki… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menolak menandatangani dan menyuruh rekan itu memperbaikinya sendiri tanpa melapor, tanpa menyiapkan rencana… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Cukup (skor 3): Menceritakan permintaan itu ke rekan kerja lain — Membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -5641,11 +7279,18 @@
       "Mengomunikasikan kondisi itu ke semua atasan, meminta arahan prioritas, lalu menyusun jadwal dan mengerjakan tugas sesuai kesepakatan"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Menerima ketiganya lalu mengerjakannya seadanya — berupaya mengerjakan semua tugas sehingga tidak ada yang ditolak, tetapi dikerjakan seadanya tanpa mengomunikasikan kondisi kepada atasan; hanya layak di tengah karena ada upaya merespons meski hasilnya kurang optimal.",
+      B: "Baik (skor 4): Mengerjakan ketiga tugas itu sendiri sampai selesai meski harus lembur, tetapi tanpa mencatat langkah itu sehingga… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      C: "Paling tidak tepat (skor 1): Menolak semua tugas itu karena tidak mungkin selesai dalam sehari — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Kurang tepat (skor 2): Memilih satu tugas dan mengabaikan dua tugas lainnya — mengabaikan tugas tanpa komunikasi kepada atasan, sehingga dua atasan tidak tahu tugasnya tidak dikerjakan; sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      E: "Paling tepat (skor 5): Mengomunikasikan kondisi itu ke semua atasan, meminta arahan prioritas, lalu menyusun jadwal dan mengerjakan tugas… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
-      A: 2,
+      A: 3,
       B: 4,
       C: 1,
-      D: 3,
+      D: 2,
       E: 5
     },
     image: null,
@@ -5665,6 +7310,13 @@
       "Meminta pedagang itu pindah sementara sampai suasana reda"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan pemaksaan itu karena takut ikut terseret — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Ikut mendesak pedagang itu agar pindah demi ketenteraman — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Paling tepat (skor 5): Menenangkan warga, melindungi pedagang itu, dan melaporkan pemaksaan itu kepada aparat berwenang menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menenangkan warga itu saja dan meminta pedagang bersabar, tanpa melaporkan pemaksaan itu karena suasana sudah… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Meminta pedagang itu pindah sementara sampai suasana reda — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -5689,6 +7341,13 @@
       "Melaporkan warga itu karena berbeda pilihan"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Menghindari pembicaraan politik dengan warga itu — Menghindari tanggung jawab dan melemparkan masalah kepada orang lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Menghargai pilihannya sebagai hak warga, tetap melayaninya dengan profesional, dan menjaga netralitas sebagai… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak.",
+      C: "Kurang tepat (skor 2): Mendebat warga itu agar mengikuti pilihan Anda — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Menghargai pilihannya dan tetap melayaninya seperti biasa, tanpa memberi tahu atasan tentang langkah yang sudah… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tidak tepat (skor 1): Melaporkan warga itu karena berbeda pilihan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5713,6 +7372,13 @@
       "Menyebarkan foto pamflet itu ke media sosial"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Membuang pamflet itu diam-diam tanpa melapor — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Tidak menyebarkan pamflet itu, menyimpannya sebagai bukti, dan melaporkannya kepada atasan sesuai prosedur agar… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Kurang tepat (skor 2): Membiarkan pamflet itu tetap terpasang — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Tidak menyebarkan pamflet itu dan memberikannya kepada atasan, tetapi tidak menindaklanjuti hasilnya setelah… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tidak tepat (skor 1): Menyebarkan foto pamflet itu ke media sosial — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5737,6 +7403,13 @@
       "Bergabung sekali untuk mengetahui isinya lalu diam"
     ],
     k: "C",
+    expOpts: {
+      A: "Cukup (skor 3): Menolak dengan alasan sedang sibuk tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Baik (skor 4): Menolak ajakan itu dengan santun dan menjelaskan kesetiaan kepada Pancasila, tanpa memastikan pihak lain… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      C: "Paling tepat (skor 5): Menolak ajakan itu dengan santun, menjelaskan kesetiaan aparatur kepada Pancasila, dan melaporkan ajakan itu… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Paling tidak tepat (skor 1): Bergabung ke komunitas itu karena sungkan menolak — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      E: "Kurang tepat (skor 2): Bergabung sekali untuk mengetahui isinya lalu diam — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 4,
@@ -5761,6 +7434,13 @@
       "Menjauhi tempat itu agar tidak terseret"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Tidak ikut memaksa, menenangkan situasi sebisa mungkin, dan melaporkan intimidasi itu kepada aparat yang berwenang menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Paling tidak tepat (skor 1): Ikut mengintimidasi warga itu karena takut — ikut pada ajakan yang bertentangan dengan Pancasila hanya karena takut dikucilkan. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Baik (skor 4): Tidak ikut memaksa dan menenangkan situasi di tempat itu, tetapi mengerjakannya sendiri tanpa melibatkan pihak… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      D: "Cukup (skor 3): Membiarkannya karena bukan urusan Anda — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Kurang tepat (skor 2): Menjauhi tempat itu agar tidak terseret — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -5785,6 +7465,13 @@
       "Menolak bingkisan itu bersama tim, menjelaskan aturan gratifikasi, dan melaporkan tawaran itu kepada atasan atau unit pengendalian gratifikasi"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima bingkisan itu untuk diserahkan kepada atasan — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Menerima bingkisan itu diam-diam dan memberi kemudahan dalam tender — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Baik (skor 4): Menolak bingkisan itu bersama tim dan menjelaskan aturan gratifikasi, tanpa memeriksa kembali hasilnya sebelum… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      D: "Cukup (skor 3): Menolak bingkisan itu dengan kasar agar kontraktor itu tidak mengulangi — Menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Paling tepat (skor 5): Menolak bingkisan itu bersama tim, menjelaskan aturan gratifikasi, dan melaporkan tawaran itu kepada atasan atau… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -5809,6 +7496,13 @@
       "Menutup pendaftaran sampai aplikasi kembali normal"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh semua warga pulang dan mendaftar ulang besok — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Melayani warga yang datang duluan saja tanpa memperhatikan urutan pendaftaran daring — Melayani tanpa mengikuti antrean sehingga menimbulkan ketidakadilan bagi warga lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Melayani warga sesuai urutan pendaftaran yang tercatat, memberi nomor manual sementara, dan melaporkan gangguan… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Meminta semua warga mendaftar ulang secara manual di tempat, agar urutan antrean hari ini jelas dan tidak ada yang… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tidak tepat (skor 1): Menutup pendaftaran sampai aplikasi kembali normal — menutup layanan dan membiarkan warga tidak terlayani sama sekali. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -5833,6 +7527,13 @@
       "Meminta warga menunggu tanpa kepastian"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyalahkan bagian lain yang menangani berkas itu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Baik (skor 4): Meminta maaf dan menelusuri status berkasnya lalu memberi perkiraan waktu penyelesaian, tetapi tanpa… — meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Paling tidak tepat (skor 1): Mengabaikan warga itu karena keterlambatan bukan kesalahan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Paling tepat (skor 5): Meminta maaf atas keterlambatan itu, menelusuri status berkasnya, memberi kepastian dan perkiraan waktu… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      E: "Cukup (skor 3): Meminta warga menunggu tanpa kepastian — Membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 4,
@@ -5857,6 +7558,13 @@
       "Menjelaskan bahwa tanda tangan itu wajib secara hukum, lalu mengarahkan warga ke mediasi atau jalur hukum yang berlaku"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memproses surat itu tanpa tanda tangan ahli waris yang menolak — memproses tanpa memeriksa kelengkapan dan kebenaran berkas, yang berisiko menimbulkan kesalahan. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Cukup (skor 3): Menyuruh warga menyelesaikan sengketa itu sendiri tanpa menjelaskan jalur resminya — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      C: "Kurang tepat (skor 2): Menolak berkas itu tanpa menjelaskan mengapa tanda tangan itu wajib — menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Menjelaskan bahwa tanda tangan itu wajib secara hukum dan mengarahkan warga ke mediasi, tetapi memproses surat itu… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menjelaskan bahwa tanda tangan itu wajib secara hukum, lalu mengarahkan warga ke mediasi atau jalur hukum yang… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -5881,6 +7589,13 @@
       "Menerima makan siang itu tetapi tetap melayani sesuai urutan"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Menerima makan siang itu dan mendahulukan urusan warga tersebut — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Cukup (skor 3): Menolak tawaran itu dengan kasar agar warga itu tidak mengulangi — Menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Menolak tawaran itu dengan sopan, menjelaskan bahwa semua warga dilayani sesuai urutan antrean, dan melayani… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Menolak tawaran itu dengan sopan dan menjelaskan aturan antrean, tanpa memberi tahu pihak yang terdampak tentang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Kurang tepat (skor 2): Menerima makan siang itu tetapi tetap melayani sesuai urutan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -5905,6 +7620,13 @@
       "Mempelajari LSM itu lalu mengusulkan pertemuan awal untuk membahas kerja sama, tetapi menunda bagian tersulitnya sampai tenggat hampir habis dan baru dikerjakan terburu-buru"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Mengirim surat kerja sama langsung tanpa mempelajari LSM itu — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      B: "Paling tepat (skor 5): Mempelajari rekam jejak dan program LSM itu, mengusulkan pertemuan awal, lalu menyusun kesepakatan peran yang… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      C: "Kurang tepat (skor 2): Meminta atasan mengurus semuanya tanpa Anda terlibat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tidak tepat (skor 1): Menjalankan program literasi itu sendiri tanpa dukungan LSM — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      E: "Baik (skor 4): Mempelajari LSM itu lalu mengusulkan pertemuan awal untuk membahas kerja sama, tetapi menunda bagian tersulitnya… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5929,6 +7651,13 @@
       "Membatalkan kedua kegiatan itu agar tidak ada yang merasa dirugikan"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkan kedua unit menyelesaikan sendiri perebutan jadwal itu — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Mempertemukan kedua unit, mencari jadwal pengganti atau pembagian waktu, dan mencatat kesepakatan itu secara… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mempertemukan pihak yang berselisih dan mencatat kesepakatan secara tertulis.",
+      C: "Paling tidak tepat (skor 1): Memberikan aula itu kepada unit yang Anda sukai tanpa alasan jelas — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Memberikan aula itu kepada unit yang mengajukan lebih dulu, karena menurut Anda siapa cepat dialah yang berhak… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Kurang tepat (skor 2): Membatalkan kedua kegiatan itu agar tidak ada yang merasa dirugikan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -5953,6 +7682,13 @@
       "Memfasilitasi diskusi antara keduanya dan menyepakati cara kerja baru, tanpa menyiapkan rencana cadangan bila langkah itu gagal"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan mereka berselisih sampai salah satu mengalah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      B: "Kurang tepat (skor 2): Meminta atasan yang memutuskan cara kerja itu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tepat (skor 5): Memfasilitasi diskusi antara keduanya, menghargai pengalaman senior dan ide junior, lalu menyepakati cara kerja… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      D: "Cukup (skor 3): Memihak rekan senior karena pengalamannya lebih banyak — Memihak satu kelompok tanpa menilai masalahnya secara adil; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Baik (skor 4): Memfasilitasi diskusi antara keduanya dan menyepakati cara kerja baru, tanpa menyiapkan rencana cadangan bila… — mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -5977,6 +7713,13 @@
       "Menunggu atasan yang mengumumkan perubahan itu secara resmi"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan warga yang sudah mendapat info lama mengurus dengan syarat yang salah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Menyampaikan info terbaru ke seluruh tim, menghubungi warga yang sudah diberi info lama, dan menyepakati alur… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Menyalahkan unit lain yang tidak menyampaikan info itu ke tim Anda — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Menyampaikan info terbaru itu ke seluruh tim saja dan memastikan tim tidak lagi memberi info lama, tanpa… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Cukup (skor 3): Menunggu atasan yang mengumumkan perubahan itu secara resmi — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -6001,6 +7744,13 @@
       "Mengirim siaran pers tanpa perkenalan lebih dulu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mempelajari media lokal itu dan jangkauannya, mengusulkan pertemuan awal, lalu menyepakati bentuk kerja sama yang… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya.",
+      B: "Paling tidak tepat (skor 1): Menjalankan sosialisasi itu sendiri tanpa dukungan media — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      C: "Baik (skor 4): Menghubungi media lokal itu dan mengusulkan kerja sama sosialisasi program, tetapi tanpa mencatat langkah itu… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      D: "Kurang tepat (skor 2): Meminta atasan mengurus semuanya tanpa Anda terlibat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Mengirim siaran pers tanpa perkenalan lebih dulu — Bertindak tanpa perkenalan lebih dulu sehingga terkesan tidak sopan dan peluang kerja sama mengecil; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 1,
@@ -6025,6 +7775,13 @@
       "Mengikuti aturan adat kelompok mayoritas saja, karena menurut Anda aturan mayoritas lebih mudah diterima warga setempat, meski kelompok minoritas merasa tidak pernah didengar"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menunda keputusan pemakaian lahan itu sampai ada perintah dari atasan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      B: "Kurang tepat (skor 2): Memutuskan pemakaian lahan itu sendiri tanpa melibatkan kedua kelompok adat — bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Membiarkan kedua kelompok adat itu menyelesaikan sendiri perselisihannya — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Paling tepat (skor 5): Memfasilitasi musyawarah kedua tokoh adat, mencari titik temu pemakaian lahan, dan menyepakati aturan bersama yang… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      E: "Baik (skor 4): Mengikuti aturan adat kelompok mayoritas saja, karena menurut Anda aturan mayoritas lebih mudah diterima warga… — bertindak sesuai aturan dan prosedur yang berlaku. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -6049,6 +7806,13 @@
       "Menjelaskan manfaat kegiatan itu bagi semua warga dan mengajak mereka ikut serta, tanpa memberi tahu atasan tentang langkah yang sudah diambil itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mendengarkan keluhan warga, menjelaskan manfaat kegiatan bagi semua, melibatkan semua kelompok dalam perencanaan,… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Cukup (skor 3): Mengerjakan kegiatan bersih desa itu sendiri tanpa mengajak warga — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      C: "Paling tidak tepat (skor 1): Memaksa warga ikut kegiatan itu dengan ancaman denda — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Kurang tepat (skor 2): Membiarkan kegiatan itu sepi karena itu urusan panitia — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Baik (skor 4): Menjelaskan manfaat kegiatan itu bagi semua warga dan mengajak mereka ikut serta, tanpa memberi tahu atasan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 5,
       B: 3,
@@ -6073,6 +7837,13 @@
       "Membiarkannya karena itu urusan antar tetangga"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengingatkan warga itu dengan santun bahwa setiap orang bebas beribadah, memfasilitasi dialog antara kedua belah… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Baik (skor 4): Mengingatkan warga itu dengan santun bahwa setiap orang bebas beribadah, tetapi tidak menindaklanjuti hasilnya… — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      C: "Kurang tepat (skor 2): Meminta warga yang dilarang itu beribadah di tempat lain saja — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tidak tepat (skor 1): Ikut melarang tetangga itu beribadah di rumahnya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      E: "Cukup (skor 3): Membiarkannya karena itu urusan antar tetangga — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 4,
@@ -6097,6 +7868,13 @@
       "Menetapkan iuran yang sama rata untuk semua warga, agar tidak ada yang merasa diistimewakan atau dibebani lebih dari yang lain, meski warga miskin harus berutang untuk membayarnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Membatalkan kegiatan gotong royong itu karena iurannya dipersoalkan — berpartisipasi aktif dalam kegiatan bersama sehingga memperkuat kebersamaan dan diterima lingkungan, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      B: "Paling tidak tepat (skor 1): Memaksa semua warga membayar iuran penuh saat itu juga — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Kurang tepat (skor 2): Membiarkan warga kaya menanggung seluruh biaya tanpa musyawarah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Memfasilitasi musyawarah iuran bertingkat sesuai kemampuan, dengan pencatatan transparan dan memberi contoh dengan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      E: "Baik (skor 4): Menetapkan iuran yang sama rata untuk semua warga, agar tidak ada yang merasa diistimewakan atau dibebani lebih… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -6121,6 +7899,13 @@
       "Mengkritik tata cara itu di depan warga setempat"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menghindari berbicara dengan sesepuh agar tidak salah — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Mempelajari tata cara setempat, menghormati sesepuh sesuai adat yang berlaku, menyesuaikan cara berkomunikasi… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      C: "Baik (skor 4): Mempelajari tata cara setempat dan menyesuaikan cara berkomunikasi Anda, tanpa memastikan pihak lain benar-benar… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Cukup (skor 3): Tetap berbicara dengan cara Anda sendiri tanpa memperhatikan tata cara setempat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      E: "Paling tidak tepat (skor 1): Mengkritik tata cara itu di depan warga setempat — mengkritik di depan orang lain sehingga menyinggung perasaan dan merusak hubungan. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -6145,6 +7930,13 @@
       "Melaporkan rekan itu ke atasan tanpa mengingatkannya lebih dulu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Meminta rekan itu segera mengganti kata sandi itu, menjelaskan risiko penyalahgunaan akun, dan mengusulkan akses… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Membiarkannya karena magang itu hanya membantu sementara — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Ikut memakai akun itu untuk mempercepat pekerjaan Anda — ikut melakukan pelanggaran, bukan menghentikan atau memperbaikinya. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Baik (skor 4): Meminta rekan itu segera mengganti kata sandi itu dan menjelaskan risikonya, tetapi mengerjakannya sendiri tanpa… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Cukup (skor 3): Melaporkan rekan itu ke atasan tanpa mengingatkannya lebih dulu — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6169,6 +7961,13 @@
       "Mengingatkan rekan itu tentang risiko kebocoran data, mengarahkannya kembali ke aplikasi resmi, dan melaporkan praktik itu ke atasan"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Ikut memakai aplikasi pribadi itu karena memang lebih cepat — ikut melakukan pelanggaran, bukan menghentikan atau memperbaikinya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Membiarkan rekan itu menyimpan data warga di aplikasi pribadi tanpa menegur — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Cukup (skor 3): Menegur rekan itu di depan warga agar ia jera — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal, tetapi belum selengkap opsi terbaik karena tidak ada pelaporan lewat jalur resmi, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Membiarkan rekan itu memakai aplikasi pribadi tersebut, karena hasilnya cepat dan warga terlayani lebih baik… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Mengingatkan rekan itu tentang risiko kebocoran data, mengarahkannya kembali ke aplikasi resmi, dan melaporkan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -6193,6 +7992,13 @@
       "Mendengarkan kekhawatirannya, menjelaskan keamanan dan cara memakai tanda tangan elektronik, memandunya langkah demi langkah, lalu memberinya catatan singkat dan mendampingi sampai ia percaya diri"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Membiarkan rekan itu memakai tanda tangan basah seperti biasa — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Kurang tepat (skor 2): Menyuruh rekan itu bertanya ke petugas IT — melemparkan warga kepada orang lain tanpa arahan yang jelas, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Menjelaskan cara memakai tanda tangan elektronik dan memandunya sekali, tanpa memeriksa kembali hasilnya sebelum… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      D: "Cukup (skor 3): Memakai tanda tangan elektronik untuk rekan itu tanpa menjelaskan caranya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      E: "Paling tepat (skor 5): Mendengarkan kekhawatirannya, menjelaskan keamanan dan cara memakai tanda tangan elektronik, memandunya langkah… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -6217,6 +8023,13 @@
       "Membiarkan rekan senior itu tertinggal memakai sistem baru"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Membuat panduan singkat berbahasa Indonesia, mendampingi rekan senior mencoba, dan mengusulkan pelatihan susulan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      B: "Kurang tepat (skor 2): Menyuruh rekan senior belajar bahasa Inggris sendiri — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengerjakan tugas sistem itu untuk semua rekan senior tanpa mengajari mereka — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      D: "Baik (skor 4): Meminta IT menerjemahkan seluruh tampilan sistem itu ke bahasa Indonesia, meski prosesnya lama dan tenggat laporan… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tidak tepat (skor 1): Membiarkan rekan senior itu tertinggal memakai sistem baru — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6241,6 +8054,13 @@
       "Menolak memakai kedua sistem baru itu"
     ],
     k: "D",
+    expOpts: {
+      A: "Baik (skor 4): Mempelajari perbedaan kedua sistem itu dan mencoba pada tugas kecil lebih dulu, tetapi tanpa mendokumentasikan… — mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Kurang tepat (skor 2): Menyalahkan penerapan dua sistem sekaligus tanpa mencoba memahaminya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Memakai satu sistem saja untuk semua tugas — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      D: "Paling tepat (skor 5): Mempelajari perbedaan kedua sistem itu, membuat catatan ringkas fungsinya, mencoba pada tugas kecil lebih dulu,… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama.",
+      E: "Paling tidak tepat (skor 1): Menolak memakai kedua sistem baru itu — menolak perubahan yang sudah ditetapkan hanya karena belum terbiasa, tanpa mau beradaptasi. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 4,
       B: 2,
@@ -6265,6 +8085,13 @@
       "Menandatangani laporan itu karena perintah atasan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menceritakan permintaan itu ke rekan kerja lain — membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Baik (skor 4): Menolak dengan sopan dan menjelaskan bahwa laporan harus sesuai fakta, tanpa memberi tahu pihak yang terdampak… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      C: "Paling tepat (skor 5): Menolak dengan sopan, menjelaskan bahwa laporan harus sesuai fakta, dan melaporkan permintaan itu lewat jalur… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Cukup (skor 3): Menandatangani sebagian laporan saja agar tidak terlalu mencolok — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      E: "Paling tidak tepat (skor 1): Menandatangani laporan itu karena perintah atasan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme."
+    },
     scores: {
       A: 2,
       B: 4,
@@ -6289,6 +8116,13 @@
       "Mengomunikasikan bentrokan itu ke atasan, meminta rekan membantu pelayanan warga, dan menyelesaikan laporan dengan pembagian tugas yang jelas"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengerjakan keduanya seadanya tanpa memberi tahu siapa pun — bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Meminta tenggat laporan diundur tanpa mengerjakan apa pun hari ini — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      C: "Paling tidak tepat (skor 1): Meninggalkan kedua tugas itu karena tidak mungkin selesai bersamaan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Baik (skor 4): Mengerjakan laporan ke pusat lebih dulu sampai selesai, karena keterlambatannya ada sanksi, meski warga yang antre… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Paling tepat (skor 5): Mengomunikasikan bentrokan itu ke atasan, meminta rekan membantu pelayanan warga, dan menyelesaikan laporan dengan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6313,6 +8147,13 @@
       "Memberi tahu sebagian data itu saja secara lisan"
     ],
     k: "B",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memberikan data itu dan meminta wartawan tidak menyebut sumbernya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Paling tepat (skor 5): Menolak dengan sopan, menjelaskan bahwa data itu belum bisa dibagikan, dan mengarahkan wartawan itu ke humas atau… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Baik (skor 4): Menolak dengan sopan dan mengarahkan wartawan itu ke humas, tetapi menunda bagian tersulitnya sampai tenggat… — memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak.",
+      D: "Kurang tepat (skor 2): Memberikan data itu karena wartawan itu berhak tahu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Memberi tahu sebagian data itu saja secara lisan — Membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 5,
@@ -6337,6 +8178,13 @@
       "Mengikuti sertifikasi itu hanya demi gelar dan sertifikat"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mendaftar tetapi tidak pernah mengikuti pelatihannya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Baik (skor 4): Mengajukan diri dan mengikuti sertifikasi itu dengan sungguh-sungguh, tanpa menyiapkan rencana cadangan bila… — mengembangkan diri lewat sertifikasi dan membagikan ilmunya kepada rekan. Namun, kurang optimal dibanding opsi terbaik karena tidak membagikan catatan atau caranya kepada rekan lain.",
+      C: "Paling tepat (skor 5): Mengajukan diri untuk mengikuti sertifikasi itu, mengikuti pelatihannya dengan sungguh-sungguh, menerapkan ilmunya… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena belajar dengan sungguh-sungguh dan menerapkan ilmunya dalam pekerjaan.",
+      D: "Kurang tepat (skor 2): Menolak mengikuti karena biayanya tidak ditanggung penuh — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Mengikuti sertifikasi itu hanya demi gelar dan sertifikat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata."
+    },
     scores: {
       A: 1,
       B: 4,
@@ -6361,6 +8209,13 @@
       "Menolak menutupi kesalahan itu, meminta rekan itu memperbaiki laporannya sendiri, dan melaporkan bila kesalahan itu berlanjut atau merugikan keuangan negara"
     ],
     k: "E",
+    expOpts: {
+      A: "Baik (skor 4): Menolak menutupi kesalahan itu dan meminta rekan itu memperbaikinya sendiri, tetapi tanpa mencatat langkah itu… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      B: "Paling tidak tepat (skor 1): Membantu menutupi kesalahan itu karena ia rekan dekat Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Kurang tepat (skor 2): Menceritakan kesalahan itu ke rekan kerja lain — membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Membiarkannya karena itu kesalahan rekan tersebut — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      E: "Paling tepat (skor 5): Menolak menutupi kesalahan itu, meminta rekan itu memperbaiki laporannya sendiri, dan melaporkan bila kesalahan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -6385,6 +8240,13 @@
       "Meminta warga itu menunggu hasil musyawarah tanpa hadir"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkan warga itu tidak diundang karena itu keputusan panitia musyawarah — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Mengingatkan panitia bahwa musyawarah terbuka untuk semua warga, lalu mengajak warga itu hadir dan memastikan ia… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      C: "Paling tidak tepat (skor 1): Ikut tidak mengundang warga itu agar diterima panitia — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      D: "Baik (skor 4): Mengundang warga itu secara pribadi tanpa memberitahu panitia, agar ia tetap bisa hadir meski panitia bisa… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Kurang tepat (skor 2): Meminta warga itu menunggu hasil musyawarah tanpa hadir — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -6409,6 +8271,13 @@
       "Ikut menyebarkan ajakan itu agar tidak dicurigai rekan tersebut"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengumpulkan bukti dengan hati-hati, mengingatkan rekan itu, dan melaporkannya lewat jalur resmi sesuai prosedur menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Kurang tepat (skor 2): Membiarkan rekan itu karena ia teman dekat Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengingatkan rekan itu saja tanpa mencatat atau melaporkan apa pun — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Mengingatkan rekan itu secara pribadi dan memintanya berhenti, tanpa melaporkannya, karena Anda percaya ia akan… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Ikut menyebarkan ajakan itu agar tidak dicurigai rekan tersebut — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6433,6 +8302,13 @@
       "Mengikuti kelompok itu karena sungkan menolak ajakan rekan"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menolak dengan alasan sedang sibuk tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Kurang tepat (skor 2): Menghadiri satu pertemuan kelompok itu untuk mengetahui isinya lalu diam — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Menolak ajakan itu dengan santun dan menjelaskan kesetiaan kepada Pancasila, tetapi tidak menindaklanjuti hasilnya… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Paling tepat (skor 5): Menolak ajakan itu dengan santun, menjelaskan kesetiaan aparatur kepada Pancasila dan hukum negara, dan memberi… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Paling tidak tepat (skor 1): Mengikuti kelompok itu karena sungkan menolak ajakan rekan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -6457,6 +8333,13 @@
       "Membiarkan saja karena itu urusan masing-masing kelompok"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Memihak salah satu kelompok yang pandangannya sama dengan Anda — memihak satu kelompok tanpa menilai masalahnya secara adil, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Ikut menyindir kelompok yang berbeda pandangan dengan Anda — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Paling tepat (skor 5): Mengingatkan kedua kelompok dengan santun untuk menghormati perbedaan, mengajak dialog yang tenang, menjaga… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      D: "Baik (skor 4): Mengingatkan kedua kelompok dengan santun agar menghormati perbedaan, tanpa memastikan pihak lain benar-benar… — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Membiarkan saja karena itu urusan masing-masing kelompok — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -6481,6 +8364,13 @@
       "Membiarkan saja karena itu urusan pribadi mereka"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut menyindir rekan yang berbeda pilihan dengan Anda — menyindir atau mengejek rekan di depan orang lain, yang merusak hubungan kerja. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Memihak salah satu rekan yang pilihannya sama dengan Anda — memihak satu kelompok tanpa menilai masalahnya secara adil, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Mengingatkan keduanya dengan santun agar menghormati pilihan masing-masing, tetapi mengerjakannya sendiri tanpa… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      D: "Paling tepat (skor 5): Mengingatkan keduanya dengan santun untuk menghormati pilihan masing-masing, menjaga profesionalisme kerja, dan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      E: "Cukup (skor 3): Membiarkan saja karena itu urusan pribadi mereka — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -6505,6 +8395,13 @@
       "Meminta warga datang kembali besok tanpa kepastian"
     ],
     k: "C",
+    expOpts: {
+      A: "Cukup (skor 3): Menyuruh warga menunggu sampai sistem pulih tanpa kepastian — Membiarkan warga menunggu tanpa kepastian waktu maupun kejelasan langkah berikutnya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Memproses surat itu di luar sistem tanpa pencatatan apa pun — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Paling tepat (skor 5): Menghubungi atasan untuk persetujuan darurat, menerbitkan surat manual yang tercatat, dan mengabari warga begitu… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena mengambil langkah darurat yang tetap tercatat dan mendapat persetujuan atasan.",
+      D: "Baik (skor 4): Langsung menerbitkan surat manual tanpa menunggu persetujuan atasan, agar warga bisa berobat besok pagi dan tidak… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak menyelesaikan masalah sampai tuntas.",
+      E: "Kurang tepat (skor 2): Meminta warga datang kembali besok tanpa kepastian — mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -6529,6 +8426,13 @@
       "Mendengarkan keluhannya dengan tenang, meminta maaf atas ketidaknyamanan, menjelaskan urutan antrean secara transparan, memeriksa dan memperbaiki bila ada kesalahan"
     ],
     k: "E",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengabaikan warga itu karena tuduhannya tidak berdasar — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      B: "Cukup (skor 3): Menyuruh warga itu bersabar karena antrean memang panjang — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah.",
+      C: "Kurang tepat (skor 2): Menyalahkan rekan yang melayani warga lain itu di depan warga tersebut — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Mendengarkan keluhannya dan menjelaskan urutan antrean secara transparan, tanpa memeriksa kembali hasilnya sebelum… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak diawali permintaan maaf yang menenangkan.",
+      E: "Paling tepat (skor 5): Mendengarkan keluhannya dengan tenang, meminta maaf atas ketidaknyamanan, menjelaskan urutan antrean secara… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -6553,6 +8457,13 @@
       "Menolak permohonan itu karena ahli waris tidak bisa hadir"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Menyuruh warga menunggu legalisasi selesai tanpa solusi sementara — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan pelayanan prima, empati, dan komunikasi yang baik secara nyata.",
+      B: "Paling tepat (skor 5): Menjelaskan syarat legalisasi, memberi surat keterangan sementara yang sah, dan memandu proses legalisasinya… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Paling tidak tepat (skor 1): Mencairkan bantuan itu tanpa surat kuasa yang sah — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Baik (skor 4): Mencairkan bantuan itu lebih dulu dengan jaminan tertulis dari warga, sambil menunggu surat kuasa yang… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Kurang tepat (skor 2): Menolak permohonan itu karena ahli waris tidak bisa hadir — menolak permohonan tanpa membimbing warga memperbaiki kekurangannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -6577,6 +8488,13 @@
       "Menerima donasi itu diam-diam dan memberi kemudahan lain di kemudian hari"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima donasi itu dan mendahulukan urusan pejabat tersebut — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menolak donasi itu dengan kasar agar pejabat itu tidak mengulangi — Menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Menolak syarat itu dengan sopan, menjelaskan bahwa semua warga dilayani sesuai urutan antrean, mengarahkan donasi… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Menolak syarat itu dengan sopan dan melayani urusannya sesuai urutan antrean, tetapi tanpa mendokumentasikan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menolak membantu tanpa alasan yang jelas, padahal pelayanan adalah tugas utama sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tidak tepat (skor 1): Menerima donasi itu diam-diam dan memberi kemudahan lain di kemudian hari — melanggar keadilan dan aturan yang berlaku sama bagi semua orang. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6601,6 +8519,13 @@
       "Mencatat pembayaran warga secara manual dan memberi tanda terima sementara, tanpa mengusulkan pembebasan denda, sehingga warga yang sudah membayar tetap terancam denda"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh warga yang sudah membayar untuk membayar ulang besok — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menutup loket sampai sistem kembali normal tanpa pendataan — Menutup layanan dan membiarkan warga tidak terlayani sama sekali; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tidak tepat (skor 1): Memproses pembayaran tanpa pencatatan agar antrean cepat habis — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Paling tepat (skor 5): Mencatat pembayaran warga secara manual, memberi tanda terima sementara, dan mengusulkan agar warga tidak dikenai… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena mencatat secara manual dan memberi tanda terima agar hak warga tetap terlindungi saat sistem bermasalah.",
+      E: "Baik (skor 4): Mencatat pembayaran warga secara manual dan memberi tanda terima sementara, tanpa mengusulkan pembebasan denda,… — mencatat secara manual dan memberi tanda terima agar hak warga tetap terlindungi saat sistem bermasalah. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6625,6 +8550,13 @@
       "Mengusir instansi itu dari kepanitiaan bazar"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membatalkan bazar itu karena pembagian hasilnya dipersoalkan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Membiarkan instansi itu mengambil bagian lebih besar tanpa dibicarakan — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Mengajak instansi itu berunding ulang, merujuk kesepakatan awal, dan mencatat pembagian hasil yang disepakati… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      D: "Baik (skor 4): Menerima tuntutan pembagian yang lebih besar itu, agar bazar tetap berjalan dan warga tidak kecewa meski… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Paling tidak tepat (skor 1): Mengusir instansi itu dari kepanitiaan bazar — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6649,6 +8581,13 @@
       "Memfasilitasi mediasi dan menyepakati penyelesaian bersama tanpa mendokumentasikannya, tanpa memberi tahu pihak yang terdampak tentang perubahan yang sudah terjadi itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Memfasilitasi mediasi segera, mendengarkan kedua belah pihak, menyepakati penyelesaian dan aturan komunikasi… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      B: "Kurang tepat (skor 2): Membiarkan mereka menyelesaikan sendiri perselisihan itu — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Memihak salah satu rekan yang Anda anggap benar — memihak satu kelompok tanpa menilai masalahnya secara adil. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Cukup (skor 3): Meminta atasan yang menyelesaikan perselisihan itu tanpa mediasi lebih dulu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      E: "Baik (skor 4): Memfasilitasi mediasi dan menyepakati penyelesaian bersama tanpa mendokumentasikannya, tanpa memberi tahu pihak… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6673,6 +8612,13 @@
       "Meminta konfirmasi tertulis dari atasan, membantu memperbaiki layanan yang salah, dan melaporkan ketidaksesuaian itu sesuai prosedur"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyalahkan rekan yang sudah melayani warga dengan cara yang salah — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Membiarkan prosedur lisan itu berjalan meski bertentangan dengan aturan tertulis — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tidak tepat (skor 1): Menyebarkan prosedur lisan itu ke semua shift tanpa memeriksa aturannya — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Meminta konfirmasi tertulis dari atasan, tetapi tetap melayani warga dengan cara baru yang salah sambil menunggu… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Meminta konfirmasi tertulis dari atasan, membantu memperbaiki layanan yang salah, dan melaporkan ketidaksesuaian… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6697,6 +8643,13 @@
       "Mengirim surat permintaan kerja sama ke kedua instansi tanpa perkenalan"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Meminta atasan mengurus semuanya tanpa Anda terlibat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Mempelajari kebutuhan kedua instansi itu, mengusulkan pertemuan bersama, menyepakati peran dan jadwal… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Menjalankan program itu sendiri tanpa dukungan kedua instansi — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Mempelajari kedua instansi itu lalu mengusulkan pertemuan bersama, tetapi menunda bagian tersulitnya sampai… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Cukup (skor 3): Mengirim surat permintaan kerja sama ke kedua instansi tanpa perkenalan — Bertindak tanpa perkenalan lebih dulu sehingga terkesan tidak sopan dan peluang kerja sama mengecil; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -6721,6 +8674,13 @@
       "Menjelaskan status data itu dengan jujur, mengirim data sementara dengan catatan yang jelas, menyepakati jadwal pengiriman data final"
     ],
     k: "E",
+    expOpts: {
+      A: "Cukup (skor 3): Menolak memberi data itu karena belum final — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      B: "Kurang tepat (skor 2): Mengirim data yang belum final itu tanpa catatan apa pun — bekerja tanpa pencatatan sehingga tidak bisa dipertanggungjawabkan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Membiarkan permintaan unit lain itu tanpa balasan — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Menjelaskan status data itu dan mengirim data sementara dengan catatan, tanpa menyiapkan rencana cadangan bila… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menjelaskan status data itu dengan jujur, mengirim data sementara dengan catatan yang jelas, menyepakati jadwal… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 3,
       B: 2,
@@ -6745,6 +8705,13 @@
       "Membiarkan kedua kelompok itu berselisih tanpa penengah"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mendengarkan keberatan kelompok minoritas, mencari solusi ganti rugi atau penyesuaian lokasi, dan melibatkan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama.",
+      B: "Kurang tepat (skor 2): Memutuskan pembangunan itu berdasarkan suara terbanyak tanpa mendengar keberatan minoritas — memutuskan sendiri tanpa mendengarkan pihak lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menunda pembangunan itu tanpa batas waktu yang jelas — Menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Memutuskan pembangunan itu berdasarkan suara terbanyak, karena menurut Anda keputusan mayoritas adalah keputusan… — melibatkan semua pihak, mendengarkan pendapat yang berbeda, dan mencari keputusan bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Membiarkan kedua kelompok itu berselisih tanpa penengah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6769,6 +8736,13 @@
       "Ikut melarang anak-anak bermain bersama"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengajak warga itu bicara dengan santun, menjelaskan nilai keberagaman kepada anak-anak, melibatkan tokoh… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Cukup (skor 3): Membiarkannya karena itu urusan keluarga tersebut — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Kurang tepat (skor 2): Mengkritik warga itu di depan warga lain — mengkritik di depan orang lain sehingga menyinggung perasaan dan merusak hubungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Mengajak warga itu bicara dengan santun dan menjelaskan nilai keberagaman, tetapi tanpa mencatat langkah itu… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Ikut melarang anak-anak bermain bersama — melarang tanpa mencari solusi bersama yang adil bagi semua pihak. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya."
+    },
     scores: {
       A: 5,
       B: 3,
@@ -6793,6 +8767,13 @@
       "Membiarkan perdebatan itu sampai mereka lelah sendiri"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengajak semua pihak duduk bersama, mendengarkan alasan masing-masing, lalu menyusun jadwal baru yang disepakati… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      B: "Kurang tepat (skor 2): Memutuskan jadwal itu sendiri berdasarkan suara terbanyak tanpa mendengar alasan tiap pihak — memutuskan sendiri tanpa mendengarkan pihak lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Memaksakan jadwal berdasarkan senioritas karena itu sudah tradisi — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Mengusulkan jadwal rotasi merata kepada atasan agar diputuskan dari atas, tanpa memberi tahu atasan tentang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Cukup (skor 3): Membiarkan perdebatan itu sampai mereka lelah sendiri — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6817,6 +8798,13 @@
       "Menghormati adat setempat, menunjukkan kinerja dan kepedulian melalui tindakan nyata, membangun hubungan baik dengan tokoh masyarakat, dan bersabar serta konsisten dalam bekerja"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menarik diri dari pergaulan karena merasa tidak diterima — menarik diri dari lingkungan, bukan berupaya beradaptasi dan membangun hubungan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Meminta pindah kembali ke daerah asal Anda — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Cukup (skor 3): Tetap bekerja dengan cara Anda sendiri tanpa memperhatikan adat setempat — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata.",
+      D: "Baik (skor 4): Menghormati adat setempat dan menunjukkan kinerja Anda melalui tindakan nyata, tetapi tidak menindaklanjuti… — menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menghormati adat setempat, menunjukkan kinerja dan kepedulian melalui tindakan nyata, membangun hubungan baik… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -6841,6 +8829,13 @@
       "Membubarkan rapat tanpa keputusan apa pun"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkan tuduhan itu menyebar tanpa klarifikasi — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Menenangkan rapat, mengusulkan pemeriksaan catatan keuangan secara terbuka, dan memusyawarahkan hasilnya bersama… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      C: "Paling tidak tepat (skor 1): Ikut menuduh bendahara itu agar diterima kubu yang menuduh — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Menenangkan rapat dan mengusulkan pemeriksaan catatan keuangan, tetapi langsung mengganti bendahara itu sementara… — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Kurang tepat (skor 2): Membubarkan rapat tanpa keputusan apa pun — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -6865,6 +8860,13 @@
       "Meminta rekan itu berhenti memakai penyimpanan awan tanpa menjelaskan alasannya"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkan rekan itu memakai penyimpanan awan pribadi karena memudahkan kerja dari rumah — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Mengingatkan rekan itu tentang risiko kebocoran data, mengarahkannya kembali ke sistem resmi kantor, dan… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Paling tidak tepat (skor 1): Ikut memakai tautan itu karena memang memudahkan — ikut melakukan pelanggaran, bukan menghentikan atau memperbaikinya. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Baik (skor 4): Mengingatkan rekan itu secara pribadi saja tanpa melapor, agar ia memperbaiki sendiri — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Kurang tepat (skor 2): Meminta rekan itu berhenti memakai penyimpanan awan tanpa menjelaskan alasannya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -6889,6 +8891,13 @@
       "Memverifikasi fakta dan menyusun klarifikasi resmi bersama humas, tanpa memastikan pihak lain benar-benar memahami penjelasan yang sudah diberikan itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Memverifikasi fakta sebenarnya, menyusun klarifikasi resmi bersama humas, menyebarkannya melalui kanal resmi… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Kurang tepat (skor 2): Mengabaikan kabar bohong itu begitu saja — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Ikut menyebarkan kabar bohong itu agar terlihat peduli — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Cukup (skor 3): Membalas kabar bohong itu dengan emosi di media sosial — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      E: "Baik (skor 4): Memverifikasi fakta dan menyusun klarifikasi resmi bersama humas, tanpa memastikan pihak lain benar-benar memahami… — memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -6913,6 +8922,13 @@
       "Menyebarkan aplikasi itu ke seluruh tim tanpa memeriksa keamanannya"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Langsung memakai aplikasi itu untuk rekap resmi tanpa uji coba — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Mengabaikan aplikasi itu karena cara lama sudah cukup — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Menguji aplikasi itu pada data contoh, berkonsultasi dengan IT soal keamanan datanya, dan memakainya hanya bila… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menguji dengan hati-hati dan berkonsultasi soal keamanan data sebelum memakai aplikasi baru.",
+      D: "Baik (skor 4): Menguji aplikasi itu pada data contoh dan berkonsultasi dengan IT, tetapi memakainya untuk rekap resmi sebelum IT… — menguji dengan hati-hati dan berkonsultasi soal keamanan data sebelum memakai aplikasi baru. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Menyebarkan aplikasi itu ke seluruh tim tanpa memeriksa keamanannya — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6937,6 +8953,13 @@
       "Membiarkan rekan itu memakai cara lama"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyuruh rekan itu bertanya ke petugas IT — melemparkan warga kepada orang lain tanpa arahan yang jelas, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Memasukkan data itu untuk rekan tersebut tanpa menjelaskan caranya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka, sehingga hanya mendapat skor tengah.",
+      C: "Baik (skor 4): Menunjukkan cara memperbesar tampilan dan memandunya memakai sistem itu, tetapi mengerjakannya sendiri tanpa… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      D: "Paling tepat (skor 5): Mendengarkan kendalanya, menunjukkan cara memperbesar tampilan dan memakai sistem itu dengan aman, memandunya… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      E: "Paling tidak tepat (skor 1): Membiarkan rekan itu memakai cara lama — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -6961,6 +8984,13 @@
       "Memverifikasi surel itu kepada atasan dan tidak mentransfer dana, tanpa memeriksa kembali hasilnya sebelum langkah itu dianggap selesai dan dilaporkan"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mentransfer dana itu karena surel itu mengatasnamakan atasan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      B: "Cukup (skor 3): Mengabaikan surel itu begitu saja tanpa melapor — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Kurang tepat (skor 2): Meneruskan surel itu ke rekan lain agar waspada — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Memverifikasi surel itu kepada atasan melalui jalur resmi, tidak mentransfer dana apa pun, dan melaporkan surel… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Memverifikasi surel itu kepada atasan dan tidak mentransfer dana, tanpa memeriksa kembali hasilnya sebelum langkah… — memastikan kebenaran informasi ke sumber resmi sebelum bertindak atau menyebarkannya. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -6985,6 +9015,13 @@
       "Menghubungi unit pemilik data, mengerjakan laporan yang sudah lengkap dulu, dan menyampaikan kondisi kekurangan data itu secara tertulis"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengerjakan kedua laporan itu seadanya tanpa memperhatikan kualitas — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Mengarang data yang belum tersedia agar laporan terlihat lengkap — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Cukup (skor 3): Menunggu atasan selesai rapat tanpa mengerjakan apa pun — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      D: "Baik (skor 4): Menghubungi unit pemilik data, mengerjakan laporan yang sudah lengkap dulu, dan menyampaikan kekurangan data itu… — menghubungi pemilik data dan menyampaikan kekurangan secara tertulis agar jelas pertanggungjawabannya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menghubungi unit pemilik data, mengerjakan laporan yang sudah lengkap dulu, dan menyampaikan kondisi kekurangan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menghubungi pemilik data dan menyampaikan kekurangan secara tertulis agar jelas pertanggungjawabannya."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -7009,6 +9046,13 @@
       "Menolak dengan sopan, menjelaskan bahwa nilai evaluasi bersifat rahasia jabatan dan membocorkannya merugikan pegawai yang dinilai, lalu menawarkan data agregat tanpa nama bila aturan membolehkan"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menunjukkan sebagian nilai saja karena ia rekan sendiri — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Memberikan seluruh daftar nilai itu karena ia sesama pegawai — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Cukup (skor 3): Menolak dengan sopan tanpa menjelaskan alasan kerahasiaannya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi belum selengkap opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan, sehingga hanya mendapat skor tengah.",
+      D: "Baik (skor 4): Menolak dengan sopan dan menjelaskan bahwa nilai evaluasi bersifat rahasia jabatan, tetapi tanpa mendokumentasikan… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tepat (skor 5): Menolak dengan sopan, menjelaskan bahwa nilai evaluasi bersifat rahasia jabatan dan membocorkannya merugikan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -7033,6 +9077,13 @@
       "Mengikuti pelatihan itu hanya demi sertifikat keikutsertaan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengikuti pelatihan itu dan menunda tugas mendesak tanpa memberi tahu siapa pun — menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menolak pelatihan itu tanpa mempertimbangkan manfaatnya — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      C: "Paling tepat (skor 5): Mengomunikasikan bentrokan itu ke atasan, mengatur pengganti atau penjadwalan tugas, dan tetap belajar mandiri… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Mengikuti pelatihan itu dan mengatur agar tugas mendesak dikerjakan rekan lain, tetapi tanpa memberi tahu atasan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tidak tepat (skor 1): Mengikuti pelatihan itu hanya demi sertifikat keikutsertaan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7057,6 +9108,13 @@
       "Membiarkannya karena takut bermasalah dengan rekan itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Menceritakan temuan itu ke rekan kerja lain tanpa melapor resmi — Membicarakan kesalahan orang lain ke pihak yang tidak berkepentingan, bukan menyelesaikannya lewat jalur yang benar; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Mengumpulkan bukti dengan hati-hati dan melaporkannya lewat jalur resmi yang melindungi pelapor, sambil menjaga… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Paling tidak tepat (skor 1): Ikut memanipulasi data agar Anda juga mendapat keuntungan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Baik (skor 4): Mengumpulkan bukti dengan hati-hati dan mengingatkan rekan itu secara pribadi, tetapi menunda pelaporan sampai… — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      E: "Kurang tepat (skor 2): Membiarkannya karena takut bermasalah dengan rekan itu — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -7081,6 +9139,13 @@
       "Menerima semua tugas lalu mengerjakannya seadanya"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menyusun prioritas bersama atasan, mengomunikasikan progres secara berkala, mengerjakan tugas sesuai kesepakatan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Cukup (skor 3): Mengerjakan tugas yang paling mudah dulu dan menunda yang sulit — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan integritas, tanggung jawab, dan profesionalisme secara nyata.",
+      C: "Baik (skor 4): Menyusun prioritas bersama atasan dan mengerjakan tugas sesuai kesepakatan, tanpa memberi tahu pihak yang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      D: "Paling tidak tepat (skor 1): Membiarkan beberapa tugas tidak selesai tanpa memberi tahu siapa pun — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      E: "Kurang tepat (skor 2): Menerima semua tugas lalu mengerjakannya seadanya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 5,
       B: 3,
@@ -7105,6 +9170,13 @@
       "Mengingatkan anggota grup itu saja tanpa mengumpulkan bukti atau melapor"
     ],
     k: "B",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkannya karena itu urusan anggota grup tersebut — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tepat (skor 5): Tidak ikut menyebarkan, mengumpulkan bukti dengan hati-hati, dan melaporkan grup itu sesuai prosedur kepada pihak… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Paling tidak tepat (skor 1): Ikut menyebarkan ajaran itu agar tidak dikucilkan — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      D: "Baik (skor 4): Keluar dari grup itu secara diam-diam agar Anda tidak terseret, tanpa melaporkan atau mengingatkan siapa pun… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melanggar keadilan dan aturan yang berlaku sama bagi semua orang sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Cukup (skor 3): Mengingatkan anggota grup itu saja tanpa mengumpulkan bukti atau melapor — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah."
+    },
     scores: {
       A: 2,
       B: 5,
@@ -7129,6 +9201,13 @@
       "Menolak dengan alasan sedang sibuk tanpa penjelasan"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mendukung gerakan itu karena iming-iming karier — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Kurang tepat (skor 2): Mendengarkan ajakan itu tanpa menolak dan tanpa melapor — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Baik (skor 4): Menolak ajakan itu dengan santun dan menjelaskan kesetiaan kepada Pancasila, tetapi menunda bagian tersulitnya… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Paling tepat (skor 5): Menolak ajakan itu dengan santun namun tegas, menjelaskan kesetiaan aparatur kepada Pancasila menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      E: "Cukup (skor 3): Menolak dengan alasan sedang sibuk tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 1,
       B: 2,
@@ -7153,6 +9232,13 @@
       "Menjanjikan kepada massa bahwa warung itu akan tutup sementara hari ini, agar mereka bubar dengan tenang meski pedagang itu tidak bersalah"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkannya karena bukan urusan Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Ikut memaksa pedagang itu menutup warungnya — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Cukup (skor 3): Menjauhi pasar itu agar tidak terseret — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata.",
+      D: "Paling tepat (skor 5): Tidak ikut memaksa, melindungi pedagang itu, menenangkan massa, dan segera menghubungi aparat yang berwenang menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      E: "Baik (skor 4): Menjanjikan kepada massa bahwa warung itu akan tutup sementara hari ini, agar mereka bubar dengan tenang meski… — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya menenangkan suasana terlebih dahulu."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -7177,6 +9263,13 @@
       "Membiarkannya karena bukan urusan Anda"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menyebarkan ancaman itu ke media sosial agar viral — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Baik (skor 4): Tidak ikut ancaman itu dan melaporkan kepada ketua RT, tanpa menyiapkan rencana cadangan bila langkah itu gagal — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya menenangkan suasana terlebih dahulu.",
+      C: "Paling tepat (skor 5): Tidak ikut ancaman itu, menenangkan warga sekitar, dan segera melaporkan ancaman itu kepada aparat yang berwenang menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Paling tidak tepat (skor 1): Ikut mengancam karena takut diancam balik — reaksi emosional yang justru memperburuk suasana dan merusak hubungan dengan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      E: "Cukup (skor 3): Membiarkannya karena bukan urusan Anda — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 4,
@@ -7201,6 +9294,13 @@
       "Menyebarkan kabar rencana itu ke seluruh warga agar mereka waspada, meski kebenarannya belum terverifikasi dan bisa menimbulkan kepanikan"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkannya karena informasi itu belum pasti benar — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Ikut serta dalam rencana itu karena takut diancam — ikut pada ajakan yang bertentangan dengan Pancasila hanya karena takut dikucilkan. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Kurang tepat (skor 2): Menyebarkan rencana itu ke media sosial agar viral — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Memverifikasi informasi itu sebisa mungkin, lalu segera melaporkannya kepada aparat berwenang dan menenangkan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Menyebarkan kabar rencana itu ke seluruh warga agar mereka waspada, meski kebenarannya belum terverifikasi dan… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -7225,6 +9325,13 @@
       "Meminta warga itu mengurus ulang semua dokumennya dari awal"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Menelusuri berkas itu, membantu membuat dokumen pengganti sesuai prosedur, dan melaporkan kehilangan itu agar… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      B: "Kurang tepat (skor 2): Menyuruh warga itu menemui petugas yang menangani berkasnya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Mengabaikan warga itu karena kehilangan berkas bukan kesalahan Anda — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Menelusuri berkas itu dan membantu membuat dokumen pengganti sesuai prosedur, tetapi tanpa melaporkan kehilangan… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Meminta warga itu mengurus ulang semua dokumennya dari awal — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -7249,6 +9356,13 @@
       "Memberi surat keterangan sementara yang sah dan membantu menghubungi instansi terkait, tetapi tidak menindaklanjutinya sampai dokumen lengkap karena kondisi sudah darurat"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Menolak berkasnya tanpa penjelasan karena syarat tidak lengkap — Menolak permohonan tanpa membimbing warga memperbaiki kekurangannya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tidak tepat (skor 1): Memproses dokumen itu tanpa syarat yang kurang agar warga tidak kecewa — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Kurang tepat (skor 2): Menyuruh warga kembali setelah instansi penerbit buka tanpa solusi lain — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Memberi surat keterangan sementara yang sah, membantu menghubungi instansi terkait, dan menindaklanjutinya sampai… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain.",
+      E: "Baik (skor 4): Memberi surat keterangan sementara yang sah dan membantu menghubungi instansi terkait, tetapi tidak… — mengutamakan pihak yang paling membutuhkan dengan tetap memperhatikan keadilan bagi yang lain. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -7273,6 +9387,13 @@
       "Menolak dengan sopan, menjelaskan aturan gratifikasi, dan melaporkan tawaran serta ancaman itu sesuai prosedur"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menerima uang itu karena layanan sudah selesai sehingga tidak memengaruhi keputusan — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menolak dengan kasar agar pejabat itu tidak mengulangi tawarannya — Menolak tanpa penjelasan atau solusi, sehingga warga tidak tahu apa yang harus diperbaiki; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Baik (skor 4): Menerima uang itu diam-diam dan tidak menceritakannya kepada siapa pun, karena menolaknya berisiko membuat pejabat… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      D: "Paling tidak tepat (skor 1): Menerima uang itu lalu membagikannya kepada rekan satu loket — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      E: "Paling tepat (skor 5): Menolak dengan sopan, menjelaskan aturan gratifikasi, dan melaporkan tawaran serta ancaman itu sesuai prosedur menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7297,6 +9418,13 @@
       "Menenangkan warga, menjelaskan kendala dengan sopan, membuat pendataan manual sementara sesuai prosedur darurat, memberi nomor antrean dan jadwal susulan, melaporkan gangguan itu ke atasan dan IT, menghubungi warga begitu sistem pulih"
     ],
     k: "E",
+    expOpts: {
+      A: "Baik (skor 4): Menenangkan warga, membuat pendataan manual sementara, dan memberi nomor antrean serta jadwal susulan, tetapi… — menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      B: "Paling tidak tepat (skor 1): Menutup layanan sampai sistem kembali normal — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      C: "Cukup (skor 3): Meminta semua warga pulang dan mendaftar ulang besok — Mengusir atau menunda urusan warga ke hari lain tanpa memberi solusi hari ini; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Kurang tepat (skor 2): Melayani warga secara manual tanpa pencatatan apa pun agar cepat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tepat (skor 5): Menenangkan warga, menjelaskan kendala dengan sopan, membuat pendataan manual sementara sesuai prosedur darurat,… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -7321,6 +9449,13 @@
       "Menyuruh warga melengkapi syaratnya tanpa penjelasan lebih lanjut"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mendengarkan keluhannya dengan sabar, meminta maaf atas ketidaknyamanan, menjelaskan syarat dengan bahasa… menunjukkan pelayanan prima, empati, dan komunikasi yang baik, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      B: "Baik (skor 4): Mendengarkan keluhannya dan menjelaskan syarat dengan daftar tertulis, tanpa memberi tahu atasan tentang langkah… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak diawali permintaan maaf yang menenangkan.",
+      C: "Paling tidak tepat (skor 1): Mengabaikan warga itu karena ia sudah tiga kali datang tanpa syarat lengkap — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan pelayanan prima, empati, dan komunikasi yang baik.",
+      D: "Kurang tepat (skor 2): Memproses berkasnya saja agar warga itu tidak marah lagi — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Menyuruh warga melengkapi syaratnya tanpa penjelasan lebih lanjut — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 5,
       B: 4,
@@ -7345,6 +9480,13 @@
       "Meminta atasan yang memutuskan siapa yang berhak atas hasil kerja itu"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Memihak rekan yang mengklaim hasil kerja itu karena ia lebih senior — Memihak satu kelompok tanpa menilai masalahnya secara adil; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Memfasilitasi diskusi keduanya, meluruskan kontribusi masing-masing secara adil, dan menyepakati aturan pengakuan… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Membiarkan mereka menyelesaikan sendiri perselisihan itu — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah.",
+      D: "Baik (skor 4): Memberi tahu atasan secara diam-diam tentang siapa pemilik asli hasil kerja itu, tanpa melibatkan junior tersebut… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi melanggar keadilan dan aturan yang berlaku sama bagi semua orang sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Kurang tepat (skor 2): Meminta atasan yang memutuskan siapa yang berhak atas hasil kerja itu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -7369,6 +9511,13 @@
       "Membiarkan program itu gagal karena satu instansi menarik diri"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Menjalankan program itu dengan dua instansi yang tersisa tanpa pemberitahuan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      B: "Paling tepat (skor 5): Menghubungi instansi itu segera, mendengarkan alasannya, mencari solusi bersama, menyesuaikan rencana dengan dua… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      C: "Baik (skor 4): Menghubungi instansi itu dan mencari solusi bersama lalu menyesuaikan rencana, tetapi tidak menindaklanjuti… — aktif mencari akar masalah dan solusinya, bukan menunggu masalah selesai sendiri. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Kurang tepat (skor 2): Melaporkan instansi itu ke atasan tanpa menghubungi mereka lebih dulu — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tidak tepat (skor 1): Membiarkan program itu gagal karena satu instansi menarik diri — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -7393,6 +9542,13 @@
       "Menyalahkan rekan yang membagikan informasi itu di depan tim"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan tim saling menyalahkan karena kebocoran sudah terjadi — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Ikut menyebarkan informasi itu ke pihak luar — Menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Menenangkan tim, menelusuri sumber kebocoran, memperbaiki dampaknya, dan menyepakati aturan berbagi informasi yang… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      D: "Baik (skor 4): Menenangkan tim dan langsung menyepakati aturan berbagi informasi yang baru, tanpa menelusuri siapa yang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membocorkan hasil yang masih rahasia kepada pihak yang tidak berhak sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Paling tidak tepat (skor 1): Menyalahkan rekan yang membagikan informasi itu di depan tim — menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7417,6 +9573,13 @@
       "Menolak kerja sama itu tanpa mempelajari perusahaannya"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Meminta atasan mengurus semuanya tanpa Anda terlibat — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menjalankan kerja sama itu tanpa melibatkan atasan dan bagian hukum — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah secara nyata.",
+      C: "Paling tepat (skor 5): Mempelajari perusahaan itu dan aturan kerja sama yang berlaku, mengusulkan pertemuan dengan transparansi,… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      D: "Baik (skor 4): Mempelajari perusahaan itu lalu mengusulkan pertemuan untuk membahas kerja sama, tanpa memastikan pihak lain… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Menolak kerja sama itu tanpa mempelajari perusahaannya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7441,6 +9604,13 @@
       "Menyuruh junior itu menerima saja keputusan senior"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Memfasilitasi diskusi keduanya, menghargai pengalaman senior dan ide junior, menyepakati uji coba, dan memantau… menunjukkan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      B: "Kurang tepat (skor 2): Membiarkan senior itu merendahkan junior di depan tim — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Memihak senior itu karena ia lebih berpengalaman — Memihak satu kelompok tanpa menilai masalahnya secara adil; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Membela junior itu di depan seluruh tim dan menegur senior itu secara terbuka, agar junior merasa dilindungi meski… — langkah ini masih merespons situasi yang dihadapi dan tidak merugikan pihak lain secara langsung. Namun, kurang optimal dibanding opsi terbaik karena tidak melibatkan pihak lain atau mendengarkan pendapat mereka.",
+      E: "Paling tidak tepat (skor 1): Menyuruh junior itu menerima saja keputusan senior — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan kerja sama, komunikasi, dan penyelesaian masalah secara musyawarah."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -7465,6 +9635,13 @@
       "Meminta rekan lain menggantikan Anda dalam ritual agar Anda bisa fokus pada laporan"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Mengatur pekerjaan laporan lebih awal dan meminta izin mengikuti sebagian ritual, lalu menjelaskan kepada warga… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      B: "Kurang tepat (skor 2): Mengabaikan ritual itu dan fokus menyelesaikan laporan saja — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Paling tidak tepat (skor 1): Menunda laporan tanpa memberi tahu atasan demi mengikuti ritual — menunda tanpa kepastian tindak lanjut sehingga masalah hanya digeser, bukan diselesaikan. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Mengikuti ritual itu sambil mengerjakan laporan di sela-sela waktu luang, tetapi mengerjakannya sendiri tanpa… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak disertai penjelasan kepada pihak yang terdampak.",
+      E: "Cukup (skor 3): Meminta rekan lain menggantikan Anda dalam ritual agar Anda bisa fokus pada laporan — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -7489,6 +9666,13 @@
       "Membatalkan tradisi itu agar pedagang tidak dirugikan"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Membiarkan kedua pihak menyelesaikan sendiri perselisihannya — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      B: "Paling tepat (skor 5): Memfasilitasi musyawarah kedua pihak, merangkum titik temu, dan menyepakati jadwal penutupan yang mengakomodasi… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama.",
+      C: "Paling tidak tepat (skor 1): Memutuskan penutupan jalan itu sepihak tanpa musyawarah — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Baik (skor 4): Memfasilitasi musyawarah kedua pihak dan menyepakati jadwal penutupan, tetapi tanpa merangkum titik temu secara… — mencari kesepakatan bersama yang adil sehingga semua pihak terikat pada keputusan yang sama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Kurang tepat (skor 2): Membatalkan tradisi itu agar pedagang tidak dirugikan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -7513,6 +9697,13 @@
       "Membiarkannya karena itu urusan warga setempat"
     ],
     k: "B",
+    expOpts: {
+      A: "Baik (skor 4): Mengingatkan warga dengan santun dan memfasilitasi dialog antara kedua belah pihak, tanpa memeriksa kembali… — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Paling tepat (skor 5): Mengingatkan warga dengan santun bahwa setiap kelompok berhak beribadah, memfasilitasi dialog antara warga dan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      C: "Paling tidak tepat (skor 1): Ikut menolak pembangunan rumah ibadah itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      D: "Kurang tepat (skor 2): Meminta kelompok minoritas itu membangun rumah ibadah di tempat lain saja — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Membiarkannya karena itu urusan warga setempat — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 4,
       B: 5,
@@ -7537,6 +9728,13 @@
       "Mengusulkan lahan itu dibagi dua — sebagian parkir, sebagian taman — tanpa mendengar semua pihak lebih dulu"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Keluar dari musyawarah karena perdebatan semakin memanas — menghindari tanggung jawab dan melemparkan masalah kepada orang lain, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Memaksakan lahan itu dijadikan tempat parkir karena Anda yang mengusulkannya — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya.",
+      C: "Baik (skor 4): Mendengarkan semua pihak lalu memutuskan berdasarkan suara terbanyak, tetapi tanpa mendokumentasikan kesepakatan… — mendokumentasikan dan menata informasi agar mudah ditemukan dan dipakai bersama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      D: "Paling tepat (skor 5): Mendengarkan semua pihak dengan tenang, mencari titik temu antara kebutuhan parkir dan taman, lalu mengusulkan… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena menjaga emosi tetap terkendali sehingga masalah dapat diselesaikan dengan kepala dingin.",
+      E: "Cukup (skor 3): Mengusulkan lahan itu dibagi dua — sebagian parkir, sebagian taman — tanpa mendengar semua pihak lebih dulu — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya secara nyata."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -7561,6 +9759,13 @@
       "Mengabaikan tuntutan permintaan maaf dari tokoh adat itu"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Meminta maaf dengan tulus, mempelajari makna istilah itu, dan menunjukkan niat baik lewat tindakan serta membangun… menunjukkan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      B: "Kurang tepat (skor 2): Membiarkan warga tersinggung karena Anda tidak sengaja salah — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      C: "Cukup (skor 3): Menyalahkan warga yang terlalu sensitif terhadap istilah itu — Menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Baik (skor 4): Meminta maaf dengan tulus dan mempelajari makna istilah itu, tetapi tidak membangun relasi dengan tokoh adat… — meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Mengabaikan tuntutan permintaan maaf dari tokoh adat itu — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan toleransi, empati, dan kepekaan terhadap keberagaman sosial budaya."
+    },
     scores: {
       A: 5,
       B: 2,
@@ -7585,6 +9790,13 @@
       "Membiarkannya karena kebocoran sudah terjadi"
     ],
     k: "A",
+    expOpts: {
+      A: "Paling tepat (skor 5): Meminta maaf kepada warga yang terdampak, melaporkan kejadian itu segera ke atasan dan bagian IT, membantu… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena meminta maaf dan memberi penjelasan yang menenangkan sehingga pihak yang terdampak merasa dihargai dan memahami situasinya.",
+      B: "Cukup (skor 3): Menyalahkan pegawai yang ceroboh itu di depan warga — Menyalahkan pihak lain di depan umum, bukan mencari solusi atas masalahnya; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tidak tepat (skor 1): Menutupi kebocoran itu agar instansi tidak malu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Baik (skor 4): Meminta maaf dan melaporkan kejadian itu ke atasan dan bagian IT, tanpa memberi tahu pihak yang terdampak tentang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik.",
+      E: "Kurang tepat (skor 2): Membiarkannya karena kebocoran sudah terjadi — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 5,
       B: 3,
@@ -7609,6 +9821,13 @@
       "Meminta atasan menunjuk pelatih lain yang lebih senior, karena Anda baru belajar dan tim menolak dilatih oleh pegawai yang lebih junior"
     ],
     k: "D",
+    expOpts: {
+      A: "Cukup (skor 3): Melatih tim itu seadanya tanpa persiapan yang matang — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata.",
+      B: "Paling tidak tepat (skor 1): Menolak tugas melatih itu tanpa memberi tahu atasan — bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Kurang tepat (skor 2): Memaksa tim mengikuti pelatihan Anda meski mereka menolak — memaksakan kehendak sendiri tanpa mendengarkan pihak lain sehingga konflik makin tajam, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Mempelajari sistem itu lebih dalam, membuat panduan singkat, melatih tim secara bertahap, dan mengevaluasi… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      E: "Baik (skor 4): Meminta atasan menunjuk pelatih lain yang lebih senior, karena Anda baru belajar dan tim menolak dilatih oleh… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, kurang optimal dibanding opsi terbaik karena tidak ada evaluasi atau tindak lanjut untuk perbaikan ke depan."
+    },
     scores: {
       A: 3,
       B: 1,
@@ -7633,6 +9852,13 @@
       "Tetap memakai cara lama tanpa mengusulkan apa pun"
     ],
     k: "D",
+    expOpts: {
+      A: "Baik (skor 4): Mempelajari aturan yang berlaku dan menyusun usulan tertulis untuk atasan, tetapi menunda bagian tersulitnya… — menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Paling tidak tepat (skor 1): Memakai aplikasi itu dan menyembunyikan cara itu dari atasan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      C: "Kurang tepat (skor 2): Mengusulkan aplikasi itu kepada rekan lain tanpa persetujuan atasan — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Paling tepat (skor 5): Mempelajari aturan yang berlaku, menyusun usulan tertulis dengan penjelasan prosedur, mengajukannya ke atasan,… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menunjukkan kemauan belajar dan beradaptasi dengan perubahan, bukan bertahan pada cara lama.",
+      E: "Cukup (skor 3): Tetap memakai cara lama tanpa mengusulkan apa pun — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar secara nyata."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -7657,6 +9883,13 @@
       "Membiarkan mereka kesulitan karena itu bukan tugas Anda"
     ],
     k: "B",
+    expOpts: {
+      A: "Cukup (skor 3): Mengisi laporan itu untuk mereka tanpa menjelaskan caranya — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      B: "Paling tepat (skor 5): Membuat panduan singkat, memandu rekan senior secara berkelompok, mendampingi satu per satu yang masih kesulitan,… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya.",
+      C: "Kurang tepat (skor 2): Menyuruh mereka bertanya ke petugas IT — melemparkan warga kepada orang lain tanpa arahan yang jelas, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Baik (skor 4): Membuat panduan singkat dan memandu rekan senior secara berkelompok, tanpa menyiapkan rencana cadangan bila… — mendampingi dan memberi panduan agar pihak lain mampu mengerjakan sendiri berikutnya. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Membiarkan mereka kesulitan karena itu bukan tugas Anda — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar."
+    },
     scores: {
       A: 3,
       B: 5,
@@ -7681,6 +9914,13 @@
       "Meminta penerima dokumen itu menghapusnya saja, tanpa melaporkannya, karena Anda khawatir pegawai yang bersangkutan akan mendapat hukuman berat"
     ],
     k: "D",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkan dokumen itu tersebar karena sudah terlanjur sampai ke banyak orang — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Menyalahkan pegawai yang keluarganya menyebarkan dokumen itu — Menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tidak tepat (skor 1): Ikut menyebarkan dokumen itu ke grup lain — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar.",
+      D: "Paling tepat (skor 5): Meminta semua penerima menghapus dokumen itu, melaporkan kejadian itu sesuai prosedur, dan mengingatkan seluruh… menunjukkan adaptasi terhadap teknologi, literasi digital, dan kemauan belajar, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Baik (skor 4): Meminta penerima dokumen itu menghapusnya saja, tanpa melaporkannya, karena Anda khawatir pegawai yang… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, kurang optimal dibanding opsi terbaik karena tidak ada upaya mengingatkan atau berbagi dengan pihak terkait."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7705,6 +9945,13 @@
       "Mengumpulkan bukti dengan hati-hati, melaporkan penyalahgunaan itu lewat jalur resmi seperti whistleblowing system atau inspektorat yang melindungi pelapor, dan menjaga kerahasiaan laporan Anda"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Membiarkannya karena takut penilaian kinerja Anda menjadi buruk — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Baik (skor 4): Melaporkan penyalahgunaan itu kepada atasan yang lebih tinggi secara lisan tanpa bukti tertulis, tetapi tanpa… — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Cukup (skor 3): Mengingatkan atasan itu saja tanpa melapor ke mana pun — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi langkah ini belum lengkap, sehingga hanya mendapat skor tengah.",
+      D: "Paling tidak tepat (skor 1): Ikut menikmati hasil penyalahgunaan anggaran itu — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      E: "Paling tepat (skor 5): Mengumpulkan bukti dengan hati-hati, melaporkan penyalahgunaan itu lewat jalur resmi seperti whistleblowing system… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 4,
@@ -7729,6 +9976,13 @@
       "Mengomunikasikan bentrokan itu kepada kedua atasan, menyepakati prioritas dan penjadwalan, lalu melaporkan progresnya secara berkala"
     ],
     k: "E",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Mengerjakan laporan itu seadanya sambil mengikuti rapat tanpa fokus — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Memilih salah satu tugas tanpa memberi tahu atasan yang satunya — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tidak tepat (skor 1): Menolak kedua tugas itu karena tidak mungkin dikerjakan bersamaan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      D: "Baik (skor 4): Memilih mengikuti rapat yang dipimpin atasan yang jabatannya lebih tinggi, dan membiarkan laporan itu menunggu… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      E: "Paling tepat (skor 5): Mengomunikasikan bentrokan itu kepada kedua atasan, menyepakati prioritas dan penjadwalan, lalu melaporkan… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7753,6 +10007,13 @@
       "Memberi tahu isi dokumen itu secara lisan kepada warga tersebut"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Memberikan dokumen itu kepada warga tersebut — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      B: "Cukup (skor 3): Membiarkan dokumen itu di meja tanpa melakukan apa pun — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Mengamankan dokumen itu, mengembalikannya kepada pemilik atau pejabat yang berwenang, menolak memberi informasi… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal.",
+      D: "Baik (skor 4): Mengamankan dokumen itu dan mengembalikannya kepada pemiliknya, tanpa memberi tahu atasan tentang langkah yang… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada upaya mengingatkan atau berbagi dengan pihak terkait.",
+      E: "Kurang tepat (skor 2): Memberi tahu isi dokumen itu secara lisan kepada warga tersebut — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 1,
       B: 3,
@@ -7777,6 +10038,13 @@
       "Mengikuti pelatihan itu hanya demi sertifikat keikutsertaan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menolak pelatihan itu tanpa mempertimbangkan manfaatnya — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Cukup (skor 3): Mengikuti pelatihan itu tanpa memberi tahu tim — Bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      C: "Paling tepat (skor 5): Mengomunikasikan ke atasan, mengatur pengganti selama Anda pergi, dan membagikan ilmu pelatihan itu kepada tim… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi.",
+      D: "Baik (skor 4): Mengomunikasikan ke atasan dan mengatur pengganti selama Anda pergi, tetapi tidak membagikan ilmu pelatihan itu… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      E: "Paling tidak tepat (skor 1): Mengikuti pelatihan itu hanya demi sertifikat keikutsertaan — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme."
+    },
     scores: {
       A: 2,
       B: 3,
@@ -7801,6 +10069,13 @@
       "Menolak tawaran itu dengan tegas, menjelaskan aturan pengadaan, dan melaporkan tawaran serta praktik itu lewat jalur resmi agar ditindaklanjuti"
     ],
     k: "E",
+    expOpts: {
+      A: "Baik (skor 4): Menolak tawaran itu dengan tegas dan menjelaskan aturan pengadaan, tetapi tidak menindaklanjuti hasilnya setelah… — menjaga komunikasi yang jujur dan transparan sehingga semua pihak memahami situasi dan tahu apa yang akan terjadi. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      B: "Paling tidak tepat (skor 1): Menerima komisi itu karena vendor lain juga melakukannya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan integritas, tanggung jawab, dan profesionalisme.",
+      C: "Kurang tepat (skor 2): Membiarkannya karena rekan Anda sudah menerima tawaran serupa — menerima pemberian dari warga, yang termasuk gratifikasi dan melanggar integritas sebagai pelayan publik, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      D: "Cukup (skor 3): Menolak tawaran itu tanpa melapor ke mana pun — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan, tetapi belum selengkap opsi terbaik karena tidak disertai penjelasan kepada pihak yang terdampak, sehingga hanya mendapat skor tengah.",
+      E: "Paling tepat (skor 5): Menolak tawaran itu dengan tegas, menjelaskan aturan pengadaan, dan melaporkan tawaran serta praktik itu lewat… menunjukkan integritas, tanggung jawab, dan profesionalisme, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -7825,6 +10100,13 @@
       "Bergabung dengan kelompok itu karena janji bantuan karier"
     ],
     k: "B",
+    expOpts: {
+      A: "Baik (skor 4): Menolak ajakan itu dan mengingatkan pegawai baru itu dengan santun, tanpa memastikan pihak lain benar-benar… — mengingatkan pihak yang keliru terlebih dahulu dengan cara yang baik sebelum menempuh langkah formal. Namun, kurang optimal dibanding opsi terbaik karena tidak ada pelaporan lewat jalur resmi.",
+      B: "Paling tepat (skor 5): Menolak ajakan itu, mengingatkan pegawai baru itu dengan santun, dan melaporkan kelompok itu kepada atasan atau… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      C: "Cukup (skor 3): Menolak dengan alasan sedang sibuk tanpa penjelasan — Meminta pihak lain bersabar tanpa penjelasan apa pun sehingga mereka tidak tahu apa yang sedang terjadi; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Kurang tepat (skor 2): Menghadiri kajian itu sekali untuk mengetahui isinya lalu diam — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tidak tepat (skor 1): Bergabung dengan kelompok itu karena janji bantuan karier — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan."
+    },
     scores: {
       A: 4,
       B: 5,
@@ -7849,6 +10131,13 @@
       "Membiarkannya karena bukan urusan Anda"
     ],
     k: "C",
+    expOpts: {
+      A: "Kurang tepat (skor 2): Menjauhi lingkungan itu agar tidak terseret — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      B: "Paling tidak tepat (skor 1): Ikut serta dalam sweeping itu karena takut diancam — ikut pada ajakan yang bertentangan dengan Pancasila hanya karena takut dikucilkan. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Paling tepat (skor 5): Tidak ikut rencana itu, menenangkan warga sekitar, melindungi kelompok yang terancam sebisa mungkin, dan segera… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Baik (skor 4): Tidak ikut rencana itu dan segera melaporkan kepada aparat yang berwenang, tetapi mengerjakannya sendiri tanpa… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bekerja sendiri tanpa koordinasi sehingga tugas tim tidak sinkron sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada upaya menenangkan suasana terlebih dahulu.",
+      E: "Cukup (skor 3): Membiarkannya karena bukan urusan Anda — Membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik."
+    },
     scores: {
       A: 2,
       B: 1,
@@ -7873,6 +10162,13 @@
       "Menghormati pendapatnya sebagai bagian dari kebebasan berpendapat, tetap melayaninya secara profesional, dan tidak mencampur urusan pandangan pribadi dengan tugas pelayanan"
     ],
     k: "E",
+    expOpts: {
+      A: "Baik (skor 4): Menghormati pendapatnya dan tetap melayaninya seperti biasa, tanpa memeriksa kembali hasilnya sebelum langkah itu… — memeriksa hasilnya sehingga pekerjaan yang diserahkan akurat dan dapat dipertanggungjawabkan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      B: "Paling tidak tepat (skor 1): Melaporkan warga itu karena pendapatnya dianggap berbahaya — menghindari penyelesaian masalah dan dapat merugikan pihak lain. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      C: "Cukup (skor 3): Menghindari warga itu karena pendapatnya kontroversial — Menghindari tanggung jawab dan melemparkan masalah kepada orang lain; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Kurang tepat (skor 2): Mendebat warga itu agar menerima sistem yang ada — hanya menangani sebagian kecil masalah tanpa menyentuh akar persoalannya, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Paling tepat (skor 5): Menghormati pendapatnya sebagai bagian dari kebebasan berpendapat, tetap melayaninya secara profesional, dan tidak… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menunjukkan sikap menghargai perbedaan dan menjaga hubungan baik dengan semua pihak."
+    },
     scores: {
       A: 4,
       B: 1,
@@ -7897,6 +10193,13 @@
       "Membiarkan selebaran itu tetap tersebar"
     ],
     k: "D",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Ikut menyebarkan selebaran itu ke pegawai lain — menyebarkan informasi yang belum terverifikasi sehingga menimbulkan keresahan yang tidak perlu. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Baik (skor 4): Tidak menyebarkan selebaran itu dan melaporkannya kepada atasan, tetapi tanpa mendokumentasikan kesepakatan itu — menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan. Namun, dampaknya masih terbatas karena belum menyelesaikan masalah secara tuntas.",
+      C: "Cukup (skor 3): Membuang selebaran itu diam-diam tanpa melapor — Melanggar keadilan dan aturan yang berlaku sama bagi semua orang; karena itu skornya hanya di tengah: ada upaya merespons, tetapi caranya belum tepat dan masalah tidak terselesaikan dengan baik.",
+      D: "Paling tepat (skor 5): Tidak menyebarkan selebaran itu, mengumpulkan bukti dengan hati-hati, dan melaporkan temuan itu kepada atasan dan… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      E: "Kurang tepat (skor 2): Membiarkan selebaran itu tetap tersebar — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas."
+    },
     scores: {
       A: 1,
       B: 4,
@@ -7921,6 +10224,13 @@
       "Menghadiri pelatihan itu sekali agar tidak dikucilkan lalu diam"
     ],
     k: "C",
+    expOpts: {
+      A: "Paling tidak tepat (skor 1): Mengikuti pelatihan itu karena takut dikucilkan — ikut pada ajakan yang bertentangan dengan Pancasila hanya karena takut dikucilkan. Sikap ini bertentangan dengan komitmen pada Pancasila, toleransi, dan menjaga persatuan.",
+      B: "Baik (skor 4): Menolak ajakan itu dengan tegas namun santun, tanpa memberi tahu pihak yang terdampak tentang perubahan yang sudah… — langkah ini masih dinilai baik karena merespons situasi tanpa memperburuk keadaan secara langsung, tetapi bertindak tanpa memberi tahu pihak terkait sehingga menimbulkan kebingungan sehingga kurang optimal dibanding opsi terbaik. Selain itu, tidak ada pelaporan lewat jalur resmi.",
+      C: "Paling tepat (skor 5): Menolak ajakan itu dengan tegas namun santun, menjaga diri tetap tenang, dan segera melaporkan ancaman itu lewat… menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan, karena menindaklanjuti lewat jalur resmi sehingga masalah ditangani sesuai prosedur, bukan diselesaikan sendiri secara sembarangan.",
+      D: "Kurang tepat (skor 2): Membiarkannya tanpa menolak dan tanpa melapor — membiarkan masalah berjalan tanpa penyelesaian, padahal itu tanggung jawab Anda, sehingga masalah cenderung berlarut tanpa penyelesaian yang jelas.",
+      E: "Cukup (skor 3): Menghadiri pelatihan itu sekali agar tidak dikucilkan lalu diam — tidak merugikan siapa pun, tetapi juga tidak menyelesaikan inti masalah. Sikap ini netral: tidak merugikan, tetapi belum menunjukkan komitmen pada Pancasila, toleransi, dan menjaga persatuan secara nyata."
+    },
     scores: {
       A: 1,
       B: 4,

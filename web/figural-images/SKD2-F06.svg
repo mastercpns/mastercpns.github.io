@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<rect x="0" y="0" width="720" height="480" fill="#ffffff"/>
+<circle cx="140" cy="140" r="48" fill="white" stroke="#16324f" stroke-width="3"/><polygon points="140,112 150,122 144.5,122 144.5,148 135.5,148 135.5,122 130,122" fill="#16324f" stroke="#16324f" stroke-width="2" stroke-linejoin="round"/><circle cx="140" cy="168" r="5" fill="#1b2a5e"/>
+<text x="265" y="168" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">:</text>
+<circle cx="390" cy="140" r="48" fill="white" stroke="#16324f" stroke-width="3"/><polygon points="390,148 380,138 385.5,138 385.5,112 394.5,112 394.5,138 400,138" fill="#16324f" stroke="#16324f" stroke-width="2" stroke-linejoin="round"/><circle cx="381" cy="168" r="5" fill="#1b2a5e"/><circle cx="399" cy="168" r="5" fill="#1b2a5e"/>
+<text x="560" y="272" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">::</text>
+<circle cx="140" cy="360" r="48" fill="white" stroke="#16324f" stroke-width="3"/><polygon points="158,350 148,360 148,354.5 122,354.5 122,345.5 148,345.5 148,340" fill="#16324f" stroke="#16324f" stroke-width="2" stroke-linejoin="round"/><circle cx="122" cy="388" r="5" fill="#1b2a5e"/><circle cx="140" cy="388" r="5" fill="#1b2a5e"/><circle cx="158" cy="388" r="5" fill="#1b2a5e"/>
+<text x="265" y="388" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">:</text>
+<rect x="328" y="298" width="124" height="124" fill="none" stroke="#16324f" stroke-width="3" stroke-dasharray="8 6" rx="6"/><text x="390" y="388" font-family="Arial, sans-serif" font-size="84" font-weight="bold" fill="#16324f" text-anchor="middle">?</text>
+</svg>

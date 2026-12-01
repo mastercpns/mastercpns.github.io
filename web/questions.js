@@ -32,6 +32,13 @@
       "Semua tenaga kesehatan adalah dokter"
     ],
     k: "D",
+    expOpts: {
+      A: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      B: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini.",
+      C: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut.",
+      D: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis kedua hanya berlaku untuk sebagian kelompok kedua, dan tidak diketahui apakah bagian itu mencakup kelompok pertama.",
+      E: "Opsi ini membalik premis: premis menyatakan semua dokter adalah tenaga kesehatan, bukan sebaliknya."
+    },
     image: null,
     boss: null
   },
@@ -49,6 +56,13 @@
       "Tidak dapat disimpulkan apa-apa tentang Budi"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Budi disiplin” tidak mengikuti premis: premis tidak menyatakan budi disiplin; kesimpulan yang mengikuti premis adalah “Budi tidak disiplin”.",
+      B: "Premisnya \"jika seorang pegawai disiplin, maka ia mendapat tunjangan penuh\", tetapi akibatnya (\"ia mendapat tunjangan penuh\") tidak terjadi, sehingga syaratnya (\"seorang pegawai disiplin\") pasti tidak terpenuhi (modus tollens).",
+      C: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Budi tidak disiplin\".",
+      D: "Opsi “Budi mendapat tunjangan penuh” bertentangan dengan premis: premis menyatakan “Budi tidak mendapat tunjangan penuh”; kesimpulan yang mengikuti premis adalah “Budi tidak disiplin”.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Budi tidak disiplin\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -66,6 +80,13 @@
       "Semua pendidik adalah guru"
     ],
     k: "D",
+    expOpts: {
+      A: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      B: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini.",
+      C: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut.",
+      D: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis kedua hanya berlaku untuk sebagian kelompok kedua, dan tidak diketahui apakah bagian itu mencakup kelompok pertama.",
+      E: "Opsi ini membalik premis: premis menyatakan semua guru adalah pendidik, bukan sebaliknya."
+    },
     image: null,
     boss: null
   },
@@ -83,6 +104,13 @@
       "Tanaman hanya bisa tumbuh di kebun"
     ],
     k: "B",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua tanaman pasti tumbuh subur” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyiram tanaman setiap hari membuat tanaman tumbuh subur”.",
+      B: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      C: "Kata “pasti” pada opsi “Tanaman yang tidak disiram pasti mati” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyiram tanaman setiap hari membuat tanaman tumbuh subur”.",
+      D: "Opsi ini hanya mengulang sebagian fakta atau membahas hal di luar pola umum yang ditunjukkan seluruh fakta pada soal, bukan generalisasi yang tepat.",
+      E: "Kata “hanya” pada opsi “Tanaman hanya bisa tumbuh di kebun” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyiram tanaman setiap hari membuat tanaman tumbuh subur”."
+    },
     image: null,
     boss: null
   },
@@ -100,6 +128,13 @@
       "Tahun depan harga bahan pokok pasti naik"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Kenaikan harga BBM cenderung diikuti kenaikan harga bahan pokok\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “semua” pada opsi “Semua kenaikan harga bahan pokok disebabkan oleh BBM” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga BBM cenderung diikuti kenaikan harga bahan pokok”.",
+      C: "Kata “tidak pernah” pada opsi “Harga bahan pokok tidak pernah turun” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga BBM cenderung diikuti kenaikan harga bahan pokok”.",
+      D: "Kata “satu-satunya” pada opsi “Harga BBM adalah satu-satunya penyebab inflasi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga BBM cenderung diikuti kenaikan harga bahan pokok”.",
+      E: "Kata “pasti” pada opsi “Tahun depan harga bahan pokok pasti naik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga BBM cenderung diikuti kenaikan harga bahan pokok”."
+    },
     image: null,
     boss: null
   },
@@ -117,6 +152,13 @@
       "Dedi – Eni – Cici – Budi – Andi"
     ],
     k: "D",
+    expOpts: {
+      A: "Pada urutan “Andi – Budi – Dedi – Eni – Cici”, Cici berada di ujung (posisi 5 dari 5), sehingga melanggar syarat “Cici tidak duduk di ujung”. Urutan yang memenuhi semua syarat adalah “Budi – Andi – Cici – Dedi – Eni”.",
+      B: "Pada urutan “Cici – Andi – Budi – Dedi – Eni”, Cici berada di ujung (posisi 1 dari 5), sehingga melanggar syarat “Cici tidak duduk di ujung”. Urutan yang memenuhi semua syarat adalah “Budi – Andi – Cici – Dedi – Eni”.",
+      C: "Pada urutan “Eni – Dedi – Budi – Andi – Cici”, Cici berada di ujung (posisi 5 dari 5), sehingga melanggar syarat “Cici tidak duduk di ujung”. Urutan yang memenuhi semua syarat adalah “Budi – Andi – Cici – Dedi – Eni”.",
+      D: "Urutan ini memenuhi semua syarat pada soal: Andi duduk di sebelah Budi; Cici tidak duduk di ujung; Dedi duduk di antara Budi dan Eni.",
+      E: "Melanggar syarat \"Dedi duduk di antara Budi dan Eni\" — urutan ini tidak memenuhi syarat tersebut."
+    },
     image: null,
     boss: null
   },
@@ -134,6 +176,13 @@
       "Rina – Udin – Tono – Wati – Sinta"
     ],
     k: "A",
+    expOpts: {
+      A: "Berdasarkan syarat-syarat pada soal, Udin – Tono – Rina – Sinta – Wati adalah jawaban yang memenuhi seluruh ketentuan.",
+      B: "\"Rina – Sinta – Udin – Tono – Wati\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Udin – Tono – Rina – Sinta – Wati.",
+      C: "Pada urutan “Tono – Udin – Rina – Sinta – Wati”, Tono tidak piket tepat setelah Udin (posisinya 1, sedangkan Udin di posisi 2), sehingga melanggar syarat “Tono piket tepat setelah Udin”. Urutan yang memenuhi semua syarat adalah “Udin – Tono – Rina – Sinta – Wati”.",
+      D: "Pada urutan “Udin – Rina – Tono – Sinta – Wati”, Tono tidak piket tepat setelah Udin (posisinya 3, sedangkan Udin di posisi 1), sehingga melanggar syarat “Tono piket tepat setelah Udin”. Urutan yang memenuhi semua syarat adalah “Udin – Tono – Rina – Sinta – Wati”.",
+      E: "\"Rina – Udin – Tono – Wati – Sinta\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Udin – Tono – Rina – Sinta – Wati."
+    },
     image: null,
     boss: null
   },
@@ -151,6 +200,13 @@
       "8106"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 4053; 1 lebih kecil 4052 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 4053; 2026 lebih kecil 2027 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 4053; 2027 lebih kecil 2026 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 4053.",
+      E: "Hasil yang benar adalah 4053; 8106 lebih besar 4053 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -168,6 +224,13 @@
       "24"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 21; 18 lebih kecil 3 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 21; 19 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 21; 20 lebih kecil 1 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 21.",
+      E: "Hasil yang benar adalah 21; 24 lebih besar 3 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -185,6 +248,13 @@
       "Rp220.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 200000; 180000 lebih kecil 20000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 200000; 190000 lebih kecil 10000 dari hasil yang benar.",
+      C: "Harga setelah diskon 20% adalah Rp250.000 − Rp50.000 = Rp200.000.",
+      D: "Hasil yang benar adalah 200000; 210000 lebih besar 10000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 200000; 220000 lebih besar 20000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -202,6 +272,13 @@
       "12"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 10, bukan 7 — nilai 7 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 10, bukan 8 — nilai 8 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 10, bukan 9 — nilai 9 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya dua larik selang-seling: suku ganjil bertambah 2 (2, 4, 6, 8), suku genap bertambah 1 (5, 6, 7, 8), sehingga lanjutan deretnya adalah 10.",
+      E: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 10, bukan 12 — nilai 12 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -219,6 +296,13 @@
       "26"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola selisihnya bertambah 1 setiap langkah memberi 24, bukan 22 — nilai 22 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 1 setiap langkah memberi 24, bukan 23 — nilai 23 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya selisihnya bertambah 1 setiap langkah (selisih: 1, 2, 3, 4, 5), sehingga lanjutan deretnya adalah 24.",
+      D: "Pola selisihnya bertambah 1 setiap langkah memberi 24, bukan 25 — nilai 25 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisihnya bertambah 1 setiap langkah memberi 24, bukan 26 — nilai 26 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -236,6 +320,13 @@
       "131"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola tiap suku dikali 2 lalu ditambah 1 memberi 127, bukan 125 — nilai 125 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola tiap suku dikali 2 lalu ditambah 1 memberi 127, bukan 126 — nilai 126 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya tiap suku dikali 2 lalu ditambah 1, sehingga lanjutan deretnya adalah 127.",
+      D: "Pola tiap suku dikali 2 lalu ditambah 1 memberi 127, bukan 129 — nilai 129 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola tiap suku dikali 2 lalu ditambah 1 memberi 127, bukan 131 — nilai 131 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -253,6 +344,13 @@
       "48"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola selisihnya bertambah 2 setiap langkah memberi 42, bukan 36 — nilai 36 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 2 setiap langkah memberi 42, bukan 40 — nilai 40 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya selisihnya bertambah 2 setiap langkah (selisih: 4, 6, 8, 10), sehingga lanjutan deretnya adalah 42.",
+      D: "Pola selisihnya bertambah 2 setiap langkah memberi 42, bukan 44 — nilai 44 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisihnya bertambah 2 setiap langkah memberi 42, bukan 48 — nilai 48 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -270,6 +368,13 @@
       "303"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 273, bukan 243 — nilai 243 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 273, bukan 261 — nilai 261 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya selisih tingkat keduanya berlipat 2 setiap langkah (selisih: 4, 6, 10, 18, 34), sehingga lanjutan deretnya adalah 273.",
+      D: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 273, bukan 285 — nilai 285 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 273, bukan 303 — nilai 303 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -287,6 +392,13 @@
       "Semuanya sama besar"
     ],
     k: "E",
+    expOpts: {
+      A: "“3/5 dari 100” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      B: "“2/3 dari 90” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      C: "“5/8 dari 96” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      D: "“4/7 dari 105” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      E: "Semua nilai sama besar (60): 3/5 dari 100 = 60; 2/3 dari 90 = 60; 5/8 dari 96 = 60; 4/7 dari 105 = 60."
+    },
     image: null,
     boss: null
   },
@@ -304,6 +416,13 @@
       "10"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 8; 6 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 8; 7 lebih kecil 1 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah 8.",
+      D: "Hasil yang benar adalah 8; 9 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 8; 10 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -321,6 +440,13 @@
       "84"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 48; 36 lebih kecil 12 dari hasil yang benar.",
+      B: "Baju anak-anak = 3/5 × 120 = 72; baju dewasa = 120 − 72 = 48.",
+      C: "Hasil yang benar adalah 48; 60 lebih besar 12 dari hasil yang benar.",
+      D: "72 — ini jumlah baju anak-anak, bukan baju dewasa.",
+      E: "Hasil yang benar adalah 48; 84 lebih besar 36 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -338,6 +464,13 @@
       "Rp320.000"
     ],
     k: "C",
+    expOpts: {
+      A: "160000 — ini jumlah tabungan yang dipakai, bukan sisanya.",
+      B: "Hasil yang benar adalah 240000; 200000 lebih kecil 40000 dari hasil yang benar.",
+      C: "Total tabungan = Rp50.000 × 8 = Rp400.000; dipakai 2/5 × Rp400.000 = Rp160.000; sisa = Rp400.000 − Rp160.000 = Rp240.000.",
+      D: "Hasil yang benar adalah 240000; 280000 lebih besar 40000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 240000; 320000 lebih besar 80000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -355,6 +488,13 @@
       "420 km"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 400; 320 lebih kecil 80 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 400; 360 lebih kecil 40 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 400; 380 lebih kecil 20 dari hasil yang benar.",
+      D: "Kecepatan = 240 km : 3 jam = 80 km/jam; jarak dalam 5 jam = 80 × 5 = 400 km.",
+      E: "Hasil yang benar adalah 400; 420 lebih besar 20 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -372,6 +512,13 @@
       "Segitiga tanpa titik di dalamnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah titik bertambah 1 setiap gambar (1, 2, 3), maka gambar berikutnya berisi 4 titik — yaitu Segitiga dengan 4 titik di dalamnya.",
+      B: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi empat.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 5.",
+      D: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Lingkaran.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 4; opsi \"Segitiga tanpa titik di dalamnya\" tidak memiliki titik yang sesuai."
+    },
     image: "figural-images/LAMA-24.svg",
     boss: null
   },
@@ -389,6 +536,13 @@
       "Panah menghadap diagonal"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan.",
+      C: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      D: "Pola gambarnya: panah berputar 90 derajat searah jarum jam setiap langkah (0°, 90°, 180°), maka gambar berikutnya: panah menunjuk ke kiri — yaitu Panah menghadap ke kiri.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan diagonal."
+    },
     image: "figural-images/LAMA-25.svg",
     boss: null
   },
@@ -406,6 +560,13 @@
       "8 sisi"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah sisinya: pola gambar memberi 5, bukan 4.",
+      B: "Hubungan pada gambar: pasangan pertama: bangun 3 sisi berpasangan dengan angka 3, jadi pasangan kedua: bangun 5 sisi berpasangan dengan angka 5.",
+      C: "Salah pada jumlah sisinya: pola gambar memberi 5, bukan 6.",
+      D: "Salah pada jumlah sisinya: pola gambar memberi 5, bukan 3.",
+      E: "Salah pada jumlah sisinya: pola gambar memberi 5, bukan 8."
+    },
     image: "figural-images/LAMA-26.svg",
     boss: null
   },
@@ -423,6 +584,13 @@
       "Tetap segi empat"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segitiga.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: Segi lima.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi enam.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Lingkaran.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan segi empat."
+    },
     image: "figural-images/LAMA-27.svg",
     boss: null
   },
@@ -440,6 +608,13 @@
       "6 lingkaran"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 1.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 3.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 4.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 5 lingkaran.",
+      E: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 6."
+    },
     image: "figural-images/LAMA-30.svg",
     boss: null
   },
@@ -457,6 +632,13 @@
       "Tidak dapat disimpulkan apakah apel mengandung vitamin"
     ],
     k: "A",
+    expOpts: {
+      A: "Semua apel adalah buah, dan semua buah juga termasuk kelompok berikutnya dalam premis, sehingga rantai \"semua\" ini berlaku penuh sampai ke kesimpulan.",
+      B: "Terlalu lemah: premis sebenarnya menjamin semua, bukan hanya sebagian, sehingga opsi ini bukan kesimpulan yang paling tepat.",
+      C: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      D: "Opsi ini membalik premis: premis menyatakan semua apel adalah buah, bukan sebaliknya.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Semua apel mengandung vitamin\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -474,6 +656,13 @@
       "Tidak dapat disimpulkan apakah mawar termasuk tumbuhan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Semua mawar adalah tumbuhan\".",
+      B: "Terlalu lemah: premis sebenarnya menjamin semua, bukan hanya sebagian, sehingga opsi ini bukan kesimpulan yang paling tepat.",
+      C: "Semua mawar adalah bunga, dan semua bunga juga termasuk kelompok berikutnya dalam premis, sehingga rantai \"semua\" ini berlaku penuh sampai ke kesimpulan.",
+      D: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Semua mawar adalah tumbuhan\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -491,6 +680,13 @@
       "Tidak dapat disimpulkan apakah kucing berdarah panas"
     ],
     k: "D",
+    expOpts: {
+      A: "Opsi ini membalik premis: premis menyatakan semua kucing adalah mamalia, bukan sebaliknya.",
+      B: "Terlalu lemah: premis sebenarnya menjamin semua, bukan hanya sebagian, sehingga opsi ini bukan kesimpulan yang paling tepat.",
+      C: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      D: "Semua kucing adalah mamalia, dan semua mamalia juga termasuk kelompok berikutnya dalam premis, sehingga rantai \"semua\" ini berlaku penuh sampai ke kesimpulan.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Semua kucing berdarah panas\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -508,6 +704,13 @@
       "Sebagian atlet berlatih di stadion"
     ],
     k: "B",
+    expOpts: {
+      A: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      B: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis kedua hanya berlaku untuk sebagian kelompok kedua, dan tidak diketahui apakah bagian itu mencakup kelompok pertama.",
+      C: "Opsi ini membalik premis: premis menyatakan semua atlet adalah olahragawan, bukan sebaliknya.",
+      D: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut.",
+      E: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini."
+    },
     image: null,
     boss: null
   },
@@ -525,6 +728,13 @@
       "Sebagian siswa mengikuti rapat bulanan"
     ],
     k: "E",
+    expOpts: {
+      A: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Sebagian siswa mengikuti rapat bulanan\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      B: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      C: "Opsi “Semua anggota OSIS adalah siswa” tidak mengikuti premis: premis tidak menyatakan anggota OSIS adalah siswa; kesimpulan yang mengikuti premis adalah “Sebagian siswa mengikuti rapat bulanan”.",
+      D: "Opsi “Semua siswa mengikuti rapat bulanan” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian siswa mengikuti rapat bulanan”.",
+      E: "Sebagian kelompok pertama termasuk kelompok kedua, dan semua anggota kelompok kedua memiliki sifat dalam premis, sehingga sebagian kelompok pertama itu pasti memiliki sifat tersebut."
+    },
     image: null,
     boss: null
   },
@@ -542,6 +752,13 @@
       "Tidak ada buku di rak itu yang membahas masa lalu"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Sebagian buku di rak itu membahas masa lalu\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      B: "Opsi “Semua buku di rak itu membahas masa lalu” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian buku di rak itu membahas masa lalu”.",
+      C: "Opsi “Semua buku sejarah ada di rak itu” tidak mengikuti premis: premis tidak menyatakan buku sejarah ada di rak itu; kesimpulan yang mengikuti premis adalah “Sebagian buku di rak itu membahas masa lalu”.",
+      D: "Sebagian kelompok pertama termasuk kelompok kedua, dan semua anggota kelompok kedua memiliki sifat dalam premis, sehingga sebagian kelompok pertama itu pasti memiliki sifat tersebut.",
+      E: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya."
+    },
     image: null,
     boss: null
   },
@@ -559,6 +776,13 @@
       "Semua anggota klub seni hobi menggambar"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Semua siswa mengikuti klub seni” tidak mengikuti premis: premis tidak menyatakan siswa mengikuti klub seni; kesimpulan yang mengikuti premis adalah “Ada siswa yang mengikuti klub seni”.",
+      B: "Premis pertama menyatakan ada anggota kelompok pertama dengan sifat itu, dan premis kedua menyatakan semua yang bersifat itu memiliki sifat lanjutannya, sehingga ada anggota yang memiliki sifat lanjutan itu — persis seperti opsi ini.",
+      C: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Ada siswa yang mengikuti klub seni\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi “Semua anggota klub seni hobi menggambar” tidak mengikuti premis: premis tidak menyatakan anggota klub seni hobi menggambar; kesimpulan yang mengikuti premis adalah “Ada siswa yang mengikuti klub seni”."
+    },
     image: null,
     boss: null
   },
@@ -576,6 +800,13 @@
       "Semua siswa suka matematika dan bahasa Inggris"
     ],
     k: "C",
+    expOpts: {
+      A: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini.",
+      B: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut.",
+      C: "Tidak ada kesimpulan pasti yang dapat ditarik karena dua premis \"sebagian\" tidak menjamin kedua kelompok itu beririsan.",
+      D: "Opsi “Semua siswa yang suka matematika juga suka bahasa Inggris” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah ada siswa yang suka matematika sekaligus bahasa Inggris”.",
+      E: "Opsi “Semua siswa suka matematika dan bahasa Inggris” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah ada siswa yang suka matematika sekaligus bahasa Inggris”."
+    },
     image: null,
     boss: null
   },
@@ -593,6 +824,13 @@
       "Tidak ada pegawai bagian keuangan yang mendapat tunjangan kinerja"
     ],
     k: "D",
+    expOpts: {
+      A: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini.",
+      B: "Opsi “Semua pegawai mendapat tunjangan kinerja” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah ada pegawai bagian keuangan yang mendapat tunjangan kinerja”.",
+      C: "Opsi “Semua pegawai bagian keuangan mendapat tunjangan kinerja” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah ada pegawai bagian keuangan yang mendapat tunjangan kinerja”.",
+      D: "Tidak ada kesimpulan pasti yang dapat ditarik karena dua premis \"sebagian\" tidak menjamin kedua kelompok itu beririsan.",
+      E: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut."
+    },
     image: null,
     boss: null
   },
@@ -610,6 +848,13 @@
       "Tidak dapat disimpulkan apakah ada buku tebal di rak itu yang berwarna merah"
     ],
     k: "E",
+    expOpts: {
+      A: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini.",
+      B: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut.",
+      C: "Opsi “Semua buku di rak itu tebal dan berwarna merah” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah ada buku tebal di rak itu yang berwarna merah”.",
+      D: "Opsi “Semua buku tebal di rak itu berwarna merah” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah ada buku tebal di rak itu yang berwarna merah”.",
+      E: "Tidak ada kesimpulan pasti yang dapat ditarik karena dua premis \"sebagian\" tidak menjamin kedua kelompok itu beririsan."
+    },
     image: null,
     boss: null
   },
@@ -627,6 +872,13 @@
       "Rudi tidak membawa payung"
     ],
     k: "E",
+    expOpts: {
+      A: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Rudi tidak membawa payung\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      B: "Opsi “Sebagian siswa membawa payung” tidak mengikuti premis: premis tidak menyatakan siswa membawa payung; kesimpulan yang mengikuti premis adalah “Rudi tidak membawa payung”.",
+      C: "Opsi “Semua siswa membawa payung” tidak mengikuti premis: premis tidak menyatakan siswa membawa payung; kesimpulan yang mengikuti premis adalah “Rudi tidak membawa payung”.",
+      D: "Opsi “Rudi membawa payung” tidak mengikuti premis: premis tidak menyatakan rudi membawa payung; kesimpulan yang mengikuti premis adalah “Rudi tidak membawa payung”.",
+      E: "Premis menyatakan tidak ada anggota kelompok itu yang memiliki sifat tersebut, dan Rudi adalah anggota kelompok itu, sehingga Rudi pasti tidak memilikinya."
+    },
     image: null,
     boss: null
   },
@@ -644,6 +896,13 @@
       "Semua tumbuhan adalah kaktus"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Kaktus membutuhkan air untuk hidup\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      B: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Kaktus membutuhkan air untuk hidup\".",
+      C: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      D: "Premis menyatakan tidak ada anggota kelompok itu yang memiliki sifat tersebut, dan Kaktus adalah anggota kelompok itu, sehingga Kaktus pasti tidak memilikinya.",
+      E: "Opsi ini menyimpulkan \"semua\", padahal premis hanya membahas kasus tertentu dalam soal, bukan seluruh kelompok."
+    },
     image: null,
     boss: null
   },
@@ -661,6 +920,13 @@
       "Semua tumbuhan adalah lumut"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Semua lumut dapat hidup tanpa cahaya matahari” tidak mengikuti premis: premis tidak menyatakan lumut dapat hidup tanpa cahaya matahari; kesimpulan yang mengikuti premis adalah “Tidak ada lumut yang dapat hidup tanpa cahaya matahari”.",
+      B: "Opsi “Sebagian lumut dapat hidup tanpa cahaya matahari” tidak mengikuti premis: premis tidak menyatakan lumut dapat hidup tanpa cahaya matahari; kesimpulan yang mengikuti premis adalah “Tidak ada lumut yang dapat hidup tanpa cahaya matahari”.",
+      C: "Premis \"tidak ada\" berlaku untuk seluruh anggota kelompok itu, sehingga kesimpulan peniadaan ini mengikuti premis secara langsung.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Tidak ada lumut yang dapat hidup tanpa cahaya matahari\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi ini membalik premis: premis menyatakan semua lumut adalah tumbuhan, bukan sebaliknya."
+    },
     image: null,
     boss: null
   },
@@ -678,6 +944,13 @@
       "Sinta lulus ujian"
     ],
     k: "E",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Sinta lulus ujian\".",
+      B: "Opsi “Sinta tidak belajar” bertentangan dengan premis: premis menyatakan “Sinta belajar dengan giat”; kesimpulan yang mengikuti premis adalah “Sinta lulus ujian”.",
+      C: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Sinta lulus ujian\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      D: "Opsi “Sinta tidak lulus ujian” tidak mengikuti premis: premis tidak menyatakan sinta tidak lulus ujian; kesimpulan yang mengikuti premis adalah “Sinta lulus ujian”.",
+      E: "Premisnya berbentuk \"jika Sinta belajar dengan giat, maka ia lulus ujian\" dan syarat \"Sinta belajar dengan giat\" terpenuhi, sehingga akibatnya \"ia lulus ujian\" pasti terjadi (modus ponens)."
+    },
     image: null,
     boss: null
   },
@@ -695,6 +968,13 @@
       "Mesin mobil itu tidak dipanaskan"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Mobil itu mudah menyala\".",
+      B: "Premis tidak memberi informasi tentang \"sulit\"; kesimpulan yang pasti dari premis adalah \"Mobil itu mudah menyala\".",
+      C: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Mobil itu mudah menyala\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      D: "Premisnya berbentuk \"jika mesin dipanaskan terlebih dahulu, maka mobil mudah menyala\" dan syarat \"mesin dipanaskan terlebih dahulu\" terpenuhi, sehingga akibatnya \"mobil mudah menyala\" pasti terjadi (modus ponens).",
+      E: "Bertentangan dengan modus ponens: syarat premis terpenuhi, sehingga akibatnya harus terjadi, bukan sebaliknya."
+    },
     image: null,
     boss: null
   },
@@ -712,6 +992,13 @@
       "Tidak dapat disimpulkan apa-apa tentang Dina"
     ],
     k: "B",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Dina tidak tersesat\".",
+      B: "Premisnya berbentuk \"jika Dina membaca peta dengan benar, maka ia tidak tersesat\" dan syarat \"Dina membaca peta dengan benar\" terpenuhi, sehingga akibatnya \"ia tidak tersesat\" pasti terjadi (modus ponens).",
+      C: "Opsi “Dina tidak membaca peta” bertentangan dengan premis: premis menyatakan “Dina membaca peta dengan benar”; kesimpulan yang mengikuti premis adalah “Dina tidak tersesat”.",
+      D: "Opsi “Semua yang membaca peta pasti tidak tersesat” tidak mengikuti premis: premis tidak menyatakan yang membaca peta pasti tidak tersesat; kesimpulan yang mengikuti premis adalah “Dina tidak tersesat”.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Dina tidak tersesat\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -729,6 +1016,13 @@
       "Tidak hujan deras"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “Semua pertandingan ditunda saat hujan” tidak mengikuti premis: premis tidak menyatakan pertandingan ditunda saat hujan; kesimpulan yang mengikuti premis adalah “Tidak hujan deras”.",
+      B: "Opsi “Hujan deras” bertentangan dengan modus tollens: “Hujan deras” hanya syarat dalam premis (“Jika …, maka …”), sedangkan fakta pada soal menunjukkan akibatnya tidak terjadi — jadi syaratnya justru tidak terpenuhi; yang mengikuti premis adalah “Tidak hujan deras”.",
+      C: "Premis tidak memberi informasi tentang \"tetap\"; kesimpulan yang pasti dari premis adalah \"Tidak hujan deras\".",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Tidak hujan deras\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Premisnya \"jika hujan deras, maka pertandingan sepak bola ditunda\", tetapi akibatnya (\"pertandingan sepak bola ditunda\") tidak terjadi, sehingga syaratnya (\"hujan deras\") pasti tidak terpenuhi (modus tollens)."
+    },
     image: null,
     boss: null
   },
@@ -746,6 +1040,13 @@
       "Tidak dapat disimpulkan apa-apa tentang Ani"
     ],
     k: "A",
+    expOpts: {
+      A: "Premisnya \"jika Ani menabung setiap bulan, maka ia dapat membeli sepeda\", tetapi akibatnya (\"ia dapat membeli sepeda\") tidak terjadi, sehingga syaratnya (\"Ani menabung setiap bulan\") pasti tidak terpenuhi (modus tollens).",
+      B: "Opsi “Ani dapat membeli sepeda” bertentangan dengan premis: premis menyatakan “Ani tidak dapat membeli sepeda”; kesimpulan yang mengikuti premis adalah “Ani tidak menabung setiap bulan”.",
+      C: "Opsi “Ani menabung setiap bulan” bertentangan dengan modus tollens: “Ani menabung setiap bulan” hanya syarat dalam premis (“Jika …, maka …”), sedangkan fakta pada soal menunjukkan akibatnya tidak terjadi — jadi syaratnya justru tidak terpenuhi; yang mengikuti premis adalah “Ani tidak menabung setiap bulan”.",
+      D: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Ani tidak menabung setiap bulan\".",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Ani tidak menabung setiap bulan\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -763,6 +1064,13 @@
       "Tidak dapat disimpulkan hubungan antara rajin belajar dan lulus ujian"
     ],
     k: "A",
+    expOpts: {
+      A: "Dua premis \"jika-maka\" dirangkai: \"Rina rajin belajar\" mengarah ke \"ia memahami pelajaran\" dan berlanjut ke akibat berikutnya, sehingga hubungan sebab-akibat dari awal sampai akhir berlaku (silogisme hipotetis).",
+      B: "Opsi ini membalik arah rantai sebab-akibat: premis merangkai dari sebab awal ke akibat akhir, bukan sebaliknya.",
+      C: "Opsi “Rina pasti lulus ujian” tidak mengikuti premis: premis tidak menyatakan rina pasti lulus ujian; kesimpulan yang mengikuti premis adalah “Jika Rina rajin belajar, maka ia lulus ujian”.",
+      D: "Opsi “Rina tidak rajin belajar” tidak mengikuti premis: premis tidak menyatakan rina tidak rajin belajar; kesimpulan yang mengikuti premis adalah “Jika Rina rajin belajar, maka ia lulus ujian”.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Jika Rina rajin belajar, maka ia lulus ujian\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -780,6 +1088,13 @@
       "Tidak dapat disimpulkan hubungan antara harga barang dan produksi"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi ini membalik arah rantai sebab-akibat: premis merangkai dari sebab awal ke akibat akhir, bukan sebaliknya.",
+      B: "Dua premis \"jika-maka\" dirangkai: \"harga barang turun\" mengarah ke \"permintaan naik\" dan berlanjut ke akibat berikutnya, sehingga hubungan sebab-akibat dari awal sampai akhir berlaku (silogisme hipotetis).",
+      C: "Opsi “Harga barang pasti turun” tidak mengikuti premis: premis tidak menyatakan harga barang pasti turun; kesimpulan yang mengikuti premis adalah “Jika harga barang turun, maka produksi ditambah”.",
+      D: "Opsi “Produksi pasti ditambah” tidak mengikuti premis: premis tidak menyatakan produksi pasti ditambah; kesimpulan yang mengikuti premis adalah “Jika harga barang turun, maka produksi ditambah”.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Jika harga barang turun, maka produksi ditambah\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: null
   },
@@ -797,6 +1112,13 @@
       "Semua yang lulus ujian pasti belajar dengan giat"
     ],
     k: "C",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Tidak dapat disimpulkan apakah Budi belajar dengan giat\".",
+      B: "Opsi “Budi pasti tidak lulus ujian” adalah jebakan “menegaskan akibat”: premis “Jika …, maka …” hanya berlaku satu arah — terjadinya akibat tidak berarti sebabnya pasti terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Budi belajar dengan giat”.",
+      C: "Tidak ada kesimpulan pasti yang dapat ditarik karena akibat yang terjadi tidak membuktikan sebabnya, karena akibat yang sama bisa disebabkan hal lain.",
+      D: "Opsi “Budi pasti belajar dengan giat” adalah jebakan “menegaskan akibat”: premis “Jika …, maka …” hanya berlaku satu arah — terjadinya akibat tidak berarti sebabnya pasti terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Budi belajar dengan giat”.",
+      E: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud."
+    },
     image: null,
     boss: null
   },
@@ -814,6 +1136,13 @@
       "Tidak dapat disimpulkan apakah hujan turun"
     ],
     k: "E",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Tidak dapat disimpulkan apakah hujan turun\".",
+      B: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      C: "Opsi “Pasti hujan turun” adalah jebakan “menegaskan akibat”: premis “Jika …, maka …” hanya berlaku satu arah — terjadinya akibat tidak berarti sebabnya pasti terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah hujan turun”.",
+      D: "Opsi “Jalan pasti tidak basah” adalah jebakan “menegaskan akibat”: premis “Jika …, maka …” hanya berlaku satu arah — terjadinya akibat tidak berarti sebabnya pasti terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah hujan turun”.",
+      E: "Tidak ada kesimpulan pasti yang dapat ditarik karena akibat yang terjadi tidak membuktikan sebabnya, karena akibat yang sama bisa disebabkan hal lain."
+    },
     image: null,
     boss: null
   },
@@ -831,6 +1160,13 @@
       "Semua yang tidak menabung pasti tidak dapat membeli buku"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Sari pasti dapat membeli buku” adalah jebakan “menyangkal sebab”: premis “Jika …, maka …” hanya berlaku satu arah — tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Sari dapat membeli buku”.",
+      B: "Opsi “Sari pasti menabung” adalah jebakan “menyangkal sebab”: premis “Jika …, maka …” hanya berlaku satu arah — tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Sari dapat membeli buku”.",
+      C: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis hanya berlaku satu arah: tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi.",
+      D: "Opsi “Sari pasti tidak dapat membeli buku” adalah jebakan “menyangkal sebab”: premis “Jika …, maka …” hanya berlaku satu arah — tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Sari dapat membeli buku”.",
+      E: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud."
+    },
     image: null,
     boss: null
   },
@@ -848,6 +1184,13 @@
       "Tidak dapat disimpulkan apakah Toni memenangkan lomba"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “Toni pasti tidak memenangkan lomba” adalah jebakan “menyangkal sebab”: premis “Jika …, maka …” hanya berlaku satu arah — tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Toni memenangkan lomba”.",
+      B: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      C: "Opsi “Toni pasti memenangkan lomba” adalah jebakan “menyangkal sebab”: premis “Jika …, maka …” hanya berlaku satu arah — tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Toni memenangkan lomba”.",
+      D: "Opsi “Toni pasti berlatih dengan keras” adalah jebakan “menyangkal sebab”: premis “Jika …, maka …” hanya berlaku satu arah — tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Toni memenangkan lomba”.",
+      E: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis hanya berlaku satu arah: tidak terjadinya sebab tidak berarti akibatnya pasti tidak terjadi."
+    },
     image: null,
     boss: null
   },
@@ -865,6 +1208,13 @@
       "Dina pergi ke perpustakaan dan laboratorium"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah: premis \"atau\" memastikan salah satu dari dua kemungkinan itu terjadi, jadi tidak mungkin tidak pergi ke mana-mana.",
+      B: "Premis memberi dua kemungkinan (\"atau\") dan salah satunya dinyatakan tidak terjadi, sehingga kemungkinan yang satunya lagi yang pasti terjadi.",
+      C: "Opsi “Dina pergi ke perpustakaan” bertentangan dengan premis: premis menyatakan “Dina tidak pergi ke perpustakaan”; kesimpulan yang mengikuti premis adalah “Dina pergi ke laboratorium”.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Dina pergi ke laboratorium\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi “Dina pergi ke perpustakaan dan laboratorium” tidak mengikuti premis: premis tidak menyatakan dina pergi ke perpustakaan dan laboratorium; kesimpulan yang mengikuti premis adalah “Dina pergi ke laboratorium”."
+    },
     image: null,
     boss: null
   },
@@ -882,6 +1232,13 @@
       "Eko naik bus dan kereta"
     ],
     k: "A",
+    expOpts: {
+      A: "Premis memberi dua kemungkinan (\"atau\") dan salah satunya dinyatakan tidak terjadi, sehingga kemungkinan yang satunya lagi yang pasti terjadi.",
+      B: "Opsi “Eko tidak pulang” tidak mengikuti premis: premis tidak menyatakan eko tidak pulang; kesimpulan yang mengikuti premis adalah “Eko naik kereta”.",
+      C: "Opsi “Eko naik bus” bertentangan dengan premis: premis menyatakan “Eko tidak naik bus”; kesimpulan yang mengikuti premis adalah “Eko naik kereta”.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Eko naik kereta\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi “Eko naik bus dan kereta” tidak mengikuti premis: premis tidak menyatakan eko naik bus dan kereta; kesimpulan yang mengikuti premis adalah “Eko naik kereta”."
+    },
     image: null,
     boss: null
   },
@@ -899,6 +1256,13 @@
       "Fajar makan nasi goreng dan mi goreng"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Fajar tidak sarapan” tidak mengikuti premis: premis tidak menyatakan fajar tidak sarapan; kesimpulan yang mengikuti premis adalah “Fajar makan nasi goreng”.",
+      B: "Opsi “Fajar makan mi goreng” bertentangan dengan premis: premis menyatakan “Fajar tidak makan mi goreng”; kesimpulan yang mengikuti premis adalah “Fajar makan nasi goreng”.",
+      C: "Premis memberi dua kemungkinan (\"atau\") dan salah satunya dinyatakan tidak terjadi, sehingga kemungkinan yang satunya lagi yang pasti terjadi.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Fajar makan nasi goreng\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi “Fajar makan nasi goreng dan mi goreng” tidak mengikuti premis: premis tidak menyatakan fajar makan nasi goreng dan mi goreng; kesimpulan yang mengikuti premis adalah “Fajar makan nasi goreng”."
+    },
     image: null,
     boss: null
   },
@@ -916,6 +1280,13 @@
       "Semua siswa yang membaca pasti nilai bahasanya membaik"
     ],
     k: "D",
+    expOpts: {
+      A: "Kata “pasti” pada opsi “Siswa yang tidak membaca pasti nilai bahasanya turun” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membaca buku secara rutin cenderung meningkatkan nilai bahasa Indonesia”.",
+      B: "Kata “satu-satunya” pada opsi “Membaca buku adalah satu-satunya cara menaikkan nilai” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membaca buku secara rutin cenderung meningkatkan nilai bahasa Indonesia”.",
+      C: "Kata “semua” pada opsi “Bulan depan semua nilai bahasa Indonesia pasti naik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membaca buku secara rutin cenderung meningkatkan nilai bahasa Indonesia”.",
+      D: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Membaca buku secara rutin cenderung meningkatkan nilai bahasa Indonesia\" — adalah kesimpulan yang paling mungkin benar.",
+      E: "Kata “semua” pada opsi “Semua siswa yang membaca pasti nilai bahasanya membaik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membaca buku secara rutin cenderung meningkatkan nilai bahasa Indonesia”."
+    },
     image: null,
     boss: null
   },
@@ -933,6 +1304,13 @@
       "Hujan deras cenderung menyebabkan jalan di depan sekolah tergenang"
     ],
     k: "E",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua hujan pasti menyebabkan banjir besar” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Hujan deras cenderung menyebabkan jalan di depan sekolah tergenang”.",
+      B: "Kata “pasti” pada opsi “Hujan deras berikutnya pasti menenggelamkan sekolah” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Hujan deras cenderung menyebabkan jalan di depan sekolah tergenang”.",
+      C: "Kata “tidak pernah” pada opsi “Jalan di depan sekolah tidak pernah kering” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Hujan deras cenderung menyebabkan jalan di depan sekolah tergenang”.",
+      D: "Kata “satu-satunya” pada opsi “Hujan deras adalah satu-satunya penyebab genangan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Hujan deras cenderung menyebabkan jalan di depan sekolah tergenang”.",
+      E: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Hujan deras cenderung menyebabkan jalan di depan sekolah tergenang\" — adalah kesimpulan yang paling mungkin benar."
+    },
     image: null,
     boss: null
   },
@@ -950,6 +1328,13 @@
       "Warung itu pasti selalu ramai"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Pelayanan yang ramah cenderung membuat pelanggan kembali lagi\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “semua” pada opsi “Semua pelanggan pasti kembali jika dilayani” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelayanan yang ramah cenderung membuat pelanggan kembali lagi”.",
+      C: "Kata “pasti” pada opsi “Pelanggan yang tidak dilayani ramah pasti tidak kembali” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelayanan yang ramah cenderung membuat pelanggan kembali lagi”.",
+      D: "Kata “satu-satunya” pada opsi “Keramahan adalah satu-satunya alasan pelanggan kembali” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelayanan yang ramah cenderung membuat pelanggan kembali lagi”.",
+      E: "Kata “pasti” pada opsi “Warung itu pasti selalu ramai” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelayanan yang ramah cenderung membuat pelanggan kembali lagi”."
+    },
     image: null,
     boss: null
   },
@@ -967,6 +1352,13 @@
       "Antrean di toko itu pasti hilang selamanya"
     ],
     k: "B",
+    expOpts: {
+      A: "Kata “tidak pernah” pada opsi “Antrean tidak pernah panjang di toko itu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membuka toko lebih awal cenderung membuat antrean lebih pendek”.",
+      B: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Membuka toko lebih awal cenderung membuat antrean lebih pendek\" — adalah kesimpulan yang paling mungkin benar.",
+      C: "Kata “satu-satunya” pada opsi “Buka lebih awal adalah satu-satunya cara mengurangi antrean” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membuka toko lebih awal cenderung membuat antrean lebih pendek”.",
+      D: "Kata “semua” pada opsi “Semua toko yang buka lebih awal pasti sepi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membuka toko lebih awal cenderung membuat antrean lebih pendek”.",
+      E: "Kata “pasti” pada opsi “Antrean di toko itu pasti hilang selamanya” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Membuka toko lebih awal cenderung membuat antrean lebih pendek”."
+    },
     image: null,
     boss: null
   },
@@ -984,6 +1376,13 @@
       "Semua anak harus tidur sepuluh jam setiap malam"
     ],
     k: "D",
+    expOpts: {
+      A: "Kata “satu-satunya” pada opsi “Tidur cukup adalah satu-satunya penentu fokus belajar” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Tidur yang cukup cenderung membantu anak lebih fokus di kelas”.",
+      B: "Kata “semua” pada opsi “Semua anak yang tidur cukup pasti selalu fokus” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Tidur yang cukup cenderung membantu anak lebih fokus di kelas”.",
+      C: "Kata “pasti” pada opsi “Anak yang kurang tidur pasti tidak bisa belajar” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Tidur yang cukup cenderung membantu anak lebih fokus di kelas”.",
+      D: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Tidur yang cukup cenderung membantu anak lebih fokus di kelas\" — adalah kesimpulan yang paling mungkin benar.",
+      E: "Kata “semua” pada opsi “Semua anak harus tidur sepuluh jam setiap malam” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Tidur yang cukup cenderung membantu anak lebih fokus di kelas”."
+    },
     image: null,
     boss: null
   },
@@ -1001,6 +1400,13 @@
       "Semua kota pelabuhan pasti bebas abrasi jika menanam mangrove"
     ],
     k: "B",
+    expOpts: {
+      A: "Kata “pasti” pada opsi “Semarang pasti mengalami abrasi yang sama dengan Surabaya” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman mangrove di Semarang juga berpotensi mengurangi abrasi pantai”.",
+      B: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      C: "Kata “hanya” pada opsi “Abrasi pantai hanya bisa diatasi di Surabaya” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman mangrove di Semarang juga berpotensi mengurangi abrasi pantai”.",
+      D: "Kata “satu-satunya” pada opsi “Mangrove adalah satu-satunya tanaman yang tumbuh di pesisir” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman mangrove di Semarang juga berpotensi mengurangi abrasi pantai”.",
+      E: "Kata “semua” pada opsi “Semua kota pelabuhan pasti bebas abrasi jika menanam mangrove” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman mangrove di Semarang juga berpotensi mengurangi abrasi pantai”."
+    },
     image: null,
     boss: null
   },
@@ -1018,6 +1424,13 @@
       "Motor B kemungkinan besar juga menempuh sekitar 40 km per liter"
     ],
     k: "E",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua motor 150 cc pasti menempuh 40 km per liter” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Motor B kemungkinan besar juga menempuh sekitar 40 km per liter”.",
+      B: "Kata “pasti” pada opsi “Motor B pasti lebih boros daripada motor A” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Motor B kemungkinan besar juga menempuh sekitar 40 km per liter”.",
+      C: "Kata “pasti” pada opsi “Motor A dan motor B pasti buatan pabrik yang sama” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Motor B kemungkinan besar juga menempuh sekitar 40 km per liter”.",
+      D: "Kata “pasti” pada opsi “Motor B pasti menghabiskan tepat 1 liter untuk 40 km” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Motor B kemungkinan besar juga menempuh sekitar 40 km per liter”.",
+      E: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Motor B kemungkinan besar juga menempuh sekitar 40 km per liter\" — adalah kesimpulan yang paling mungkin benar."
+    },
     image: null,
     boss: null
   },
@@ -1035,6 +1448,13 @@
       "Pasar itu pasti selalu sepi setelah jalannya diperlebar"
     ],
     k: "B",
+    expOpts: {
+      A: "Kata “satu-satunya” pada opsi “Pelebaran jalan adalah satu-satunya penyebab kemacetan berkurang” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelebaran jalan cenderung mengurangi kemacetan di depan pasar itu”.",
+      B: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Pelebaran jalan cenderung mengurangi kemacetan di depan pasar itu\" — adalah kesimpulan yang paling mungkin benar.",
+      C: "Kata “tidak pernah” pada opsi “Kemacetan tidak pernah terjadi lagi di kota itu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelebaran jalan cenderung mengurangi kemacetan di depan pasar itu”.",
+      D: "Kata “semua” pada opsi “Semua kemacetan pasti hilang jika jalan diperlebar” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelebaran jalan cenderung mengurangi kemacetan di depan pasar itu”.",
+      E: "Kata “pasti” pada opsi “Pasar itu pasti selalu sepi setelah jalannya diperlebar” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pelebaran jalan cenderung mengurangi kemacetan di depan pasar itu”."
+    },
     image: null,
     boss: null
   },
@@ -1052,6 +1472,13 @@
       "Semua siswa pasti berhenti membeli makanan manis"
     ],
     k: "C",
+    expOpts: {
+      A: "Kata “pasti” pada opsi “Siswa yang makan buah pasti tidak pernah sakit” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan buah di kantin cenderung mengurangi pembelian makanan manis”.",
+      B: "Kata “pasti” pada opsi “Kantin sekolah pasti tidak lagi menjual makanan manis” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan buah di kantin cenderung mengurangi pembelian makanan manis”.",
+      C: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Menyediakan buah di kantin cenderung mengurangi pembelian makanan manis\" — adalah kesimpulan yang paling mungkin benar.",
+      D: "Kata “satu-satunya” pada opsi “Buah adalah satu-satunya makanan yang disukai siswa” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan buah di kantin cenderung mengurangi pembelian makanan manis”.",
+      E: "Kata “semua” pada opsi “Semua siswa pasti berhenti membeli makanan manis” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan buah di kantin cenderung mengurangi pembelian makanan manis”."
+    },
     image: null,
     boss: null
   },
@@ -1069,6 +1496,13 @@
       "180 unit"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola +20 memberi 160, bukan 150.",
+      B: "Data pada soal membentuk pola kenaikan tetap +20 (100, 120, 140), sehingga prediksi berikutnya adalah 140 + 20 = 160.",
+      C: "Pola +20 memberi 160, bukan 200.",
+      D: "Pola +20 memberi 160, bukan 130.",
+      E: "Pola +20 memberi 160, bukan 180."
+    },
     image: null,
     boss: null
   },
@@ -1086,6 +1520,13 @@
       "100 orang"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola +10 memberi 80, bukan 85.",
+      B: "Pola +10 memberi 80, bukan 90.",
+      C: "Pola +10 memberi 80, bukan 75.",
+      D: "Data pada soal membentuk pola kenaikan tetap +10 (50, 60, 70), sehingga prediksi berikutnya adalah 70 + 10 = 80.",
+      E: "Pola +10 memberi 80, bukan 100."
+    },
     image: null,
     boss: null
   },
@@ -1103,6 +1544,13 @@
       "Nilai ulangan tidak ada hubungannya dengan pekerjaan rumah"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Rajin mengerjakan pekerjaan rumah cenderung berkaitan dengan nilai ulangan yang baik\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “satu-satunya” pada opsi “Pekerjaan rumah adalah satu-satunya penentu nilai ulangan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Rajin mengerjakan pekerjaan rumah cenderung berkaitan dengan nilai ulangan yang baik”.",
+      C: "Kata “semua” pada opsi “Semua siswa yang mengerjakan PR pasti mendapat nilai tertinggi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Rajin mengerjakan pekerjaan rumah cenderung berkaitan dengan nilai ulangan yang baik”.",
+      D: "Kata “pasti” pada opsi “Siswa yang tidak mengerjakan PR pasti mendapat nilai jelek” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Rajin mengerjakan pekerjaan rumah cenderung berkaitan dengan nilai ulangan yang baik”.",
+      E: "Bertentangan dengan pola pada fakta-fakta di atas, yang justru menunjukkan kecenderungan seperti pada jawaban benar."
+    },
     image: null,
     boss: null
   },
@@ -1120,6 +1568,13 @@
       "Semua jalan desa di Indonesia pasti terawat baik"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Gotong royong yang rutin cenderung membuat jalan desa terawat baik\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “pasti” pada opsi “Desa yang tidak bergotong royong pasti jalannya rusak” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Gotong royong yang rutin cenderung membuat jalan desa terawat baik”.",
+      C: "Kata “semua” pada opsi “Semua desa yang bergotong royong pasti jalannya bagus” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Gotong royong yang rutin cenderung membuat jalan desa terawat baik”.",
+      D: "Kata “satu-satunya” pada opsi “Gotong royong adalah satu-satunya cara merawat jalan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Gotong royong yang rutin cenderung membuat jalan desa terawat baik”.",
+      E: "Kata “semua” pada opsi “Semua jalan desa di Indonesia pasti terawat baik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Gotong royong yang rutin cenderung membuat jalan desa terawat baik”."
+    },
     image: null,
     boss: null
   },
@@ -1137,6 +1592,13 @@
       "Penanaman pohon pelindung di Kabupaten Q juga berpotensi meningkatkan hasil panen kopi"
     ],
     k: "E",
+    expOpts: {
+      A: "Kata “pasti” pada opsi “Kabupaten Q pasti mengalami hasil panen yang sama persis dengan Kabupaten P” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman pohon pelindung di Kabupaten Q juga berpotensi meningkatkan hasil panen kopi”.",
+      B: "Kata “hanya” pada opsi “Kopi hanya bisa tumbuh baik di Kabupaten P” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman pohon pelindung di Kabupaten Q juga berpotensi meningkatkan hasil panen kopi”.",
+      C: "Kata “semua” pada opsi “Semua kebun kopi di Indonesia pasti panennya meningkat jika ditanami pohon pelindung” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman pohon pelindung di Kabupaten Q juga berpotensi meningkatkan hasil panen kopi”.",
+      D: "Kata “satu-satunya” pada opsi “Pohon pelindung adalah satu-satunya cara meningkatkan panen kopi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penanaman pohon pelindung di Kabupaten Q juga berpotensi meningkatkan hasil panen kopi”.",
+      E: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data."
+    },
     image: null,
     boss: null
   },
@@ -1154,6 +1616,13 @@
       "Semua sekolah yang memakai belajar kelompok pasti nilai siswanya naik"
     ],
     k: "A",
+    expOpts: {
+      A: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      B: "Kata “satu-satunya” pada opsi “Kurikulum adalah satu-satunya penentu nilai siswa” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok di Sekolah Y juga berpotensi menaikkan nilai rata-rata siswa”.",
+      C: "Kata “pasti” pada opsi “Sekolah Y pasti mendapat nilai yang sama persis dengan Sekolah X” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok di Sekolah Y juga berpotensi menaikkan nilai rata-rata siswa”.",
+      D: "Kata “hanya” pada opsi “Nilai siswa hanya bisa naik dengan belajar kelompok” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok di Sekolah Y juga berpotensi menaikkan nilai rata-rata siswa”.",
+      E: "Kata “semua” pada opsi “Semua sekolah yang memakai belajar kelompok pasti nilai siswanya naik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok di Sekolah Y juga berpotensi menaikkan nilai rata-rata siswa”."
+    },
     image: null,
     boss: null
   },
@@ -1171,6 +1640,13 @@
       "Pabrik B pasti memproduksi roti lebih cepat tepat sama dengan pabrik A"
     ],
     k: "B",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua pabrik roti pasti lebih cepat jika menata ulang alur kerja” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penataan ulang alur kerja di pabrik B kemungkinan besar juga membuat waktu produksinya lebih cepat”.",
+      B: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Penataan ulang alur kerja di pabrik B kemungkinan besar juga membuat waktu produksinya lebih cepat\" — adalah kesimpulan yang paling mungkin benar.",
+      C: "Opsi ini hanya mengulang sebagian fakta atau membahas hal di luar pola umum yang ditunjukkan seluruh fakta pada soal, bukan generalisasi yang tepat.",
+      D: "Kata “pasti” pada opsi “Pabrik A dan pabrik B pasti dimiliki oleh pemilik yang sama” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penataan ulang alur kerja di pabrik B kemungkinan besar juga membuat waktu produksinya lebih cepat”.",
+      E: "Kata “pasti” pada opsi “Pabrik B pasti memproduksi roti lebih cepat tepat sama dengan pabrik A” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Penataan ulang alur kerja di pabrik B kemungkinan besar juga membuat waktu produksinya lebih cepat”."
+    },
     image: null,
     boss: null
   },
@@ -1188,6 +1664,13 @@
       "Sungai B pasti memiliki air sejernih Sungai A"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi ini hanya mengulang sebagian fakta atau membahas hal di luar pola umum yang ditunjukkan seluruh fakta pada soal, bukan generalisasi yang tepat.",
+      B: "Kata “satu-satunya” pada opsi “Perangkap sampah adalah satu-satunya cara menjernihkan air sungai” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan perangkap sampah di Sungai B juga berpotensi membuat airnya lebih jernih”.",
+      C: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      D: "Kata “semua” pada opsi “Semua sungai pasti jernih jika dipasang perangkap sampah” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan perangkap sampah di Sungai B juga berpotensi membuat airnya lebih jernih”.",
+      E: "Kata “pasti” pada opsi “Sungai B pasti memiliki air sejernih Sungai A” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan perangkap sampah di Sungai B juga berpotensi membuat airnya lebih jernih”."
+    },
     image: null,
     boss: null
   },
@@ -1205,6 +1688,13 @@
       "Semua kecelakaan pasti hilang jika jalan diberi lampu"
     ],
     k: "D",
+    expOpts: {
+      A: "Kata “tidak pernah” pada opsi “Kecelakaan tidak pernah terjadi lagi di desa itu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan lampu jalan cenderung mengurangi kecelakaan pada malam hari di jalan itu”.",
+      B: "Kata “satu-satunya” pada opsi “Lampu jalan adalah satu-satunya penyebab kecelakaan berkurang” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan lampu jalan cenderung mengurangi kecelakaan pada malam hari di jalan itu”.",
+      C: "Kata “pasti” pada opsi “Jalan utama desa itu pasti selalu sepi pada malam hari” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan lampu jalan cenderung mengurangi kecelakaan pada malam hari di jalan itu”.",
+      D: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Pemasangan lampu jalan cenderung mengurangi kecelakaan pada malam hari di jalan itu\" — adalah kesimpulan yang paling mungkin benar.",
+      E: "Kata “semua” pada opsi “Semua kecelakaan pasti hilang jika jalan diberi lampu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Pemasangan lampu jalan cenderung mengurangi kecelakaan pada malam hari di jalan itu”."
+    },
     image: null,
     boss: null
   },
@@ -1222,6 +1712,13 @@
       "Karyawan yang terlambat pasti dipecat dari kantor itu"
     ],
     k: "C",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua kantor harus menerapkan jam kerja fleksibel” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Jam kerja fleksibel cenderung mengurangi keterlambatan karyawan di kantor itu”.",
+      B: "Kata “semua” pada opsi “Semua karyawan pasti tidak pernah terlambat lagi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Jam kerja fleksibel cenderung mengurangi keterlambatan karyawan di kantor itu”.",
+      C: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Jam kerja fleksibel cenderung mengurangi keterlambatan karyawan di kantor itu\" — adalah kesimpulan yang paling mungkin benar.",
+      D: "Kata “satu-satunya” pada opsi “Jam kerja fleksibel adalah satu-satunya cara mengatasi keterlambatan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Jam kerja fleksibel cenderung mengurangi keterlambatan karyawan di kantor itu”.",
+      E: "Kata “pasti” pada opsi “Karyawan yang terlambat pasti dipecat dari kantor itu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Jam kerja fleksibel cenderung mengurangi keterlambatan karyawan di kantor itu”."
+    },
     image: null,
     boss: null
   },
@@ -1239,6 +1736,13 @@
       "Semua sampah di pasar pasti hilang jika plastik dilarang"
     ],
     k: "D",
+    expOpts: {
+      A: "Kata “satu-satunya” pada opsi “Larangan plastik adalah satu-satunya penyebab sampah berkurang” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Larangan kantong plastik cenderung mengurangi sampah plastik di sekitar pasar itu”.",
+      B: "Kata “pasti” pada opsi “Pasar itu pasti tidak lagi menghasilkan sampah apa pun” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Larangan kantong plastik cenderung mengurangi sampah plastik di sekitar pasar itu”.",
+      C: "Kata “semua” pada opsi “Semua pasar harus melarang kantong plastik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Larangan kantong plastik cenderung mengurangi sampah plastik di sekitar pasar itu”.",
+      D: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Larangan kantong plastik cenderung mengurangi sampah plastik di sekitar pasar itu\" — adalah kesimpulan yang paling mungkin benar.",
+      E: "Kata “semua” pada opsi “Semua sampah di pasar pasti hilang jika plastik dilarang” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Larangan kantong plastik cenderung mengurangi sampah plastik di sekitar pasar itu”."
+    },
     image: null,
     boss: null
   },
@@ -1256,6 +1760,13 @@
       "125 orang per hari"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola +15 memberi 125, bukan 150.",
+      B: "Pola +15 memberi 125, bukan 140.",
+      C: "Pola +15 memberi 125, bukan 115.",
+      D: "Pola +15 memberi 125, bukan 130.",
+      E: "Data pada soal membentuk pola kenaikan tetap +15 (80, 95, 110), sehingga prediksi berikutnya adalah 110 + 15 = 125."
+    },
     image: null,
     boss: null
   },
@@ -1273,6 +1784,13 @@
       "120 unit"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola -20 memberi 140, bukan 150.",
+      B: "Pola -20 memberi 140, bukan 145.",
+      C: "Data pada soal membentuk pola kenaikan tetap -20 (200, 180, 160), sehingga prediksi berikutnya adalah 160 − 20 = 140.",
+      D: "Pola -20 memberi 140, bukan 135.",
+      E: "Pola -20 memberi 140, bukan 120."
+    },
     image: null,
     boss: null
   },
@@ -1290,6 +1808,13 @@
       "44 orang"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola +6 memberi 48, bukan 46.",
+      B: "Pola +6 memberi 48, bukan 54.",
+      C: "Pola +6 memberi 48, bukan 50.",
+      D: "Data pada soal membentuk pola kenaikan tetap +6 (30, 36, 42), sehingga prediksi berikutnya adalah 42 + 6 = 48.",
+      E: "Pola +6 memberi 48, bukan 44."
+    },
     image: null,
     boss: null
   },
@@ -1307,6 +1832,13 @@
       "190 lembar"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola +15 memberi 195, bukan 180.",
+      B: "Data pada soal membentuk pola kenaikan tetap +15 (150, 165, 180), sehingga prediksi berikutnya adalah 180 + 15 = 195.",
+      C: "Pola +15 memberi 195, bukan 185.",
+      D: "Pola +15 memberi 195, bukan 200.",
+      E: "Pola +15 memberi 195, bukan 190."
+    },
     image: null,
     boss: null
   },
@@ -1324,6 +1856,13 @@
       "Nilai ulangan tidak ada hubungannya dengan kelompok diskusi"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Mengikuti kelompok diskusi secara rutin cenderung berkaitan dengan nilai ulangan yang lebih baik\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “semua” pada opsi “Semua siswa yang ikut kelompok diskusi pasti mendapat nilai tertinggi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mengikuti kelompok diskusi secara rutin cenderung berkaitan dengan nilai ulangan yang lebih baik”.",
+      C: "Kata “satu-satunya” pada opsi “Kelompok diskusi adalah satu-satunya penentu nilai ulangan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mengikuti kelompok diskusi secara rutin cenderung berkaitan dengan nilai ulangan yang lebih baik”.",
+      D: "Kata “pasti” pada opsi “Siswa yang tidak ikut kelompok diskusi pasti mendapat nilai jelek” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mengikuti kelompok diskusi secara rutin cenderung berkaitan dengan nilai ulangan yang lebih baik”.",
+      E: "Bertentangan dengan pola pada fakta-fakta di atas, yang justru menunjukkan kecenderungan seperti pada jawaban benar."
+    },
     image: null,
     boss: null
   },
@@ -1341,6 +1880,13 @@
       "Semua karyawan pasti berhenti membeli minuman kemasan"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Menyediakan air minum gratis cenderung mengurangi pembelian minuman kemasan oleh karyawan\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “pasti” pada opsi “Karyawan yang minum air gratis pasti tidak pernah sakit” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan air minum gratis cenderung mengurangi pembelian minuman kemasan oleh karyawan”.",
+      C: "Kata “semua” pada opsi “Semua kantor harus menyediakan air minum gratis” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan air minum gratis cenderung mengurangi pembelian minuman kemasan oleh karyawan”.",
+      D: "Kata “satu-satunya” pada opsi “Air minum gratis adalah satu-satunya alasan karyawan tidak membeli minuman kemasan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan air minum gratis cenderung mengurangi pembelian minuman kemasan oleh karyawan”.",
+      E: "Kata “semua” pada opsi “Semua karyawan pasti berhenti membeli minuman kemasan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Menyediakan air minum gratis cenderung mengurangi pembelian minuman kemasan oleh karyawan”."
+    },
     image: null,
     boss: null
   },
@@ -1358,6 +1904,13 @@
       "Semua lansia yang berjalan pagi pasti selalu bugar"
     ],
     k: "D",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua lansia harus berjalan pagi setiap hari” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Berjalan pagi secara rutin cenderung membuat tubuh lebih bugar”.",
+      B: "Kata “pasti” pada opsi “Lansia yang tidak berjalan pagi pasti tubuhnya lemah” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Berjalan pagi secara rutin cenderung membuat tubuh lebih bugar”.",
+      C: "Kata “satu-satunya” pada opsi “Berjalan pagi adalah satu-satunya cara menjaga kebugaran” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Berjalan pagi secara rutin cenderung membuat tubuh lebih bugar”.",
+      D: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Berjalan pagi secara rutin cenderung membuat tubuh lebih bugar\" — adalah kesimpulan yang paling mungkin benar.",
+      E: "Kata “semua” pada opsi “Semua lansia yang berjalan pagi pasti selalu bugar” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Berjalan pagi secara rutin cenderung membuat tubuh lebih bugar”."
+    },
     image: null,
     boss: null
   },
@@ -1375,6 +1928,13 @@
       "Semua toko yang mencantumkan harga pasti selalu ramai"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Mencantumkan harga dengan jelas cenderung menarik lebih banyak pembeli\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “pasti” pada opsi “Toko yang tidak mencantumkan harga pasti tidak ada pembelinya” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mencantumkan harga dengan jelas cenderung menarik lebih banyak pembeli”.",
+      C: "Kata “satu-satunya” pada opsi “Harga yang jelas adalah satu-satunya penentu ramainya toko” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mencantumkan harga dengan jelas cenderung menarik lebih banyak pembeli”.",
+      D: "Kata “tidak pernah” pada opsi “Pembeli tidak pernah memperhatikan harga di etalase” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mencantumkan harga dengan jelas cenderung menarik lebih banyak pembeli”.",
+      E: "Kata “semua” pada opsi “Semua toko yang mencantumkan harga pasti selalu ramai” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Mencantumkan harga dengan jelas cenderung menarik lebih banyak pembeli”."
+    },
     image: null,
     boss: null
   },
@@ -1392,6 +1952,13 @@
       "Kuning – Hijau – Merah – Biru"
     ],
     k: "A",
+    expOpts: {
+      A: "Urutan ini memenuhi semua syarat pada soal: Merah di ujung kiri; Biru di ujung kanan; Kuning tepat di sebelah kanan Hijau; Hijau tidak di ujung kanan.",
+      B: "Melanggar syarat \"Kuning tepat di sebelah kanan Hijau\" — urutan ini tidak memenuhi syarat tersebut.",
+      C: "Opsi “Hijau – Kuning – Merah – Biru” tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi syarat adalah “Merah – Hijau – Kuning – Biru”.",
+      D: "Melanggar syarat \"Biru di ujung kanan\" — urutan ini tidak memenuhi syarat tersebut.",
+      E: "Opsi “Kuning – Hijau – Merah – Biru” tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi syarat adalah “Merah – Hijau – Kuning – Biru”."
+    },
     image: null,
     boss: null
   },
@@ -1409,6 +1976,13 @@
       "Agus – Beni – Dewi – Citra – Eko"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Dewi – Citra – Eko – Agus – Beni\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Agus – Beni – Eko – Dewi – Citra.",
+      B: "\"Agus – Dewi – Citra – Eko – Beni\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Agus – Beni – Eko – Dewi – Citra.",
+      C: "Melanggar syarat \"Agus piket sebelum Beni\" — urutan ini tidak memenuhi syarat tersebut.",
+      D: "Berdasarkan syarat-syarat pada soal, Agus – Beni – Eko – Dewi – Citra adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Agus – Beni – Dewi – Citra – Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Agus – Beni – Eko – Dewi – Citra."
+    },
     image: null,
     boss: null
   },
@@ -1426,6 +2000,13 @@
       "Rani – Maya – Nita – Lina – Putri"
     ],
     k: "B",
+    expOpts: {
+      A: "Melanggar syarat \"Maya tepat di sebelah kiri Lina\" — urutan ini tidak memenuhi syarat tersebut.",
+      B: "Urutan ini memenuhi semua syarat pada soal: Rani di ujung kiri; Putri tidak duduk di ujung; Maya tepat di sebelah kiri Lina.",
+      C: "Pada urutan “Rani – Lina – Nita – Maya – Putri”, Putri berada di ujung (posisi 5 dari 5), sehingga melanggar syarat “Putri tidak duduk di ujung”. Urutan yang memenuhi semua syarat adalah “Rani – Putri – Nita – Maya – Lina”.",
+      D: "Melanggar syarat \"Rani di ujung kiri\" — urutan ini tidak memenuhi syarat tersebut.",
+      E: "Pada urutan “Rani – Maya – Nita – Lina – Putri”, Putri berada di ujung (posisi 5 dari 5), sehingga melanggar syarat “Putri tidak duduk di ujung”. Urutan yang memenuhi semua syarat adalah “Rani – Putri – Nita – Maya – Lina”."
+    },
     image: null,
     boss: null
   },
@@ -1443,6 +2024,13 @@
       "Matematika – Bahasa – IPA – IPS"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “Bahasa – Matematika – IPA – IPS” tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi syarat adalah “Matematika – Bahasa – IPA – IPS”.",
+      B: "Opsi “Matematika – IPA – Bahasa – IPS” tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi syarat adalah “Matematika – Bahasa – IPA – IPS”.",
+      C: "\"Matematika – Bahasa – IPS – IPA\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Matematika – Bahasa – IPA – IPS.",
+      D: "Melanggar syarat \"Matematika sebelum IPA\" — urutan ini tidak memenuhi syarat tersebut.",
+      E: "Berdasarkan syarat-syarat pada soal, Matematika – Bahasa – IPA – IPS adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: null
   },
@@ -1460,6 +2048,13 @@
       "Gilang – Fajar – Indra – Hana – Jaka"
     ],
     k: "B",
+    expOpts: {
+      A: "\"Indra – Hana – Fajar – Gilang – Jaka\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar – Gilang – Indra – Hana – Jaka.",
+      B: "Berdasarkan syarat-syarat pada soal, Fajar – Gilang – Indra – Hana – Jaka adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "\"Fajar – Indra – Hana – Gilang – Jaka\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar – Gilang – Indra – Hana – Jaka.",
+      D: "\"Indra – Fajar – Hana – Gilang – Jaka\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar – Gilang – Indra – Hana – Jaka.",
+      E: "\"Gilang – Fajar – Indra – Hana – Jaka\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar – Gilang – Indra – Hana – Jaka."
+    },
     image: null,
     boss: null
   },
@@ -1477,6 +2072,13 @@
       "Kelompok 1: Cici, Dedi, Eni – Kelompok 2: Adi, Budi, Fajar"
     ],
     k: "B",
+    expOpts: {
+      A: "\"Kelompok 1: Adi, Budi, Cici – Kelompok 2: Dedi, Eni, Fajar\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Adi, Cici, Dedi – Kelompok 2: Budi, Eni, Fajar.",
+      B: "Berdasarkan syarat-syarat pada soal, Kelompok 1: Adi, Cici, Dedi – Kelompok 2: Budi, Eni, Fajar adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "\"Kelompok 1: Adi, Eni, Fajar – Kelompok 2: Budi, Cici, Dedi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Adi, Cici, Dedi – Kelompok 2: Budi, Eni, Fajar.",
+      D: "\"Kelompok 1: Budi, Cici, Dedi – Kelompok 2: Adi, Eni, Fajar\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Adi, Cici, Dedi – Kelompok 2: Budi, Eni, Fajar.",
+      E: "\"Kelompok 1: Cici, Dedi, Eni – Kelompok 2: Adi, Budi, Fajar\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Adi, Cici, Dedi – Kelompok 2: Budi, Eni, Fajar."
+    },
     image: null,
     boss: null
   },
@@ -1494,6 +2096,13 @@
       "Rak A: Sejarah, Matematika, IPS – Rak B: Bahasa, IPA"
     ],
     k: "B",
+    expOpts: {
+      A: "\"Rak A: Sejarah, Matematika, IPA – Rak B: Bahasa, IPS\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Rak A: Sejarah, Matematika, Bahasa – Rak B: IPS, IPA.",
+      B: "Berdasarkan syarat-syarat pada soal, Rak A: Sejarah, Matematika, Bahasa – Rak B: IPS, IPA adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "\"Rak A: Sejarah, Bahasa, IPS – Rak B: Matematika, IPA\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Rak A: Sejarah, Matematika, Bahasa – Rak B: IPS, IPA.",
+      D: "\"Rak A: Matematika, Bahasa, IPA – Rak B: Sejarah, IPS\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Rak A: Sejarah, Matematika, Bahasa – Rak B: IPS, IPA.",
+      E: "\"Rak A: Sejarah, Matematika, IPS – Rak B: Bahasa, IPA\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Rak A: Sejarah, Matematika, Bahasa – Rak B: IPS, IPA."
+    },
     image: null,
     boss: null
   },
@@ -1511,6 +2120,13 @@
       "Tim Pagi: Kiki, Lina, Joko – Tim Sore: Gita, Hadi, Intan"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Tim Pagi: Gita, Kiki, Hadi – Tim Sore: Intan, Joko, Lina\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Tim Pagi: Gita, Kiki, Lina – Tim Sore: Hadi, Intan, Joko.",
+      B: "\"Tim Pagi: Gita, Hadi, Lina – Tim Sore: Intan, Joko, Kiki\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Tim Pagi: Gita, Kiki, Lina – Tim Sore: Hadi, Intan, Joko.",
+      C: "Berdasarkan syarat-syarat pada soal, Tim Pagi: Gita, Kiki, Lina – Tim Sore: Hadi, Intan, Joko adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "\"Tim Pagi: Gita, Kiki, Intan – Tim Sore: Hadi, Joko, Lina\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Tim Pagi: Gita, Kiki, Lina – Tim Sore: Hadi, Intan, Joko.",
+      E: "\"Tim Pagi: Kiki, Lina, Joko – Tim Sore: Gita, Hadi, Intan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Tim Pagi: Gita, Kiki, Lina – Tim Sore: Hadi, Intan, Joko."
+    },
     image: null,
     boss: null
   },
@@ -1528,6 +2144,13 @@
       "Sari – Tono – Vera – Udin – Wawan"
     ],
     k: "E",
+    expOpts: {
+      A: "Urutan “Tono – Sari – Udin – Vera – Wawan” tidak memenuhi syarat-syarat pada soal; urutan yang memenuhi semua syarat adalah “Sari – Tono – Vera – Udin – Wawan”.",
+      B: "Pada urutan “Vera – Sari – Tono – Udin – Wawan”, Vera berada di ujung (posisi 1 dari 5), sehingga melanggar syarat “Vera tidak duduk di ujung”. Urutan yang memenuhi semua syarat adalah “Sari – Tono – Vera – Udin – Wawan”.",
+      C: "Melanggar syarat \"Vera tepat di sebelah kiri Udin\" — urutan ini tidak memenuhi syarat tersebut.",
+      D: "Pada urutan “Tono – Vera – Udin – Sari – Wawan”, Sari tidak duduk di sebelah Tono (posisinya 4, sedangkan Tono di posisi 1), sehingga melanggar syarat “Sari duduk di sebelah Tono”. Urutan yang memenuhi semua syarat adalah “Sari – Tono – Vera – Udin – Wawan”.",
+      E: "Urutan ini memenuhi semua syarat pada soal: Sari di ujung kiri; Sari duduk di sebelah Tono; Vera tidak duduk di ujung; Vera tepat di sebelah kiri Udin; Udin duduk di antara Tono dan Wawan; Wawan di ujung kanan."
+    },
     image: null,
     boss: null
   },
@@ -1545,6 +2168,13 @@
       "Gilang – Dimas – Fajar – Eko"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Gilang – Fajar – Dimas – Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Dimas – Gilang – Fajar – Eko.",
+      B: "\"Dimas – Fajar – Gilang – Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Dimas – Gilang – Fajar – Eko.",
+      C: "\"Eko – Dimas – Gilang – Fajar\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Dimas – Gilang – Fajar – Eko.",
+      D: "Berdasarkan syarat-syarat pada soal, Dimas – Gilang – Fajar – Eko adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Gilang – Dimas – Fajar – Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Dimas – Gilang – Fajar – Eko."
+    },
     image: null,
     boss: null
   },
@@ -1562,6 +2192,13 @@
       "Yoga – Zaki – Umar – Vina – Wulan"
     ],
     k: "B",
+    expOpts: {
+      A: "Pada urutan “Yoga – Zaki – Vina – Wulan – Umar”, Umar tidak berada di antara Vina dan Wulan (posisinya 5, sedangkan Vina di posisi 3 dan Wulan di posisi 4), sehingga melanggar syarat “Umar duduk di antara Vina dan Wulan”. Urutan yang memenuhi semua syarat adalah “Yoga – Zaki – Vina – Umar – Wulan”.",
+      B: "Urutan ini memenuhi semua syarat pada soal: Yoga duduk di ujung kiri; Zaki tepat di sebelah kanan Yoga; Umar duduk di antara Vina dan Wulan; Wulan duduk di ujung kanan.",
+      C: "Melanggar syarat \"Yoga duduk di ujung kiri\" — urutan ini tidak memenuhi syarat tersebut.",
+      D: "Melanggar syarat \"Zaki tepat di sebelah kanan Yoga\" — urutan ini tidak memenuhi syarat tersebut.",
+      E: "Pada urutan “Yoga – Zaki – Umar – Vina – Wulan”, Umar tidak berada di antara Vina dan Wulan (posisinya 3, sedangkan Vina di posisi 4 dan Wulan di posisi 5), sehingga melanggar syarat “Umar duduk di antara Vina dan Wulan”. Urutan yang memenuhi semua syarat adalah “Yoga – Zaki – Vina – Umar – Wulan”."
+    },
     image: null,
     boss: null
   },
@@ -1579,6 +2216,13 @@
       "Oki – Nadia – Kania – Putra – Tania – Luki"
     ],
     k: "C",
+    expOpts: {
+      A: "Melanggar syarat \"Putra tepat di sebelah kanan Kania\" — urutan ini tidak memenuhi syarat tersebut.",
+      B: "Melanggar syarat \"Oki duduk di ujung kiri\" — urutan ini tidak memenuhi syarat tersebut.",
+      C: "Urutan ini memenuhi semua syarat pada soal: Oki duduk di ujung kiri; Tania duduk di ujung kanan; Kania duduk di posisi 3; Nadia tepat di sebelah kiri Kania; Putra tepat di sebelah kanan Kania; Luki duduk di antara Putra dan Tania.",
+      D: "Melanggar syarat \"Nadia tepat di sebelah kiri Kania\" — urutan ini tidak memenuhi syarat tersebut.",
+      E: "Melanggar syarat \"Tania duduk di ujung kanan\" — urutan ini tidak memenuhi syarat tersebut."
+    },
     image: null,
     boss: null
   },
@@ -1596,6 +2240,13 @@
       "Kartika – Hendra – Lestari – Irfan – Mahmud"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Hendra – Irfan – Kartika – Lestari – Mahmud\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kartika – Hendra – Irfan – Lestari – Mahmud.",
+      B: "\"Kartika – Lestari – Hendra – Irfan – Mahmud\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kartika – Hendra – Irfan – Lestari – Mahmud.",
+      C: "Berdasarkan syarat-syarat pada soal, Kartika – Hendra – Irfan – Lestari – Mahmud adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "Pada urutan “Irfan – Hendra – Kartika – Lestari – Mahmud”, Irfan tidak piket tepat setelah Hendra (posisinya 1, sedangkan Hendra di posisi 2), sehingga melanggar syarat “Irfan piket tepat setelah Hendra”. Urutan yang memenuhi semua syarat adalah “Kartika – Hendra – Irfan – Lestari – Mahmud”.",
+      E: "Pada urutan “Kartika – Hendra – Lestari – Irfan – Mahmud”, Irfan tidak piket tepat setelah Hendra (posisinya 4, sedangkan Hendra di posisi 2), sehingga melanggar syarat “Irfan piket tepat setelah Hendra”. Urutan yang memenuhi semua syarat adalah “Kartika – Hendra – Irfan – Lestari – Mahmud”."
+    },
     image: null,
     boss: null
   },
@@ -1613,6 +2264,13 @@
       "Fisika – Biologi – Sejarah – Kimia"
     ],
     k: "A",
+    expOpts: {
+      A: "Berdasarkan syarat-syarat pada soal, Fisika – Biologi – Kimia – Sejarah adalah jawaban yang memenuhi seluruh ketentuan.",
+      B: "Opsi “Fisika – Kimia – Biologi – Sejarah” tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi syarat adalah “Fisika – Biologi – Kimia – Sejarah”.",
+      C: "Opsi “Biologi – Fisika – Kimia – Sejarah” tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi syarat adalah “Fisika – Biologi – Kimia – Sejarah”.",
+      D: "Melanggar syarat \"Fisika sebelum Kimia\" — urutan ini tidak memenuhi syarat tersebut.",
+      E: "\"Fisika – Biologi – Sejarah – Kimia\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fisika – Biologi – Kimia – Sejarah."
+    },
     image: null,
     boss: null
   },
@@ -1630,6 +2288,13 @@
       "Olga – Ratna – Prasetyo – Yuni – Nando"
     ],
     k: "B",
+    expOpts: {
+      A: "\"Yuni – Nando – Ratna – Olga – Prasetyo\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Olga – Prasetyo – Ratna – Yuni – Nando.",
+      B: "Berdasarkan syarat-syarat pada soal, Olga – Prasetyo – Ratna – Yuni – Nando adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "Melanggar syarat \"Nando piket setelah Yuni\" — urutan ini tidak memenuhi syarat tersebut.",
+      D: "Pada urutan “Prasetyo – Olga – Ratna – Yuni – Nando”, Olga piket setelah Prasetyo, padahal harus sebelum Prasetyo, sehingga melanggar syarat “Olga piket tepat sebelum Prasetyo”. Urutan yang memenuhi semua syarat adalah “Olga – Prasetyo – Ratna – Yuni – Nando”.",
+      E: "Pada urutan “Olga – Ratna – Prasetyo – Yuni – Nando”, Ratna berada di posisi 2 (hari Selasa), bukan hari Rabu, sehingga melanggar syarat “Ratna piket hari Rabu”. Urutan yang memenuhi semua syarat adalah “Olga – Prasetyo – Ratna – Yuni – Nando”."
+    },
     image: null,
     boss: null
   },
@@ -1647,6 +2312,13 @@
       "Kelompok 1: Alya, Eka, Indah – Kelompok 2: Bagas, Citra, Farid"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Kelompok 1: Alya, Bagas, Citra – Kelompok 2: Eka, Farid, Indah\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Alya, Citra, Eka – Kelompok 2: Bagas, Farid, Indah.",
+      B: "\"Kelompok 1: Alya, Citra, Farid – Kelompok 2: Bagas, Eka, Indah\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Alya, Citra, Eka – Kelompok 2: Bagas, Farid, Indah.",
+      C: "\"Kelompok 1: Bagas, Citra, Eka – Kelompok 2: Alya, Farid, Indah\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Alya, Citra, Eka – Kelompok 2: Bagas, Farid, Indah.",
+      D: "Berdasarkan syarat-syarat pada soal, Kelompok 1: Alya, Citra, Eka – Kelompok 2: Bagas, Farid, Indah adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Kelompok 1: Alya, Eka, Indah – Kelompok 2: Bagas, Citra, Farid\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Kelompok 1: Alya, Citra, Eka – Kelompok 2: Bagas, Farid, Indah."
+    },
     image: null,
     boss: null
   },
@@ -1664,6 +2336,13 @@
       "Laci A: Gunting, Lem, Spidol – Laci B: Pensil, Penggaris"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Laci A: Gunting, Lem, Penggaris – Laci B: Pensil, Spidol\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laci A: Gunting, Lem, Pensil – Laci B: Penggaris, Spidol.",
+      B: "\"Laci A: Gunting, Pensil, Spidol – Laci B: Lem, Penggaris\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laci A: Gunting, Lem, Pensil – Laci B: Penggaris, Spidol.",
+      C: "Berdasarkan syarat-syarat pada soal, Laci A: Gunting, Lem, Pensil – Laci B: Penggaris, Spidol adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "\"Laci A: Lem, Pensil, Penggaris – Laci B: Gunting, Spidol\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laci A: Gunting, Lem, Pensil – Laci B: Penggaris, Spidol.",
+      E: "\"Laci A: Gunting, Lem, Spidol – Laci B: Pensil, Penggaris\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laci A: Gunting, Lem, Pensil – Laci B: Penggaris, Spidol."
+    },
     image: null,
     boss: null
   },
@@ -1681,6 +2360,13 @@
       "Regu 1: Bambang, Nia, Arif – Regu 2: Ratih, Rizal, Tari"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Regu 1: Bambang, Ratih, Tari – Regu 2: Arif, Rizal, Nia\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Regu 1: Ratih, Arif, Rizal – Regu 2: Bambang, Tari, Nia.",
+      B: "\"Regu 1: Bambang, Tari, Arif – Regu 2: Ratih, Rizal, Nia\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Regu 1: Ratih, Arif, Rizal – Regu 2: Bambang, Tari, Nia.",
+      C: "Berdasarkan syarat-syarat pada soal, Regu 1: Ratih, Arif, Rizal – Regu 2: Bambang, Tari, Nia adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "\"Regu 1: Bambang, Tari, Rizal – Regu 2: Ratih, Arif, Nia\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Regu 1: Ratih, Arif, Rizal – Regu 2: Bambang, Tari, Nia.",
+      E: "\"Regu 1: Bambang, Nia, Arif – Regu 2: Ratih, Rizal, Tari\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Regu 1: Ratih, Arif, Rizal – Regu 2: Bambang, Tari, Nia."
+    },
     image: null,
     boss: null
   },
@@ -1698,6 +2384,13 @@
       "Anisa – Bella – Citra – Dina – Elsa"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Dina – Citra – Anisa – Bella – Elsa\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Anisa – Bella – Dina – Citra – Elsa.",
+      B: "\"Anisa – Dina – Citra – Bella – Elsa\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Anisa – Bella – Dina – Citra – Elsa.",
+      C: "\"Bella – Anisa – Dina – Citra – Elsa\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Anisa – Bella – Dina – Citra – Elsa.",
+      D: "Berdasarkan syarat-syarat pada soal, Anisa – Bella – Dina – Citra – Elsa adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Anisa – Bella – Citra – Dina – Elsa\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Anisa – Bella – Dina – Citra – Elsa."
+    },
     image: null,
     boss: null
   },
@@ -1715,6 +2408,13 @@
       "Pramudya – Salsa – Qori – Rendra"
     ],
     k: "B",
+    expOpts: {
+      A: "\"Salsa – Rendra – Pramudya – Qori\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Pramudya – Salsa – Rendra – Qori.",
+      B: "Berdasarkan syarat-syarat pada soal, Pramudya – Salsa – Rendra – Qori adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "\"Pramudya – Rendra – Salsa – Qori\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Pramudya – Salsa – Rendra – Qori.",
+      D: "\"Qori – Pramudya – Salsa – Rendra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Pramudya – Salsa – Rendra – Qori.",
+      E: "\"Pramudya – Salsa – Qori – Rendra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Pramudya – Salsa – Rendra – Qori."
+    },
     image: null,
     boss: null
   },
@@ -1732,6 +2432,13 @@
       "Garuda – Harimau – Kancil – Elang – Macan"
     ],
     k: "A",
+    expOpts: {
+      A: "Berdasarkan syarat-syarat pada soal, Garuda – Harimau – Elang – Kancil – Macan adalah jawaban yang memenuhi seluruh ketentuan.",
+      B: "\"Elang – Kancil – Garuda – Harimau – Macan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Garuda – Harimau – Elang – Kancil – Macan.",
+      C: "\"Garuda – Elang – Kancil – Harimau – Macan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Garuda – Harimau – Elang – Kancil – Macan.",
+      D: "\"Harimau – Garuda – Elang – Kancil – Macan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Garuda – Harimau – Elang – Kancil – Macan.",
+      E: "\"Garuda – Harimau – Kancil – Elang – Macan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Garuda – Harimau – Elang – Kancil – Macan."
+    },
     image: null,
     boss: null
   },
@@ -1749,6 +2456,13 @@
       "Candra – Ayu – Galih – Farah"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Galih – Farah – Ayu – Candra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Ayu – Galih – Farah – Candra.",
+      B: "\"Ayu – Farah – Galih – Candra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Ayu – Galih – Farah – Candra.",
+      C: "Berdasarkan syarat-syarat pada soal, Ayu – Galih – Farah – Candra adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "\"Ayu – Galih – Candra – Farah\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Ayu – Galih – Farah – Candra.",
+      E: "\"Candra – Ayu – Galih – Farah\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Ayu – Galih – Farah – Candra."
+    },
     image: null,
     boss: null
   },
@@ -1766,6 +2480,13 @@
       "4062"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 4061; 8122 lebih besar 4061 dari hasil yang benar.",
+      B: "Dihitung dari soal, hasilnya adalah 4061.",
+      C: "Hasil yang benar adalah 4061; 2031 lebih kecil 2030 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 4061; 2030 lebih kecil 2031 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 4061; 4062 lebih besar 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1783,6 +2504,13 @@
       "36"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 41; 40 lebih kecil 1 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 41; 38 lebih kecil 3 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 41; 44 lebih besar 3 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 41.",
+      E: "Hasil yang benar adalah 41; 36 lebih kecil 5 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1800,6 +2528,13 @@
       "Rp150.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 153000; 156000 lebih besar 3000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 153000; 147000 lebih kecil 6000 dari hasil yang benar.",
+      C: "Harga setelah diskon 15% adalah Rp180.000 − Rp27.000 = Rp153.000.",
+      D: "Hasil yang benar adalah 153000; 162000 lebih besar 9000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 153000; 150000 lebih kecil 3000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1817,6 +2552,13 @@
       "44"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 44; 48 lebih besar 4 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 44; 42 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 44; 40 lebih kecil 4 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 44; 46 lebih besar 2 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasilnya adalah 44."
+    },
     image: null,
     boss: null
   },
@@ -1834,6 +2576,13 @@
       "135"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 150; 165 lebih besar 15 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 150; 140 lebih kecil 10 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 150; 120 lebih kecil 30 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasil yang benar adalah 150.",
+      E: "Hasil yang benar adalah 150; 135 lebih kecil 15 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1851,6 +2600,13 @@
       "610"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 609; 304 lebih kecil 305 dari hasil yang benar.",
+      B: "Dihitung dari soal, hasilnya adalah 609.",
+      C: "Hasil yang benar adalah 609; 1218 lebih besar 609 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 609; 305 lebih kecil 304 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 609; 610 lebih besar 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1868,6 +2624,13 @@
       "Rp300.000"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 300000; 350000 lebih besar 50000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 300000; 375000 lebih besar 75000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 300000; 320000 lebih besar 20000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 300000; 280000 lebih kecil 20000 dari hasil yang benar.",
+      E: "Harga setelah diskon 25% adalah Rp400.000 − Rp100.000 = Rp300.000."
+    },
     image: null,
     boss: null
   },
@@ -1885,6 +2648,13 @@
       "28"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 31; 35 lebih besar 4 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 31; 25 lebih kecil 6 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasilnya adalah 31.",
+      D: "Hasil yang benar adalah 31; 40 lebih besar 9 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 31; 28 lebih kecil 3 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1902,6 +2672,13 @@
       "39"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 39; 45 lebih besar 6 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 39; 33 lebih kecil 6 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 39; 42 lebih besar 3 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 39; 36 lebih kecil 3 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasilnya adalah 39."
+    },
     image: null,
     boss: null
   },
@@ -1919,6 +2696,13 @@
       "55"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 61; 64 lebih besar 3 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 61; 58 lebih kecil 3 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 61; 67 lebih besar 6 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 61.",
+      E: "Hasil yang benar adalah 61; 55 lebih kecil 6 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1936,6 +2720,13 @@
       "72"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 81; 90 lebih besar 9 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 81; 54 lebih kecil 27 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasilnya adalah 81.",
+      D: "Hasil yang benar adalah 81; 27 lebih kecil 54 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 81; 72 lebih kecil 9 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1953,6 +2744,13 @@
       "114"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 109; 104 lebih kecil 5 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 109; 99 lebih kecil 10 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 109; 121 lebih besar 12 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 109.",
+      E: "Hasil yang benar adalah 109; 114 lebih besar 5 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1970,6 +2768,13 @@
       "412"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasilnya adalah 823.",
+      B: "Hasil yang benar adalah 823; 1646 lebih besar 823 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 823; 824 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 823; 411 lebih kecil 412 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 823; 412 lebih kecil 411 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -1987,6 +2792,13 @@
       "74"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 79; 84 lebih besar 5 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 79; 81 lebih besar 2 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasilnya adalah 79.",
+      D: "Hasil yang benar adalah 79; 76 lebih kecil 3 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 79; 74 lebih kecil 5 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2004,6 +2816,13 @@
       "40"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 38; 34 lebih kecil 4 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 38; 36 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 38; 42 lebih besar 4 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 38.",
+      E: "Hasil yang benar adalah 38; 40 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2021,6 +2840,13 @@
       "Rp240.000"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 224000; 256000 lebih besar 32000 dari hasil yang benar.",
+      B: "Harga setelah diskon 30% adalah Rp320.000 − Rp96.000 = Rp224.000.",
+      C: "Hasil yang benar adalah 224000; 216000 lebih kecil 8000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 224000; 230000 lebih besar 6000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 224000; 240000 lebih besar 16000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2038,6 +2864,13 @@
       "48"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 52; 56 lebih besar 4 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 52; 46 lebih kecil 6 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasilnya adalah 52.",
+      D: "Hasil yang benar adalah 52; 50 lebih kecil 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 52; 48 lebih kecil 4 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2055,6 +2888,13 @@
       "165"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 165; 170 lebih besar 5 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 165; 175 lebih besar 10 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 165; 155 lebih kecil 10 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 165; 160 lebih kecil 5 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasilnya adalah 165."
+    },
     image: null,
     boss: null
   },
@@ -2072,6 +2912,13 @@
       "5"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 5; 6 lebih besar 1 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 5; 7 lebih besar 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 5; 4 lebih kecil 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 5; 8 lebih besar 3 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasil yang benar adalah 5."
+    },
     image: null,
     boss: null
   },
@@ -2089,6 +2936,13 @@
       "8"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasil yang benar adalah 9.",
+      B: "Hasil yang benar adalah 9; 6 lebih kecil 3 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 9; 7 lebih kecil 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 9; 11 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 9; 8 lebih kecil 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2106,6 +2960,13 @@
       "25"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 27; 36 lebih besar 9 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 27; 24 lebih kecil 3 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah 27.",
+      D: "Hasil yang benar adalah 27; 30 lebih besar 3 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 27; 25 lebih kecil 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2123,6 +2984,13 @@
       "Rp9.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 10000; 8000 lebih kecil 2000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 10000; 11000 lebih besar 1000 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah Rp10.000.",
+      D: "Hasil yang benar adalah 10000; 12000 lebih besar 2000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 10000; 9000 lebih kecil 1000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2140,6 +3008,13 @@
       "24"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola selisih tetap 4 setiap langkah memberi 25, bukan 27 — nilai 27 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisih tetap 4 setiap langkah memberi 25, bukan 23 — nilai 23 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya selisih tetap 4 setiap langkah (5, 9, 13, 17, 21), sehingga lanjutan deretnya adalah 25.",
+      D: "Pola selisih tetap 4 setiap langkah memberi 25, bukan 26 — nilai 26 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisih tetap 4 setiap langkah memberi 25, bukan 24 — nilai 24 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2157,6 +3032,13 @@
       "9"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola selisih tetap -3 setiap langkah memberi 8, bukan 7 — nilai 7 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Polanya selisih tetap -3 setiap langkah (20, 17, 14, 11), sehingga lanjutan deretnya adalah 8.",
+      C: "Pola selisih tetap -3 setiap langkah memberi 8, bukan 6 — nilai 6 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisih tetap -3 setiap langkah memberi 8, bukan 10 — nilai 10 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisih tetap -3 setiap langkah memberi 8, bukan 9 — nilai 9 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2174,6 +3056,13 @@
       "28"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya selisih tetap 5 setiap langkah (4, 9, 14, 19, 24), sehingga lanjutan deretnya adalah 29.",
+      B: "Pola selisih tetap 5 setiap langkah memberi 29, bukan 30 — nilai 30 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisih tetap 5 setiap langkah memberi 29, bukan 27 — nilai 27 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisih tetap 5 setiap langkah memberi 29, bukan 31 — nilai 31 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisih tetap 5 setiap langkah memberi 29, bukan 28 — nilai 28 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2191,6 +3080,13 @@
       "33"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola selisih tetap -5 setiap langkah memberi 30, bukan 28 — nilai 28 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisih tetap -5 setiap langkah memberi 30, bukan 25 — nilai 25 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisih tetap -5 setiap langkah memberi 30, bukan 32 — nilai 32 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya selisih tetap -5 setiap langkah (50, 45, 40, 35), sehingga lanjutan deretnya adalah 30.",
+      E: "Pola selisih tetap -5 setiap langkah memberi 30, bukan 33 — nilai 33 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2208,6 +3104,13 @@
       "72"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola tiap suku dikali 2 memberi 64, bukan 48 — nilai 48 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola tiap suku dikali 2 memberi 64, bukan 56 — nilai 56 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola tiap suku dikali 2 memberi 64, bukan 60 — nilai 60 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya tiap suku dikali 2, sehingga lanjutan deretnya adalah 64.",
+      E: "Pola tiap suku dikali 2 memberi 64, bukan 72 — nilai 72 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2225,6 +3128,13 @@
       "216"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola tiap suku dikali 3 memberi 243, bukan 162 — nilai 162 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Polanya tiap suku dikali 3, sehingga lanjutan deretnya adalah 243.",
+      C: "Pola tiap suku dikali 3 memberi 243, bukan 270 — nilai 270 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola tiap suku dikali 3 memberi 243, bukan 324 — nilai 324 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola tiap suku dikali 3 memberi 243, bukan 216 — nilai 216 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2242,6 +3152,13 @@
       "0"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya tiap suku dikali 0,33, sehingga lanjutan deretnya adalah 1.",
+      B: "Pola tiap suku dikali 0,33 memberi 1, bukan 2 — nilai 2 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola tiap suku dikali 0,33 memberi 1, bukan 4 — nilai 4 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola tiap suku dikali 0,33 memberi 1, bukan 6 — nilai 6 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola tiap suku dikali 0,33 memberi 1, bukan 0 — nilai 0 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2259,6 +3176,13 @@
       "36"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola selisihnya bertambah 2 setiap langkah memberi 38, bukan 34 — nilai 34 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 2 setiap langkah memberi 38, bukan 40 — nilai 40 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisihnya bertambah 2 setiap langkah memberi 38, bukan 42 — nilai 42 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya selisihnya bertambah 2 setiap langkah (selisih: 3, 5, 7, 9), sehingga lanjutan deretnya adalah 38.",
+      E: "Pola selisihnya bertambah 2 setiap langkah memberi 38, bukan 36 — nilai 36 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2276,6 +3200,13 @@
       "16"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya dua larik selang-seling: suku ganjil bertambah 2 (1, 3, 5), suku genap bertambah 2 (10, 12, 14), sehingga lanjutan deretnya adalah 7.",
+      B: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 7, bukan 6 — nilai 6 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 7, bukan 8 — nilai 8 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 7, bukan 9 — nilai 9 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 7, bukan 16 — nilai 16 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2293,6 +3224,13 @@
       "14"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil bertambah -2 memberi 14, bukan 11 — nilai 11 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola dua larik selang-seling: suku ganjil bertambah -2 memberi 14, bukan 15 — nilai 15 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah -2 memberi 14, bukan 13 — nilai 13 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil bertambah -2 memberi 14, bukan 12 — nilai 12 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya dua larik selang-seling: suku ganjil bertambah -2 (20, 18, 16), suku genap bertambah 2 (5, 7, 9), sehingga lanjutan deretnya adalah 14."
+    },
     image: null,
     boss: null
   },
@@ -2310,6 +3248,13 @@
       "75"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil bertambah -5 memberi 85, bukan 95 — nilai 95 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Polanya dua larik selang-seling: suku ganjil bertambah -5 (100, 95, 90), suku genap bertambah -5 (90, 85, 80), sehingga lanjutan deretnya adalah 85.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah -5 memberi 85, bukan 90 — nilai 90 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil bertambah -5 memberi 85, bukan 80 — nilai 80 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil bertambah -5 memberi 85, bukan 75 — nilai 75 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2327,6 +3272,13 @@
       "64"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola selisihnya bertambah 2 setiap langkah memberi 49, bukan 47 — nilai 47 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Polanya selisihnya bertambah 2 setiap langkah (selisih: 3, 5, 7, 9, 11), sehingga lanjutan deretnya adalah 49.",
+      C: "Pola selisihnya bertambah 2 setiap langkah memberi 49, bukan 51 — nilai 51 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisihnya bertambah 2 setiap langkah memberi 49, bukan 45 — nilai 45 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisihnya bertambah 2 setiap langkah memberi 49, bukan 64 — nilai 64 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2344,6 +3296,13 @@
       "50"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola selisihnya bertambah 2 setiap langkah memberi 48, bukan 46 — nilai 46 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 2 setiap langkah memberi 48, bukan 52 — nilai 52 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisihnya bertambah 2 setiap langkah memberi 48, bukan 44 — nilai 44 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya selisihnya bertambah 2 setiap langkah (selisih: 5, 7, 9, 11), sehingga lanjutan deretnya adalah 48.",
+      E: "Pola selisihnya bertambah 2 setiap langkah memberi 48, bukan 50 — nilai 50 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -2361,6 +3320,13 @@
       "216"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola pangkat tiga bilangan berurutan memberi 216, bukan 196 — nilai 196 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola pangkat tiga bilangan berurutan memberi 216, bukan 200 — nilai 200 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola pangkat tiga bilangan berurutan memberi 216, bukan 225 — nilai 225 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola pangkat tiga bilangan berurutan memberi 216, bukan 180 — nilai 180 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya pangkat tiga bilangan berurutan (1³, 2³, 3³, 4³, 5³), sehingga lanjutan deretnya adalah 216."
+    },
     image: null,
     boss: null
   },
@@ -2378,6 +3344,13 @@
       "1/2 dari 100"
     ],
     k: "C",
+    expOpts: {
+      A: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 60), jadi pernyataan \"semuanya sama besar\" salah.",
+      B: "“1/5 dari 250” bernilai 50, lebih kecil dari nilai terbesar 60 pada “1/3 dari 180”, jadi bukan yang paling besar.",
+      C: "Nilai-nilainya: 1/5 dari 250 = 50; 1/3 dari 180 = 60; 1/4 dari 200 = 50; 1/2 dari 100 = 50. Nilai terbesar adalah 60 (1/3 dari 180).",
+      D: "“1/4 dari 200” bernilai 50, lebih kecil dari nilai terbesar 60 pada “1/3 dari 180”, jadi bukan yang paling besar.",
+      E: "“1/2 dari 100” bernilai 50, lebih kecil dari nilai terbesar 60 pada “1/3 dari 180”, jadi bukan yang paling besar."
+    },
     image: null,
     boss: null
   },
@@ -2395,6 +3368,13 @@
       "2/5 dari 150"
     ],
     k: "C",
+    expOpts: {
+      A: "“40% dari 150” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      B: "“0,4 × 150” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      C: "Semua nilai sama besar (60): 40% dari 150 = 60; 0,4 × 150 = 60; 3/10 dari 200 = 60; 2/5 dari 150 = 60.",
+      D: "“3/10 dari 200” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”.",
+      E: "“2/5 dari 150” bernilai 60 — sama besar dengan semua opsi lainnya, jadi tidak ada yang lebih besar; yang benar adalah “Semuanya sama besar”."
+    },
     image: null,
     boss: null
   },
@@ -2412,6 +3392,13 @@
       "9"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 10; 11 lebih besar 1 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 10; 8 lebih kecil 2 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah 10.",
+      D: "Hasil yang benar adalah 10; 12 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 10; 9 lebih kecil 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2429,6 +3416,13 @@
       "15 × 5"
     ],
     k: "E",
+    expOpts: {
+      A: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 75), jadi pernyataan \"semuanya sama besar\" salah.",
+      B: "“9 × 8” bernilai 72, lebih kecil dari nilai terbesar 75 pada “15 × 5”, jadi bukan yang paling besar.",
+      C: "“12 × 6” bernilai 72, lebih kecil dari nilai terbesar 75 pada “15 × 5”, jadi bukan yang paling besar.",
+      D: "Nilainya 66, lebih kecil dari nilai terbesar 75.",
+      E: "Nilai-nilainya: 9 × 8 = 72; 12 × 6 = 72; 11 × 6 = 66; 15 × 5 = 75. Nilai terbesar adalah 75 (15 × 5)."
+    },
     image: null,
     boss: null
   },
@@ -2446,6 +3440,13 @@
       "1/4 dari 160"
     ],
     k: "A",
+    expOpts: {
+      A: "Semua nilai sama besar (40): 1/5 dari 200 = 40; 1/3 dari 120 = 40; 1/6 dari 240 = 40; 1/4 dari 160 = 40.",
+      B: "“1/5 dari 200” bernilai 40 — sama besar dengan semua opsi lainnya, jadi tidak ada yang paling kecil; yang benar adalah “Semuanya sama besar”.",
+      C: "“1/3 dari 120” bernilai 40 — sama besar dengan semua opsi lainnya, jadi tidak ada yang paling kecil; yang benar adalah “Semuanya sama besar”.",
+      D: "“1/6 dari 240” bernilai 40 — sama besar dengan semua opsi lainnya, jadi tidak ada yang paling kecil; yang benar adalah “Semuanya sama besar”.",
+      E: "“1/4 dari 160” bernilai 40 — sama besar dengan semua opsi lainnya, jadi tidak ada yang paling kecil; yang benar adalah “Semuanya sama besar”."
+    },
     image: null,
     boss: null
   },
@@ -2463,6 +3464,13 @@
       "A dua kali B"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “A lebih besar daripada B” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      B: "Dibandingkan satu per satu, A sama dengan B adalah jawaban yang benar untuk soal ini.",
+      C: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      D: "Opsi “B lebih besar daripada A” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      E: "Opsi “A dua kali B” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”."
+    },
     image: null,
     boss: null
   },
@@ -2480,6 +3488,13 @@
       "B lebih besar daripada A"
     ],
     k: "D",
+    expOpts: {
+      A: "Opsi “B dua kali A” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”.",
+      B: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”.",
+      C: "Opsi “A sama dengan B” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”.",
+      D: "Dibandingkan satu per satu, A lebih besar daripada B adalah jawaban yang benar untuk soal ini.",
+      E: "Opsi “B lebih besar daripada A” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”."
+    },
     image: null,
     boss: null
   },
@@ -2497,6 +3512,13 @@
       "2/5 dari 300"
     ],
     k: "A",
+    expOpts: {
+      A: "Nilai-nilainya: 7/10 dari 200 = 140; 3/4 dari 160 = 120; 5/6 dari 144 = 120; 2/5 dari 300 = 120. Nilai terbesar adalah 140 (7/10 dari 200).",
+      B: "“3/4 dari 160” bernilai 120, lebih kecil dari nilai terbesar 140 pada “7/10 dari 200”, jadi bukan yang paling besar.",
+      C: "“5/6 dari 144” bernilai 120, lebih kecil dari nilai terbesar 140 pada “7/10 dari 200”, jadi bukan yang paling besar.",
+      D: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 140), jadi pernyataan \"semuanya sama besar\" salah.",
+      E: "“2/5 dari 300” bernilai 120, lebih kecil dari nilai terbesar 140 pada “7/10 dari 200”, jadi bukan yang paling besar."
+    },
     image: null,
     boss: null
   },
@@ -2514,6 +3536,13 @@
       "4/7 dari 210"
     ],
     k: "C",
+    expOpts: {
+      A: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 110), jadi pernyataan \"semuanya sama besar\" salah.",
+      B: "“2/3 dari 180” bernilai 120, lebih besar dari nilai terkecil 110 pada “5/8 dari 176”, jadi bukan yang paling kecil.",
+      C: "Nilai-nilainya: 2/3 dari 180 = 120; 5/8 dari 176 = 110; 3/5 dari 200 = 120; 4/7 dari 210 = 120. Nilai terkecil adalah 110 (5/8 dari 176).",
+      D: "“3/5 dari 200” bernilai 120, lebih besar dari nilai terkecil 110 pada “5/8 dari 176”, jadi bukan yang paling kecil.",
+      E: "“4/7 dari 210” bernilai 120, lebih besar dari nilai terkecil 110 pada “5/8 dari 176”, jadi bukan yang paling kecil."
+    },
     image: null,
     boss: null
   },
@@ -2531,6 +3560,13 @@
       "1/6 dari 240"
     ],
     k: "A",
+    expOpts: {
+      A: "Nilai-nilainya: 5/12 dari 120 = 50; 3/8 dari 128 = 48; 2/9 dari 180 = 40; 1/6 dari 240 = 40. Nilai terbesar adalah 50 (5/12 dari 120).",
+      B: "Nilainya 48, lebih kecil dari nilai terbesar 50.",
+      C: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 50), jadi pernyataan \"semuanya sama besar\" salah.",
+      D: "“2/9 dari 180” bernilai 40, lebih kecil dari nilai terbesar 50 pada “5/12 dari 120”, jadi bukan yang paling besar.",
+      E: "“1/6 dari 240” bernilai 40, lebih kecil dari nilai terbesar 50 pada “5/12 dari 120”, jadi bukan yang paling besar."
+    },
     image: null,
     boss: null
   },
@@ -2548,6 +3584,13 @@
       "182"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 196; 210 lebih besar 14 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 196; 189 lebih kecil 7 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 196; 203 lebih besar 7 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 196.",
+      E: "Hasil yang benar adalah 196; 182 lebih kecil 14 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2565,6 +3608,13 @@
       "13"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 12; 11 lebih kecil 1 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 12; 10 lebih kecil 2 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah 12.",
+      D: "Hasil yang benar adalah 12; 14 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 12; 13 lebih besar 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2582,6 +3632,13 @@
       "16"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 16; 14 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 16; 18 lebih besar 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 16; 17 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 16; 15 lebih kecil 1 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasil yang benar adalah 16."
+    },
     image: null,
     boss: null
   },
@@ -2599,6 +3656,13 @@
       "12"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 15; 16 lebih besar 1 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 15; 14 lebih kecil 1 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 15; 13 lebih kecil 2 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasil yang benar adalah 15.",
+      E: "Hasil yang benar adalah 15; 12 lebih kecil 3 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2616,6 +3680,13 @@
       "11"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 10; 8 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 10; 9 lebih kecil 1 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 10; 12 lebih besar 2 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasil yang benar adalah 10.",
+      E: "Hasil yang benar adalah 10; 11 lebih besar 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2633,6 +3704,13 @@
       "59 × 55"
     ],
     k: "D",
+    expOpts: {
+      A: "Nilainya 3286, lebih kecil dari nilai terbesar 3306.",
+      B: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 3306), jadi pernyataan \"semuanya sama besar\" salah.",
+      C: "Nilainya 3266, lebih kecil dari nilai terbesar 3306.",
+      D: "Nilai-nilainya: 53 × 62 = 3286; 46 × 71 = 3266; 38 × 87 = 3306; 59 × 55 = 3245. Nilai terbesar adalah 3306 (38 × 87).",
+      E: "Nilainya 3245, lebih kecil dari nilai terbesar 3306."
+    },
     image: null,
     boss: null
   },
@@ -2650,6 +3728,13 @@
       "84 ÷ 4"
     ],
     k: "D",
+    expOpts: {
+      A: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 12), jadi pernyataan \"semuanya sama besar\" salah.",
+      B: "Nilainya 16, lebih besar dari nilai terkecil 12.",
+      C: "Nilainya 15, lebih besar dari nilai terkecil 12.",
+      D: "Nilai-nilainya: 96 ÷ 6 = 16; 105 ÷ 7 = 15; 132 ÷ 11 = 12; 84 ÷ 4 = 21. Nilai terkecil adalah 12 (132 ÷ 11).",
+      E: "Nilainya 21, lebih besar dari nilai terkecil 12."
+    },
     image: null,
     boss: null
   },
@@ -2667,6 +3752,13 @@
       "52 × 59"
     ],
     k: "C",
+    expOpts: {
+      A: "Nilainya 3024, lebih besar dari nilai terkecil 3008.",
+      B: "Tidak semua nilai sama besar — nilai-nilainya berbeda (terbesar 3008), jadi pernyataan \"semuanya sama besar\" salah.",
+      C: "Nilai-nilainya: 48 × 63 = 3024; 64 × 47 = 3008; 71 × 43 = 3053; 52 × 59 = 3068. Nilai terkecil adalah 3008 (64 × 47).",
+      D: "Nilainya 3053, lebih besar dari nilai terkecil 3008.",
+      E: "Nilainya 3068, lebih besar dari nilai terkecil 3008."
+    },
     image: null,
     boss: null
   },
@@ -2684,6 +3776,13 @@
       "A sama dengan B"
     ],
     k: "A",
+    expOpts: {
+      A: "Dibandingkan satu per satu, B lebih besar daripada A adalah jawaban yang benar untuk soal ini.",
+      B: "Opsi “A dua kali B” tidak sama dengan hasil hitung yang benar, yaitu “B lebih besar daripada A”.",
+      C: "Opsi “A lebih besar daripada B” tidak sama dengan hasil hitung yang benar, yaitu “B lebih besar daripada A”.",
+      D: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “B lebih besar daripada A”.",
+      E: "Opsi “A sama dengan B” tidak sama dengan hasil hitung yang benar, yaitu “B lebih besar daripada A”."
+    },
     image: null,
     boss: null
   },
@@ -2701,6 +3800,13 @@
       "A sama dengan B"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “A lebih besar daripada B” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      B: "Opsi “B dua kali A” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      C: "Opsi “B lebih besar daripada A” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      D: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      E: "Dibandingkan satu per satu, A sama dengan B adalah jawaban yang benar untuk soal ini."
+    },
     image: null,
     boss: null
   },
@@ -2718,6 +3824,13 @@
       "B lebih besar daripada A"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      B: "Dibandingkan satu per satu, A sama dengan B adalah jawaban yang benar untuk soal ini.",
+      C: "Opsi “A lebih besar daripada B” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      D: "Opsi “A dua kali B” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”.",
+      E: "Opsi “B lebih besar daripada A” tidak sama dengan hasil hitung yang benar, yaitu “A sama dengan B”."
+    },
     image: null,
     boss: null
   },
@@ -2735,6 +3848,13 @@
       "B lebih besar daripada A"
     ],
     k: "A",
+    expOpts: {
+      A: "Dibandingkan satu per satu, A lebih besar daripada B adalah jawaban yang benar untuk soal ini.",
+      B: "Opsi “B dua kali A” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”.",
+      C: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”.",
+      D: "Opsi “A sama dengan B” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”.",
+      E: "Opsi “B lebih besar daripada A” tidak sama dengan hasil hitung yang benar, yaitu “A lebih besar daripada B”."
+    },
     image: null,
     boss: null
   },
@@ -2752,6 +3872,13 @@
       "210 km"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 200; 220 lebih besar 20 dari hasil yang benar.",
+      B: "Kecepatan = 150 km : 3 jam = 50 km/jam; jarak dalam 4 jam = 50 × 4 = 200 km.",
+      C: "Hasil yang benar adalah 200; 190 lebih kecil 10 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 200; 180 lebih kecil 20 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 200; 210 lebih besar 10 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2769,6 +3896,13 @@
       "Rp250.000"
     ],
     k: "A",
+    expOpts: {
+      A: "Total tabungan = Rp75.000 × 6 = Rp450.000; dipakai 1/3 × Rp450.000 = Rp150.000; sisa = Rp450.000 − Rp150.000 = Rp300.000.",
+      B: "Hasil yang benar adalah 300000; 275000 lebih kecil 25000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 300000; 350000 lebih besar 50000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 300000; 325000 lebih besar 25000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 300000; 250000 lebih kecil 50000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2786,6 +3920,13 @@
       "Rp92.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 96000; 100000 lebih besar 4000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 96000; 88000 lebih kecil 8000 dari hasil yang benar.",
+      C: "Harga 1 kg = Rp60.000 : 5 = Rp12.000; harga 8 kg = Rp12.000 × 8 = Rp96.000.",
+      D: "Hasil yang benar adalah 96000; 104000 lebih besar 8000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 96000; 92000 lebih kecil 4000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2803,6 +3944,13 @@
       "34 tahun"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 36; 38 lebih besar 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 36; 32 lebih kecil 4 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 36; 30 lebih kecil 6 dari hasil yang benar.",
+      D: "Dihitung dari data pada soal, jawaban yang benar adalah 36 tahun.",
+      E: "Hasil yang benar adalah 36; 34 lebih kecil 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2820,6 +3968,13 @@
       "11"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 12; 14 lebih besar 2 dari hasil yang benar.",
+      B: "Dihitung dari data pada soal, jawaban yang benar adalah 12.",
+      C: "Hasil yang benar adalah 12; 10 lebih kecil 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 12; 13 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 12; 11 lebih kecil 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2837,6 +3992,13 @@
       "600 km"
     ],
     k: "A",
+    expOpts: {
+      A: "Kecepatan = 360 km : 4 jam = 90 km/jam; jarak dalam 6 jam = 90 × 6 = 540 km.",
+      B: "Hasil yang benar adalah 540; 560 lebih besar 20 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 540; 520 lebih kecil 20 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 540; 480 lebih kecil 60 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 540; 600 lebih besar 60 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2854,6 +4016,13 @@
       "Rp250.000"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 300000; 280000 lebih kecil 20000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 300000; 350000 lebih besar 50000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 300000; 320000 lebih besar 20000 dari hasil yang benar.",
+      D: "Total tabungan = Rp40.000 × 10 = Rp400.000; dipakai 1/4 × Rp400.000 = Rp100.000; sisa = Rp400.000 − Rp100.000 = Rp300.000.",
+      E: "Hasil yang benar adalah 300000; 250000 lebih kecil 50000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2871,6 +4040,13 @@
       "Rp65.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 70000; 75000 lebih besar 5000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 70000; 60000 lebih kecil 10000 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah Rp70.000.",
+      D: "Hasil yang benar adalah 70000; 80000 lebih besar 10000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 70000; 65000 lebih kecil 5000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2888,6 +4064,13 @@
       "8"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 8; 10 lebih besar 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 8; 6 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 8; 9 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 8; 7 lebih kecil 1 dari hasil yang benar.",
+      E: "Dihitung dari data pada soal, jawaban yang benar adalah 8."
+    },
     image: null,
     boss: null
   },
@@ -2905,6 +4088,13 @@
       "30 tahun"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 36; 39 lebih besar 3 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 36; 33 lebih kecil 3 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 36; 42 lebih besar 6 dari hasil yang benar.",
+      D: "Dihitung dari data pada soal, jawaban yang benar adalah 36 tahun.",
+      E: "Hasil yang benar adalah 36; 30 lebih kecil 6 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2922,6 +4112,13 @@
       "490 km"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 490; 510 lebih besar 20 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 490; 470 lebih kecil 20 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 490; 480 lebih kecil 10 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 490; 450 lebih kecil 40 dari hasil yang benar.",
+      E: "Kecepatan = 210 km : 3 jam = 70 km/jam; jarak dalam 7 jam = 70 × 7 = 490 km."
+    },
     image: null,
     boss: null
   },
@@ -2939,6 +4136,13 @@
       "5,5 jam"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 5; 4,5 lebih kecil 0,5 dari hasil yang benar.",
+      B: "Dihitung dari data pada soal, jawaban yang benar adalah 5 jam.",
+      C: "Hasil yang benar adalah 5; 6 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 5; 4 lebih kecil 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 5; 5,5 lebih besar 0,5 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2956,6 +4160,13 @@
       "Rp350.000"
     ],
     k: "A",
+    expOpts: {
+      A: "Total tabungan = Rp60.000 × 9 = Rp540.000; dipakai 1/3 × Rp540.000 = Rp180.000; sisa = Rp540.000 − Rp180.000 = Rp360.000.",
+      B: "Hasil yang benar adalah 360000; 380000 lebih besar 20000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 360000; 370000 lebih besar 10000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 360000; 340000 lebih kecil 20000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 360000; 350000 lebih kecil 10000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2973,6 +4184,13 @@
       "Rp280.000"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari data pada soal, jawaban yang benar adalah Rp300.000.",
+      B: "Hasil yang benar adalah 300000; 310000 lebih besar 10000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 300000; 290000 lebih kecil 10000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 300000; 320000 lebih besar 20000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 300000; 280000 lebih kecil 20000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -2990,6 +4208,13 @@
       "Rp149.000"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 153000; 144000 lebih kecil 9000 dari hasil yang benar.",
+      B: "Harga 1 kg = Rp68.000 : 4 = Rp17.000; harga 9 kg = Rp17.000 × 9 = Rp153.000.",
+      C: "Hasil yang benar adalah 153000; 162000 lebih besar 9000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 153000; 158000 lebih besar 5000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 153000; 149000 lebih kecil 4000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3007,6 +4232,13 @@
       "460 botol"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 440; 420 lebih kecil 20 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 440; 480 lebih besar 40 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 440; 400 lebih kecil 40 dari hasil yang benar.",
+      D: "Dihitung dari data pada soal, jawaban yang benar adalah 440 botol.",
+      E: "Hasil yang benar adalah 440; 460 lebih besar 20 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3024,6 +4256,13 @@
       "8"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 9; 11 lebih besar 2 dari hasil yang benar.",
+      B: "Total persediaan = 18 orang × 12 hari = 216 orang-hari; untuk 24 orang cukup selama 216 : 24 = 9 hari (berbalik nilai).",
+      C: "Hasil yang benar adalah 9; 7 lebih kecil 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 9; 10 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 9; 8 lebih kecil 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3041,6 +4280,13 @@
       "14"
     ],
     k: "A",
+    expOpts: {
+      A: "Total usaha = 20 hari × 9 pekerja = 180 hari-pekerja; dengan 12 pekerja selesai dalam 180 : 12 = 15 hari (berbalik nilai).",
+      B: "Hasil yang benar adalah 15; 17 lebih besar 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 15; 13 lebih kecil 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 15; 16 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 15; 14 lebih kecil 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3058,6 +4304,13 @@
       "6 jam"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 6; 7 lebih besar 1 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 6; 8 lebih besar 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 6; 5 lebih kecil 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 6; 9 lebih besar 3 dari hasil yang benar.",
+      E: "Dihitung dari data pada soal, jawaban yang benar adalah 6 jam."
+    },
     image: null,
     boss: null
   },
@@ -3075,6 +4328,13 @@
       "32 tahun"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 30; 28 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 30; 34 lebih besar 4 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah 30 tahun.",
+      D: "Hasil yang benar adalah 30; 36 lebih besar 6 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 30; 32 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3092,6 +4352,13 @@
       "22 tahun"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari data pada soal, jawaban yang benar adalah 23 tahun.",
+      B: "Hasil yang benar adalah 23; 25 lebih besar 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 23; 21 lebih kecil 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 23; 24 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 23; 22 lebih kecil 1 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3109,6 +4376,13 @@
       "8 tahun"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 8; 6 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 8; 10 lebih besar 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 8; 12 lebih besar 4 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 8; 9 lebih besar 1 dari hasil yang benar.",
+      E: "Dihitung dari data pada soal, jawaban yang benar adalah 8 tahun."
+    },
     image: null,
     boss: null
   },
@@ -3126,6 +4400,13 @@
       "98"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 92; 86 lebih kecil 6 dari hasil yang benar.",
+      B: "Barisan aritmetika: beda = (64 − 29) : (9 − 4) = 7; suku ke-13 = 64 + 4 × 7 = 92.",
+      C: "Hasil yang benar adalah 92; 89 lebih kecil 3 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 92; 95 lebih besar 3 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 92; 98 lebih besar 6 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3143,6 +4424,13 @@
       "106"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 104; 98 lebih kecil 6 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 104; 100 lebih kecil 4 dari hasil yang benar.",
+      C: "Barisan aritmetika: beda = (76 − 41) : (8 − 3) = 7; suku ke-12 = 76 + 4 × 7 = 104.",
+      D: "Hasil yang benar adalah 104; 102 lebih kecil 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 104; 106 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3160,6 +4448,13 @@
       "117"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 113; 107 lebih kecil 6 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 113; 110 lebih kecil 3 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 113; 115 lebih besar 2 dari hasil yang benar.",
+      D: "Barisan aritmetika: beda = (89 − 53) : (11 − 5) = 6; suku ke-15 = 89 + 4 × 6 = 113.",
+      E: "Hasil yang benar adalah 113; 117 lebih besar 4 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3177,6 +4472,13 @@
       "48"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 42; 40 lebih kecil 2 dari hasil yang benar.",
+      B: "Pada setiap baris, kolom ketiga = kolom pertama × kolom kedua lalu dikurangi kolom kedua: 9 × 5 = 40; maka baris target = 42.",
+      C: "Hasil yang benar adalah 42; 44 lebih besar 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 42; 46 lebih besar 4 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 42; 48 lebih besar 6 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -3194,6 +4496,13 @@
       "25"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 25; 23 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 25; 24 lebih kecil 1 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 25; 27 lebih besar 2 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 25; 26 lebih besar 1 dari hasil yang benar.",
+      E: "Pada setiap baris, kolom ketiga = kolom pertama × kolom kedua lalu dikurangi 2: 6 × 5 lalu dikurangi 2 = 28; maka baris target = 25."
+    },
     image: null,
     boss: null
   },
@@ -3211,6 +4520,13 @@
       "2 paket C + 3 paket A (Rp1.340.000)"
     ],
     k: "A",
+    expOpts: {
+      A: "Total 2×50 + 1×30 + 1×20 = 150 kotak — dalam rentang 150–160 kotak; biaya 2×RpRp400.000 + 1×RpRp250.000 + 1×RpRp180.000 = Rp1.230.000 adalah yang paling murah di antara kombinasi yang memenuhi semua syarat.",
+      B: "Memakai 3 paket C, padahal stok paket C maksimal 2 paket.",
+      C: "Memenuhi semua syarat (total 1×50 + 3×30 + 1×20 = 160 kotak), tetapi biayanya Rp1.330.000 — lebih mahal Rp100.000 dari jawaban benar (Rp1.230.000).",
+      D: "Memenuhi semua syarat (total 5×20 + 2×30 = 160 kotak), tetapi biayanya Rp1.400.000 — lebih mahal Rp170.000 dari jawaban benar (Rp1.230.000).",
+      E: "Memenuhi semua syarat (total 2×50 + 3×20 = 160 kotak), tetapi biayanya Rp1.340.000 — lebih mahal Rp110.000 dari jawaban benar (Rp1.230.000)."
+    },
     image: null,
     boss: null
   },
@@ -3228,6 +4544,13 @@
       "8 paket X (Rp800.000)"
     ],
     k: "C",
+    expOpts: {
+      A: "Memenuhi semua syarat (total 5×40 = 200 buku), tetapi biayanya Rp750.000 — lebih mahal Rp33.000 dari jawaban benar (Rp717.000).",
+      B: "Memenuhi semua syarat (total 2×60 + 2×40 = 200 buku), tetapi biayanya Rp720.000 — lebih mahal Rp3.000 dari jawaban benar (Rp717.000).",
+      C: "Total 3×60 + 1×40 = 220 buku — dalam rentang 200–220 buku; biaya 3×RpRp189.000 + 1×RpRp150.000 = Rp717.000 adalah yang paling murah di antara kombinasi yang memenuhi semua syarat.",
+      D: "Total hanya 180 buku, kurang dari minimal 200 buku.",
+      E: "Memenuhi semua syarat (total 8×25 = 200 buku), tetapi biayanya Rp800.000 — lebih mahal Rp83.000 dari jawaban benar (Rp717.000)."
+    },
     image: null,
     boss: null
   },
@@ -3245,6 +4568,13 @@
       "1 paket R + 2 paket Q + 1 paket P (Rp2.350.000)"
     ],
     k: "D",
+    expOpts: {
+      A: "Memenuhi semua syarat (total 6×15 = 90 porsi), tetapi biayanya Rp2.700.000 — lebih mahal Rp240.000 dari jawaban benar (Rp2.460.000).",
+      B: "Memakai 3 paket R, padahal stok paket R maksimal 2 paket.",
+      C: "Memenuhi semua syarat (total 2×30 + 1×20 + 1×15 = 95 porsi), tetapi biayanya Rp2.570.000 — lebih mahal Rp110.000 dari jawaban benar (Rp2.460.000).",
+      D: "Total 2×30 + 2×15 = 90 porsi — dalam rentang 90–100 porsi; biaya 2×RpRp780.000 + 2×RpRp450.000 = Rp2.460.000 adalah yang paling murah di antara kombinasi yang memenuhi semua syarat.",
+      E: "Total hanya 85 porsi, kurang dari minimal 90 porsi."
+    },
     image: null,
     boss: null
   },
@@ -3262,6 +4592,13 @@
       "3 paket U (Rp798.000)"
     ],
     k: "C",
+    expOpts: {
+      A: "Memenuhi semua syarat (total 8×20 = 160 buah), tetapi biayanya Rp960.000 — lebih mahal Rp42.000 dari jawaban benar (Rp918.000).",
+      B: "Memenuhi semua syarat (total 4×35 + 1×20 = 160 buah), tetapi biayanya Rp920.000 — lebih mahal Rp2.000 dari jawaban benar (Rp918.000).",
+      C: "Total 3×50 + 1×20 = 170 buah — dalam rentang 160–175 buah; biaya 3×RpRp266.000 + 1×RpRp120.000 = Rp918.000 adalah yang paling murah di antara kombinasi yang memenuhi semua syarat.",
+      D: "Memenuhi semua syarat (total 2×50 + 2×35 = 170 buah), tetapi biayanya Rp960.000 — lebih mahal Rp42.000 dari jawaban benar (Rp918.000).",
+      E: "Total hanya 150 buah, kurang dari minimal 160 buah."
+    },
     image: null,
     boss: null
   },
@@ -3279,6 +4616,13 @@
       "4 paket N + 2 paket M (Rp740.000)"
     ],
     k: "A",
+    expOpts: {
+      A: "Total 5×50 = 250 kit — dalam rentang 250–270 kit; biaya 5×RpRp140.000 = Rp700.000 adalah yang paling murah di antara kombinasi yang memenuhi semua syarat.",
+      B: "Memenuhi semua syarat (total 2×80 + 1×50 + 2×30 = 270 kit), tetapi biayanya Rp740.000 — lebih mahal Rp40.000 dari jawaban benar (Rp700.000).",
+      C: "Total hanya 240 kit, kurang dari minimal 250 kit. Memakai 3 paket O, padahal stok paket O maksimal 2 paket.",
+      D: "Memenuhi semua syarat (total 1×80 + 3×50 + 1×30 = 260 kit), tetapi biayanya Rp720.000 — lebih mahal Rp20.000 dari jawaban benar (Rp700.000).",
+      E: "Memenuhi semua syarat (total 4×50 + 2×30 = 260 kit), tetapi biayanya Rp740.000 — lebih mahal Rp40.000 dari jawaban benar (Rp700.000)."
+    },
     image: null,
     boss: null
   },
@@ -3296,6 +4640,13 @@
       "36"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 34, bukan 30 — nilai 30 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 34, bukan 32 — nilai 32 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya tiap suku adalah jumlah dua suku sebelumnya, sehingga lanjutan deretnya adalah 34.",
+      D: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 34, bukan 33 — nilai 33 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 34, bukan 36 — nilai 36 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -3313,6 +4664,13 @@
       "49"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya tiap suku adalah jumlah dua suku sebelumnya, sehingga lanjutan deretnya adalah 47.",
+      B: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 47, bukan 45 — nilai 45 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 47, bukan 46 — nilai 46 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 47, bukan 44 — nilai 44 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 47, bukan 49 — nilai 49 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -3330,6 +4688,13 @@
       "65"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 60, bukan 55 — nilai 55 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 60, bukan 58 — nilai 58 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 60, bukan 62 — nilai 62 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya tiap suku adalah jumlah dua suku sebelumnya, sehingga lanjutan deretnya adalah 60.",
+      E: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 60, bukan 65 — nilai 65 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -3347,6 +4712,13 @@
       "Lingkaran tanpa garis di dalamnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segi empat.",
+      B: "Salah pada jumlah garisnya: pola gambar memberi 4, bukan 5.",
+      C: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segitiga.",
+      D: "Pola gambarnya: jumlah garis di dalam bangun bertambah 1 setiap gambar (1, 2, 3), maka gambar berikutnya berisi 4 garis — yaitu Lingkaran dengan 4 garis di dalamnya.",
+      E: "Salah pada jumlah garisnya: pola gambar memberi 4; opsi \"Lingkaran tanpa garis di dalamnya\" tidak memiliki garis yang sesuai."
+    },
     image: "figural-images/F1-01.svg",
     boss: null
   },
@@ -3364,6 +4736,13 @@
       "Segitiga"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi lima.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi empat.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Lingkaran.",
+      D: "Pola gambarnya: jumlah sisi bangun bertambah 1 setiap gambar (3, 4, 5), maka gambar berikutnya adalah Segi enam.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segitiga."
+    },
     image: "figural-images/F1-02.svg",
     boss: null
   },
@@ -3381,6 +4760,13 @@
       "F"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “H” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “E”.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: E.",
+      C: "Opsi “G” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “E”.",
+      D: "Opsi “I” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “E”.",
+      E: "Opsi “F” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “E”."
+    },
     image: "figural-images/F1-03.svg",
     boss: null
   },
@@ -3398,6 +4784,13 @@
       "11 bintang"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 10, bukan 14.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 10 bintang.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 10, bukan 9.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 10, bukan 12.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 10, bukan 11."
+    },
     image: "figural-images/F1-04.svg",
     boss: null
   },
@@ -3415,6 +4808,13 @@
       "Kotak dengan sisi kanan diarsir"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kiri; opsi ini tidak memenuhinya.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      C: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Kotak dengan sisi kiri diarsir.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan."
+    },
     image: "figural-images/F1-05.svg",
     boss: null
   },
@@ -3432,6 +4832,13 @@
       "Segi lima"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Lingkaran.",
+      B: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi empat.",
+      C: "Salah pada bentuknya: pola gambar memberi Segitiga; opsi ini tidak memenuhinya.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Segitiga.",
+      E: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi lima."
+    },
     image: "figural-images/F1-06.svg",
     boss: null
   },
@@ -3449,6 +4856,13 @@
       "Kotak hitam"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada warnanya: pola gambar memberi “hitam”, bukan “bergaris” — opsi “Kotak bergaris” tidak memenuhinya; yang benar adalah “Kotak hitam”.",
+      B: "Salah pada warnanya: pola gambar memberi “hitam”, bukan “tanpa warna” — opsi “Kotak tanpa warna” tidak memenuhinya; yang benar adalah “Kotak hitam”.",
+      C: "Salah pada warnanya: pola gambar memberi hitam, bukan abu-abu.",
+      D: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: Kotak hitam."
+    },
     image: "figural-images/F1-07.svg",
     boss: null
   },
@@ -3466,6 +4880,13 @@
       "Panah menghadap ke atas"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi atas, bukan kiri.",
+      B: "Salah pada arahnya: pola gambar memberi atas, bukan bawah.",
+      C: "Salah pada arahnya: pola gambar memberi atas, bukan kanan.",
+      D: "Salah pada arahnya: pola gambar memberi atas, bukan diagonal.",
+      E: "Pola gambarnya: panah berputar 180 derajat searah jarum jam setiap langkah (0°, 180°, 0°, 180°), maka gambar berikutnya: panah menunjuk ke atas — yaitu Panah menghadap ke atas."
+    },
     image: "figural-images/F1-08.svg",
     boss: null
   },
@@ -3483,6 +4904,13 @@
       "10 bulan sabit"
     ],
     k: "D",
+    expOpts: {
+      A: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah 9 bulan sabit.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 8.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 11.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 9 bulan sabit.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 10."
+    },
     image: "figural-images/F1-09.svg",
     boss: null
   },
@@ -3500,6 +4928,13 @@
       "Persegi panjang dengan 8 garis vertikal di dalamnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah garis di dalam bangun bertambah 2 setiap gambar (1, 3, 5), maka gambar berikutnya berisi 7 garis — yaitu Persegi panjang dengan 7 garis vertikal di dalamnya.",
+      B: "Salah pada jumlah garisnya: pola gambar memberi 7, bukan 6.",
+      C: "Salah pada bentuknya: pola gambar memberi Persegi, bukan Lingkaran.",
+      D: "Salah pada jumlah garisnya: pola gambar memberi 7, bukan 9.",
+      E: "Salah pada jumlah garisnya: pola gambar memberi 7, bukan 8."
+    },
     image: "figural-images/F1-10.svg",
     boss: null
   },
@@ -3517,6 +4952,13 @@
       "Lingkaran dengan 13 titik di dalamnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah titik bertambah 3 setiap gambar (3, 6, 9), maka gambar berikutnya berisi 12 titik — yaitu Lingkaran dengan 12 titik di dalamnya.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 11.",
+      C: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segitiga.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 10.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 13."
+    },
     image: "figural-images/F1-11.svg",
     boss: null
   },
@@ -3534,6 +4976,13 @@
       "Lingkaran dengan titik kecil di bawah (posisi jam 6)"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 12.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran dengan titik kecil di kiri (posisi jam 9).",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 9; opsi \"Lingkaran dengan titik kecil di tengah\" tidak memiliki titik yang sesuai.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 3.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 6."
+    },
     image: "figural-images/F1-12.svg",
     boss: null
   },
@@ -3551,6 +5000,13 @@
       "Segitiga siku-siku dengan sudut siku di kiri atas"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Segitiga siku-siku dengan sudut siku di kiri bawah.",
+      B: "Salah pada arahnya: pola gambar memberi bawah; opsi ini tidak memenuhinya.",
+      C: "Pola gambarnya: panah berputar 90 derajat searah jarum jam setiap langkah (0°, 90°, 180°), maka gambar berikutnya: panah menunjuk ke kiri — yaitu Segitiga siku-siku dengan sudut siku di kiri bawah.",
+      D: "Salah pada arahnya: pola gambar memberi “kiri bawah”, bukan “kanan atas” — opsi “Segitiga siku-siku dengan sudut siku di kanan atas” tidak mengikuti pola; yang benar adalah “Segitiga siku-siku dengan sudut siku di kiri bawah”.",
+      E: "Salah pada arahnya: pola gambar memberi “kiri bawah”, bukan “kiri atas” — opsi “Segitiga siku-siku dengan sudut siku di kiri atas” tidak mengikuti pola; yang benar adalah “Segitiga siku-siku dengan sudut siku di kiri bawah”."
+    },
     image: "figural-images/F1-13.svg",
     boss: null
   },
@@ -3568,6 +5024,13 @@
       "Bulan sabit menghadap ke kanan"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kiri; opsi ini tidak memenuhinya.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Bulan sabit menghadap ke kiri.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan."
+    },
     image: "figural-images/F1-14.svg",
     boss: null
   },
@@ -3585,6 +5048,13 @@
       "Garis miring dari kiri bawah ke kanan atas"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi “kanan atas”, bukan “kiri atas” — opsi “Garis miring dari kiri atas ke kanan bawah” tidak mengikuti pola; yang benar adalah “Garis miring dari kiri bawah ke kanan atas”.",
+      B: "Salah pada arahnya: pola gambar memberi “kanan atas”, bukan “mendatar” — opsi “Garis mendatar” tidak mengikuti pola; yang benar adalah “Garis miring dari kiri bawah ke kanan atas”.",
+      C: "Opsi “Garis miring putus-putus dari kiri bawah ke kanan atas” tidak mengikuti pola pada gambar; yang benar adalah “Garis miring dari kiri bawah ke kanan atas”.",
+      D: "Salah pada arahnya: pola gambar memberi “kanan atas”, bukan “tegak” — opsi “Garis tegak” tidak mengikuti pola; yang benar adalah “Garis miring dari kiri bawah ke kanan atas”.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: Garis miring dari kiri bawah ke kanan atas."
+    },
     image: "figural-images/F1-15.svg",
     boss: null
   },
@@ -3602,6 +5072,13 @@
       "Segi tujuh"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah sisi bangun berkurang 1 setiap gambar (8, 7, 6), maka gambar berikutnya adalah Segi lima.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Lingkaran.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi empat.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi enam.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi tujuh."
+    },
     image: "figural-images/F1-16.svg",
     boss: null
   },
@@ -3619,6 +5096,13 @@
       "Segi delapan"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi sembilan, bukan Lingkaran.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi sembilan, bukan Segi tujuh.",
+      C: "Pola gambarnya: jumlah sisi bangun bertambah 2 setiap gambar (3, 5, 7), maka gambar berikutnya adalah Segi sembilan.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi sembilan, bukan Segi sepuluh.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi sembilan, bukan Segi delapan."
+    },
     image: "figural-images/F1-17.svg",
     boss: null
   },
@@ -3636,6 +5120,13 @@
       "Segi enam"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah sisi bangun bertambah 1 setiap gambar (4, 5, 6), maka gambar berikutnya adalah Segi tujuh.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Kotak.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Segi delapan.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Segi lima.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Segi enam."
+    },
     image: "figural-images/F1-18.svg",
     boss: null
   },
@@ -3653,6 +5144,13 @@
       "Lingkaran kecil"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Lingkaran berukuran sedang” tidak mengikuti pola pada gambar; yang benar adalah “Lingkaran yang sama berukuran sangat besar”.",
+      B: "Opsi “Lingkaran berukuran besar” tidak mengikuti pola pada gambar; yang benar adalah “Lingkaran yang sama berukuran sangat besar”.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran yang sama berukuran sangat besar.",
+      D: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segitiga.",
+      E: "Opsi “Lingkaran kecil” tidak mengikuti pola pada gambar; yang benar adalah “Lingkaran yang sama berukuran sangat besar”."
+    },
     image: "figural-images/F1-19.svg",
     boss: null
   },
@@ -3670,6 +5168,13 @@
       "Bintang dengan 9 ujung"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 6.",
+      B: "Pola gambarnya: jumlah ujung bintang bertambah 1 setiap gambar (5, 6, 7), maka gambar berikutnya memiliki 8 ujung — yaitu Bintang dengan 8 ujung.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 7.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 5.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 9."
+    },
     image: "figural-images/F1-20.svg",
     boss: null
   },
@@ -3687,6 +5192,13 @@
       "Lingkaran hitam"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segi empat.",
+      B: "Opsi “Segitiga hitam” tidak mengikuti pola pada gambar; yang benar adalah “Lingkaran hitam”.",
+      C: "Salah pada bentuknya: pola gambar memberi “hitam”, bukan “putih” — opsi “Segitiga putih” tidak memenuhinya; yang benar adalah “Lingkaran hitam”.",
+      D: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran hitam."
+    },
     image: "figural-images/F1-21.svg",
     boss: null
   },
@@ -3704,6 +5216,13 @@
       "2 bintang"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 1, bukan 3.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 1, bukan 4.",
+      C: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah 1 bintang.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 1 bintang.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 1, bukan 2."
+    },
     image: "figural-images/F1-22.svg",
     boss: null
   },
@@ -3721,6 +5240,13 @@
       "Segi empat"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran.",
+      B: "Salah pada bentuknya: pola gambar memberi Lingkaran; opsi ini tidak memenuhinya.",
+      C: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Kotak.",
+      D: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segitiga.",
+      E: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segi empat."
+    },
     image: "figural-images/F1-23.svg",
     boss: null
   },
@@ -3738,6 +5264,13 @@
       "F"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “J” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “G”.",
+      B: "Opsi “H” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “G”.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: G.",
+      D: "Opsi “I” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “G”.",
+      E: "Opsi “F” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “G”."
+    },
     image: "figural-images/F1-24.svg",
     boss: null
   },
@@ -3755,6 +5288,13 @@
       "I"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “H” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “I”.",
+      B: "Opsi “J” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “I”.",
+      C: "Opsi “K” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “I”.",
+      D: "Opsi “L” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “I”.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: I."
+    },
     image: "figural-images/F1-25.svg",
     boss: null
   },
@@ -3772,6 +5312,13 @@
       "A"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “C” tidak mengikuti pola pada gambar; yang benar adalah “A”.",
+      B: "Opsi “Z” tidak mengikuti pola pada gambar; yang benar adalah “A”.",
+      C: "Opsi “F” tidak mengikuti pola pada gambar; yang benar adalah “A”.",
+      D: "Opsi “B” tidak mengikuti pola pada gambar; yang benar adalah “A”.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: A."
+    },
     image: "figural-images/F1-26.svg",
     boss: null
   },
@@ -3789,6 +5336,13 @@
       "L"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “N” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “M”.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: M.",
+      C: "Opsi “O” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “M”.",
+      D: "Opsi “K” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “M”.",
+      E: "Opsi “L” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “M”."
+    },
     image: "figural-images/F1-27.svg",
     boss: null
   },
@@ -3806,6 +5360,13 @@
       "V"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “T” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “V”.",
+      B: "Opsi “W” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “V”.",
+      C: "Opsi “X” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “V”.",
+      D: "Opsi “U” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “V”.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: V."
+    },
     image: "figural-images/F1-28.svg",
     boss: null
   },
@@ -3823,6 +5384,13 @@
       "8 sisi"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 10.",
+      B: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 7.",
+      C: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 6.",
+      D: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 5.",
+      E: "Hubungan pada gambar: pasangan pertama: bangun 6 sisi berpasangan dengan angka 6, jadi pasangan kedua: bangun 8 sisi berpasangan dengan angka 8."
+    },
     image: "figural-images/F2-01.svg",
     boss: null
   },
@@ -3840,6 +5408,13 @@
       "6 sisi"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: 8 sisi.",
+      B: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 7.",
+      C: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 10.",
+      D: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 9.",
+      E: "Salah pada jumlah sisinya: pola gambar memberi 8, bukan 6."
+    },
     image: "figural-images/F2-02.svg",
     boss: null
   },
@@ -3857,6 +5432,13 @@
       "2 persegi"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 2, bukan 4.",
+      B: "Salah pada bentuknya: pola gambar memberi lingkaran, bukan segitiga.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 2 setengah lingkaran.",
+      D: "Salah pada bentuknya: pola gambar memberi lingkaran, bukan segi empat.",
+      E: "Salah pada bentuknya: pola gambar memberi lingkaran, bukan persegi."
+    },
     image: "figural-images/F2-03.svg",
     boss: null
   },
@@ -3874,6 +5456,13 @@
       "Segi tujuh"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi sembilan.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi enam.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi lima.",
+      D: "Pola gambarnya: jumlah sisi bangun bertambah 3 setiap gambar (3, 6), maka gambar berikutnya adalah Segi delapan.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi tujuh."
+    },
     image: "figural-images/F2-04.svg",
     boss: null
   },
@@ -3891,6 +5480,13 @@
       "4 sudut"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 8.",
+      B: "Hubungan pada gambar: pasangan pertama: bangun 3 sisi berpasangan dengan angka 3, jadi pasangan kedua: bangun 5 sisi berpasangan dengan angka 5.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 3.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 6.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 4."
+    },
     image: "figural-images/F2-05.svg",
     boss: null
   },
@@ -3908,6 +5504,13 @@
       "Panah menghadap ke atas"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi atas, bukan kiri.",
+      B: "Salah pada arahnya: pola gambar memberi atas, bukan kanan.",
+      C: "Salah pada arahnya: pola gambar memberi atas, bukan diagonal.",
+      D: "Salah pada arahnya: pola gambar memberi atas, bukan bawah.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke atas."
+    },
     image: "figural-images/F2-06.svg",
     boss: null
   },
@@ -3925,6 +5528,13 @@
       "Lingkaran dengan titik di bawah"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran dengan titik di kanan.",
+      B: "Salah pada arahnya: pola gambar memberi kanan; opsi ini tidak memenuhinya.",
+      C: "Salah pada arahnya: pola gambar memberi kanan, bukan kiri.",
+      D: "Salah pada arahnya: pola gambar memberi kanan, bukan atas.",
+      E: "Salah pada arahnya: pola gambar memberi kanan, bukan bawah."
+    },
     image: "figural-images/F2-07.svg",
     boss: null
   },
@@ -3942,6 +5552,13 @@
       "Segitiga menghadap ke atas"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Segitiga menghadap ke kiri.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan.",
+      C: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan diagonal.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan atas."
+    },
     image: "figural-images/F2-08.svg",
     boss: null
   },
@@ -3959,6 +5576,13 @@
       "Bulan sabit menghadap ke bawah"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kiri; opsi ini tidak memenuhinya.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Bulan sabit menghadap ke kiri.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah."
+    },
     image: "figural-images/F2-09.svg",
     boss: null
   },
@@ -3976,6 +5600,13 @@
       "7 sisi"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah sisinya: pola gambar memberi 9, bukan 10.",
+      B: "Salah pada jumlah sisinya: pola gambar memberi 9, bukan 8.",
+      C: "Salah pada jumlah sisinya: pola gambar memberi 9, bukan 11.",
+      D: "Hubungan pada gambar: pasangan pertama: bangun 7 sisi berpasangan dengan angka 7, jadi pasangan kedua: bangun 9 sisi berpasangan dengan angka 9.",
+      E: "Salah pada jumlah sisinya: pola gambar memberi 9, bukan 7."
+    },
     image: "figural-images/F2-10.svg",
     boss: null
   },
@@ -3993,6 +5624,13 @@
       "Segi sembilan"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi lima.",
+      B: "Pola gambarnya: jumlah sisi bangun bertambah 2 setiap gambar (5, 7), maka gambar berikutnya adalah Segi delapan.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi sepuluh.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi tujuh.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi sembilan."
+    },
     image: "figural-images/F2-11.svg",
     boss: null
   },
@@ -4010,6 +5648,13 @@
       "Panah menghadap ke bawah"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah sisi bangun berkurang 4 setiap gambar (7, 3), maka gambar berikutnya adalah Panah menghadap ke kiri.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan.",
+      C: "Salah pada arahnya: pola gambar memberi kiri, bukan diagonal.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah."
+    },
     image: "figural-images/F2-12.svg",
     boss: null
   },
@@ -4027,6 +5672,13 @@
       "Huruf T dengan kaki ke atas"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kanan, bukan kiri.",
+      B: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Huruf T dengan kaki ke kanan.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Huruf T dengan kaki ke kanan.",
+      D: "Salah pada arahnya: pola gambar memberi kanan, bukan bawah.",
+      E: "Salah pada arahnya: pola gambar memberi kanan, bukan atas."
+    },
     image: "figural-images/F2-13.svg",
     boss: null
   },
@@ -4044,6 +5696,13 @@
       "Panah menghadap ke atas"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kiri, bukan diagonal.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      C: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke kiri.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan atas."
+    },
     image: "figural-images/F2-14.svg",
     boss: null
   },
@@ -4061,6 +5720,13 @@
       "Lingkaran dengan titik hitam di kanan"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi atas, bukan bawah.",
+      B: "Salah pada arahnya: pola gambar memberi atas, bukan kiri.",
+      C: "Salah pada warnanya: pola gambar memberi hitam; opsi ini tidak memenuhinya.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran dengan titik hitam di atas.",
+      E: "Salah pada arahnya: pola gambar memberi atas, bukan kanan."
+    },
     image: "figural-images/F2-15.svg",
     boss: null
   },
@@ -4078,6 +5744,13 @@
       "Huruf d"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Huruf q.",
+      B: "“Huruf g” tidak mengikuti pola pada gambar; lanjutan yang benar adalah “Huruf q”.",
+      C: "“Huruf p” tidak mengikuti pola pada gambar; lanjutan yang benar adalah “Huruf q”.",
+      D: "“Huruf b” tidak mengikuti pola pada gambar; lanjutan yang benar adalah “Huruf q”.",
+      E: "“Huruf d” tidak mengikuti pola pada gambar; lanjutan yang benar adalah “Huruf q”."
+    },
     image: "figural-images/F2-16.svg",
     boss: null
   },
@@ -4095,6 +5768,13 @@
       "Garis miring dari kiri atas ke kanan bawah"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “Garis miring dua arah” tidak mengikuti pola pada gambar; menurut pola pencerminan, yang benar adalah “Garis miring dari kiri atas ke kanan bawah”.",
+      B: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Garis miring dari kiri atas ke kanan bawah.",
+      C: "Salah pada arahnya: pola pencerminan memberi “kiri atas”, bukan “tegak” — opsi “Garis tegak” tidak mengikuti pola; yang benar adalah “Garis miring dari kiri atas ke kanan bawah”.",
+      D: "Salah pada arahnya: pola pencerminan memberi “kiri atas”, bukan “mendatar” — opsi “Garis mendatar” tidak mengikuti pola; yang benar adalah “Garis miring dari kiri atas ke kanan bawah”.",
+      E: "Pola gambarnya: jumlah garis di dalam bangun bertambah -1 setiap gambar (1, 0), maka gambar berikutnya berisi -1 garis — yaitu Garis miring dari kiri atas ke kanan bawah."
+    },
     image: "figural-images/F2-17.svg",
     boss: null
   },
@@ -4112,6 +5792,13 @@
       "Segitiga menghadap ke kiri"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan kanan.",
+      B: "Salah pada bentuknya: pola gambar memberi Segitiga; opsi ini tidak memenuhinya.",
+      C: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Segitiga menghadap ke bawah.",
+      E: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri."
+    },
     image: "figural-images/F2-18.svg",
     boss: null
   },
@@ -4129,6 +5816,13 @@
       "Segitiga siku-siku dengan sudut siku di kiri bawah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada arahnya: pola pencerminan memberi “kanan atas”, bukan “kanan bawah” — opsi “Segitiga siku-siku dengan sudut siku di kanan bawah” tidak mengikuti pola; yang benar adalah “Segitiga siku-siku dengan sudut siku di kanan atas”.",
+      B: "Pola gambarnya: jumlah sisi bangun bertambah 4 setiap gambar (3, 7), maka gambar berikutnya adalah Segitiga siku-siku dengan sudut siku di kanan atas.",
+      C: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Segitiga siku-siku dengan sudut siku di kanan atas.",
+      D: "Salah pada arahnya: pola gambar memberi atas; opsi ini tidak memenuhinya.",
+      E: "Salah pada arahnya: pola pencerminan memberi “kanan atas”, bukan “kiri bawah” — opsi “Segitiga siku-siku dengan sudut siku di kiri bawah” tidak mengikuti pola; yang benar adalah “Segitiga siku-siku dengan sudut siku di kanan atas”."
+    },
     image: "figural-images/F2-19.svg",
     boss: null
   },
@@ -4146,6 +5840,13 @@
       "14 sisi"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah sisinya: pola gambar memberi 16, bukan 12.",
+      B: "Salah pada jumlah sisinya: pola gambar memberi 16, bukan 15.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 16 sisi.",
+      D: "Salah pada jumlah sisinya: pola gambar memberi 16, bukan 20.",
+      E: "Salah pada jumlah sisinya: pola gambar memberi 16, bukan 14."
+    },
     image: "figural-images/F2-20.svg",
     boss: null
   },
@@ -4163,6 +5864,13 @@
       "Segi empat dengan 4 titik di dalamnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Segi empat dengan 6 titik di dalamnya.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 6, bukan 5.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 6, bukan 3.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 6, bukan 7.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 6, bukan 4."
+    },
     image: "figural-images/F2-21.svg",
     boss: null
   },
@@ -4180,6 +5888,13 @@
       "15 sisi"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: 18 sisi.",
+      B: "Salah pada jumlah sisinya: pola gambar memberi 18, bukan 17.",
+      C: "Salah pada jumlah sisinya: pola gambar memberi 18, bukan 20.",
+      D: "Salah pada jumlah sisinya: pola gambar memberi 18, bukan 16.",
+      E: "Salah pada jumlah sisinya: pola gambar memberi 18, bukan 15."
+    },
     image: "figural-images/F2-22.svg",
     boss: null
   },
@@ -4197,6 +5912,13 @@
       "6 segitiga"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 4.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 7.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 5 segitiga.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 3.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 6."
+    },
     image: "figural-images/F2-23.svg",
     boss: null
   },
@@ -4214,6 +5936,13 @@
       "Lingkaran dengan 3 bintang di dalamnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 6, bukan 7.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 6, bukan 5.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 6, bukan 4.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran dengan 6 bintang di dalamnya.",
+      E: "Salah pada jumlah lingkarannya: pola gambar memberi 6, bukan 3."
+    },
     image: "figural-images/F2-24.svg",
     boss: null
   },
@@ -4231,6 +5960,13 @@
       "4 segitiga"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi segitiga, bukan persegi.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 2 segitiga.",
+      C: "Salah pada bentuknya: pola gambar memberi segitiga, bukan lingkaran.",
+      D: "Salah pada bentuknya: pola gambar memberi segitiga, bukan segi lima.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 4."
+    },
     image: "figural-images/F2-25.svg",
     boss: null
   },
@@ -4248,6 +5984,13 @@
       "7 sudut"
     ],
     k: "A",
+    expOpts: {
+      A: "Hubungan pada gambar: pasangan pertama: bangun 6 sisi berpasangan dengan angka 6, jadi pasangan kedua: bangun 8 sisi berpasangan dengan angka 8.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 10.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 9.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 6.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 7."
+    },
     image: "figural-images/F2-26.svg",
     boss: null
   },
@@ -4265,6 +6008,13 @@
       "4 segitiga"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “2 segitiga” tidak mengikuti pola pada gambar; yang benar adalah “4 segitiga”.",
+      B: "Salah pada bentuknya: pola gambar memberi segitiga, bukan lingkaran.",
+      C: "Opsi “2 persegi panjang” tidak mengikuti pola pada gambar; yang benar adalah “4 segitiga”.",
+      D: "Salah pada bentuknya: pola gambar memberi segitiga, bukan persegi.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 4 segitiga."
+    },
     image: "figural-images/F2-27.svg",
     boss: null
   },
@@ -4282,6 +6032,13 @@
       "Segi empat"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Lingkaran.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi enam.",
+      C: "Pola gambarnya: jumlah sisi bangun bertambah 1 setiap gambar (3, 4), maka gambar berikutnya adalah Segi lima.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segitiga.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi empat."
+    },
     image: "figural-images/F2-28.svg",
     boss: null
   },
@@ -4299,6 +6056,13 @@
       "9 segitiga"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 10.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 8 segitiga.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 7.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 6.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 9."
+    },
     image: "figural-images/F4-01.svg",
     boss: null
   },
@@ -4316,6 +6080,13 @@
       "7 kotak"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: 9 kotak.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 8.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 12.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 10.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 7."
+    },
     image: "figural-images/F4-02.svg",
     boss: null
   },
@@ -4333,6 +6104,13 @@
       "4 bintang"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 6.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 3.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 5 bintang.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 7.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 5, bukan 4."
+    },
     image: "figural-images/F4-03.svg",
     boss: null
   },
@@ -4350,6 +6128,13 @@
       "7 lingkaran"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 9.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 6.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 5.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 8.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 7 lingkaran."
+    },
     image: "figural-images/F4-04.svg",
     boss: null
   },
@@ -4367,6 +6152,13 @@
       "8 titik"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 11.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 9 titik.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 7.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 10.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 9, bukan 8."
+    },
     image: "figural-images/F4-05.svg",
     boss: null
   },
@@ -4384,6 +6176,13 @@
       "Panah menghadap ke kiri"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke atas.",
+      B: "Salah pada arahnya: pola gambar memberi atas, bukan bawah.",
+      C: "Salah pada arahnya: pola gambar memberi atas, bukan diagonal.",
+      D: "Salah pada arahnya: pola gambar memberi atas, bukan kanan.",
+      E: "Salah pada arahnya: pola gambar memberi atas, bukan kiri."
+    },
     image: "figural-images/F4-06.svg",
     boss: null
   },
@@ -4401,6 +6200,13 @@
       "Panah menghadap ke kanan"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke kiri.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan diagonal.",
+      C: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan."
+    },
     image: "figural-images/F4-07.svg",
     boss: null
   },
@@ -4418,6 +6224,13 @@
       "Panah menghadap ke kanan"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri.",
+      B: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke bawah.",
+      D: "Salah pada arahnya: pola gambar memberi bawah, bukan diagonal.",
+      E: "Salah pada arahnya: pola gambar memberi bawah, bukan kanan."
+    },
     image: "figural-images/F4-08.svg",
     boss: null
   },
@@ -4435,6 +6248,13 @@
       "10 segitiga"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 11.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 7.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 9 segitiga.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 8.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 10."
+    },
     image: "figural-images/F4-09.svg",
     boss: null
   },
@@ -4452,6 +6272,13 @@
       "7 bintang"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 10.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 9 bintang.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 12.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 8.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 7."
+    },
     image: "figural-images/F4-10.svg",
     boss: null
   },
@@ -4469,6 +6296,13 @@
       "10 lingkaran"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 13.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 11.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 12.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 9.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 10 lingkaran."
+    },
     image: "figural-images/F4-11.svg",
     boss: null
   },
@@ -4486,6 +6320,13 @@
       "3 titik"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 3, bukan 4.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 3, bukan 2.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 3, bukan 6.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 3, bukan 5.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 3 titik."
+    },
     image: "figural-images/F4-12.svg",
     boss: null
   },
@@ -4503,6 +6344,13 @@
       "7 kotak"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 9.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 11.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 8 kotak.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 10.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 8, bukan 7."
+    },
     image: "figural-images/F4-13.svg",
     boss: null
   },
@@ -4520,6 +6368,13 @@
       "7 segitiga"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 12.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 10.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 8.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 9 segitiga.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 9, bukan 7."
+    },
     image: "figural-images/F4-14.svg",
     boss: null
   },
@@ -4537,6 +6392,13 @@
       "12 titik"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 10.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 11.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 14.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 12, bukan 13.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 12 titik."
+    },
     image: "figural-images/F4-15.svg",
     boss: null
   },
@@ -4554,6 +6416,13 @@
       "16 bintang"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 16, bukan 14.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 16, bukan 18.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 16, bukan 12.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 16, bukan 15.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 16 bintang."
+    },
     image: "figural-images/F4-16.svg",
     boss: null
   },
@@ -4571,6 +6440,13 @@
       "9 lingkaran"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 12.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 8.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 10 lingkaran.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 11.",
+      E: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 9."
+    },
     image: "figural-images/F4-17.svg",
     boss: null
   },
@@ -4588,6 +6464,13 @@
       "12 kotak"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 14, bukan 16.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 14 kotak.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 14, bukan 15.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 14, bukan 13.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 14, bukan 12."
+    },
     image: "figural-images/F4-18.svg",
     boss: null
   },
@@ -4605,6 +6488,13 @@
       "12 segitiga"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 11, bukan 13.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 11, bukan 14.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 11, bukan 10.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 11 segitiga.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 11, bukan 12."
+    },
     image: "figural-images/F4-19.svg",
     boss: null
   },
@@ -4622,6 +6512,13 @@
       "9 lingkaran"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: 10 lingkaran.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 11.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 8.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 12.",
+      E: "Salah pada jumlah lingkarannya: pola gambar memberi 10, bukan 9."
+    },
     image: "figural-images/F4-20.svg",
     boss: null
   },
@@ -4639,6 +6536,13 @@
       "6 titik"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 10.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 7.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 9.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 8 titik.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 6."
+    },
     image: "figural-images/F4-21.svg",
     boss: null
   },
@@ -4656,6 +6560,13 @@
       "10 kotak"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 12, bukan 13.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 12, bukan 14.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 12 kotak.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 12, bukan 11.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 12, bukan 10."
+    },
     image: "figural-images/F4-22.svg",
     boss: null
   },
@@ -4673,6 +6584,13 @@
       "Panah menghadap ke bawah"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan kanan.",
+      B: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri.",
+      C: "Salah pada arahnya: pola gambar memberi bawah, bukan diagonal.",
+      D: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke bawah."
+    },
     image: "figural-images/F4-23.svg",
     boss: null
   },
@@ -4690,6 +6608,13 @@
       "Panah menghadap ke atas"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kanan, bukan diagonal.",
+      B: "Salah pada arahnya: pola gambar memberi kanan, bukan bawah.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke kanan.",
+      D: "Salah pada arahnya: pola gambar memberi kanan, bukan kiri.",
+      E: "Salah pada arahnya: pola gambar memberi kanan, bukan atas."
+    },
     image: "figural-images/F4-24.svg",
     boss: null
   },
@@ -4707,6 +6632,13 @@
       "Panah menghadap ke kiri"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke bawah.",
+      C: "Salah pada arahnya: pola gambar memberi bawah, bukan kanan.",
+      D: "Salah pada arahnya: pola gambar memberi bawah, bukan diagonal.",
+      E: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri."
+    },
     image: "figural-images/F4-25.svg",
     boss: null
   },
@@ -4724,6 +6656,13 @@
       "Panah menghadap ke kanan bawah"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      B: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri.",
+      C: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri bawah”, bukan “bawah” — opsi “Panah menghadap ke bawah” tidak mengikuti pola; yang benar adalah “Panah menghadap ke kiri bawah”.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke kiri bawah.",
+      E: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri bawah”, bukan “kanan bawah” — opsi “Panah menghadap ke kanan bawah” tidak mengikuti pola; yang benar adalah “Panah menghadap ke kiri bawah”."
+    },
     image: "figural-images/F4-26.svg",
     boss: null
   },
@@ -4741,6 +6680,13 @@
       "Panah menghadap ke bawah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi kanan, bukan kiri.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke kanan.",
+      C: "Salah pada arahnya: pola gambar memberi kanan, bukan diagonal.",
+      D: "Salah pada arahnya: pola gambar memberi kanan, bukan atas.",
+      E: "Salah pada arahnya: pola gambar memberi kanan, bukan bawah."
+    },
     image: "figural-images/F4-27.svg",
     boss: null
   },
@@ -4758,6 +6704,13 @@
       "Titik di sudut kiri bawah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi atas; opsi ini tidak memenuhinya.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: Titik di sudut kiri atas.",
+      C: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “kanan bawah” — opsi “Titik di sudut kanan bawah” tidak mengikuti pola; yang benar adalah “Titik di sudut kiri atas”.",
+      D: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Titik di sudut kiri atas.",
+      E: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “kiri bawah” — opsi “Titik di sudut kiri bawah” tidak mengikuti pola; yang benar adalah “Titik di sudut kiri atas”."
+    },
     image: "figural-images/F4-28.svg",
     boss: null
   },
@@ -4775,6 +6728,13 @@
       "Panah menghadap ke atas"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “kanan bawah” — opsi “Panah menghadap ke kanan bawah” tidak mengikuti pola; yang benar adalah “Panah menghadap ke kiri atas”.",
+      B: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “kanan atas” — opsi “Panah menghadap ke kanan atas” tidak mengikuti pola; yang benar adalah “Panah menghadap ke kiri atas”.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Panah menghadap ke kiri atas.",
+      D: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “kiri bawah” — opsi “Panah menghadap ke kiri bawah” tidak mengikuti pola; yang benar adalah “Panah menghadap ke kiri atas”.",
+      E: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “atas” — opsi “Panah menghadap ke atas” tidak mengikuti pola; yang benar adalah “Panah menghadap ke kiri atas”."
+    },
     image: "figural-images/F4-29.svg",
     boss: null
   },
@@ -4792,6 +6752,13 @@
       "Semua insinyur bekerja di BUMN"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Semua insinyur mendapat tunjangan kinerja” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian sarjana mendapat tunjangan kinerja”.",
+      B: "Kesimpulan \"sebagian\" ini mengikuti premis karena premis menjamin adanya anggota kelompok pertama yang termasuk dalam kelompok yang dimaksud.",
+      C: "Opsi “Semua pegawai BUMN adalah sarjana” tidak mengikuti premis: premis tidak menyatakan pegawai BUMN adalah sarjana; kesimpulan yang mengikuti premis adalah “Sebagian sarjana mendapat tunjangan kinerja”.",
+      D: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Sebagian sarjana mendapat tunjangan kinerja\".",
+      E: "Opsi “Semua insinyur bekerja di BUMN” tidak mengikuti premis: premis tidak menyatakan insinyur bekerja di BUMN; kesimpulan yang mengikuti premis adalah “Sebagian sarjana mendapat tunjangan kinerja”."
+    },
     image: null,
     boss: 2
   },
@@ -4809,6 +6776,13 @@
       "Hari ini hujan"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Jalanan basah hari ini” tidak mengikuti premis: premis tidak menyatakan jalanan basah hari ini; kesimpulan yang mengikuti premis adalah “Jalanan tidak basah hari ini”.",
+      B: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      C: "Opsi “Lalu lintas padat hari ini” tidak mengikuti premis: premis tidak menyatakan lalu lintas padat hari ini; kesimpulan yang mengikuti premis adalah “Jalanan tidak basah hari ini”.",
+      D: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      E: "Opsi “Hari ini hujan” tidak mengikuti premis: premis tidak menyatakan hari ini hujan; kesimpulan yang mengikuti premis adalah “Jalanan tidak basah hari ini”."
+    },
     image: null,
     boss: 2
   },
@@ -4826,6 +6800,13 @@
       "Pelanggan tidak pernah memesan minuman lain"
     ],
     k: "B",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua pelanggan kedai kopi menyukai kopi susu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kopi susu adalah minuman pagi yang populer di kedai itu”.",
+      B: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      C: "Opsi ini hanya mengulang sebagian fakta atau membahas hal di luar pola umum yang ditunjukkan seluruh fakta pada soal, bukan generalisasi yang tepat.",
+      D: "Kata “semua” pada opsi “Semua kedai kopi menjual kopi susu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kopi susu adalah minuman pagi yang populer di kedai itu”.",
+      E: "Kata “tidak pernah” pada opsi “Pelanggan tidak pernah memesan minuman lain” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kopi susu adalah minuman pagi yang populer di kedai itu”."
+    },
     image: null,
     boss: 2
   },
@@ -4843,6 +6824,13 @@
       "Harga tiket harus selalu diturunkan"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi ini hanya mengulang sebagian fakta atau membahas hal di luar pola umum yang ditunjukkan seluruh fakta pada soal, bukan generalisasi yang tepat.",
+      B: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Kenaikan harga tiket kemungkinan memengaruhi jumlah penumpang\" — adalah kesimpulan yang paling mungkin benar.",
+      C: "Kata “pasti” pada opsi “Kenaikan harga tiket pasti satu-satunya penyebab turunnya penumpang” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga tiket kemungkinan memengaruhi jumlah penumpang”.",
+      D: "Bertentangan dengan pola pada fakta-fakta di atas, yang justru menunjukkan kecenderungan seperti pada jawaban benar.",
+      E: "Kata “selalu” pada opsi “Harga tiket harus selalu diturunkan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga tiket kemungkinan memengaruhi jumlah penumpang”."
+    },
     image: null,
     boss: 2
   },
@@ -4860,6 +6848,13 @@
       "Dedi"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Candra.",
+      B: "\"Andi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Candra.",
+      C: "\"Budi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Candra.",
+      D: "Berdasarkan syarat-syarat pada soal, Candra adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Dedi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Candra."
+    },
     image: null,
     boss: 2
   },
@@ -4877,6 +6872,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "A",
+    expOpts: {
+      A: "Berdasarkan syarat-syarat pada soal, Senin adalah jawaban yang memenuhi seluruh ketentuan.",
+      B: "\"Selasa\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Senin.",
+      C: "\"Rabu\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Senin.",
+      D: "\"Kamis\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Senin.",
+      E: "\"Tidak dapat ditentukan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Senin."
+    },
     image: null,
     boss: 2
   },
@@ -4894,6 +6896,13 @@
       "380"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 360; 400 lebih besar 40 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 360; 320 lebih kecil 40 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 360; 340 lebih kecil 20 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 360.",
+      E: "Hasil yang benar adalah 360; 380 lebih besar 20 dari hasil yang benar."
+    },
     image: null,
     boss: 2
   },
@@ -4911,6 +6920,13 @@
       "Rp324.000"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 324000; 336000 lebih besar 12000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 324000; 360000 lebih besar 36000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 324000; 300000 lebih kecil 24000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 324000; 312000 lebih kecil 12000 dari hasil yang benar.",
+      E: "Diskon dihitung bertahap, bukan dijumlah sekaligus: Rp480.000: diskon 25% → Rp360.000, diskon 10% → Rp324.000."
+    },
     image: null,
     boss: 2
   },
@@ -4928,6 +6944,13 @@
       "Rp1.650.000"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 1650000; 1700000 lebih besar 50000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 1650000; 1750000 lebih besar 100000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 1650000; 1500000 lebih kecil 150000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 1650000; 1600000 lebih kecil 50000 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasil yang benar adalah Rp1.650.000."
+    },
     image: null,
     boss: 2
   },
@@ -4945,6 +6968,13 @@
       "62"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola selisihnya bertambah 1 setiap langkah memberi 62, bukan 64 — nilai 64 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 1 setiap langkah memberi 62, bukan 66 — nilai 66 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisihnya bertambah 1 setiap langkah memberi 62, bukan 58 — nilai 58 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisihnya bertambah 1 setiap langkah memberi 62, bukan 60 — nilai 60 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya selisihnya bertambah 1 setiap langkah (selisih: 8, 9, 10, 11), sehingga lanjutan deretnya adalah 62."
+    },
     image: null,
     boss: 2
   },
@@ -4962,6 +6992,13 @@
       "2.160"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola pengalinya bertambah 1 setiap langkah memberi 2160, bukan 2520 — nilai 2520 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola pengalinya bertambah 1 setiap langkah memberi 2160, bukan 2880 — nilai 2880 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola pengalinya bertambah 1 setiap langkah memberi 2160, bukan 1440 — nilai 1440 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola pengalinya bertambah 1 setiap langkah memberi 2160, bukan 1800 — nilai 1800 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya pengalinya bertambah 1 setiap langkah (×2, ×3, ×4, ×5), sehingga lanjutan deretnya adalah 2160."
+    },
     image: null,
     boss: 2
   },
@@ -4979,6 +7016,13 @@
       "20"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 18, bukan 13 — nilai 13 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 18, bukan 15 — nilai 15 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 18, bukan 17 — nilai 17 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya dua larik selang-seling: suku ganjil bertambah 2 (5, 7, 9, 11), suku genap bertambah 2 (12, 14, 16), sehingga lanjutan deretnya adalah 18.",
+      E: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 18, bukan 20 — nilai 20 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 2
   },
@@ -4996,6 +7040,13 @@
       "A = B"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “A = 2B” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      B: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      C: "Opsi “A > B” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      D: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      E: "Dihitung dari soal, hasil yang benar adalah A = B."
+    },
     image: null,
     boss: 2
   },
@@ -5013,6 +7064,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasil yang benar adalah A > B.",
+      B: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      C: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      D: "Opsi “A = B + 8” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A > B”."
+    },
     image: null,
     boss: 2
   },
@@ -5030,6 +7088,13 @@
       "450 km"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 450; 480 lebih besar 30 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 450; 540 lebih besar 90 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 450; 400 lebih kecil 50 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 450; 420 lebih kecil 30 dari hasil yang benar.",
+      E: "Kecepatan = 270 km : 3 jam = 90 km/jam; jarak dalam 5 jam = 90 × 5 = 450 km."
+    },
     image: null,
     boss: 2
   },
@@ -5047,6 +7112,13 @@
       "14 tahun"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 12; 9 lebih kecil 3 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 12; 10 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 12; 11 lebih kecil 1 dari hasil yang benar.",
+      D: "Dihitung dari data pada soal, jawaban yang benar adalah 12 tahun.",
+      E: "Hasil yang benar adalah 12; 14 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: 2
   },
@@ -5064,6 +7136,13 @@
       "15 hari"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 12; 10 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 12; 11 lebih kecil 1 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah 12 hari.",
+      D: "Hasil yang benar adalah 12; 14 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 12; 15 lebih besar 3 dari hasil yang benar."
+    },
     image: null,
     boss: 2
   },
@@ -5081,6 +7160,13 @@
       "13"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 11; 9 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 11; 10 lebih kecil 1 dari hasil yang benar.",
+      C: "Setiap baris berjumlah sama: 27. Baris target baru berjumlah 16, sehingga nilai ? = 27 − 16 = 11.",
+      D: "Hasil yang benar adalah 11; 12 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 11; 13 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: 2
   },
@@ -5098,6 +7184,13 @@
       "Tidak ada siswa kelas A yang belajar"
     ],
     k: "D",
+    expOpts: {
+      A: "Opsi “Semua siswa yang lulus berasal dari kelas A” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah siswa kelas A lulus ujian”.",
+      B: "Opsi “Semua siswa kelas A lulus ujian” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan apakah siswa kelas A lulus ujian”.",
+      C: "Tidak dapat dipastikan: premis tidak menjamin adanya irisan seperti yang dinyatakan opsi ini.",
+      D: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis tidak memberi cukup informasi untuk memastikan kesimpulan tentang hal itu.",
+      E: "Premis tidak menyatakan peniadaan ini, dan tidak ada informasi yang membenarkan kesimpulan \"tidak ada\" tersebut."
+    },
     image: null,
     boss: 3
   },
@@ -5115,6 +7208,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Pasar” tidak mengikuti premis: premis tidak menyatakan pasar; kesimpulan yang mengikuti premis adalah “Perpustakaan”.",
+      B: "Premis memberi dua kemungkinan (\"atau\") dan salah satunya dinyatakan tidak terjadi, sehingga kemungkinan yang satunya lagi yang pasti terjadi.",
+      C: "Opsi “Kampus” tidak mengikuti premis: premis tidak menyatakan kampus; kesimpulan yang mengikuti premis adalah “Perpustakaan”.",
+      D: "Premis tidak memberi informasi tentang \"rumah\"; kesimpulan yang pasti dari premis adalah \"Perpustakaan\".",
+      E: "Premis tidak memberi informasi tentang \"ditentukan\"; kesimpulan yang pasti dari premis adalah \"Perpustakaan\"."
+    },
     image: null,
     boss: 3
   },
@@ -5132,6 +7232,13 @@
       "240 unit"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola +30 memberi 210, bukan 300.",
+      B: "Pola +30 memberi 210, bukan 180.",
+      C: "Pola +30 memberi 210, bukan 200.",
+      D: "Data pada soal membentuk pola kenaikan tetap +30 (120, 150, 180), sehingga prediksi berikutnya adalah 180 + 30 = 210.",
+      E: "Pola +30 memberi 210, bukan 240."
+    },
     image: null,
     boss: 3
   },
@@ -5149,6 +7256,13 @@
       "Peneliti tidak menanyakan usia pengunjung"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan “Mal tersebut ramai dikunjungi” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel terlalu kecil dan tidak mewakili seluruh Indonesia”.",
+      B: "Kesimpulan “Belanja daring memang populer” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel terlalu kecil dan tidak mewakili seluruh Indonesia”.",
+      C: "Kesimpulan “Wawancara memakan waktu lama” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel terlalu kecil dan tidak mewakili seluruh Indonesia”.",
+      D: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      E: "Kesimpulan “Peneliti tidak menanyakan usia pengunjung” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel terlalu kecil dan tidak mewakili seluruh Indonesia”."
+    },
     image: null,
     boss: 3
   },
@@ -5166,6 +7280,13 @@
       "Intan"
     ],
     k: "E",
+    expOpts: {
+      A: "\"Joko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Intan.",
+      B: "\"Kiki\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Intan.",
+      C: "\"Fajar\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Intan.",
+      D: "\"Hadi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Intan.",
+      E: "Berdasarkan syarat-syarat pada soal, Intan adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: 3
   },
@@ -5183,6 +7304,13 @@
       "T"
     ],
     k: "B",
+    expOpts: {
+      A: "\"P\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      B: "Berdasarkan syarat-syarat pada soal, Q adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "\"R\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      D: "\"S\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      E: "\"T\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q."
+    },
     image: null,
     boss: 3
   },
@@ -5200,6 +7328,13 @@
       "720"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 720; 780 lebih besar 60 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 720; 840 lebih besar 120 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 720; 600 lebih kecil 120 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 720; 660 lebih kecil 60 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasilnya adalah 720."
+    },
     image: null,
     boss: 3
   },
@@ -5217,6 +7352,13 @@
       "Rp1.140.000"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 1140000; 1200000 lebih besar 60000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 1140000; 1260000 lebih besar 120000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 1140000; 1020000 lebih kecil 120000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 1140000; 1080000 lebih kecil 60000 dari hasil yang benar.",
+      E: "Dihitung dari soal, hasil yang benar adalah Rp1.140.000."
+    },
     image: null,
     boss: 3
   },
@@ -5234,6 +7376,13 @@
       "Rp270.000"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 240000; 230000 lebih kecil 10000 dari hasil yang benar.",
+      B: "Dihitung dari soal, hasil yang benar adalah Rp240.000.",
+      C: "Hasil yang benar adalah 240000; 250000 lebih besar 10000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 240000; 260000 lebih besar 20000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 240000; 270000 lebih besar 30000 dari hasil yang benar."
+    },
     image: null,
     boss: 3
   },
@@ -5251,6 +7400,13 @@
       "79"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola selisihnya bertambah 5 setiap langkah memberi 79, bukan 84 — nilai 84 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 5 setiap langkah memberi 79, bukan 89 — nilai 89 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisihnya bertambah 5 setiap langkah memberi 79, bukan 69 — nilai 69 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisihnya bertambah 5 setiap langkah memberi 79, bukan 74 — nilai 74 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya selisihnya bertambah 5 setiap langkah (selisih: 5, 10, 15, 20), sehingga lanjutan deretnya adalah 79."
+    },
     image: null,
     boss: 3
   },
@@ -5268,6 +7424,13 @@
       "123"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola operasi selang-seling: dikali 3 lalu dikurangi 1 memberi 123, bukan 126 — nilai 126 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola operasi selang-seling: dikali 3 lalu dikurangi 1 memberi 123, bukan 164 — nilai 164 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola operasi selang-seling: dikali 3 lalu dikurangi 1 memberi 123, bukan 82 — nilai 82 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola operasi selang-seling: dikali 3 lalu dikurangi 1 memberi 123, bukan 120 — nilai 120 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya operasi selang-seling: dikali 3 lalu dikurangi 1, sehingga lanjutan deretnya adalah 123."
+    },
     image: null,
     boss: 3
   },
@@ -5285,6 +7448,13 @@
       "65"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola selisihnya bertambah 2 setiap langkah memberi 50, bukan 45 — nilai 45 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 2 setiap langkah memberi 50, bukan 48 — nilai 48 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya selisihnya bertambah 2 setiap langkah (selisih: 3, 5, 7, 9, 11), sehingga lanjutan deretnya adalah 50.",
+      D: "Pola selisihnya bertambah 2 setiap langkah memberi 50, bukan 52 — nilai 52 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisihnya bertambah 2 setiap langkah memberi 50, bukan 65 — nilai 65 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 3
   },
@@ -5302,6 +7472,13 @@
       "81"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 76, bukan 72 — nilai 72 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 76, bukan 74 — nilai 74 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya tiap suku adalah jumlah dua suku sebelumnya, sehingga lanjutan deretnya adalah 76.",
+      D: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 76, bukan 78 — nilai 78 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola tiap suku adalah jumlah dua suku sebelumnya memberi 76, bukan 81 — nilai 81 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 3
   },
@@ -5319,6 +7496,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasil yang benar adalah A > B.",
+      B: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      C: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      D: "Opsi “A = B + 8” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A > B”."
+    },
     image: null,
     boss: 3
   },
@@ -5336,6 +7520,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasil yang benar adalah A > B.",
+      B: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      C: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      D: "Opsi “A = B + 10” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A > B”."
+    },
     image: null,
     boss: 3
   },
@@ -5353,6 +7544,13 @@
       "3 jam"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 224; 2 lebih kecil 222 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 224; 215 lebih kecil 9 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah 2 jam 24 menit.",
+      D: "Hasil yang benar adalah 224; 230 lebih besar 6 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 224; 3 lebih kecil 221 dari hasil yang benar."
+    },
     image: null,
     boss: 3
   },
@@ -5370,6 +7568,13 @@
       "Rp320.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 240000; 192000 lebih kecil 48000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 240000; 200000 lebih kecil 40000 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah Rp240.000.",
+      D: "Hasil yang benar adalah 240000; 288000 lebih besar 48000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 240000; 320000 lebih besar 80000 dari hasil yang benar."
+    },
     image: null,
     boss: 3
   },
@@ -5387,6 +7592,13 @@
       "45 hari"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 20; 15 lebih kecil 5 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 20; 18 lebih kecil 2 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah 20 hari.",
+      D: "Hasil yang benar adalah 20; 25 lebih besar 5 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 20; 45 lebih besar 25 dari hasil yang benar."
+    },
     image: null,
     boss: 3
   },
@@ -5404,6 +7616,13 @@
       "Semua dosen mendapat hibah penelitian"
     ],
     k: "D",
+    expOpts: {
+      A: "Terlalu lemah: premis sebenarnya menjamin semua, bukan hanya sebagian, sehingga opsi ini bukan kesimpulan yang paling tepat.",
+      B: "Opsi “Semua peneliti mendapat hibah penelitian” tidak mengikuti premis: premis tidak menyatakan peneliti mendapat hibah penelitian; kesimpulan yang mengikuti premis adalah “Semua dosen menulis jurnal”.",
+      C: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      D: "Semua dosen adalah peneliti, dan semua peneliti juga termasuk kelompok berikutnya dalam premis, sehingga rantai \"semua\" ini berlaku penuh sampai ke kesimpulan.",
+      E: "Opsi “Semua dosen mendapat hibah penelitian” tidak mengikuti premis: premis tidak menyatakan dosen mendapat hibah penelitian; kesimpulan yang mengikuti premis adalah “Semua dosen menulis jurnal”."
+    },
     image: null,
     boss: 4
   },
@@ -5421,6 +7640,13 @@
       "Tidak dapat disimpulkan apakah Budi berolahraga teratur"
     ],
     k: "E",
+    expOpts: {
+      A: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      B: "Ini jebakan \"menegaskan akibat\": akibat yang terjadi tidak membuktikan sebabnya, karena akibat yang sama bisa disebabkan hal lain.",
+      C: "Opsi “Budi berolahraga teratur” adalah jebakan “menegaskan akibat”: premis “Jika …, maka …” hanya berlaku satu arah — terjadinya akibat tidak berarti sebabnya pasti terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Budi berolahraga teratur”.",
+      D: "Opsi “Budi tidak berolahraga teratur” adalah jebakan “menegaskan akibat”: premis “Jika …, maka …” hanya berlaku satu arah — terjadinya akibat tidak berarti sebabnya pasti terjadi; yang tepat adalah “Tidak dapat disimpulkan apakah Budi berolahraga teratur”.",
+      E: "Tidak ada kesimpulan pasti yang dapat ditarik karena akibat yang terjadi tidak membuktikan sebabnya, karena akibat yang sama bisa disebabkan hal lain."
+    },
     image: null,
     boss: 4
   },
@@ -5438,6 +7664,13 @@
       "Karyawan lebih suka bekerja dari rumah"
     ],
     k: "C",
+    expOpts: {
+      A: "Kesimpulan “Bekerja dari rumah menghemat biaya transportasi” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Karyawan Perusahaan X memiliki jenis pekerjaan yang mirip dengan karyawan dalam studi”.",
+      B: "Kesimpulan “Kepuasan kerja memengaruhi produktivitas” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Karyawan Perusahaan X memiliki jenis pekerjaan yang mirip dengan karyawan dalam studi”.",
+      C: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      D: "Terlalu mutlak: data pada soal hanya berasal dari beberapa contoh, sehingga tidak membuktikan kepastian untuk semua kasus seperti yang dinyatakan opsi ini.",
+      E: "Kesimpulan “Karyawan lebih suka bekerja dari rumah” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Karyawan Perusahaan X memiliki jenis pekerjaan yang mirip dengan karyawan dalam studi”."
+    },
     image: null,
     boss: 4
   },
@@ -5455,6 +7688,13 @@
       "Komentator bukan panitia seleksi"
     ],
     k: "A",
+    expOpts: {
+      A: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      B: "Kesimpulan “Olimpiade sulit diikuti” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Tidak diketahui berapa banyak pendaftar yang mengikuti olimpiade tetapi tidak diterima”.",
+      C: "Kesimpulan “Beasiswa itu bergengsi” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Tidak diketahui berapa banyak pendaftar yang mengikuti olimpiade tetapi tidak diterima”.",
+      D: "Kesimpulan “Pendaftar yang diterima tentu berprestasi” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Tidak diketahui berapa banyak pendaftar yang mengikuti olimpiade tetapi tidak diterima”.",
+      E: "Kesimpulan “Komentator bukan panitia seleksi” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Tidak diketahui berapa banyak pendaftar yang mengikuti olimpiade tetapi tidak diterima”."
+    },
     image: null,
     boss: 4
   },
@@ -5472,6 +7712,13 @@
       "G"
     ],
     k: "D",
+    expOpts: {
+      A: "\"A\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah F.",
+      B: "\"B\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah F.",
+      C: "\"D\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah F.",
+      D: "Berdasarkan syarat-syarat pada soal, F adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"G\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah F."
+    },
     image: null,
     boss: 4
   },
@@ -5489,6 +7736,13 @@
       "Q"
     ],
     k: "E",
+    expOpts: {
+      A: "\"R\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      B: "\"S\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      C: "\"T\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      D: "\"P\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Q.",
+      E: "Berdasarkan syarat-syarat pada soal, Q adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: 4
   },
@@ -5506,6 +7760,13 @@
       "3.200"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 2800; 2600 lebih kecil 200 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 2800; 3000 lebih besar 200 dari hasil yang benar.",
+      C: "Dihitung langkah demi langkah dari soal, hasilnya adalah 2800.",
+      D: "Hasil yang benar adalah 2800; 2400 lebih kecil 400 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 2800; 3200 lebih besar 400 dari hasil yang benar."
+    },
     image: null,
     boss: 4
   },
@@ -5523,6 +7784,13 @@
       "1.200"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 1080; 1020 lebih kecil 60 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 1080; 1140 lebih besar 60 dari hasil yang benar.",
+      C: "Dihitung langkah demi langkah dari soal, hasilnya adalah 1080.",
+      D: "Hasil yang benar adalah 1080; 960 lebih kecil 120 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 1080; 1200 lebih besar 120 dari hasil yang benar."
+    },
     image: null,
     boss: 4
   },
@@ -5540,6 +7808,13 @@
       "1.850"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 1800; 1700 lebih kecil 100 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 1800; 1900 lebih besar 100 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 1800; 1750 lebih kecil 50 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasilnya adalah 1800.",
+      E: "Hasil yang benar adalah 1800; 1850 lebih besar 50 dari hasil yang benar."
+    },
     image: null,
     boss: 4
   },
@@ -5557,6 +7832,13 @@
       "83"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola selisihnya bertambah 5 setiap langkah memberi 73, bukan 63 — nilai 63 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 5 setiap langkah memberi 73, bukan 68 — nilai 68 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya selisihnya bertambah 5 setiap langkah (selisih: 4, 9, 14, 19), sehingga lanjutan deretnya adalah 73.",
+      D: "Pola selisihnya bertambah 5 setiap langkah memberi 73, bukan 78 — nilai 78 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola selisihnya bertambah 5 setiap langkah memberi 73, bukan 83 — nilai 83 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 4
   },
@@ -5574,6 +7856,13 @@
       "72"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 2 memberi 72, bukan 64 — nilai 64 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 2 memberi 72, bukan 80 — nilai 80 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 2 memberi 72, bukan 32 — nilai 32 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 2 memberi 72, bukan 144 — nilai 144 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 2, sehingga lanjutan deretnya adalah 72."
+    },
     image: null,
     boss: 4
   },
@@ -5591,6 +7880,13 @@
       "92"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola selisihnya bertambah 4 setiap langkah memberi 92, bukan 88 — nilai 88 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisihnya bertambah 4 setiap langkah memberi 92, bukan 96 — nilai 96 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisihnya bertambah 4 setiap langkah memberi 92, bukan 84 — nilai 84 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisihnya bertambah 4 setiap langkah memberi 92, bukan 100 — nilai 100 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya selisihnya bertambah 4 setiap langkah (selisih: 5, 9, 13, 17, 21), sehingga lanjutan deretnya adalah 92."
+    },
     image: null,
     boss: 4
   },
@@ -5608,6 +7904,13 @@
       "A < B"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      B: "Opsi “A = B − 5” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      C: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      D: "Opsi “A > B” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      E: "Dihitung dari soal, hasil yang benar adalah A < B."
+    },
     image: null,
     boss: 4
   },
@@ -5625,6 +7928,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasil yang benar adalah A > B.",
+      B: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      C: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      D: "Opsi “A = B + 5” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A > B”."
+    },
     image: null,
     boss: 4
   },
@@ -5642,6 +7952,13 @@
       "8 hari"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 6; 5 lebih kecil 1 dari hasil yang benar.",
+      B: "Dihitung dari data pada soal, jawaban yang benar adalah 6 hari.",
+      C: "Hasil yang benar adalah 6; 7 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 6; 7,5 lebih besar 1,5 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 6; 8 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: 4
   },
@@ -5659,6 +7976,13 @@
       "24 tahun"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 21; 18 lebih kecil 3 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 21; 19 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 21; 20 lebih kecil 1 dari hasil yang benar.",
+      D: "Dihitung dari data pada soal, jawaban yang benar adalah 21 tahun.",
+      E: "Hasil yang benar adalah 21; 24 lebih besar 3 dari hasil yang benar."
+    },
     image: null,
     boss: 4
   },
@@ -5676,6 +8000,13 @@
       "8 jam"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 5; 4 lebih kecil 1 dari hasil yang benar.",
+      B: "Dihitung dari data pada soal, jawaban yang benar adalah 5 jam.",
+      C: "Hasil yang benar adalah 5; 6 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 5; 7 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 5; 8 lebih besar 3 dari hasil yang benar."
+    },
     image: null,
     boss: 4
   },
@@ -5693,6 +8024,13 @@
       "Semua arsitek mendapat proyek besar"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Sebagian perancang mengikuti sertifikasi\".",
+      B: "Opsi “Semua pemegang sertifikasi adalah perancang” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian perancang mengikuti sertifikasi”.",
+      C: "Opsi “Semua arsitek mengikuti sertifikasi” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian perancang mengikuti sertifikasi”.",
+      D: "Kesimpulan \"sebagian\" ini mengikuti premis karena premis menjamin adanya anggota kelompok pertama yang termasuk dalam kelompok yang dimaksud.",
+      E: "Opsi “Semua arsitek mendapat proyek besar” tidak mengikuti premis: premis tidak menyatakan arsitek mendapat proyek besar; kesimpulan yang mengikuti premis adalah “Sebagian perancang mengikuti sertifikasi”."
+    },
     image: null,
     boss: 5
   },
@@ -5710,6 +8048,13 @@
       "Skor kredit Doni baik"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Doni punya dana darurat” tidak mengikuti premis: premis tidak menyatakan doni punya dana darurat; kesimpulan yang mengikuti premis adalah “Doni tidak menabung rutin”.",
+      B: "Opsi “Doni tidak berutang saat darurat” tidak mengikuti premis: premis tidak menyatakan doni tidak berutang saat darurat; kesimpulan yang mengikuti premis adalah “Doni tidak menabung rutin”.",
+      C: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      D: "Opsi “Doni menabung rutin” tidak mengikuti premis: premis tidak menyatakan doni menabung rutin; kesimpulan yang mengikuti premis adalah “Doni tidak menabung rutin”.",
+      E: "Premis tidak memberi informasi tentang \"kredit\"; kesimpulan yang pasti dari premis adalah \"Doni tidak menabung rutin\"."
+    },
     image: null,
     boss: 5
   },
@@ -5727,6 +8072,13 @@
       "Pengguna di Jakarta terbiasa memakai aplikasi sejenis"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan “Aplikasi itu baru diluncurkan bulan lalu” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pengguna yang diuji adalah karyawan perusahaan itu sendiri”.",
+      B: "Kesimpulan “Sebagian pengguna kesulitan mengunduh aplikasi” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pengguna yang diuji adalah karyawan perusahaan itu sendiri”.",
+      C: "Kesimpulan “Perusahaan berencana menambah fitur baru” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pengguna yang diuji adalah karyawan perusahaan itu sendiri”.",
+      D: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      E: "Kesimpulan “Pengguna di Jakarta terbiasa memakai aplikasi sejenis” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pengguna yang diuji adalah karyawan perusahaan itu sendiri”."
+    },
     image: null,
     boss: 5
   },
@@ -5744,6 +8096,13 @@
       "Mobil listrik semakin populer"
     ],
     k: "D",
+    expOpts: {
+      A: "Kesimpulan “Mobil listrik lebih murah biaya operasionalnya” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pemilik mobil listrik umumnya tinggal di pinggiran kota yang jauh dari pusat aktivitas”.",
+      B: "Kesimpulan “Survei dilakukan di kota besar saja” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pemilik mobil listrik umumnya tinggal di pinggiran kota yang jauh dari pusat aktivitas”.",
+      C: "Kesimpulan “Sebagian pemilik mobil listrik juga memiliki mobil bensin” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pemilik mobil listrik umumnya tinggal di pinggiran kota yang jauh dari pusat aktivitas”.",
+      D: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      E: "Kesimpulan “Mobil listrik semakin populer” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Pemilik mobil listrik umumnya tinggal di pinggiran kota yang jauh dari pusat aktivitas”."
+    },
     image: null,
     boss: 5
   },
@@ -5761,6 +8120,13 @@
       "Hani"
     ],
     k: "A",
+    expOpts: {
+      A: "Berdasarkan syarat-syarat pada soal, Adi adalah jawaban yang memenuhi seluruh ketentuan.",
+      B: "\"Citra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Adi.",
+      C: "\"Fajar\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Adi.",
+      D: "\"Gita\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Adi.",
+      E: "\"Hani\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Adi."
+    },
     image: null,
     boss: 5
   },
@@ -5778,6 +8144,13 @@
       "E"
     ],
     k: "D",
+    expOpts: {
+      A: "\"A\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah D.",
+      B: "\"B\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah D.",
+      C: "\"C\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah D.",
+      D: "Berdasarkan syarat-syarat pada soal, D adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"E\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah D."
+    },
     image: null,
     boss: 5
   },
@@ -5795,6 +8168,13 @@
       "1.460"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 1460; 1360 lebih kecil 100 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 1460; 1560 lebih besar 100 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 1460; 1260 lebih kecil 200 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 1460; 1660 lebih besar 200 dari hasil yang benar.",
+      E: "Dihitung langkah demi langkah dari soal, hasilnya adalah 1460."
+    },
     image: null,
     boss: 5
   },
@@ -5812,6 +8192,13 @@
       "1.370"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 1370; 1270 lebih kecil 100 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 1370; 1470 lebih besar 100 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 1370; 1170 lebih kecil 200 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 1370; 1570 lebih besar 200 dari hasil yang benar.",
+      E: "Dihitung langkah demi langkah dari soal, hasilnya adalah 1370."
+    },
     image: null,
     boss: 5
   },
@@ -5829,6 +8216,13 @@
       "404"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 384; 344 lebih kecil 40 dari hasil yang benar.",
+      B: "Dihitung langkah demi langkah dari soal, hasilnya adalah 384.",
+      C: "Hasil yang benar adalah 384; 424 lebih besar 40 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 384; 364 lebih kecil 20 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 384; 404 lebih besar 20 dari hasil yang benar."
+    },
     image: null,
     boss: 5
   },
@@ -5846,6 +8240,13 @@
       "312"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 312, bukan 316 — nilai 316 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 312, bukan 322 — nilai 322 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 312, bukan 306 — nilai 306 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola selisih tingkat keduanya berlipat 2 setiap langkah memberi 312, bukan 310 — nilai 310 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya selisih tingkat keduanya berlipat 2 setiap langkah (selisih: 9, 19, 39, 79), sehingga lanjutan deretnya adalah 312."
+    },
     image: null,
     boss: 5
   },
@@ -5863,6 +8264,13 @@
       "144"
     ],
     k: "C",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 3 memberi 108, bukan 72 — nilai 72 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 3 memberi 108, bukan 96 — nilai 96 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Polanya dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 3, sehingga lanjutan deretnya adalah 108.",
+      D: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 3 memberi 108, bukan 120 — nilai 120 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil dikali 2, suku genap dikali 3 memberi 108, bukan 144 — nilai 144 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 5
   },
@@ -5880,6 +8288,13 @@
       "481"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya dua larik selang-seling: suku ganjil dikali 6 lalu ditambah 1, suku genap dikali 6 lalu dikurangi 2, sehingga lanjutan deretnya adalah 475.",
+      B: "Pola dua larik selang-seling: suku ganjil dikali 6 lalu ditambah 1, suku genap dikali 6 lalu dikurangi 2 memberi 475, bukan 473 — nilai 473 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil dikali 6 lalu ditambah 1, suku genap dikali 6 lalu dikurangi 2 memberi 475, bukan 477 — nilai 477 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil dikali 6 lalu ditambah 1, suku genap dikali 6 lalu dikurangi 2 memberi 475, bukan 469 — nilai 469 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil dikali 6 lalu ditambah 1, suku genap dikali 6 lalu dikurangi 2 memberi 475, bukan 481 — nilai 481 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 5
   },
@@ -5897,6 +8312,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari soal, hasil yang benar adalah A > B.",
+      B: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      C: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      D: "Opsi “A = B + 100” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A > B”."
+    },
     image: null,
     boss: 5
   },
@@ -5914,6 +8336,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “A > B” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      B: "Dihitung dari soal, hasil yang benar adalah A < B.",
+      C: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      D: "Opsi “A = B − 25” tidak sama dengan hasil hitung yang benar, yaitu “A < B”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A < B”."
+    },
     image: null,
     boss: 5
   },
@@ -5931,6 +8360,13 @@
       "Rp300.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 252000; 225000 lebih kecil 27000 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 252000; 240000 lebih kecil 12000 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah Rp252.000.",
+      D: "Hasil yang benar adalah 252000; 270000 lebih besar 18000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 252000; 300000 lebih besar 48000 dari hasil yang benar."
+    },
     image: null,
     boss: 5
   },
@@ -5948,6 +8384,13 @@
       "8 hari"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 7,5; 6 lebih kecil 1,5 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 7,5; 6,5 lebih kecil 1 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 7,5; 7 lebih kecil 0,5 dari hasil yang benar.",
+      D: "Dihitung dari data pada soal, jawaban yang benar adalah 7,5 hari.",
+      E: "Hasil yang benar adalah 7,5; 8 lebih besar 0,5 dari hasil yang benar."
+    },
     image: null,
     boss: 5
   },
@@ -5965,6 +8408,13 @@
       "52 km/jam"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 48; 44 lebih kecil 4 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 48; 46 lebih kecil 2 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah 48 km/jam.",
+      D: "Hasil yang benar adalah 48; 50 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 48; 52 lebih besar 4 dari hasil yang benar."
+    },
     image: null,
     boss: 5
   },
@@ -5982,6 +8432,13 @@
       "7 paket"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 5; 3 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 5; 4 lebih kecil 1 dari hasil yang benar.",
+      C: "Dihitung dari data pada soal, jawaban yang benar adalah 5 paket.",
+      D: "Hasil yang benar adalah 5; 6 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 5; 7 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: 5
   },
@@ -5999,6 +8456,13 @@
       "Lingkaran dengan 10 titik di dalamnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah titik bertambah 2 setiap gambar (2, 4, 6), maka gambar berikutnya berisi 8 titik — yaitu Lingkaran dengan 8 titik di dalamnya.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 7.",
+      C: "Salah pada bentuknya: pola gambar memberi Lingkaran, bukan Segi empat.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 6.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 8, bukan 10."
+    },
     image: "figural-images/B2-24.svg",
     boss: 2
   },
@@ -6016,6 +8480,13 @@
       "Panah menghadap ke kiri"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      B: "Salah pada arahnya: pola gambar memberi bawah, bukan kanan.",
+      C: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Panah menghadap ke kanan bawah.",
+      D: "Pola gambarnya: panah berputar 45 derajat searah jarum jam setiap langkah (0°, 45°, 90°), maka gambar berikutnya: panah menunjuk ke arah berikutnya — yaitu Panah menghadap ke kanan bawah.",
+      E: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri."
+    },
     image: "figural-images/B2-25.svg",
     boss: 2
   },
@@ -6033,6 +8504,13 @@
       "9 sisi"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah sisinya: pola gambar memberi 7, bukan 5.",
+      B: "Salah pada jumlah sisinya: pola gambar memberi 7, bukan 6.",
+      C: "Hubungan pada gambar: pasangan pertama: bangun 5 sisi berpasangan dengan angka 5, jadi pasangan kedua: bangun 7 sisi berpasangan dengan angka 7.",
+      D: "Salah pada jumlah sisinya: pola gambar memberi 7, bukan 8.",
+      E: "Salah pada jumlah sisinya: pola gambar memberi 7, bukan 9."
+    },
     image: "figural-images/B2-26.svg",
     boss: 2
   },
@@ -6050,6 +8528,13 @@
       "Lingkaran dengan 6 garis di dalamnya"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah garisnya: pola gambar memberi 6, bukan 3.",
+      B: "Salah pada jumlah garisnya: pola gambar memberi 6, bukan 5.",
+      C: "Pola gambarnya: jumlah garis di dalam bangun bertambah -1 setiap gambar (5, 4), maka gambar berikutnya berisi 3 garis — yaitu Segi empat dengan 6 garis di dalamnya.",
+      D: "Salah pada jumlah garisnya: pola gambar memberi 6, bukan 7.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi empat, bukan Lingkaran."
+    },
     image: "figural-images/B2-27.svg",
     boss: 2
   },
@@ -6067,6 +8552,13 @@
       "8 bintang"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 6, bukan 4.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 6, bukan 5.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: 6 bintang.",
+      D: "Salah pada jumlah unsurnya: pola gambar memberi 6, bukan 7.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 6, bukan 8."
+    },
     image: "figural-images/B2-29.svg",
     boss: 2
   },
@@ -6084,6 +8576,13 @@
       "10 lingkaran"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 6.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 7 lingkaran.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 8.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 9.",
+      E: "Salah pada jumlah lingkarannya: pola gambar memberi 7, bukan 10."
+    },
     image: "figural-images/B2-30.svg",
     boss: 2
   },
@@ -6101,6 +8600,13 @@
       "Titik terletak di tengah kotak"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi “kiri bawah”, bukan “kiri atas” — opsi “Titik terletak di sudut kiri atas” tidak mengikuti pola; yang benar adalah “Titik terletak di sudut kiri bawah”.",
+      B: "Salah pada arahnya: pola gambar memberi “kiri bawah”, bukan “kanan atas” — opsi “Titik terletak di sudut kanan atas” tidak mengikuti pola; yang benar adalah “Titik terletak di sudut kiri bawah”.",
+      C: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Titik terletak di sudut kiri bawah.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Titik terletak di sudut kiri bawah.",
+      E: "Salah pada bentuknya: pola gambar memberi Titik, bukan kotak."
+    },
     image: "figural-images/B3-24.svg",
     boss: 3
   },
@@ -6118,6 +8624,13 @@
       "Lingkaran"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Segi lima.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Segi enam.",
+      C: "Pola gambarnya: jumlah sisi bangun bertambah 1 setiap gambar (4, 5, 6), maka gambar berikutnya adalah Segi tujuh.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Segi delapan.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi tujuh, bukan Lingkaran."
+    },
     image: "figural-images/B3-25.svg",
     boss: 3
   },
@@ -6135,6 +8648,13 @@
       "Segi enam dengan 5 titik di dalamnya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 6, bukan 3.",
+      B: "Pola gambarnya: jumlah titik bertambah -1 setiap gambar (5, 4), maka gambar berikutnya berisi 3 titik — yaitu Segi enam dengan 6 titik di dalamnya.",
+      C: "Opsi “Segi tujuh dengan 6 titik di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam dengan 6 titik di dalamnya”.",
+      D: "Opsi “Segi lima dengan 6 titik di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam dengan 6 titik di dalamnya”.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 6, bukan 5."
+    },
     image: "figural-images/B3-26.svg",
     boss: 3
   },
@@ -6152,6 +8672,13 @@
       "Segi lima hitam menghadap ke bawah"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada arahnya: pola putaran 180 derajat memberi “bawah”, bukan “atas” — opsi “Segi lima hitam menghadap ke atas” tidak mengikuti pola; yang benar adalah “Segi lima putih menghadap ke bawah”.",
+      B: "Pola gambarnya: jumlah sisi bangun berkurang 2 setiap gambar (5, 3), maka gambar berikutnya adalah Segi lima putih menghadap ke bawah.",
+      C: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi lima, bukan Segi enam.",
+      E: "Salah pada bentuknya: pola putaran 180 derajat memberi “putih”, bukan “hitam” — opsi “Segi lima hitam menghadap ke bawah” tidak memenuhinya; yang benar adalah “Segi lima putih menghadap ke bawah”."
+    },
     image: "figural-images/B3-27.svg",
     boss: 3
   },
@@ -6169,6 +8696,13 @@
       "Panah menunjuk diagonal"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: panah berputar 90 derajat searah jarum jam setiap langkah (0°, 90°, 180°), maka gambar berikutnya: panah menunjuk ke kiri — yaitu Panah menunjuk ke atas.",
+      B: "Salah pada arahnya: pola gambar memberi atas, bukan kanan.",
+      C: "Salah pada arahnya: pola gambar memberi atas, bukan bawah.",
+      D: "Salah pada arahnya: pola gambar memberi atas, bukan kiri.",
+      E: "Salah pada arahnya: pola gambar memberi atas, bukan diagonal."
+    },
     image: "figural-images/B3-29.svg",
     boss: 3
   },
@@ -6186,6 +8720,13 @@
       "Bintang"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Segitiga.",
+      B: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Lingkaran.",
+      C: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi empat.",
+      D: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi enam.",
+      E: "Salah pada bentuknya: pola gambar memberi Segitiga; opsi ini tidak memenuhinya."
+    },
     image: "figural-images/B3-30.svg",
     boss: 3
   },
@@ -6203,6 +8744,13 @@
       "Panah ke bawah dengan 4 titik"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah titik bertambah 1 setiap gambar (1, 2, 3), maka gambar berikutnya berisi 4 titik — yaitu Panah ke kiri dengan 4 titik.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 3.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah."
+    },
     image: "figural-images/B4-24.svg",
     boss: 4
   },
@@ -6220,6 +8768,13 @@
       "Lingkaran putih"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada warnanya: pola gambar memberi putih, bukan hitam.",
+      B: "Pola gambarnya: jumlah sisi bangun berkurang 1 setiap gambar (6, 5, 4), maka gambar berikutnya adalah Segitiga putih.",
+      C: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi empat.",
+      D: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi lima.",
+      E: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Lingkaran."
+    },
     image: "figural-images/B4-25.svg",
     boss: 4
   },
@@ -6237,6 +8792,13 @@
       "Lingkaran dengan 3 garis di dalamnya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah garisnya: pola gambar memberi 3, bukan 2.",
+      B: "Pola gambarnya: jumlah sisi bangun bertambah 1 setiap gambar (3, 4), maka gambar berikutnya adalah Segitiga dengan 3 garis di dalamnya.",
+      C: "Salah pada jumlah garisnya: pola gambar memberi 3, bukan 4.",
+      D: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi empat.",
+      E: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Lingkaran."
+    },
     image: "figural-images/B4-26.svg",
     boss: 4
   },
@@ -6254,6 +8816,13 @@
       "Segi empat di luar, segitiga di dalam"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah sisi bangun berkurang 1 setiap gambar (4, 3), maka gambar berikutnya adalah Lingkaran di luar, segi empat di dalam.",
+      B: "Salah pada bentuknya: pola gambar memberi segi empat, bukan Segi empat.",
+      C: "Salah pada bentuknya: pola gambar memberi segi empat, bukan Segitiga.",
+      D: "Opsi “Lingkaran di luar, segitiga di dalam” tidak mengikuti pola pada gambar; yang benar adalah “Lingkaran di luar, segi empat di dalam”.",
+      E: "Opsi “Segi empat di luar, segitiga di dalam” tidak mengikuti pola pada gambar; yang benar adalah “Lingkaran di luar, segi empat di dalam”."
+    },
     image: "figural-images/B4-27.svg",
     boss: 4
   },
@@ -6271,6 +8840,13 @@
       "3 lingkaran hitam"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 4.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 5 lingkaran hitam.",
+      C: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 6.",
+      E: "Salah pada jumlah lingkarannya: pola gambar memberi 5, bukan 3."
+    },
     image: "figural-images/B4-29.svg",
     boss: 4
   },
@@ -6288,6 +8864,13 @@
       "2 segi empat"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 1.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 2 segitiga.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 3.",
+      D: "Salah pada bentuknya: pola gambar memberi segitiga, bukan lingkaran.",
+      E: "Salah pada bentuknya: pola gambar memberi segitiga, bukan segi empat."
+    },
     image: "figural-images/B4-30.svg",
     boss: 4
   },
@@ -6305,6 +8888,13 @@
       "Lingkaran dengan 4 titik di dalamnya"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah titik bertambah 1 setiap gambar (1, 2, 3), maka gambar berikutnya berisi 4 titik — yaitu Belah ketupat dengan 4 titik di dalamnya.",
+      B: "Salah pada bentuknya: pola gambar memberi titik, bukan Segi empat.",
+      C: "Opsi “Belah ketupat dengan 3 titik di dalamnya” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “Belah ketupat dengan 4 titik di dalamnya”.",
+      D: "Opsi “Segi empat dengan 3 titik di dalamnya” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “Belah ketupat dengan 4 titik di dalamnya”.",
+      E: "Salah pada bentuknya: pola gambar memberi titik, bukan Lingkaran."
+    },
     image: "figural-images/B5-24.svg",
     boss: 5
   },
@@ -6322,6 +8912,13 @@
       "Segi lima dengan 16 titik"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 16, bukan 9.",
+      B: "Pola gambarnya: jumlah sisi bangun bertambah 1 setiap gambar (3, 4, 5), maka gambar berikutnya adalah Segi enam dengan 16 titik.",
+      C: "Opsi “Segi tujuh dengan 16 titik” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “Segi enam dengan 16 titik”.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 16, bukan 12.",
+      E: "Opsi “Segi lima dengan 16 titik” tidak mengikuti pola pada gambar; menurut pola deret pada gambar, yang benar adalah “Segi enam dengan 16 titik”."
+    },
     image: "figural-images/B5-25.svg",
     boss: 5
   },
@@ -6339,6 +8936,13 @@
       "Segi empat hitam dengan 4 titik"
     ],
     k: "A",
+    expOpts: {
+      A: "Pola gambarnya: jumlah titik bertambah -11 setiap gambar (14, 3), maka gambar berikutnya berisi -8 titik — yaitu Segi lima hitam dengan 4 titik.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 8.",
+      C: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Segi lima hitam dengan 4 titik.",
+      D: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      E: "Salah pada bentuknya: pola gambar memberi titik, bukan Segi empat."
+    },
     image: "figural-images/B5-26.svg",
     boss: 5
   },
@@ -6356,6 +8960,13 @@
       "Segi delapan hitam menghadap ke kiri"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada arahnya: pola gambar memberi bawah, bukan atas.",
+      B: "Pola gambarnya: jumlah sisi bangun bertambah 2 setiap gambar (4, 6), maka gambar berikutnya adalah Segi delapan hitam menghadap ke bawah.",
+      C: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi delapan, bukan Segi enam.",
+      E: "Salah pada arahnya: pola gambar memberi bawah, bukan kiri."
+    },
     image: "figural-images/B5-27.svg",
     boss: 5
   },
@@ -6373,6 +8984,13 @@
       "4 segitiga"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 6, bukan 5.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 6 segitiga.",
+      C: "Salah pada bentuknya: pola gambar memberi segitiga, bukan lingkaran.",
+      D: "Salah pada bentuknya: pola gambar memberi segitiga, bukan segi empat.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 6, bukan 4."
+    },
     image: "figural-images/B5-29.svg",
     boss: 5
   },
@@ -6390,6 +9008,13 @@
       "5 panah menghadap ke bawah"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “4 panah menghadap ke atas” tidak mengikuti pola pada gambar; menurut pola baris dan kolom matriks, yang benar adalah “5 panah menghadap ke atas”.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 5 panah menghadap ke atas.",
+      C: "Salah pada arahnya: pola gambar memberi atas, bukan kiri.",
+      D: "Salah pada arahnya: pola baris dan kolom matriks memberi “atas”, bukan “kiri” — opsi “4 panah menghadap ke kiri” tidak mengikuti pola; yang benar adalah “5 panah menghadap ke atas”.",
+      E: "Salah pada arahnya: pola gambar memberi atas, bukan bawah."
+    },
     image: "figural-images/B5-30.svg",
     boss: 5
   },
@@ -6407,6 +9032,13 @@
       "Tidak dapat disimpulkan"
     ],
     k: "A",
+    expOpts: {
+      A: "Semua persegi adalah segi empat, dan semua segi empat juga termasuk kelompok berikutnya dalam premis, sehingga rantai \"semua\" ini berlaku penuh sampai ke kesimpulan.",
+      B: "Opsi ini membalik premis: premis menyatakan semua persegi adalah segi empat, bukan sebaliknya.",
+      C: "Terlalu lemah: premis sebenarnya menjamin semua, bukan hanya sebagian, sehingga opsi ini bukan kesimpulan yang paling tepat.",
+      D: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Semua persegi memiliki empat sisi\".",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Semua persegi memiliki empat sisi\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: 1
   },
@@ -6424,6 +9056,13 @@
       "Rina tidak belajar sama sekali"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Rina rajin belajar” bertentangan dengan modus tollens: “Rina rajin belajar” hanya syarat dalam premis (“Jika …, maka …”), sedangkan fakta pada soal menunjukkan akibatnya tidak terjadi — jadi syaratnya justru tidak terpenuhi; yang mengikuti premis adalah “Rina tidak rajin belajar”.",
+      B: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      C: "Opsi “Rina lulus ujian” bertentangan dengan premis: premis menyatakan “Rina tidak lulus ujian”; kesimpulan yang mengikuti premis adalah “Rina tidak rajin belajar”.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Rina tidak rajin belajar\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Premis tidak memberi informasi tentang \"sama, sekali\"; yang diketahui dari premis hanyalah fakta-fakta yang tertulis di soal."
+    },
     image: null,
     boss: 1
   },
@@ -6441,6 +9080,13 @@
       "Belajar kelompok tampaknya membantu siswa di kelas itu mendapat nilai baik"
     ],
     k: "E",
+    expOpts: {
+      A: "Kata “semua” pada opsi “Semua siswa di Indonesia mendapat nilai baik dengan belajar kelompok” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok tampaknya membantu siswa di kelas itu mendapat nilai baik”.",
+      B: "Kata “selalu” pada opsi “Belajar kelompok selalu menjamin nilai baik” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok tampaknya membantu siswa di kelas itu mendapat nilai baik”.",
+      C: "Kata “pasti” pada opsi “Siswa yang tidak belajar kelompok pasti mendapat nilai buruk” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok tampaknya membantu siswa di kelas itu mendapat nilai baik”.",
+      D: "Kata “semua” pada opsi “Belajar kelompok lebih baik daripada semua metode belajar lain” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Belajar kelompok tampaknya membantu siswa di kelas itu mendapat nilai baik”.",
+      E: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Belajar kelompok tampaknya membantu siswa di kelas itu mendapat nilai baik\" — adalah kesimpulan yang paling mungkin benar."
+    },
     image: null,
     boss: 1
   },
@@ -6458,6 +9104,13 @@
       "Pedagang tidak pernah rugi"
     ],
     k: "A",
+    expOpts: {
+      A: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Kenaikan harga beras kemungkinan memengaruhi harga jual pedagang\" — adalah kesimpulan yang paling mungkin benar.",
+      B: "Kata “pasti” pada opsi “Harga beras pasti satu-satunya penyebab semua kenaikan harga” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga beras kemungkinan memengaruhi harga jual pedagang”.",
+      C: "Kata “semua” pada opsi “Semua pedagang selalu menaikkan harga” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga beras kemungkinan memengaruhi harga jual pedagang”.",
+      D: "Bertentangan dengan pola pada fakta-fakta di atas, yang justru menunjukkan kecenderungan seperti pada jawaban benar.",
+      E: "Kata “tidak pernah” pada opsi “Pedagang tidak pernah rugi” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Kenaikan harga beras kemungkinan memengaruhi harga jual pedagang”."
+    },
     image: null,
     boss: 1
   },
@@ -6475,6 +9128,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "B",
+    expOpts: {
+      A: "\"Ani\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Citra.",
+      B: "Berdasarkan syarat-syarat pada soal, Citra adalah jawaban yang memenuhi seluruh ketentuan.",
+      C: "\"Budi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Citra.",
+      D: "\"Doni\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Citra.",
+      E: "\"Tidak dapat ditentukan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Citra."
+    },
     image: null,
     boss: 1
   },
@@ -6492,6 +9152,13 @@
       "Kamis"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Senin\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Selasa.",
+      B: "\"Rabu\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Selasa.",
+      C: "Berdasarkan syarat-syarat pada soal, Selasa adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "\"Tidak dapat ditentukan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Selasa.",
+      E: "\"Kamis\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Selasa."
+    },
     image: null,
     boss: 1
   },
@@ -6509,6 +9176,13 @@
       "100"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung langkah demi langkah dari soal, hasilnya adalah 200.",
+      B: "Hasil yang benar adalah 200; 250 lebih besar 50 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 200; 150 lebih kecil 50 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 200; 300 lebih besar 100 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 200; 100 lebih kecil 100 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -6526,6 +9200,13 @@
       "Rp25.000"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 40000; 45000 lebih besar 5000 dari hasil yang benar.",
+      B: "Harga setelah diskon 20% adalah Rp50.000 − Rp10.000 = Rp40.000.",
+      C: "Hasil yang benar adalah 40000; 35000 lebih kecil 5000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 40000; 30000 lebih kecil 10000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 40000; 25000 lebih kecil 15000 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -6543,6 +9224,13 @@
       "70"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 60; 50 lebih kecil 10 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 60; 55 lebih kecil 5 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah 60.",
+      D: "Hasil yang benar adalah 60; 65 lebih besar 5 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 60; 70 lebih besar 10 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -6560,6 +9248,13 @@
       "33"
     ],
     k: "D",
+    expOpts: {
+      A: "Pola selisih tetap 5 setiap langkah memberi 32, bukan 29 — nilai 29 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola selisih tetap 5 setiap langkah memberi 32, bukan 30 — nilai 30 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola selisih tetap 5 setiap langkah memberi 32, bukan 31 — nilai 31 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Polanya selisih tetap 5 setiap langkah (7, 12, 17, 22, 27), sehingga lanjutan deretnya adalah 32.",
+      E: "Pola selisih tetap 5 setiap langkah memberi 32, bukan 33 — nilai 33 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 1
   },
@@ -6577,6 +9272,13 @@
       "486"
     ],
     k: "E",
+    expOpts: {
+      A: "Pola tiap suku dikali 3 memberi 486, bukan 324 — nilai 324 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Pola tiap suku dikali 3 memberi 486, bukan 400 — nilai 400 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola tiap suku dikali 3 memberi 486, bukan 450 — nilai 450 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola tiap suku dikali 3 memberi 486, bukan 480 — nilai 480 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Polanya tiap suku dikali 3, sehingga lanjutan deretnya adalah 486."
+    },
     image: null,
     boss: 1
   },
@@ -6594,6 +9296,13 @@
       "17"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya dua larik selang-seling: suku ganjil bertambah 2 (2, 4, 6, 8), suku genap bertambah 2 (9, 11, 13), sehingga lanjutan deretnya adalah 15.",
+      B: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 15, bukan 10 — nilai 10 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 15, bukan 12 — nilai 12 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 15, bukan 14 — nilai 14 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil bertambah 2 memberi 15, bukan 17 — nilai 17 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 1
   },
@@ -6611,6 +9320,13 @@
       "A = 2B"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “A > B” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      B: "Dihitung dari soal, hasil yang benar adalah A = B.",
+      C: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      D: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A = B”.",
+      E: "Opsi “A = 2B” tidak sama dengan hasil hitung yang benar, yaitu “A = B”."
+    },
     image: null,
     boss: 1
   },
@@ -6628,6 +9344,13 @@
       "A = B + 10"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “A < B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      B: "Opsi “A = B” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      C: "Dihitung dari soal, hasil yang benar adalah A > B.",
+      D: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “A > B”.",
+      E: "Opsi “A = B + 10” tidak sama dengan hasil hitung yang benar, yaitu “A > B”."
+    },
     image: null,
     boss: 1
   },
@@ -6645,6 +9368,13 @@
       "270 km"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 250; 200 lebih kecil 50 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 250; 220 lebih kecil 30 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 250; 230 lebih kecil 20 dari hasil yang benar.",
+      D: "Kecepatan = 150 km : 3 jam = 50 km/jam; jarak dalam 5 jam = 50 × 5 = 250 km.",
+      E: "Hasil yang benar adalah 250; 270 lebih besar 20 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -6662,6 +9392,13 @@
       "9 tahun"
     ],
     k: "E",
+    expOpts: {
+      A: "Hasil yang benar adalah 9; 6 lebih kecil 3 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 9; 7 lebih kecil 2 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 9; 8 lebih kecil 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 9; 10 lebih besar 1 dari hasil yang benar.",
+      E: "Dihitung dari data pada soal, jawaban yang benar adalah 9 tahun."
+    },
     image: null,
     boss: 1
   },
@@ -6679,6 +9416,13 @@
       "Rp28.000"
     ],
     k: "A",
+    expOpts: {
+      A: "Dihitung dari data pada soal, jawaban yang benar adalah Rp35.000.",
+      B: "Hasil yang benar adalah 35000; 30000 lebih kecil 5000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 35000; 32000 lebih kecil 3000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 35000; 40000 lebih besar 5000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 35000; 28000 lebih kecil 7000 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -6696,6 +9440,13 @@
       "13"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 11; 9 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 11; 10 lebih kecil 1 dari hasil yang benar.",
+      C: "Setiap baris bertambah 3 dari kolom ke kolom (3, 6, 9 | 4, 7, 10), sehingga nilai ? = 11.",
+      D: "Hasil yang benar adalah 11; 12 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 11; 13 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -6713,6 +9464,13 @@
       "Lingkaran dengan 6 titik di dalamnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 2.",
+      B: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 3.",
+      C: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 5.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Lingkaran dengan 4 titik di dalamnya.",
+      E: "Salah pada jumlah titiknya: pola gambar memberi 4, bukan 6."
+    },
     image: "figural-images/B1-24.svg",
     boss: 1
   },
@@ -6730,6 +9488,13 @@
       "Segi enam"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segitiga.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi empat.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi lima.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi tujuh.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: Segi enam."
+    },
     image: "figural-images/B1-25.svg",
     boss: 1
   },
@@ -6747,6 +9512,13 @@
       "Lingkaran"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Segi enam.",
+      B: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi lima.",
+      C: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi tujuh.",
+      D: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Segi empat.",
+      E: "Salah pada bentuknya: pola gambar memberi Segi enam, bukan Lingkaran."
+    },
     image: "figural-images/B1-26.svg",
     boss: 1
   },
@@ -6764,6 +9536,13 @@
       "Segitiga putih dengan titik"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada bentuknya: pola gambar memberi “hitam”, bukan “putih” — opsi “Segitiga putih” tidak memenuhinya; yang benar adalah “Segitiga hitam”.",
+      B: "Pola gambarnya: warna bangun bergantian setiap gambar (white, #16324f, white), maka gambar berikutnya adalah Segitiga hitam.",
+      C: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Lingkaran.",
+      D: "Salah pada bentuknya: pola gambar memberi Segitiga, bukan Segi empat.",
+      E: "Salah pada bentuknya: pola gambar memberi “hitam”, bukan “putih” — opsi “Segitiga putih dengan titik” tidak memenuhinya; yang benar adalah “Segitiga hitam”."
+    },
     image: "figural-images/B1-27.svg",
     boss: 1
   },
@@ -6781,6 +9560,13 @@
       "5 bintang"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 1.",
+      B: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 3.",
+      C: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 4.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: 2 bintang.",
+      E: "Salah pada jumlah unsurnya: pola gambar memberi 2, bukan 5."
+    },
     image: "figural-images/B1-29.svg",
     boss: 1
   },
@@ -6798,6 +9584,13 @@
       "2 lingkaran"
     ],
     k: "E",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 2, bukan 1.",
+      B: "Salah pada jumlah lingkarannya: pola gambar memberi 2, bukan 3.",
+      C: "Salah pada jumlah lingkarannya: pola gambar memberi 2, bukan 4.",
+      D: "Salah pada jumlah lingkarannya: pola gambar memberi 2, bukan 5.",
+      E: "Lanjutan yang tepat mengikuti pola pada gambar: 2 lingkaran."
+    },
     image: "figural-images/B1-30.svg",
     boss: 1
   },
@@ -6815,6 +9608,13 @@
       "6 rute"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 4; 2 lebih kecil 2 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 4; 3 lebih kecil 1 dari hasil yang benar.",
+      C: "Rute dari P ke U yang melewati tepat 3 stasiun lain ada 4: P → Q → R → S → U; P → Q → R → T → U; P → Q → S → T → U; P → R → S → T → U.",
+      D: "Hasil yang benar adalah 4; 5 lebih besar 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 4; 6 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -6832,6 +9632,13 @@
       "Gita"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Citra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      B: "\"Dewi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      C: "\"Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      D: "Berdasarkan syarat-syarat pada soal, Fajar adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Gita\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar."
+    },
     image: null,
     boss: null
   },
@@ -6849,6 +9656,13 @@
       "Hana"
     ],
     k: "E",
+    expOpts: {
+      A: "\"Budi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Hana.",
+      B: "\"Citra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Hana.",
+      C: "\"Dewi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Hana.",
+      D: "\"Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Hana.",
+      E: "Berdasarkan syarat-syarat pada soal, Hana adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: null
   },
@@ -6866,6 +9680,13 @@
       "Paket E — Malang"
     ],
     k: "E",
+    expOpts: {
+      A: "\"Paket A — Bali\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Paket E — Malang.",
+      B: "\"Paket B — Yogyakarta\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Paket E — Malang.",
+      C: "\"Paket C — Bandung\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Paket E — Malang.",
+      D: "\"Paket D — Lombok\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Paket E — Malang.",
+      E: "Berdasarkan syarat-syarat pada soal, Paket E — Malang adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: null
   },
@@ -6883,6 +9704,13 @@
       "R dan S"
     ],
     k: "E",
+    expOpts: {
+      A: "\"Q saja\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah R dan S.",
+      B: "\"R saja\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah R dan S.",
+      C: "\"S saja\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah R dan S.",
+      D: "\"T saja\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah R dan S.",
+      E: "Berdasarkan syarat-syarat pada soal, R dan S adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: null
   },
@@ -6900,6 +9728,13 @@
       "Gita"
     ],
     k: "D",
+    expOpts: {
+      A: "\"Budi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      B: "\"Citra\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      C: "\"Eko\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      D: "Berdasarkan syarat-syarat pada soal, Fajar adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Gita\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar."
+    },
     image: null,
     boss: null
   },
@@ -6917,6 +9752,13 @@
       "Rp288.000"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 380160; 316800 lebih kecil 63360 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 380160; 345600 lebih kecil 34560 dari hasil yang benar.",
+      C: "Diskon dihitung bertahap, bukan dijumlah sekaligus: Rp640.000: diskon 25% → Rp480.000, diskon 20% → Rp384.000, diskon 10% → Rp345.600, pajak 10% → Rp380.160.",
+      D: "Hasil yang benar adalah 380160; 422400 lebih besar 42240 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 380160; 288000 lebih kecil 92160 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -6934,6 +9776,13 @@
       "9.653"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 1; 0 lebih kecil 1 dari hasil yang benar.",
+      B: "Dihitung dari soal, hasilnya adalah 1.",
+      C: "Hasil yang benar adalah 1; 2 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 1; 4827 lebih besar 4826 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 1; 9653 lebih besar 9652 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -6951,6 +9800,13 @@
       "2,37"
     ],
     k: "C",
+    expOpts: {
+      A: "Hasil yang benar adalah 8,2; 2,2 lebih kecil 6 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 8,2; 7,3 lebih kecil 0,9 dari hasil yang benar.",
+      C: "Dihitung dari soal, hasil yang benar adalah 8,2.",
+      D: "Hasil yang benar adalah 8,2; 9,4 lebih besar 1,2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 8,2; 2,37 lebih kecil 5,83 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -6968,6 +9824,13 @@
       "0"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 4; 3 lebih kecil 1 dari hasil yang benar.",
+      B: "Dihitung dari soal, hasilnya adalah 4.",
+      C: "Hasil yang benar adalah 4; 5 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 4; -1 lebih kecil 5 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 4; 0 lebih kecil 4 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -6985,6 +9848,13 @@
       "Rp375.000"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 315000; 187500 lebih kecil 127500 dari hasil yang benar.",
+      B: "Diskon dihitung bertahap, bukan dijumlah sekaligus: Rp750.000: diskon 30% → Rp525.000, diskon 20% → Rp420.000, diskon 25% → Rp315.000.",
+      C: "Hasil yang benar adalah 315000; 420000 lebih besar 105000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 315000; 525000 lebih besar 210000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 315000; 375000 lebih besar 60000 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -7002,6 +9872,13 @@
       "−4"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya dua larik selang-seling: suku ganjil bertambah -1 (2, 1, 0, -1), suku genap bertambah 3 (7, 10, 13, 16), sehingga lanjutan deretnya adalah -2.",
+      B: "Pola dua larik selang-seling: suku ganjil bertambah -1 memberi -2, bukan -1 — nilai -1 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil bertambah -1 memberi -2, bukan 14 — nilai 14 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil bertambah -1 memberi -2, bukan 18 — nilai 18 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil bertambah -1 memberi -2, bukan -4 — nilai -4 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -7019,6 +9896,13 @@
       "403.200"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola pengalinya bertambah 1 setiap langkah memberi 362880, bukan 322560 — nilai 322560 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Polanya pengalinya bertambah 1 setiap langkah (×3, ×4, ×5, ×6, ×7, ×8), sehingga lanjutan deretnya adalah 362880.",
+      C: "Pola pengalinya bertambah 1 setiap langkah memberi 362880, bukan 282240 — nilai 282240 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola pengalinya bertambah 1 setiap langkah memberi 362880, bukan 362088 — nilai 362088 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola pengalinya bertambah 1 setiap langkah memberi 362880, bukan 403200 — nilai 403200 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -7036,6 +9920,13 @@
       "46"
     ],
     k: "A",
+    expOpts: {
+      A: "Polanya dua larik selang-seling: suku ganjil dikali 2 lalu ditambah 1, suku genap dikali 1 lalu dikurangi 6, sehingga lanjutan deretnya adalah 95.",
+      B: "Pola dua larik selang-seling: suku ganjil dikali 2 lalu ditambah 1, suku genap dikali 1 lalu dikurangi 6 memberi 95, bukan 16 — nilai 16 pada posisi ke-1 tidak mengikuti pola.",
+      C: "Pola dua larik selang-seling: suku ganjil dikali 2 lalu ditambah 1, suku genap dikali 1 lalu dikurangi 6 memberi 95, bukan 89 — nilai 89 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil dikali 2 lalu ditambah 1, suku genap dikali 1 lalu dikurangi 6 memberi 95, bukan 94 — nilai 94 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil dikali 2 lalu ditambah 1, suku genap dikali 1 lalu dikurangi 6 memberi 95, bukan 46 — nilai 46 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: null
   },
@@ -7053,6 +9944,13 @@
       "P dua kali Q"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “P lebih besar daripada Q” tidak sama dengan hasil hitung yang benar, yaitu “Q lebih besar daripada P”.",
+      B: "Opsi “P sama dengan Q” tidak sama dengan hasil hitung yang benar, yaitu “Q lebih besar daripada P”.",
+      C: "Dibandingkan satu per satu, Q lebih besar daripada P adalah jawaban yang benar untuk soal ini.",
+      D: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “Q lebih besar daripada P”.",
+      E: "Opsi “P dua kali Q” tidak sama dengan hasil hitung yang benar, yaitu “Q lebih besar daripada P”."
+    },
     image: null,
     boss: null
   },
@@ -7070,6 +9968,13 @@
       "Q dua kali P"
     ],
     k: "A",
+    expOpts: {
+      A: "Dibandingkan satu per satu, P lebih besar daripada Q adalah jawaban yang benar untuk soal ini.",
+      B: "Opsi “P sama dengan Q” tidak sama dengan hasil hitung yang benar, yaitu “P lebih besar daripada Q”.",
+      C: "Opsi “Q lebih besar daripada P” tidak sama dengan hasil hitung yang benar, yaitu “P lebih besar daripada Q”.",
+      D: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “P lebih besar daripada Q”.",
+      E: "Opsi “Q dua kali P” tidak sama dengan hasil hitung yang benar, yaitu “P lebih besar daripada Q”."
+    },
     image: null,
     boss: null
   },
@@ -7087,6 +9992,13 @@
       "Kelas A dan Kelas D sama"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Kelas A” tidak sama dengan hasil hitung yang benar, yaitu “Kelas C”.",
+      B: "Opsi “Kelas B” tidak sama dengan hasil hitung yang benar, yaitu “Kelas C”.",
+      C: "Dihitung dari soal, hasil yang benar adalah Kelas C.",
+      D: "Opsi “Kelas D” tidak sama dengan hasil hitung yang benar, yaitu “Kelas C”.",
+      E: "Opsi “Kelas A dan Kelas D sama” tidak sama dengan hasil hitung yang benar, yaitu “Kelas C”."
+    },
     image: null,
     boss: null
   },
@@ -7104,6 +10016,13 @@
       "Toko P dan Toko Q sama"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Toko P” tidak sama dengan hasil hitung yang benar, yaitu “Toko R”.",
+      B: "Opsi “Toko Q” tidak sama dengan hasil hitung yang benar, yaitu “Toko R”.",
+      C: "Dihitung dari soal, hasil yang benar adalah Toko R.",
+      D: "Opsi “Toko S” tidak sama dengan hasil hitung yang benar, yaitu “Toko R”.",
+      E: "Opsi “Toko P dan Toko Q sama” tidak sama dengan hasil hitung yang benar, yaitu “Toko R”."
+    },
     image: null,
     boss: null
   },
@@ -7121,6 +10040,13 @@
       "5 peserta"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 2; 1 lebih kecil 1 dari hasil yang benar.",
+      B: "Dihitung dari soal, hasil yang benar adalah 2 peserta.",
+      C: "Hasil yang benar adalah 2; 3 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 2; 4 lebih besar 2 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 2; 5 lebih besar 3 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -7138,6 +10064,13 @@
       "90 hari"
     ],
     k: "D",
+    expOpts: {
+      A: "Hasil yang benar adalah 50; 30 lebih kecil 20 dari hasil yang benar.",
+      B: "Hasil yang benar adalah 50; 40 lebih kecil 10 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 50; 45 lebih kecil 5 dari hasil yang benar.",
+      D: "Dihitung dari soal, hasil yang benar adalah 50 hari.",
+      E: "Hasil yang benar adalah 50; 90 lebih besar 40 dari hasil yang benar."
+    },
     image: null,
     boss: null
   },
@@ -7155,6 +10088,13 @@
       "Rudi boleh meminjam buku lagi"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Rudi mengembalikan buku tepat waktu” bertentangan dengan modus tollens: “Rudi mengembalikan buku tepat waktu” hanya syarat dalam premis (“Jika …, maka …”), sedangkan fakta pada soal menunjukkan akibatnya tidak terjadi — jadi syaratnya justru tidak terpenuhi; yang mengikuti premis adalah “Rudi tidak mengembalikan buku tepat waktu”.",
+      B: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      C: "Opsi “Rudi tidak dikenai denda” tidak mengikuti premis: premis tidak menyatakan rudi tidak dikenai denda; kesimpulan yang mengikuti premis adalah “Rudi tidak mengembalikan buku tepat waktu”.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Rudi tidak mengembalikan buku tepat waktu\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi “Rudi boleh meminjam buku lagi” bertentangan dengan premis: premis menyatakan “Hari ini Rudi tidak boleh meminjam buku lagi”; kesimpulan yang mengikuti premis adalah “Rudi tidak mengembalikan buku tepat waktu”."
+    },
     image: null,
     boss: 1
   },
@@ -7172,6 +10112,13 @@
       "Tidak dapat disimpulkan"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “Sebagian anggota klub catur mengikuti olimpiade matematika” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan”.",
+      B: "Opsi “Sebagian anggota klub catur mendapat piagam penghargaan” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan”.",
+      C: "Opsi “Sebagian siswa berprestasi mendapat piagam penghargaan” terlalu jauh: premis tidak menjamin kesimpulan itu, karena hubungan yang dinyatakan tidak dapat dipastikan dari premis; yang tepat adalah “Tidak dapat disimpulkan”.",
+      D: "Terlalu kuat: premis tidak menjamin kesimpulan \"semua\" ini, karena bagian yang dibicarakan premis tidak tentu mencakup kelompok yang dimaksud.",
+      E: "Tidak ada kesimpulan pasti yang dapat ditarik karena premis kedua hanya berlaku untuk sebagian kelompok kedua, dan tidak diketahui apakah bagian itu mencakup kelompok pertama."
+    },
     image: null,
     boss: 1
   },
@@ -7189,6 +10136,13 @@
       "Tidak ada pelanggan yang mengeluh tentang menu baru"
     ],
     k: "C",
+    expOpts: {
+      A: "Kesimpulan “Jumlah pelanggan yang dicatat terlalu sedikit untuk menarik kesimpulan apa pun” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel hanya mencakup pelanggan yang memesan menu baru, bukan seluruh pelanggan restoran”.",
+      B: "Kesimpulan “Menu baru itu harganya terlalu mahal” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel hanya mencakup pelanggan yang memesan menu baru, bukan seluruh pelanggan restoran”.",
+      C: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      D: "Kata “hanya” pada opsi “Pencatatan hanya dilakukan selama satu bulan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Sampel hanya mencakup pelanggan yang memesan menu baru, bukan seluruh pelanggan restoran”.",
+      E: "Kesimpulan “Tidak ada pelanggan yang mengeluh tentang menu baru” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Sampel hanya mencakup pelanggan yang memesan menu baru, bukan seluruh pelanggan restoran”."
+    },
     image: null,
     boss: 1
   },
@@ -7206,6 +10160,13 @@
       "6 rute"
     ],
     k: "B",
+    expOpts: {
+      A: "Hasil yang benar adalah 4; 2 lebih kecil 2 dari hasil yang benar.",
+      B: "Dihitung dari data pada soal, jawaban yang benar adalah 4.",
+      C: "Hasil yang benar adalah 4; 5 lebih besar 1 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 4; 3 lebih kecil 1 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 4; 6 lebih besar 2 dari hasil yang benar."
+    },
     image: null,
     boss: 1
   },
@@ -7223,6 +10184,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "C",
+    expOpts: {
+      A: "Bandingan “P < Q” keliru: dari perhitungan, hubungan yang benar adalah “P > Q”, bukan “P < Q”.",
+      B: "Bandingan “P = Q” keliru: dari perhitungan, hubungan yang benar adalah “P > Q”, bukan “P = Q”.",
+      C: "Dibandingkan satu per satu, P > Q adalah jawaban yang benar untuk soal ini.",
+      D: "Bandingan “P = 2Q” keliru: dari perhitungan, hubungan yang benar adalah “P > Q”, bukan “P = 2Q”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “P > Q”."
+    },
     image: null,
     boss: 1
   },
@@ -7240,6 +10208,13 @@
       "Nilai IPK Sinta di bawah 3,50"
     ],
     k: "D",
+    expOpts: {
+      A: "Opsi “Sinta tidak dibebaskan dari biaya SPP” tidak mengikuti premis: premis tidak menyatakan sinta tidak dibebaskan dari biaya SPP; kesimpulan yang mengikuti premis adalah “Sinta dibebaskan dari biaya SPP semester ini”.",
+      B: "Opsi “Sinta tidak mendapat beasiswa prestasi” tidak mengikuti premis: premis tidak menyatakan sinta tidak mendapat beasiswa prestasi; kesimpulan yang mengikuti premis adalah “Sinta dibebaskan dari biaya SPP semester ini”.",
+      C: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Sinta dibebaskan dari biaya SPP semester ini\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      D: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      E: "Premis tidak memberi informasi tentang \"bawah\"; kesimpulan yang pasti dari premis adalah \"Sinta dibebaskan dari biaya SPP semester ini\"."
+    },
     image: null,
     boss: 2
   },
@@ -7257,6 +10232,13 @@
       "Semua anggota koperasi adalah pengurus koperasi"
     ],
     k: "A",
+    expOpts: {
+      A: "Premis \"tidak ada\" berlaku untuk seluruh anggota kelompok itu, sehingga kesimpulan peniadaan ini mengikuti premis secara langsung.",
+      B: "Opsi “Sebagian bendahara menunggak iuran” tidak mengikuti premis: premis tidak menyatakan bendahara menunggak iuran; kesimpulan yang mengikuti premis adalah “Tidak ada bendahara yang menunggak iuran”.",
+      C: "Opsi “Semua pengurus koperasi menunggak iuran” tidak mengikuti premis: premis tidak menyatakan pengurus koperasi menunggak iuran; kesimpulan yang mengikuti premis adalah “Tidak ada bendahara yang menunggak iuran”.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Tidak ada bendahara yang menunggak iuran\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi ini membalik premis: premis menyatakan semua pengurus koperasi adalah anggota koperasi, bukan sebaliknya."
+    },
     image: null,
     boss: 2
   },
@@ -7274,6 +10256,13 @@
       "Kenaikan 15 orang per hari berlaku untuk semua perpustakaan"
     ],
     k: "C",
+    expOpts: {
+      A: "Kata “pasti” pada opsi “Jumlah pengunjung hari Sabtu pasti 155 orang” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Perkiraan untuk hari Jumat lebih dapat diandalkan daripada perkiraan untuk hari Sabtu karena lebih dekat dengan data yang diamati”.",
+      B: "Opsi ini hanya mengulang sebagian fakta atau membahas hal di luar pola umum yang ditunjukkan seluruh fakta pada soal, bukan generalisasi yang tepat.",
+      C: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Perkiraan untuk hari Jumat lebih dapat diandalkan daripada perkiraan untuk hari Sabtu karena lebih dekat dengan data yang diamati\" — adalah kesimpulan yang paling mungkin benar.",
+      D: "Kata “pasti” pada opsi “Perpustakaan itu pasti tutup pada hari Minggu” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Perkiraan untuk hari Jumat lebih dapat diandalkan daripada perkiraan untuk hari Sabtu karena lebih dekat dengan data yang diamati”.",
+      E: "Kata “semua” pada opsi “Kenaikan 15 orang per hari berlaku untuk semua perpustakaan” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Perkiraan untuk hari Jumat lebih dapat diandalkan daripada perkiraan untuk hari Sabtu karena lebih dekat dengan data yang diamati”."
+    },
     image: null,
     boss: 2
   },
@@ -7291,6 +10280,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "D",
+    expOpts: {
+      A: "\"F\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah H.",
+      B: "\"G\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah H.",
+      C: "\"B\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah H.",
+      D: "Berdasarkan syarat-syarat pada soal, H adalah jawaban yang memenuhi seluruh ketentuan.",
+      E: "\"Tidak dapat ditentukan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah H."
+    },
     image: null,
     boss: 2
   },
@@ -7308,6 +10304,13 @@
       "Rp3.456.000"
     ],
     k: "A",
+    expOpts: {
+      A: "Diskon dihitung bertahap, bukan dijumlah sekaligus: Rp4.800.000: diskon 20% → Rp3.840.000, diskon 25% → Rp2.880.000, diskon 10% → Rp2.592.000.",
+      B: "Hasil yang benar adalah 2592000; 2160000 lebih kecil 432000 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 2592000; 2880000 lebih besar 288000 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 2592000; 2400000 lebih kecil 192000 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 2592000; 3456000 lebih besar 864000 dari hasil yang benar."
+    },
     image: null,
     boss: 2
   },
@@ -7325,6 +10328,13 @@
       "Tidak dapat disimpulkan"
     ],
     k: "A",
+    expOpts: {
+      A: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      B: "Opsi “Budi mendapat sertifikat keahlian” tidak mengikuti premis: premis tidak menyatakan budi mendapat sertifikat keahlian; kesimpulan yang mengikuti premis adalah “Budi tidak lulus pelatihan dasar”.",
+      C: "Opsi “Budi mengikuti pelatihan lanjutan” tidak mengikuti premis: premis tidak menyatakan budi mengikuti pelatihan lanjutan; kesimpulan yang mengikuti premis adalah “Budi tidak lulus pelatihan dasar”.",
+      D: "Opsi “Budi dipromosikan” bertentangan dengan premis: premis menyatakan “Tahun ini Budi tidak dipromosikan”; kesimpulan yang mengikuti premis adalah “Budi tidak lulus pelatihan dasar”.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Budi tidak lulus pelatihan dasar\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: 3
   },
@@ -7342,6 +10352,13 @@
       "Beasiswa atau magang"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Beasiswa” tidak mengikuti premis: premis tidak menyatakan beasiswa; kesimpulan yang mengikuti premis adalah “Kerja”.",
+      B: "Opsi “Magang” tidak mengikuti premis: premis tidak menyatakan magang; kesimpulan yang mengikuti premis adalah “Kerja”.",
+      C: "Premis memberi dua kemungkinan (\"atau\") dan salah satunya dinyatakan tidak terjadi, sehingga kemungkinan yang satunya lagi yang pasti terjadi.",
+      D: "Premis tidak memberi informasi tentang \"ditentukan\"; kesimpulan yang pasti dari premis adalah \"Kerja\".",
+      E: "Opsi “Beasiswa atau magang” tidak mengikuti premis: premis tidak menyatakan beasiswa atau magang; kesimpulan yang mengikuti premis adalah “Kerja”."
+    },
     image: null,
     boss: 3
   },
@@ -7359,6 +10376,13 @@
       "Perpustakaan tidak berpengaruh apa pun terhadap nilai ujian"
     ],
     k: "B",
+    expOpts: {
+      A: "Kesimpulan “Data itu membuktikan perpustakaan yang buka lebih lama menyebabkan nilai naik” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data hanya menunjukkan hubungan antara keduanya; bisa ada faktor lain, misalnya dana sekolah, yang memengaruhi keduanya”.",
+      B: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      C: "Terlalu mutlak: data pada soal hanya berasal dari beberapa contoh, sehingga tidak membuktikan kepastian untuk semua kasus seperti yang dinyatakan opsi ini.",
+      D: "Kesimpulan “Nilai ujian sama sekali tidak berhubungan dengan perpustakaan” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data hanya menunjukkan hubungan antara keduanya; bisa ada faktor lain, misalnya dana sekolah, yang memengaruhi keduanya”.",
+      E: "Kesimpulan “Perpustakaan tidak berpengaruh apa pun terhadap nilai ujian” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data hanya menunjukkan hubungan antara keduanya; bisa ada faktor lain, misalnya dana sekolah, yang memengaruhi keduanya”."
+    },
     image: null,
     boss: 3
   },
@@ -7376,6 +10400,13 @@
       "Laptop T"
     ],
     k: "E",
+    expOpts: {
+      A: "\"Laptop P\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laptop T.",
+      B: "\"Laptop Q\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laptop T.",
+      C: "\"Laptop R\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laptop T.",
+      D: "\"Laptop S\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Laptop T.",
+      E: "Berdasarkan syarat-syarat pada soal, Laptop T adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: 3
   },
@@ -7393,6 +10424,13 @@
       "20 orang"
     ],
     k: "A",
+    expOpts: {
+      A: "Yang mengikuti setidaknya satu pelatihan = 70 + 60 + 50 − (30 + 25 + 20) + 10 = 115; yang tidak mengikuti apa pun = 120 − 115 = 5 orang.",
+      B: "Hasil yang benar adalah 5; 10 lebih besar 5 dari hasil yang benar.",
+      C: "Hasil yang benar adalah 5; 15 lebih besar 10 dari hasil yang benar.",
+      D: "Hasil yang benar adalah 5; 0 lebih kecil 5 dari hasil yang benar.",
+      E: "Hasil yang benar adalah 5; 20 lebih besar 15 dari hasil yang benar."
+    },
     image: null,
     boss: 3
   },
@@ -7410,6 +10448,13 @@
       "Mesin tidak dirawat secara berkala"
     ],
     k: "E",
+    expOpts: {
+      A: "Opsi “Mesin dirawat secara berkala” bertentangan dengan modus tollens: “Mesin dirawat secara berkala” hanya syarat dalam premis (“Jika …, maka …”), sedangkan fakta pada soal menunjukkan akibatnya tidak terjadi — jadi syaratnya justru tidak terpenuhi; yang mengikuti premis adalah “Mesin tidak dirawat secara berkala”.",
+      B: "Opsi “Biaya perawatan bulan ini rendah” tidak mengikuti premis: premis tidak menyatakan biaya perawatan bulan ini rendah; kesimpulan yang mengikuti premis adalah “Mesin tidak dirawat secara berkala”.",
+      C: "Opsi “Mesin jarang rusak bulan ini” tidak mengikuti premis: premis tidak menyatakan mesin jarang rusak bulan ini; kesimpulan yang mengikuti premis adalah “Mesin tidak dirawat secara berkala”.",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Mesin tidak dirawat secara berkala\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis)."
+    },
     image: null,
     boss: 4
   },
@@ -7427,6 +10472,13 @@
       "Tidak dapat disimpulkan"
     ],
     k: "D",
+    expOpts: {
+      A: "Opsi “Semua karyawan divisi Pemasaran menerima plakat” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian karyawan divisi Pemasaran menerima plakat”.",
+      B: "Opsi “Semua penerima plakat adalah karyawan divisi Pemasaran” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian karyawan divisi Pemasaran menerima plakat”.",
+      C: "Premis tidak menyatakan peniadaan seperti ini; justru premis mendukung kesimpulan yang berlawanan arah dengannya.",
+      D: "Sebagian kelompok pertama termasuk kelompok kedua, dan semua anggota kelompok kedua memiliki sifat dalam premis, sehingga sebagian kelompok pertama itu pasti memiliki sifat tersebut.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Sebagian karyawan divisi Pemasaran menerima plakat\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: 4
   },
@@ -7444,6 +10496,13 @@
       "Hasil 48 laga kandang itu tidak ada artinya sama sekali"
     ],
     k: "D",
+    expOpts: {
+      A: "Kata “pasti” pada opsi “Tim A pasti menang di semua laga kandang berikutnya” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Data masa lalu mendukung harapan tim A menang, tetapi tidak menjamin kemenangan berikutnya”.",
+      B: "Kesimpulan “Rekor 48 kemenangan membuktikan tim A tidak mungkin kalah di kandang” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data masa lalu mendukung harapan tim A menang, tetapi tidak menjamin kemenangan berikutnya”.",
+      C: "Kata “pasti” pada opsi “Tim A pasti kalah pada laga kandang berikutnya” terlalu mutlak: data pada soal hanya berasal dari beberapa contoh dan tidak membuktikan kepastian itu untuk semua kasus; yang paling mungkin benar adalah “Data masa lalu mendukung harapan tim A menang, tetapi tidak menjamin kemenangan berikutnya”.",
+      D: "Kesimpulan ini merangkum pola umum dari seluruh fakta yang diberikan pada soal, tanpa melebih-lebihkan apa yang ditunjukkan data.",
+      E: "Kesimpulan “Hasil 48 laga kandang itu tidak ada artinya sama sekali” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data masa lalu mendukung harapan tim A menang, tetapi tidak menjamin kemenangan berikutnya”."
+    },
     image: null,
     boss: 4
   },
@@ -7461,6 +10520,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "C",
+    expOpts: {
+      A: "\"Dedi\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      B: "\"Eka\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      C: "Berdasarkan syarat-syarat pada soal, Fajar adalah jawaban yang memenuhi seluruh ketentuan.",
+      D: "\"Hana\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar.",
+      E: "\"Tidak dapat ditentukan\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah Fajar."
+    },
     image: null,
     boss: 4
   },
@@ -7478,6 +10544,13 @@
       "486"
     ],
     k: "B",
+    expOpts: {
+      A: "Pola dua larik selang-seling: suku ganjil dikali 3 lalu ditambah 0, suku genap dikali 2 lalu ditambah 1 memberi 243, bukan 95 — nilai 95 pada posisi ke-1 tidak mengikuti pola.",
+      B: "Polanya dua larik selang-seling: suku ganjil dikali 3 lalu ditambah 0, suku genap dikali 2 lalu ditambah 1, sehingga lanjutan deretnya adalah 243.",
+      C: "Pola dua larik selang-seling: suku ganjil dikali 3 lalu ditambah 0, suku genap dikali 2 lalu ditambah 1 memberi 243, bukan 191 — nilai 191 pada posisi ke-1 tidak mengikuti pola.",
+      D: "Pola dua larik selang-seling: suku ganjil dikali 3 lalu ditambah 0, suku genap dikali 2 lalu ditambah 1 memberi 243, bukan 162 — nilai 162 pada posisi ke-1 tidak mengikuti pola.",
+      E: "Pola dua larik selang-seling: suku ganjil dikali 3 lalu ditambah 0, suku genap dikali 2 lalu ditambah 1 memberi 243, bukan 486 — nilai 486 pada posisi ke-1 tidak mengikuti pola."
+    },
     image: null,
     boss: 4
   },
@@ -7495,6 +10568,13 @@
       "Tidak dapat ditentukan"
     ],
     k: "C",
+    expOpts: {
+      A: "Bandingan “P > Q” keliru: dari perhitungan, hubungan yang benar adalah “P = Q”, bukan “P > Q”.",
+      B: "Bandingan “P < Q” keliru: dari perhitungan, hubungan yang benar adalah “P = Q”, bukan “P < Q”.",
+      C: "Dihitung dari soal, hasil yang benar adalah P = Q.",
+      D: "Bandingan “P = 2Q” keliru: dari perhitungan, hubungan yang benar adalah “P = Q”, bukan “P = 2Q”.",
+      E: "Opsi “Tidak dapat ditentukan” tidak sama dengan hasil hitung yang benar, yaitu “P = Q”."
+    },
     image: null,
     boss: 4
   },
@@ -7512,6 +10592,13 @@
       "Tidak dapat disimpulkan"
     ],
     k: "C",
+    expOpts: {
+      A: "Opsi “Kas desa bertambah tahun ini” tidak mengikuti premis: premis tidak menyatakan kas desa bertambah tahun ini; kesimpulan yang mengikuti premis adalah “Warga tidak membayar pajak tepat waktu”.",
+      B: "Opsi “Akses ke pasar menjadi lancar” tidak mengikuti premis: premis tidak menetapkan akses ke pasar menjadi lancar; kesimpulan yang mengikuti premis adalah “Warga tidak membayar pajak tepat waktu”.",
+      C: "Dua premis \"jika-maka\" dapat dirangkai menjadi satu hubungan sebab-akibat dari awal sampai akhir (silogisme hipotetis).",
+      D: "Opsi “Jalan desa diperbaiki tahun ini” tidak mengikuti premis: premis tidak menyatakan jalan desa diperbaiki tahun ini; kesimpulan yang mengikuti premis adalah “Warga tidak membayar pajak tepat waktu”.",
+      E: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Warga tidak membayar pajak tepat waktu\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah."
+    },
     image: null,
     boss: 5
   },
@@ -7529,6 +10616,13 @@
       "Semua mahasiswa kedokteran mengikuti program pertukaran pelajar"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “Semua mahasiswa mengikuti program pertukaran pelajar” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian mahasiswa mengikuti program pertukaran pelajar”.",
+      B: "Kesimpulan \"sebagian\" ini mengikuti premis karena premis menjamin adanya anggota kelompok pertama yang termasuk dalam kelompok yang dimaksud.",
+      C: "Kesimpulan ini tidak mengikuti premis soal; kesimpulan yang mengikuti premis adalah \"Sebagian mahasiswa mengikuti program pertukaran pelajar\".",
+      D: "Kesimpulan sebenarnya dapat ditarik dari premis — yaitu \"Sebagian mahasiswa mengikuti program pertukaran pelajar\" — jadi menyatakan \"tidak dapat disimpulkan\" adalah salah.",
+      E: "Opsi “Semua mahasiswa kedokteran mengikuti program pertukaran pelajar” terlalu mutlak: premis hanya menjamin sebagian, bukan semua — kesimpulan “semua” itu tidak dapat dipastikan, sedangkan yang mengikuti premis adalah “Sebagian mahasiswa mengikuti program pertukaran pelajar”."
+    },
     image: null,
     boss: 5
   },
@@ -7546,6 +10640,13 @@
       "Survei terhadap 30 toko terlalu sedikit untuk menarik kesimpulan apa pun"
     ],
     k: "D",
+    expOpts: {
+      A: "Terlalu mutlak: data pada soal hanya berasal dari beberapa contoh, sehingga tidak membuktikan kepastian untuk semua kasus seperti yang dinyatakan opsi ini.",
+      B: "Bertentangan dengan pola pada fakta-fakta di atas, yang justru menunjukkan kecenderungan seperti pada jawaban benar.",
+      C: "Kesimpulan “Tiga toko yang turun membuktikan papan nama baru merugikan penjualan” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data mendukung bahwa papan nama baru cenderung menaikkan penjualan, tetapi tidak untuk semua toko”.",
+      D: "Fakta-fakta pada soal menunjukkan pola yang sama pada beberapa contoh, sehingga generalisasi yang hati-hati ini — \"Data mendukung bahwa papan nama baru cenderung menaikkan penjualan, tetapi tidak untuk semua toko\" — adalah kesimpulan yang paling mungkin benar.",
+      E: "Kesimpulan “Survei terhadap 30 toko terlalu sedikit untuk menarik kesimpulan apa pun” melampaui data soal: contoh-contoh yang disebutkan tidak membuktikan klaim itu berlaku umum; yang paling mungkin benar adalah “Data mendukung bahwa papan nama baru cenderung menaikkan penjualan, tetapi tidak untuk semua toko”."
+    },
     image: null,
     boss: 5
   },
@@ -7563,6 +10664,13 @@
       "T"
     ],
     k: "E",
+    expOpts: {
+      A: "\"P\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah T.",
+      B: "\"Q\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah T.",
+      C: "\"R\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah T.",
+      D: "\"S\" tidak memenuhi syarat-syarat pada soal; jawaban yang memenuhi seluruh ketentuan adalah T.",
+      E: "Berdasarkan syarat-syarat pada soal, T adalah jawaban yang memenuhi seluruh ketentuan."
+    },
     image: null,
     boss: 5
   },
@@ -7580,6 +10688,13 @@
       "1.907"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan deret 1250, 1283, 1352, 1469, 1646 yang tepat adalah 1.895, mengikuti pola yang berlaku pada deret tersebut.",
+      B: "Nilai 1.883 tidak mengikuti pola deret pada soal; lanjutan yang benar adalah 1.895.",
+      C: "Nilai 1.859 tidak mengikuti pola deret pada soal; lanjutan yang benar adalah 1.895.",
+      D: "Nilai 1.823 tidak mengikuti pola deret pada soal; lanjutan yang benar adalah 1.895.",
+      E: "Nilai 1.907 tidak mengikuti pola deret pada soal; lanjutan yang benar adalah 1.895."
+    },
     image: null,
     boss: 5
   },
@@ -7597,6 +10712,13 @@
       "Segi lima dengan 7 titik di dalamnya"
     ],
     k: "C",
+    expOpts: {
+      A: "Salah pada jumlah titiknya: pola gambar memberi 7, bukan 5.",
+      B: "Opsi “Segi tujuh dengan 7 titik di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam dengan 7 titik di dalamnya”.",
+      C: "Lanjutan yang tepat mengikuti pola pada gambar: Segi enam dengan 7 titik di dalamnya.",
+      D: "Salah pada jumlah titiknya: pola gambar memberi 7, bukan 9.",
+      E: "Opsi “Segi lima dengan 7 titik di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam dengan 7 titik di dalamnya”."
+    },
     image: "figural-images/B1-28.svg",
     boss: 1
   },
@@ -7614,6 +10736,13 @@
       "Segi tujuh hitam dengan lingkaran kecil di dalamnya"
     ],
     k: "B",
+    expOpts: {
+      A: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: Segi enam hitam dengan lingkaran kecil di dalamnya.",
+      C: "Opsi “Segi lima hitam dengan lingkaran kecil di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam hitam dengan lingkaran kecil di dalamnya”.",
+      D: "Salah pada bentuknya: pola gambar memberi lingkaran, bukan segitiga.",
+      E: "Opsi “Segi tujuh hitam dengan lingkaran kecil di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam hitam dengan lingkaran kecil di dalamnya”."
+    },
     image: "figural-images/B2-28.svg",
     boss: 2
   },
@@ -7631,6 +10760,13 @@
       "2 bintang di sudut kiri atas dan kanan bawah"
     ],
     k: "B",
+    expOpts: {
+      A: "Opsi “2 bintang di sudut kiri atas dan kanan atas” tidak mengikuti pola pada gambar; menurut pola baris dan kolom matriks, yang benar adalah “2 bintang di sudut kiri atas dan kiri bawah”.",
+      B: "Lanjutan yang tepat mengikuti pola pada gambar: 2 bintang di sudut kiri atas dan kiri bawah.",
+      C: "Salah pada arahnya: pola baris dan kolom matriks memberi “kiri atas”, bukan “kanan atas” — opsi “2 bintang di sudut kanan atas dan kanan bawah” tidak mengikuti pola; yang benar adalah “2 bintang di sudut kiri atas dan kiri bawah”.",
+      D: "Salah pada arahnya: pola gambar memberi atas, bukan bawah.",
+      E: "Opsi “2 bintang di sudut kiri atas dan kanan bawah” tidak mengikuti pola pada gambar; menurut pola baris dan kolom matriks, yang benar adalah “2 bintang di sudut kiri atas dan kiri bawah”."
+    },
     image: "figural-images/B3-28.svg",
     boss: 3
   },
@@ -7648,6 +10784,13 @@
       "Segi enam dengan panah menghadap ke kanan"
     ],
     k: "A",
+    expOpts: {
+      A: "Lanjutan yang tepat mengikuti pola pada gambar: Segi enam dengan panah menghadap ke kiri.",
+      B: "Salah pada arahnya: pola gambar memberi kiri, bukan atas.",
+      C: "Opsi ini tidak mengikuti pola pada gambar; lanjutan yang benar adalah Segi enam dengan panah menghadap ke kiri.",
+      D: "Salah pada arahnya: pola gambar memberi kiri, bukan bawah.",
+      E: "Salah pada arahnya: pola gambar memberi kiri, bukan kanan."
+    },
     image: "figural-images/B4-28.svg",
     boss: 4
   },
@@ -7665,6 +10808,13 @@
       "Segi tujuh hitam dengan 3 lingkaran kecil di dalamnya"
     ],
     k: "D",
+    expOpts: {
+      A: "Salah pada jumlah lingkarannya: pola gambar memberi 3, bukan 2.",
+      B: "Salah pada warnanya: pola gambar memberi hitam, bukan putih.",
+      C: "Opsi “Segi lima hitam dengan 3 lingkaran kecil di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam hitam dengan 3 lingkaran kecil di dalamnya”.",
+      D: "Lanjutan yang tepat mengikuti pola pada gambar: Segi enam hitam dengan 3 lingkaran kecil di dalamnya.",
+      E: "Opsi “Segi tujuh hitam dengan 3 lingkaran kecil di dalamnya” tidak mengikuti pola pada gambar; yang benar adalah “Segi enam hitam dengan 3 lingkaran kecil di dalamnya”."
+    },
     image: "figural-images/B5-28.svg",
     boss: 5
   }

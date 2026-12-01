@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<rect x="0" y="0" width="720" height="480" fill="#ffffff"/>
+<polygon points="140,92 185.7,125.2 168.2,178.8 111.8,178.8 94.3,125.2" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><polygon points="140,115 149,124 144,124 144,145 136,145 136,124 131,124" fill="#16324f" stroke="#16324f" stroke-width="2" stroke-linejoin="round"/><circle cx="140" cy="162" r="5" fill="#1b2a5e"/>
+<text x="265" y="168" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">:</text>
+<rect x="350.4" y="100.4" width="79.2" height="79.2" fill="white" stroke="#16324f" stroke-width="3"/><polygon points="390,145 381,136 386,136 386,115 394,115 394,136 399,136" fill="#16324f" stroke="#16324f" stroke-width="2" stroke-linejoin="round"/><circle cx="372" cy="162" r="5" fill="#1b2a5e"/><circle cx="384" cy="162" r="5" fill="#1b2a5e"/><circle cx="396" cy="162" r="5" fill="#1b2a5e"/><circle cx="408" cy="162" r="5" fill="#1b2a5e"/>
+<text x="560" y="272" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">::</text>
+<polygon points="140,312 181.6,336 181.6,384 140,408 98.4,384 98.4,336" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><polygon points="155,350 146,359 146,354 125,354 125,346 146,346 146,341" fill="#16324f" stroke="#16324f" stroke-width="2" stroke-linejoin="round"/><circle cx="128" cy="382" r="5" fill="#1b2a5e"/><circle cx="152" cy="382" r="5" fill="#1b2a5e"/>
+<text x="265" y="388" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">:</text>
+<rect x="328" y="298" width="124" height="124" fill="none" stroke="#16324f" stroke-width="3" stroke-dasharray="8 6" rx="6"/><text x="390" y="388" font-family="Arial, sans-serif" font-size="84" font-weight="bold" fill="#16324f" text-anchor="middle">?</text>
+</svg>

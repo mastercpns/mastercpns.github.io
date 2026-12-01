@@ -40,6 +40,13 @@
       "Sikap insinyur itu yang merugikan pengembangan kariernya sendiri",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — menolak bekerja sama dengan perusahaan asing bukan inti sikapnya; yang ditolak adalah penyerahan dokumen milik negara, bukan kerja sama itu sendiri.",
+      B: "Benar — insinyur itu menolak menyerahkan data cadangan nikel milik negara dan melaporkannya, karena kedaulatan atas kekayaan alam bangsa lebih utama daripada gaji tiga kali lipat.",
+      C: "Salah — melapor kepada atasan bukan ketergantungan, melainkan langkah yang benar setelah menolak tawaran pembocoran data negara.",
+      D: "Salah — ia justru memanfaatkan peluang dengan benar: menolak tawaran yang merugikan negara, bukan karena tidak mampu memanfaatkan karier.",
+      E: "Salah — menolak tawaran itu tidak merugikan kariernya; melindungi data negara adalah sikap nasionalis, bukan kerugian pribadi."
+    },
     exp: "Insinyur itu menolak tawaran perusahaan asing dan melaporkan upaya pembocoran data cadangan nikel milik negara, karena nasionalisme menempatkan kedaulatan atas kekayaan alam bangsa di atas keuntungan pribadi.",
     image: null,
     boss: null
@@ -60,6 +67,13 @@
       "Sidang kedua BPUPKI membahas dasar negara, sedangkan Piagam Jakarta membahas rancangan undang-undang",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — Piagam Jakarta disusun Panitia Sembilan pada 22 Juni 1945, sebelum sidang kedua BPUPKI (10–17 Juli 1945) yang membahas rancangan UUD, jadi kesimpulan siswa itu keliru.",
+      B: "Salah — BPUPKI dibubarkan 7 Agustus 1945, sesudah Piagam Jakarta disusun 22 Juni 1945, bukan sebelumnya.",
+      C: "Salah — yang disahkan pada 18 Agustus 1945 adalah UUD 1945 oleh PPKI, bukan Piagam Jakarta.",
+      D: "Salah — Piagam Jakarta disusun Panitia Sembilan sebelum proklamasi, bukan oleh PPKI setelah proklamasi.",
+      E: "Salah — sidang kedua BPUPKI membahas rancangan UUD, bukan dasar negara, dan Piagam Jakarta bukan rancangan undang-undang biasa melainkan rancangan Pembukaan UUD."
+    },
     exp: "Piagam Jakarta disusun oleh Panitia Sembilan pada 22 Juni 1945, sebelum sidang kedua BPUPKI (10–17 Juli 1945) yang membahas rancangan Undang-Undang Dasar, sehingga kesimpulan siswa itu keliru.",
     image: null,
     boss: null
@@ -80,6 +94,13 @@
       "Menyerang pengembang gim itu dengan ujaran kebencian agar gim itu segera dihapus",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — memboikot seluruh gim luar negeri tanpa kecuali adalah tindakan berlebihan yang tidak membela kehormatan pahlawan secara tepat sasaran.",
+      B: "Benar — menggalang klarifikasi berbasis fakta sejarah dan meminta pengembang memperbaiki penggambaran tokoh adalah nasionalisme digital yang bermartabat, bukan dengan kebencian.",
+      C: "Salah — mengabaikan penggambaran pahlawan sebagai penjahat berarti membiarkan kehormatan bangsa direndahkan di hadapan jutaan pemain.",
+      D: "Salah — membuat gim tandingan yang merendahkan pahlawan negara lain hanya membalas penghinaan dengan penghinaan yang sama.",
+      E: "Salah — menyerang pengembang dengan ujaran kebencian justru merusak citra bangsa dan tidak memperbaiki penggambaran tokoh itu."
+    },
     exp: "Menggalang klarifikasi berbasis fakta sejarah dan meminta pengembang memperbaiki penggambaran pahlawan adalah nasionalisme di era digital, karena kehormatan pahlawan dibela dengan bukti dan sikap bermartabat, bukan ujaran kebencian.",
     image: null,
     boss: null
@@ -100,6 +121,13 @@
       "Menolak izin tambang itu demi menjaga penghidupan warga dan kelestarian wilayah pesisir, sambil menawarkan kerja sama lain yang tidak merusak lingkungan",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — menerima izin demi dana besar mengorbankan mata pencaharian nelayan dan kelestarian pesisir, bertentangan dengan nasionalisme.",
+      B: "Salah — memaksa warga menerima tambang mengabaikan suara rakyat dan merusak kepercayaan warga kepada kepala desa.",
+      C: "Salah — menyerahkan keputusan sepenuhnya kepada perusahaan tambang berarti melepaskan tanggung jawab melindungi warga dan wilayah desa.",
+      D: "Salah — menunda keputusan tanpa batas waktu membiarkan masalah menggantung dan tidak melindungi nelayan maupun pantai.",
+      E: "Benar — menolak izin demi menjaga penghidupan warga dan kelestarian pesisir, sambil menawarkan kerja sama lain yang tidak merusak lingkungan, adalah sikap nasionalis."
+    },
     exp: "Kepala desa menolak izin tambang demi menjaga penghidupan nelayan dan kelestarian pesisir, sambil menawarkan kerja sama lain yang tidak merusak lingkungan, karena nasionalisme mengutamakan kesejahteraan rakyat dan kelestarian wilayah di atas dana besar.",
     image: null,
     boss: null
@@ -120,6 +148,13 @@
       "PDRI berkedudukan di Yogyakarta sebagai ibu kota darurat",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — Perjanjian Roem-Royen (Mei 1949) memulihkan pemerintahan ke Yogyakarta, tetapi PDRI sudah dibentuk jauh sebelumnya, pada Desember 1948.",
+      B: "Salah — PDRI dipimpin Sjafruddin Prawiranegara di Bukittinggi, bukan oleh Soekarno dari Yogyakarta yang saat itu ditawan Belanda.",
+      C: "Salah — PDRI bukan nama lain KNIP; PDRI adalah pemerintahan darurat, sedangkan KNIP adalah badan perwakilan rakyat.",
+      D: "Benar — PDRI dibentuk sebagai pemerintahan darurat pada Desember 1948 saat ibu kota diduduki, jauh sebelum Konferensi Meja Bundar akhir 1949.",
+      E: "Salah — PDRI berkedudukan di Bukittinggi, Sumatera, bukan di Yogyakarta yang sudah diduduki Belanda."
+    },
     exp: "PDRI dibentuk sebagai pemerintahan darurat pada Desember 1948 saat Yogyakarta diduduki Belanda, jauh sebelum Konferensi Meja Bundar pada akhir 1949, sehingga tidak mungkin dibentuk berdasarkan hasil KMB.",
     image: null,
     boss: null
@@ -140,6 +175,13 @@
       "Mengabaikan kesalahan itu karena peta digital bukan wilayah yang nyata",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — membalas dengan ujaran kebencian tidak memperbaiki kesalahan peta dan justru merusak citra bangsa di ruang digital.",
+      B: "Benar — melaporkan kesalahan peta kepada pengelola aplikasi disertai peta resmi BIG menegakkan batas wilayah negara di ruang digital dengan bukti resmi.",
+      C: "Salah — menunggu pemerintah bertindak tanpa berbuat apa-apa membiarkan kesalahan peta dilihat jutaan pengguna semakin lama.",
+      D: "Salah — membuat peta tandingan yang mengklaim wilayah negara lain justru melanggar batas wilayah negara lain dan merusak kredibilitas Indonesia.",
+      E: "Salah — peta digital yang salah tetap berbahaya karena membentuk persepsi jutaan pengguna tentang batas wilayah Indonesia."
+    },
     exp: "Melaporkan kesalahan peta kepada pengelola aplikasi disertai peta resmi BIG adalah langkah nasionalis di era digital, karena batas wilayah negara harus ditegakkan juga di ruang digital dengan bukti resmi, bukan dengan kebencian.",
     image: null,
     boss: null
@@ -160,6 +202,13 @@
       "Meminta konsultan itu menyalurkan fee tersebut ke yayasan sosial",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — tender yang sudah selesai tidak menghapus kaitan fee itu dengan jabatan, karena pemberinya adalah pihak berkepentingan dalam pengadaan yang ia tangani.",
+      B: "Salah — jasa yang diklaim diberikan sebelum tender tidak mengubah status fee itu sebagai pemberian dari pihak berkepentingan dalam pengadaan.",
+      C: "Benar — ASN harus menolak fee itu karena konsultan tersebut pihak berkepentingan dalam pengadaan yang ia tangani, sehingga pemberian itu tetap berkaitan dengan jabatannya.",
+      D: "Salah — melaporkan fee sebagai penghasilan tambahan tidak membuatnya halal; menerima pemberian dari pihak berkepentingan tetap gratifikasi.",
+      E: "Salah — menyalurkan fee ke yayasan sosial tidak menghapus sifat gratifikasinya, karena ASN tetap menerima pemberian dari pihak berkepentingan."
+    },
     exp: "ASN harus menolak fee itu, karena konsultan tersebut adalah pihak yang berkepentingan dalam pengadaan yang ia tangani, sehingga pemberian itu tetap berkaitan dengan jabatannya meski diklaim sebagai imbalan jasa sebelum tender.",
     image: null,
     boss: null
@@ -180,6 +229,13 @@
       "ASN itu berintegritas karena menghormati adat daerah tempatnya bertugas",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — menyesuaikan diri dengan kebiasaan setempat bukan profesionalisme bila kebiasaan itu adalah pungutan liar yang ia tolak di kantor pusat.",
+      B: "Salah — ASN itu dapat dinilai: integritas menuntut keselarasan sikap di mana pun, bukan dibenarkan oleh perbedaan adat daerah.",
+      C: "Salah — uang dari dana kegiatan resmi pun tetap pungutan liar bila diberikan di luar ketentuan sebagai uang saku yang tidak sah.",
+      D: "Benar — ASN itu tidak berintegritas karena penolakannya hanya berlaku di kantor pusat, sedangkan integritas menuntut keselarasan sikap dan tindakan di mana pun.",
+      E: "Salah — menghormati adat daerah tidak membenarkan menerima pungutan liar; adat bukan alasan melanggar prinsip antikorupsi."
+    },
     exp: "ASN itu tidak berintegritas, karena integritas menuntut keselarasan sikap dan tindakan di mana pun dan dalam situasi apa pun — penolakan pungli tidak boleh hanya berlaku di kantor pusat.",
     image: null,
     boss: null
@@ -200,6 +256,13 @@
       "Melaporkan dan memperbaiki data itu sesuai keadaan sebenarnya, karena dana yang diperoleh dari data palsu adalah penyalahgunaan wewenang, meski tujuannya untuk murid",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — melaporkan sebagian saja selisih data tetap membiarkan data palsu, sehingga dana BOS yang diterima masih melebihi hak sekolah.",
+      B: "Salah — menyalahkan operator tidak menyelesaikan masalah; kepala sekolah bertanggung jawab memperbaiki data yang salah di sekolahnya.",
+      C: "Salah — memindahkan selisih ke tahun ajaran berikutnya hanya menunda kebohongan dan tetap mempertahankan data palsu.",
+      D: "Salah — membiarkan data digelembungkan karena dananya untuk murid tetap penyalahgunaan wewenang, sebab dana diperoleh dari data palsu.",
+      E: "Benar — kepala sekolah harus melaporkan dan memperbaiki data sesuai keadaan sebenarnya, karena dana dari data palsu adalah penyalahgunaan wewenang meski tujuannya untuk murid."
+    },
     exp: "Kepala sekolah harus melaporkan dan memperbaiki data siswa sesuai keadaan sebenarnya, karena dana BOS yang diperoleh dari data palsu adalah penyalahgunaan wewenang, meski tujuannya untuk murid.",
     image: null,
     boss: null
@@ -220,6 +283,13 @@
       "Menerima undangan itu karena seminar menambah ilmu dan wawasan",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — pejabat harus menolak undangan itu karena seluruh biayanya ditanggung perusahaan yang sedang mengurus izin di instansinya, sehingga undangan itu gratifikasi terselubung.",
+      B: "Salah — undangan tertulis resmi tidak menghapus sifat gratifikasi bila biayanya ditanggung pihak yang berkepentingan dengan izin di instansinya.",
+      C: "Salah — tidak membahas izin selama seminar tidak menghilangkan gratifikasi, karena biaya perjalanan dan akomodasinya tetap ditanggung pihak berkepentingan.",
+      D: "Salah — membayar sendiri sebagian biaya tidak menyelesaikan masalah selama sebagian besar biaya tetap ditanggung perusahaan pemohon izin.",
+      E: "Salah — manfaat ilmu dari seminar tidak membenarkan menerima fasilitas dari perusahaan yang sedang mengurus izin di instansi pejabat itu."
+    },
     exp: "Pejabat harus menolak undangan itu, karena seluruh biaya ditanggung perusahaan yang sedang mengurus izin di instansinya, sehingga undangan itu merupakan gratifikasi terselubung.",
     image: null,
     boss: null
@@ -240,6 +310,13 @@
       "ASN itu berintegritas karena membayar demi kepentingan keluarganya",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — ASN itu tidak berintegritas karena prinsip antikorupsinya hanya berlaku untuk orang lain, sedangkan integritas menuntut keselarasan ucapan dan tindakan tanpa pengecualian, termasuk untuk keluarga sendiri.",
+      B: "Salah — membedakan urusan pekerjaan dan keluarga bukan profesionalisme bila ia membayar pungutan liar yang selama ini ia tentang.",
+      C: "Salah — vokal menolak pungli di media sosial tidak menutupi fakta ia sendiri membayar uang percepatan untuk adiknya.",
+      D: "Salah — ASN itu tetap dapat dinilai: membayar pungli sama-sama melanggar prinsip antikorupsi, meski ia tidak menerima uang.",
+      E: "Salah — membayar demi keluarga tidak membenarkan pungli; integritas tidak mengenal pengecualian demi kepentingan keluarga."
+    },
     exp: "ASN itu tidak berintegritas, karena prinsip antikorupsinya hanya berlaku untuk orang lain, sedangkan integritas menuntut keselarasan ucapan dan tindakan tanpa pengecualian, termasuk untuk keluarga sendiri.",
     image: null,
     boss: null
@@ -260,6 +337,13 @@
       "Meminta atasannya memutuskan apakah paket itu boleh dipakai",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — membagikan paket liburan kepada rekan kerja tetap berarti menikmati pemberian dari rekanan, bukan menolak gratifikasi.",
+      B: "Salah — menyimpan paket dan melaporkannya setahun sekali sudah terlambat; gratifikasi wajib dilaporkan paling lambat 30 hari kerja.",
+      C: "Benar — ASN harus melaporkan penerimaan itu kepada KPK paling lambat 30 hari kerja, karena hadiah dari perusahaan rekanan berkaitan dengan jabatannya meski diterima tanpa sepengetahuan.",
+      D: "Salah — mengembalikan paket tanpa melapor memang menolak pemberian, tetapi tidak memenuhi kewajiban melaporkan gratifikasi kepada KPK.",
+      E: "Salah — meminta atasan memutuskan boleh tidaknya paket dipakai bukan prosedur gratifikasi; penerima wajib melapor ke KPK dalam 30 hari kerja."
+    },
     exp: "ASN harus melaporkan penerimaan paket liburan itu kepada KPK paling lambat 30 hari kerja, karena hadiah dari perusahaan rekanan berkaitan dengan jabatannya meski ia menerimanya tanpa sepengetahuan.",
     image: null,
     boss: null
@@ -280,6 +364,13 @@
       "Kemampuan awal bela negara",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — cinta tanah air memang ada, tetapi yang paling tampak adalah pengorbanan nyata: ia meninggalkan pekerjaan dan kehilangan penghasilan seharian demi melapor.",
+      B: "Salah — sadar berbangsa dan bernegara lebih menekankan kesadaran akan identitas dan hak-kewajiban, bukan pengorbanan waktu dan penghasilan seperti di sini.",
+      C: "Benar — nelayan itu rela berkorban untuk bangsa dan negara, karena ia meninggalkan pekerjaan dan kehilangan penghasilan seharian demi melaporkan kapal asing kepada aparat.",
+      D: "Salah — setia pada Pancasila tidak menjadi nilai yang paling tampak; tindakannya adalah pengorbanan konkret, bukan pernyataan kesetiaan ideologis.",
+      E: "Salah — kemampuan awal bela negara menyangkut kesiapan fisik dan keterampilan dasar, bukan pengorbanan penghasilan demi laporan kepada aparat."
+    },
     exp: "Nelayan itu rela berkorban untuk bangsa dan negara, karena ia meninggalkan pekerjaan dan kehilangan penghasilan seharian demi melaporkan kapal asing yang mencurigakan kepada aparat.",
     image: null,
     boss: null
@@ -300,6 +391,13 @@
       "Pasal 27 ayat (3) mengatur pertahanan dan keamanan negara, sedangkan Pasal 30 ayat (1) mengatur pembelaan negara",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — Pasal 27 ayat (3) maupun Pasal 30 ayat (1) sama-sama menegaskan hak DAN kewajiban, bukan yang satu hanya hak dan yang lain hanya kewajiban.",
+      B: "Salah — kedua pasal itu mengatur seluruh warga negara, bukan hanya TNI dan Polri.",
+      C: "Salah — kedua pasal tidak sama persis: Pasal 27 ayat (3) tentang pembelaan negara, Pasal 30 ayat (1) tentang pertahanan dan keamanan negara.",
+      D: "Benar — Pasal 27 ayat (3) menegaskan setiap warga berhak dan wajib ikut serta dalam upaya pembelaan negara, sedangkan Pasal 30 ayat (1) menegaskan hak dan kewajiban yang sama dalam usaha pertahanan dan keamanan negara, dan keduanya tidak membatasi bela negara hanya pada militer.",
+      E: "Salah — isi pasalnya tertukar: Pasal 27 ayat (3) mengatur pembelaan negara, sedangkan Pasal 30 ayat (1) mengatur pertahanan dan keamanan negara."
+    },
     exp: "Pasal 27 ayat (3) menegaskan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara, sedangkan Pasal 30 ayat (1) menegaskan hak dan kewajiban yang sama dalam usaha pertahanan dan keamanan negara — keduanya tidak membatasi bela negara hanya pada militer.",
     image: null,
     boss: null
@@ -320,6 +418,13 @@
       "Mendapatkan proyek penelitian dari pemerintah daerah",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — hanya menjaga laut di daerahnya tanpa melapor tidak menyelesaikan pencemaran yang mengancam ribuan nelayan.",
+      B: "Benar — ahli kelautan itu membela negara dengan mengabdikan keahliannya untuk melindungi kekayaan laut dan keselamatan bangsa, termasuk saat ditekan dengan uang tutup mulut.",
+      C: "Salah — membuktikan penelitiannya lebih baik dari penelitian lain bukan tujuan bela negara; tujuannya melindungi laut dan nelayan.",
+      D: "Salah — meningkatkan reputasi pribadi bukan alasan bela negara; ia menolak uang tutup mulut demi kepentingan bangsa.",
+      E: "Salah — mendapatkan proyek penelitian dari pemerintah daerah bukan motif tindakannya; ia melaporkan pencemaran demi keselamatan bangsa."
+    },
     exp: "Ahli kelautan itu membela negara dengan mengabdikan keahliannya untuk melindungi kekayaan laut dan keselamatan bangsa, termasuk saat ia ditekan dengan uang tutup mulut.",
     image: null,
     boss: null
@@ -340,6 +445,13 @@
       "Sadar berbangsa dan bernegara",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — cinta tanah air memang ada, tetapi sikap memperpanjang paspor, ikut pemilu, dan menaati hukum dari luar negeri lebih tepat menunjukkan kesadaran berbangsa dan bernegara.",
+      B: "Salah — setia pada Pancasila menyangkut kesetiaan ideologis, sedangkan sikap di sini adalah kesadaran sebagai warga negara yang tetap terikat pada negara.",
+      C: "Salah — kemampuan awal bela negara menyangkut kesiapan fisik dan keterampilan dasar, bukan ketaatan hukum dan partisipasi pemilu dari luar negeri.",
+      D: "Salah — rela berkorban menuntut pengorbanan nyata seperti waktu atau penghasilan; di sini tidak ada pengorbanan seperti itu, melainkan kesadaran kewarganegaraan.",
+      E: "Benar — sikap warga itu adalah wujud sadar berbangsa dan bernegara, karena ia tetap memperpanjang paspor Indonesia, mengikuti pemilu di luar negeri, dan menaati hukum Indonesia meski tinggal jauh."
+    },
     exp: "Sikap warga itu adalah wujud sadar berbangsa dan bernegara, karena ia tetap memperpanjang paspor Indonesia, mengikuti pemilu di luar negeri, dan menaati hukum Indonesia meski tinggal jauh dari tanah air.",
     image: null,
     boss: null
@@ -360,6 +472,13 @@
       "Truk dan sumber daya lainnya termasuk komponen pendukung, sedangkan komponen cadangan adalah warga negara yang telah mengikuti pelatihan dasar kemiliteran",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — komponen pendukung justru dapat berasal dari sumber daya masyarakat dan swasta, termasuk truk pengusaha, bukan hanya instansi pemerintah.",
+      B: "Salah — truk itu bukan komponen cadangan, karena komponen cadangan adalah warga negara yang telah mengikuti pelatihan dasar kemiliteran.",
+      C: "Salah — komponen utama pertahanan negara adalah TNI, bukan truk pengusaha yang dipakai mengangkut logistik.",
+      D: "Salah — pengusaha tidak wajib menyerahkan truknya tanpa syarat dan tanpa ganti rugi; komponen pendukung digunakan sesuai ketentuan peraturan.",
+      E: "Benar — truk dan sumber daya lainnya termasuk komponen pendukung, sedangkan komponen cadangan adalah warga negara yang telah mengikuti pelatihan dasar kemiliteran, sesuai UU Nomor 23 Tahun 2019."
+    },
     exp: "Truk dan sumber daya lainnya termasuk komponen pendukung, sedangkan komponen cadangan adalah warga negara yang telah mengikuti pelatihan dasar kemiliteran, sesuai Undang-Undang Nomor 23 Tahun 2019.",
     image: null,
     boss: null
@@ -380,6 +499,13 @@
       "Membuktikan bahwa dirinya lebih berani dari teknisi lain",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — menghindari teguran atasan bukan motif bela negara; teknisi itu bertindak demi keselamatan pasien rumah sakit darurat.",
+      B: "Benar — teknisi itu membela negara dengan mengabdikan keahlian profesinya untuk keselamatan bangsa, termasuk saat tugas itu di luar jam kerja dan membahayakan dirinya.",
+      C: "Salah — meningkatkan penghasilan bukan tujuan tindakannya; ia berjalan kaki menembus banjir di luar jam kerja tanpa imbalan yang disebut.",
+      D: "Salah — mendapatkan proyek perbaikan dari pemerintah daerah bukan motifnya; ia memulihkan listrik rumah sakit darurat demi keselamatan bangsa.",
+      E: "Salah — membuktikan diri lebih berani dari teknisi lain bukan bela negara; yang dinilai adalah pengabdian keahliannya untuk keselamatan bangsa."
+    },
     exp: "Teknisi itu membela negara dengan mengabdikan keahlian profesinya untuk keselamatan bangsa, termasuk saat tugas itu berada di luar jam kerja dan membahayakan dirinya.",
     image: null,
     boss: null
@@ -400,6 +526,13 @@
       "Kelima",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — sikap warga itu terutama bertentangan dengan sila pertama Pancasila, karena sila Ketuhanan Yang Maha Esa menjamin kebebasan setiap warga untuk beribadah menurut agamanya.",
+      B: "Salah — sila kedua tentang kemanusiaan yang adil dan beradab memang relevan, tetapi larangan beribadah kelompok minoritas terutama melanggar jaminan kebebasan beragama pada sila pertama.",
+      C: "Salah — sila keempat tentang kerakyatan dan permusyawaratan tidak menjadi dasar utama; yang dilanggar adalah kebebasan beribadah, bukan tata cara pengambilan keputusan.",
+      D: "Salah — sila ketiga tentang persatuan memang terganggu, tetapi inti pelanggarannya adalah penolakan terhadap kebebasan beribadah yang dijamin sila pertama.",
+      E: "Salah — sila kelima tentang keadilan sosial tidak menjadi dasar utama; yang dilanggar adalah hak beribadah kelompok minoritas."
+    },
     exp: "Sikap warga itu terutama bertentangan dengan sila pertama Pancasila, karena sila Ketuhanan Yang Maha Esa menjamin kebebasan setiap warga negara untuk beribadah menurut agamanya.",
     image: null,
     boss: null
@@ -420,6 +553,13 @@
       "Pasal 31 ayat (1) UUD 1945",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — Pasal 34 ayat (1) mengatur fakir miskin dan anak terlantar dipelihara negara, bukan kewajiban membiayai pendidikan dasar.",
+      B: "Salah — Pasal 27 ayat (2) mengatur hak atas pekerjaan dan penghidupan yang layak, bukan pembiayaan pendidikan dasar.",
+      C: "Benar — dasar konstitusionalnya adalah Pasal 31 ayat (2) UUD 1945, yang menegaskan pemerintah wajib membiayai pendidikan dasar bagi setiap warga negara.",
+      D: "Salah — Pasal 28C ayat (1) mengatur hak mengembangkan diri melalui pendidikan, bukan kewajiban pemerintah membiayai pendidikan dasar.",
+      E: "Salah — Pasal 31 ayat (1) hanya menegaskan hak setiap warga mendapat pendidikan, sedangkan kewajiban membiayainya ada pada ayat (2)."
+    },
     exp: "Dasar konstitusionalnya adalah Pasal 31 ayat (2) UUD 1945, yang menegaskan pemerintah wajib membiayai pendidikan dasar bagi setiap warga negara.",
     image: null,
     boss: null
@@ -440,6 +580,13 @@
       "Batas laut antarpulau ditentukan oleh negara tetangga yang paling dekat",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — laut antarpulau bukan milik daerah pesisir semata; laut itu bagian dari wilayah NKRI yang mempersatukan pulau-pulau.",
+      B: "Benar — berdasarkan Wawasan Nusantara, laut antarpulau merupakan bagian dari wilayah NKRI yang mempersatukan pulau-pulau, bukan memisahkannya, sehingga bukan laut bebas.",
+      C: "Salah — laut antarpulau bukan laut bebas; ia adalah perairan kepulauan Indonesia yang menjadi bagian wilayah negara.",
+      D: "Salah — setiap pulau di Indonesia bukan wilayah yang berdiri sendiri; pulau-pulau dipersatukan dalam satu kesatuan wilayah NKRI.",
+      E: "Salah — batas laut antarpulau tidak ditentukan negara tetangga, melainkan oleh hukum nasional dan hukum laut sebagai wilayah Indonesia."
+    },
     exp: "Berdasarkan Wawasan Nusantara, laut antarpulau merupakan bagian dari wilayah NKRI yang mempersatukan pulau-pulau, bukan memisahkannya, sehingga bukan laut bebas.",
     image: null,
     boss: null
@@ -460,6 +607,13 @@
       "Kepentingan dagang agar pasar tetap ramai",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — menegur pedagang yang menolak melayani suku tertentu bukan persaingan antar pedagang, melainkan penolakan terhadap stereotip suku.",
+      B: "Salah — kewajiban melayani pembeli memang ada, tetapi inti sikap pedagang kedua adalah menolak generalisasi terhadap satu suku, yaitu semangat Bhinneka Tunggal Ika.",
+      C: "Salah — menegur stereotip suku bukan tradisi pasar turun-temurun, melainkan sikap menghargai keberagaman.",
+      D: "Benar — sikap pedagang kedua mencerminkan Bhinneka Tunggal Ika, yaitu menolak stereotip dan prasangka terhadap kelompok lain demi persatuan dalam keberagaman.",
+      E: "Salah — kepentingan dagang agar pasar ramai bukan alasan utamanya; yang ditegakkan adalah penolakan terhadap prasangka suku."
+    },
     exp: "Sikap pedagang kedua mencerminkan Bhinneka Tunggal Ika, yaitu menolak stereotip dan prasangka terhadap kelompok lain demi persatuan dalam keberagaman.",
     image: null,
     boss: null
@@ -480,6 +634,13 @@
       "Kedua",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — sila keempat tentang kerakyatan dan musyawarah bukan yang terutama dilanggar; bantuan yang hanya untuk pendukung melanggar keadilan sosial.",
+      B: "Salah — sila pertama tentang Ketuhanan bukan yang terutama dilanggar; masalahnya adalah pembagian bantuan yang tidak adil.",
+      C: "Benar — sikap kepala desa itu terutama bertentangan dengan sila kelima Pancasila, karena keadilan sosial menuntut bantuan dibagikan secara adil kepada warga yang membutuhkan, bukan hanya kepada pendukungnya.",
+      D: "Salah — sila ketiga tentang persatuan memang terganggu, tetapi inti pelanggarannya adalah ketidakadilan pembagian bantuan, yaitu sila kelima.",
+      E: "Salah — sila kedua tentang kemanusiaan memang relevan, tetapi pembagian bantuan yang diskriminatif terutama melanggar keadilan sosial pada sila kelima."
+    },
     exp: "Sikap kepala desa itu terutama bertentangan dengan sila kelima Pancasila, karena keadilan sosial menuntut bantuan dibagikan secara adil kepada warga yang membutuhkan, bukan hanya kepada pendukungnya.",
     image: null,
     boss: null
@@ -500,6 +661,13 @@
       "Presiden yang berwenang mengawasi DPR agar tidak menyalahgunakan hak angket",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD, bukan membatalkan kebijakan pemerintah yang diduga menyalahi aturan.",
+      B: "Salah — hak angket adalah kewenangan DPR, bukan MPR.",
+      C: "Salah — DPR tidak dapat membatalkan kebijakan pemerintah hanya karena menyetujui anggaran; kewenangan pembatalan ada pada lembaga lain.",
+      D: "Benar — DPR berwenang mengawasi pemerintah melalui hak angket, tetapi membatalkan peraturan di bawah undang-undang yang bertentangan dengan undang-undang adalah kewenangan Mahkamah Agung, bukan DPR.",
+      E: "Salah — Presiden tidak berwenang mengawasi DPR; DPR justru pengawas pemerintah, dan pembatalan peraturan adalah kewenangan Mahkamah Agung."
+    },
     exp: "DPR berwenang mengawasi pemerintah melalui hak angket, tetapi membatalkan peraturan di bawah undang-undang yang bertentangan dengan undang-undang adalah kewenangan Mahkamah Agung, bukan DPR.",
     image: null,
     boss: null
@@ -520,6 +688,13 @@
       "konkrit saja — seharusnya 'konkret'",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — kata yang belum baku adalah aktifitas, sistim, dan konkrit, yang seharusnya ditulis aktivitas, sistem, dan konkret sesuai KBBI.",
+      B: "Salah — kegiatan dan pencatatan sudah baku; yang tidak baku justru aktifitas, sistim, dan konkrit.",
+      C: "Salah — memerlukan dan intensif sudah baku; menggantinya dengan membutuhkan dan giat bukan perbaikan ejaan.",
+      D: "Salah — fisik dan intensif sudah baku; yang salah ejaannya adalah aktifitas, sistim, dan konkrit.",
+      E: "Salah — bukan hanya konkrit yang salah; aktifitas dan sistim juga tidak baku dan harus ditulis aktivitas dan sistem."
+    },
     exp: "Kata yang belum baku adalah aktifitas, sistim, dan konkrit, yang seharusnya ditulis aktivitas, sistem, dan konkret sesuai KBBI.",
     image: null,
     boss: null
@@ -540,6 +715,13 @@
       "'kekantor' dan 'diluar' — keduanya seharusnya ditulis terpisah: 'ke kantor' dan 'di luar'",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — bukan hanya diluar yang salah; kekantor juga salah tulis dan harus dipisah menjadi ke kantor.",
+      B: "Salah — Kemarin sore tidak salah tulis; kesalahan ada pada kekantor dan diluar.",
+      C: "Salah — ada kesalahan: kekantor dan diluar seharusnya ditulis terpisah sebagai ke kantor dan di luar.",
+      D: "Salah — bukan hanya kekantor yang salah; diluar juga harus ditulis terpisah menjadi di luar.",
+      E: "Benar — kesalahan ada pada kekantor dan diluar yang seharusnya ditulis terpisah sebagai ke kantor dan di luar, karena ke dan di sebagai kata depan ditulis terpisah dari kata yang mengikutinya."
+    },
     exp: "Kesalahan ada pada kekantor dan diluar yang seharusnya ditulis terpisah sebagai ke kantor dan di luar, karena ke dan di sebagai kata depan ditulis terpisah dari kata yang mengikutinya.",
     image: null,
     boss: null
@@ -560,6 +742,13 @@
       "Benar sebagian, karena jumlah pelaku usaha dan omzetnya sesuai bacaan, tetapi bacaan tidak menyebut pengunjungnya hanya warga Yogyakarta",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — kesimpulan itu tidak salah seluruhnya; jumlah pelaku usaha 120 dan omzet Rp2 miliar memang sesuai bacaan.",
+      B: "Salah — kesimpulan itu tidak benar sebagian karena pengunjungnya hanya warga Yogyakarta; bacaan tidak menyebut asal pengunjung sama sekali.",
+      C: "Salah — kesimpulan itu tidak benar seluruhnya; bagian tentang pengunjung yang hanya warga Yogyakarta tidak didukung bacaan.",
+      D: "Salah — omzet para pelaku usaha memang Rp2 miliar menurut bacaan, bukan Rp2 juta.",
+      E: "Benar — kesimpulan siswa itu benar sebagian, karena jumlah pelaku usaha dan omzetnya sesuai bacaan, tetapi bacaan tidak menyebut pengunjungnya hanya warga Yogyakarta."
+    },
     exp: "Kesimpulan siswa itu benar sebagian, karena jumlah pelaku usaha dan omzetnya sesuai bacaan, tetapi bacaan tidak menyebut pengunjungnya hanya warga Yogyakarta.",
     image: null,
     boss: null
@@ -580,6 +769,13 @@
       "Ia naik ke atas panggung untuk menerima penghargaan.",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — menaiki panggung ke atas masih mengandung kata ke atas yang mubazir, sama seperti kalimat aslinya.",
+      B: "Salah — kalimat ini tetap memakai ke atas yang mubazir; naik sudah mengandung makna ke atas.",
+      C: "Salah — kalimat ini tetap memakai ke atas yang mubazir, dan penghargaannya tidak mengubah kemubaziran itu.",
+      D: "Benar — kalimat yang paling efektif adalah Ia naik ke panggung untuk menerima penghargaan, karena kata ke atas mubazir, sebab naik sudah mengandung makna ke atas.",
+      E: "Salah — kalimat ini sama persis dengan kalimat asal yang bermasalah, karena masih memakai ke atas yang mubazir."
+    },
     exp: "Kalimat yang paling efektif adalah Ia naik ke panggung untuk menerima penghargaan, karena kata ke atas mubazir — naik sudah mengandung makna ke atas.",
     image: null,
     boss: null
@@ -600,6 +796,13 @@
       "Salah, karena kementerian bukan lembaga negara",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — penilaian staf itu benar, karena perjanjian yang melibatkan lembaga negara wajib memakai bahasa Indonesia, sedangkan bahasa asing hanya dapat dipakai sebagai tambahan, bukan pengganti.",
+      B: "Salah — kontrak yang melibatkan lembaga negara tidak bebas memakai bahasa apa saja; bahasa Indonesia wajib dipakai menurut UU Nomor 24 Tahun 2009.",
+      C: "Salah — bahasa Inggris sebagai bahasa perdagangan internasional tidak menghapus kewajiban memakai bahasa Indonesia dalam perjanjian lembaga negara.",
+      D: "Salah — bahasa asing tidak dilarang dalam semua kontrak; bahasa asing boleh dipakai sebagai tambahan, hanya tidak boleh menggantikan bahasa Indonesia.",
+      E: "Salah — kementerian adalah lembaga negara, sehingga perjanjian yang melibatkannya wajib memakai bahasa Indonesia."
+    },
     exp: "Penilaian staf itu benar, karena perjanjian yang melibatkan lembaga negara wajib memakai bahasa Indonesia, sedangkan bahasa asing hanya dapat dipakai sebagai tambahan, bukan pengganti.",
     image: null,
     boss: null
@@ -620,6 +823,13 @@
       "penelitian dan petani — seharusnya 'riset dan pekebun'",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — bukan hanya produktifitas yang salah; hipotesa dan efektifitas juga tidak baku.",
+      B: "Salah — menguji dan tentang sudah baku; yang tidak baku adalah hipotesa, produktifitas, dan efektifitas.",
+      C: "Benar — kata yang belum baku adalah hipotesa, produktifitas, dan efektifitas, yang seharusnya ditulis hipotesis, produktivitas, dan efektivitas sesuai KBBI.",
+      D: "Salah — bukan hanya hipotesa yang salah; produktifitas dan efektifitas juga harus ditulis produktivitas dan efektivitas.",
+      E: "Salah — penelitian dan petani sudah baku; yang tidak baku adalah hipotesa, produktifitas, dan efektifitas."
+    },
     exp: "Kata yang belum baku adalah hipotesa, produktifitas, dan efektifitas, yang seharusnya ditulis hipotesis, produktivitas, dan efektivitas sesuai KBBI.",
     image: null,
     boss: null
@@ -640,6 +850,13 @@
       "Sebagian arsiparis di Dinas Kearsipan adalah pegawai honorer",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — kesimpulan dapat ditarik: karena arsiparis menguasai klasifikasi digital dan honorer tidak, maka honorer bukan arsiparis.",
+      B: "Salah — premis 2 justru menegaskan tidak ada honorer yang menguasai sistem klasifikasi digital.",
+      C: "Salah — semua arsiparis menguasai klasifikasi digital, sedangkan honorer tidak menguasainya, jadi arsiparis tidak mungkin honorer.",
+      D: "Benar — semua arsiparis menguasai sistem klasifikasi digital, sedangkan tidak ada pegawai honorer yang menguasainya, sehingga tidak ada pegawai honorer yang menjadi arsiparis.",
+      E: "Salah — sebagian arsiparis menjadi honorer mustahil, karena honorer tidak ada yang menguasai klasifikasi digital yang dikuasai semua arsiparis."
+    },
     exp: "Semua arsiparis menguasai sistem klasifikasi digital, sedangkan tidak ada pegawai honorer yang menguasainya, sehingga tidak ada pegawai honorer yang menjadi arsiparis.",
     image: null,
     boss: null
@@ -660,6 +877,13 @@
       "Semua laporan audit triwulan ini tidak dinyatakan lengkap",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — tidak ada laporan yang memuat lampiran terlalu kuat; yang diketahui hanya sebagian laporan tidak memuat lampiran.",
+      B: "Salah — sebagian laporan justru tidak dinyatakan lengkap karena tidak memuat lampiran bukti transaksi.",
+      C: "Benar — dengan modus tollens, laporan yang lengkap pasti memuat lampiran bukti transaksi, sehingga sebagian laporan yang tidak memuat lampiran itu berarti sebagian laporan triwulan ini tidak dinyatakan lengkap.",
+      D: "Salah — kesimpulan dapat ditarik dengan modus tollens dari sebagian laporan yang tidak memuat lampiran.",
+      E: "Salah — hanya sebagian laporan yang diketahui tidak memuat lampiran, jadi tidak dapat disimpulkan semua laporan tidak dinyatakan lengkap."
+    },
     exp: "Dengan modus tollens, laporan yang lengkap pasti memuat lampiran bukti transaksi, sehingga sebagian laporan yang tidak memuat lampiran itu berarti sebagian laporan triwulan ini tidak dinyatakan lengkap.",
     image: null,
     boss: null
@@ -680,6 +904,13 @@
       "Semua penyelam bersertifikat adalah peneliti kelautan",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — premis tidak memberi tahu apakah peneliti kelautan ada yang menderita klaustrofobia berat; yang dilarang menyelam dalam hanyalah penyelam dengan klaustrofobia berat.",
+      B: "Benar — semua peneliti kelautan adalah penyelam bersertifikat, dan semua penyelam bersertifikat wajib menjalani pemeriksaan kesehatan tahunan, sehingga semua peneliti kelautan wajib menjalaninya.",
+      C: "Salah — rantai premis 1 dan 2 justru memastikan semua peneliti kelautan wajib menjalani pemeriksaan kesehatan tahunan.",
+      D: "Salah — kesimpulan dapat ditarik dari rantai semua peneliti kelautan adalah penyelam bersertifikat yang wajib diperiksa kesehatannya.",
+      E: "Salah — premis tidak menyatakan semua penyelam bersertifikat adalah peneliti kelautan; arahnya sebaliknya."
+    },
     exp: "Semua peneliti kelautan adalah penyelam bersertifikat, dan semua penyelam bersertifikat wajib menjalani pemeriksaan kesehatan tahunan, sehingga semua peneliti kelautan wajib menjalani pemeriksaan kesehatan tahunan.",
     image: null,
     boss: null
@@ -700,6 +931,13 @@
       "Semua penyanyi paduan suara adalah komponis",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — dua premis sebagian tidak menjamin tidak ada penyanyi paduan suara yang menjadi komponis; irisannya bisa saja ada.",
+      B: "Salah — premis hanya menyatakan sebagian pemain biola adalah penyanyi, bukan semua pemain biola.",
+      C: "Salah — sebagian penyanyi adalah pemain biola dan sebagian pemain biola adalah komponis tidak menjamin sebagian penyanyi adalah komponis.",
+      D: "Benar — dua premis sebagian tidak menghasilkan kesimpulan yang pasti, karena irisan antara penyanyi paduan suara dan komponis melalui pemain biola bisa ada atau tidak ada.",
+      E: "Salah — semua penyanyi menjadi komponis jauh lebih kuat dari yang dibuktikan premis sebagian."
+    },
     exp: "Dua premis sebagian tidak menghasilkan kesimpulan yang pasti, karena irisan antara penyanyi paduan suara dan komponis melalui pemain biola bisa ada atau tidak ada, sehingga tidak dapat disimpulkan apakah ada penyanyi paduan suara yang menjadi komponis.",
     image: null,
     boss: null
@@ -720,6 +958,13 @@
       "Eko, Dewi, Farhan, Gita, Hadi",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — urutan Dewi, Hadi, Farhan, Gita, Eko melanggar syarat 3 karena Hadi tampil langsung setelah Dewi.",
+      B: "Salah — urutan Gita, Farhan, Dewi, Eko, Hadi melanggar syarat 1 karena Farhan tidak tampil tepat sebelum Gita.",
+      C: "Benar — urutan Dewi, Farhan, Gita, Eko, Hadi memenuhi semua syarat: Farhan tepat sebelum Gita, Eko tidak pertama maupun terakhir, Hadi tampil setelah Dewi tetapi tidak langsung setelahnya, dan Gita tidak tampil terakhir.",
+      D: "Salah — urutan Farhan, Gita, Dewi, Hadi, Eko melanggar syarat 3 karena Hadi tampil langsung setelah Dewi.",
+      E: "Salah — urutan Eko, Dewi, Farhan, Gita, Hadi melanggar syarat 2 karena Eko tampil pertama."
+    },
     exp: "Urutan Dewi, Farhan, Gita, Eko, Hadi memenuhi semua syarat: Farhan tepat sebelum Gita, Eko tidak pertama maupun terakhir, Hadi tampil setelah Dewi tetapi tidak langsung setelahnya, dan Gita tidak tampil terakhir.",
     image: null,
     boss: null
@@ -740,6 +985,13 @@
       "Budi, Eko, Fajar, Gita",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — tim Citra, Eko, Fajar, Gita melanggar syarat 3 karena Eko dan Fajar berada dalam tim yang sama.",
+      B: "Salah — tim Andi, Budi, Eko, Gita melanggar syarat 1 karena Andi terpilih bersama Budi.",
+      C: "Benar — tim Andi, Citra, Dina, dan Gita memenuhi semua syarat: Gita terpilih, Citra terpilih bersama Dina, Andi terpilih tanpa Budi, serta Eko dan Fajar tidak berada dalam tim yang sama.",
+      D: "Salah — tim Andi, Eko, Fajar, Gita melanggar syarat 3 karena Eko dan Fajar berada dalam tim yang sama.",
+      E: "Salah — tim Budi, Eko, Fajar, Gita melanggar syarat 3 karena Eko dan Fajar berada dalam tim yang sama."
+    },
     exp: "Tim Andi, Citra, Dina, dan Gita memenuhi semua syarat: Gita terpilih, Citra terpilih bersama Dina, Andi terpilih tanpa Budi, serta Eko dan Fajar tidak berada dalam tim yang sama.",
     image: null,
     boss: null
@@ -760,6 +1012,13 @@
       "Eko",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — urutan finisnya adalah Candra, Eko, Arman, Bimo, Dimas, karena Eko berada di antara Candra dan Arman, Arman finis sebelum Bimo, dan Dimas tepat setelah Bimo, sehingga posisi keempat adalah Bimo.",
+      B: "Salah — Arman finis di posisi ketiga, bukan keempat; urutannya Candra, Eko, Arman, Bimo, Dimas.",
+      C: "Salah — Dimas finis terakhir di posisi kelima, tepat setelah Bimo, bukan keempat.",
+      D: "Salah — Candra finis pertama, karena Arman finis setelah Candra dan Eko berada di antara keduanya.",
+      E: "Salah — Eko finis kedua, di antara Candra dan Arman, bukan di posisi keempat."
+    },
     exp: "Urutan finisnya adalah Candra, Eko, Arman, Bimo, Dimas, karena Eko berada di antara Candra dan Arman, Arman finis sebelum Bimo, dan Dimas tepat setelah Bimo, sehingga posisi keempat adalah Bimo.",
     image: null,
     boss: null
@@ -780,6 +1039,13 @@
       "Papan harga adalah satu-satunya faktor yang menentukan penjualan lapak",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — fakta hanya menunjukkan lapak berpapan harga mencatat penjualan lebih tinggi, bukan pembeli hanya mau membeli di lapak berpapan harga.",
+      B: "Benar — data dari keempat pasar menunjukkan pola yang sama, sehingga kesimpulan yang paling mungkin adalah memasang papan harga yang jelas cenderung meningkatkan penjualan lapak.",
+      C: "Salah — tidak ada data bahwa lapak tanpa papan harga pasti merugi; hanya penjualannya lebih rendah daripada lapak berpapan harga.",
+      D: "Salah — data justru menunjukkan papan harga berkaitan dengan penjualan yang lebih tinggi, bukan tidak berpengaruh sama sekali.",
+      E: "Salah — papan harga hanya terbukti berkaitan dengan penjualan, bukan satu-satunya faktor yang menentukan penjualan lapak."
+    },
     exp: "Data dari keempat pasar menunjukkan pola yang sama, sehingga kesimpulan yang paling mungkin adalah memasang papan harga yang jelas cenderung meningkatkan penjualan lapak.",
     image: null,
     boss: null
@@ -800,6 +1066,13 @@
       "Jumlah pekerja adalah penyebab utama perbedaan tingkat cacat produk antarpabrik",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — jeda istirahat tidak terbukti menyebabkan penurunan cacat, karena pabrik P dan Q juga mengganti mesin jahitnya dengan mesin yang lebih baru.",
+      B: "Salah — mesin baru juga tidak terbukti menjadi penyebabnya, karena pabrik P dan Q sekaligus menerapkan jeda istirahat.",
+      C: "Benar — data hanya menunjukkan pabrik P dan Q yang menerapkan jeda istirahat memiliki tingkat cacat lebih rendah, tetapi karena keduanya juga mengganti mesin, penyebabnya tidak dapat dipastikan, sehingga yang didukung data hanyalah kecenderungan, bukan sebab-akibat.",
+      D: "Salah — data tidak membuktikan semua pabrik yang menerapkan jeda istirahat pasti menurunkan cacatnya hingga 3%.",
+      E: "Salah — jumlah pekerja sama di keempat pabrik, sehingga bukan penyebab perbedaan tingkat cacat antar pabrik."
+    },
     exp: "Data hanya menunjukkan pabrik P dan Q yang menerapkan jeda istirahat memiliki tingkat cacat lebih rendah, tetapi karena keduanya juga mengganti mesin, penyebabnya tidak dapat dipastikan, sehingga kesimpulan yang paling didukung adalah kecenderungan, bukan sebab-akibat.",
     image: null,
     boss: null
@@ -820,6 +1093,13 @@
       "Perusahaan W pasti bangkrut dalam waktu satu tahun",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — cadangan kas justru berkaitan dengan kebangkrutan tiga perusahaan itu, karena ketiganya bangkrut setelah ekspansi cepat tanpa cadangan kas.",
+      B: "Benar — tiga perusahaan dengan pola yang sama, yaitu ekspansi cepat tanpa cadangan kas, semuanya bangkrut, sehingga Perusahaan W yang kini berada dalam kondisi yang sama berisiko tinggi mengalami kebangkrutan.",
+      C: "Salah — tidak semua perusahaan yang memperluas cabang pasti bangkrut; yang berisiko adalah yang berekspansi cepat tanpa cadangan kas.",
+      D: "Salah — tidak ada bukti Perusahaan W pasti berhasil hanya karena dapat belajar dari pendahulunya; polanya sama dengan tiga perusahaan yang bangkrut.",
+      E: "Salah — data tidak membuktikan Perusahaan W pasti bangkrut dalam satu tahun; yang dapat dikatakan hanyalah risikonya tinggi."
+    },
     exp: "Tiga perusahaan dengan pola yang sama — ekspansi cepat tanpa cadangan kas — semuanya bangkrut, sehingga Perusahaan W yang kini berada dalam kondisi yang sama berisiko tinggi mengalami kebangkrutan.",
     image: null,
     boss: null
@@ -841,6 +1121,13 @@
       "Tidak ada editor naskah yang mengikuti lokakarya literasi anak",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — sebagian pekerja penerbitan menyunting buku anak tidak menjamin sebagian editor naskah termasuk di dalamnya; editor belum tentu bagian dari sebagian itu.",
+      B: "Salah — semua editor mengikuti lokakarya tidak terbukti, karena lokakarya hanya wajib bagi yang menyunting buku anak, dan tidak semua editor menyunting buku anak.",
+      C: "Benar — sebagian pekerja penerbitan menyunting buku anak, dan semua yang menyunting buku anak mengikuti lokakarya literasi anak, sehingga sebagian pekerja penerbitan mengikuti lokakarya literasi anak.",
+      D: "Salah — premis tidak menyatakan semua peserta lokakarya adalah pekerja penerbitan; arahnya hanya dari penyunting buku anak ke lokakarya.",
+      E: "Salah — tidak ada editor yang mengikuti lokakarya bertentangan dengan rantai sebagian pekerja penerbitan yang menyunting buku anak dan mengikuti lokakarya."
+    },
     exp: "Sebagian pekerja penerbitan menyunting buku anak, dan semua yang menyunting buku anak mengikuti lokakarya literasi anak, sehingga sebagian pekerja penerbitan mengikuti lokakarya literasi anak.",
     image: null,
     boss: null
@@ -862,6 +1149,13 @@
       "195.000 unduhan",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — 180.000 adalah 135.000 ditambah 45.000, padahal polanya dikali 1,5, bukan ditambah selisih terakhir.",
+      B: "Benar — unduhan naik dengan pola dikali 1,5 setiap bulan (40.000 ke 60.000 ke 90.000 ke 135.000), sehingga prediksi Mei adalah 135.000 × 1,5 = 202.500 unduhan.",
+      C: "Salah — 225.000 adalah 135.000 ditambah 90.000, bukan hasil pola kali 1,5 yang menghasilkan 202.500.",
+      D: "Salah — 270.000 adalah 135.000 dikali 2, padahal faktor pengalinya 1,5, bukan 2.",
+      E: "Salah — 195.000 adalah 135.000 ditambah 60.000, bukan hasil pola kali 1,5 yang menghasilkan 202.500."
+    },
     exp: "Unduhan naik dengan pola dikali 1,5 setiap bulan (40.000 → 60.000 → 90.000 → 135.000), sehingga prediksi Mei adalah 135.000 × 1,5 = 202.500 unduhan.",
     image: null,
     boss: null
@@ -882,6 +1176,13 @@
       "1.317",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — 12,5% × 5.760 = 720, 3/4 × 1.248 = 936, dan 17² = 289, sehingga 720 + 936 − 289 = 1.367.",
+      B: "Salah — 1.387 lebih besar 20 dari hasil benar 1.367, sehingga ada kesalahan hitung pada salah satu suku 720, 936, atau 289.",
+      C: "Salah — 1.357 lebih kecil 10 dari hasil benar 1.367, sehingga ada kesalahan hitung pada salah satu suku 720, 936, atau 289.",
+      D: "Salah — 1.267 lebih kecil 100 dari hasil benar 1.367, sehingga ada kesalahan hitung pada salah satu suku 720, 936, atau 289.",
+      E: "Salah — 1.317 lebih kecil 50 dari hasil benar 1.367, sehingga ada kesalahan hitung pada salah satu suku 720, 936, atau 289."
+    },
     exp: "12,5% × 5.760 = 720, 3/4 × 1.248 = 936, dan 17² = 289, sehingga 720 + 936 − 289 = 1.367.",
     image: null,
     boss: null
@@ -902,6 +1203,13 @@
       "462",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — 396 lebih kecil 30 dari hasil benar 426; hitungan yang benar adalah 42 + 456 − 72.",
+      B: "Benar — √1.764 = 42, 2/7 × 1.596 = 456, dan 15% × 480 = 72, sehingga 42 + 456 − 72 = 426.",
+      C: "Salah — 486 lebih besar 60 dari hasil benar 426; hitungan yang benar adalah 42 + 456 − 72.",
+      D: "Salah — 446 lebih besar 20 dari hasil benar 426; hitungan yang benar adalah 42 + 456 − 72.",
+      E: "Salah — 462 lebih besar 36 dari hasil benar 426; hitungan yang benar adalah 42 + 456 − 72."
+    },
     exp: "√1.764 = 42, 2/7 × 1.596 = 456, dan 15% × 480 = 72, sehingga 42 + 456 − 72 = 426.",
     image: null,
     boss: null
@@ -922,6 +1230,13 @@
       "140",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — 3⁵ = 243, 2⁷ = 128, dan (5³ ÷ 25) × 4 = 20, sehingga 243 − 128 + 20 = 135.",
+      B: "Salah — 125 lebih kecil 10 dari hasil benar 135; hitungan yang benar adalah 243 − 128 + 20.",
+      C: "Salah — 130 lebih kecil 5 dari hasil benar 135; hitungan yang benar adalah 243 − 128 + 20.",
+      D: "Salah — 145 lebih besar 10 dari hasil benar 135; hitungan yang benar adalah 243 − 128 + 20.",
+      E: "Salah — 140 lebih besar 5 dari hasil benar 135; hitungan yang benar adalah 243 − 128 + 20."
+    },
     exp: "3⁵ = 243, 2⁷ = 128, dan (5³ ÷ 25) × 4 = 20, sehingga 243 − 128 + 20 = 135.",
     image: null,
     boss: null
@@ -942,6 +1257,13 @@
       "Rp1.344.000",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — harga naik 25% menjadi Rp1.600.000, lalu turun 20% dari harga baru itu menjadi Rp1.280.000, sehingga harga akhirnya kembali sama dengan harga awal.",
+      B: "Salah — Rp1.600.000 hanya harga setelah naik 25%, sebelum diturunkan 20% menjadi Rp1.280.000.",
+      C: "Salah — Rp1.216.000 adalah 76% dari Rp1.600.000, padahal penurunannya 20% sehingga harganya 80% dari Rp1.600.000, yaitu Rp1.280.000.",
+      D: "Salah — Rp1.024.000 adalah harga awal dikurangi 20%, padahal penurunan 20% dihitung dari harga baru Rp1.600.000, bukan dari harga awal.",
+      E: "Salah — Rp1.344.000 berarti harga naik bersih 5%, padahal naik 25% lalu turun 20% dari harga baru justru mengembalikan harga ke Rp1.280.000."
+    },
     exp: "Harga naik 25% menjadi Rp1.600.000, lalu turun 20% dari harga baru itu menjadi Rp1.280.000, sehingga harga akhirnya kembali sama dengan harga awal.",
     image: null,
     boss: null
@@ -962,6 +1284,13 @@
       "352",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — 379 adalah 127 + 252, padahal selisih yang benar mengikuti pola dikali 3, yaitu 81 × 3 = 243, sehingga hasilnya 370.",
+      B: "Salah — 343 adalah 127 + 216, padahal selisih berikutnya adalah 81 × 3 = 243, sehingga hasilnya 370.",
+      C: "Benar — selisih deret 3, 9, 27, 81 dikali 3 setiap langkah, sehingga selisih berikutnya 243 dan bilangan selanjutnya 127 + 243 = 370.",
+      D: "Salah — 361 adalah 19², bukan hasil pola selisih yang dikali 3; selisih berikutnya 243 sehingga hasilnya 370.",
+      E: "Salah — 352 adalah 127 + 225, padahal selisih berikutnya adalah 81 × 3 = 243, sehingga hasilnya 370."
+    },
     exp: "Selisih deret 3, 9, 27, 81 dikali 3 setiap langkah, sehingga selisih berikutnya 243 dan bilangan selanjutnya 127 + 243 = 370.",
     image: null,
     boss: null
@@ -982,6 +1311,13 @@
       "193",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — 195 adalah 95 × 2 + 5, padahal polanya dikali 2 lalu ditambah 1, sehingga hasilnya 191.",
+      B: "Salah — 189 adalah 95 × 2 − 1, padahal polanya dikali 2 lalu ditambah 1, sehingga hasilnya 191.",
+      C: "Salah — 187 adalah 94 × 2 − 1, padahal suku sebelumnya 95 dan polanya dikali 2 lalu ditambah 1, sehingga hasilnya 191.",
+      D: "Benar — setiap suku adalah dua kali suku sebelumnya ditambah 1 (5, 11, 23, 47, 95), sehingga suku berikutnya adalah 95 × 2 + 1 = 191.",
+      E: "Salah — 193 adalah 96 × 2 + 1, padahal suku sebelumnya 95 dan polanya dikali 2 lalu ditambah 1, sehingga hasilnya 191."
+    },
     exp: "Setiap suku adalah dua kali suku sebelumnya ditambah 1 (5, 11, 23, 47, 95), sehingga suku berikutnya adalah 95 × 2 + 1 = 191.",
     image: null,
     boss: null
@@ -1002,6 +1338,13 @@
       "223",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — 211 adalah 6³ − 5, padahal polanya n³ + 1, sehingga suku berikutnya 6³ + 1 = 217.",
+      B: "Salah — 219 adalah 6³ + 3, padahal polanya n³ + 1, sehingga suku berikutnya 6³ + 1 = 217.",
+      C: "Salah — 215 adalah 6³ − 1, padahal polanya n³ + 1, sehingga suku berikutnya 6³ + 1 = 217.",
+      D: "Benar — deret ini berpola n³ + 1 (1³+1, 2³+1, sampai 5³+1 = 126), sehingga suku berikutnya adalah 6³ + 1 = 217.",
+      E: "Salah — 223 adalah 6³ + 7, padahal polanya n³ + 1, sehingga suku berikutnya 6³ + 1 = 217."
+    },
     exp: "Deret ini berpola n³ + 1 (1³+1, 2³+1, …, 5³+1 = 126), sehingga suku berikutnya adalah 6³ + 1 = 217.",
     image: null,
     boss: null
@@ -1022,6 +1365,13 @@
       "Nilai P sama dengan nilai Q",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — hubungan P dan Q dapat ditentukan karena keduanya dapat dihitung: P = 1.680 dan Q = 1.680.",
+      B: "Salah — Q tidak lebih besar dari P, karena Q = 1.680 sama dengan P = 1.680.",
+      C: "Salah — P bukan dua kali Q, karena P = 1.680 dan Q = 1.680, bukan 3.360.",
+      D: "Salah — P tidak lebih besar dari Q, karena P = 1.680 sama dengan Q = 1.680.",
+      E: "Benar — P = 35% × 4.800 = 1.680 dan Q = 42% × 4.000 = 1.680, sehingga nilai P sama dengan nilai Q."
+    },
     exp: "P = 35% × 4.800 = 1.680 dan Q = 42% × 4.000 = 1.680, sehingga nilai P sama dengan nilai Q.",
     image: null,
     boss: null
@@ -1042,6 +1392,13 @@
       "P, Q, dan R ketiganya sama besar",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — P tidak lebih besar dari Q tetapi sama dengan R; faktanya P = 300, Q = 300, dan R = 300.",
+      B: "Salah — P tidak lebih kecil dari Q dan R; faktanya P = 300, Q = 300, dan R = 300.",
+      C: "Salah — P tidak lebih besar dari Q dan R; faktanya P = 300, Q = 300, dan R = 300.",
+      D: "Salah — P memang sama dengan Q, tetapi P tidak lebih besar dari R, karena R = 300 sama dengan P = 300.",
+      E: "Benar — P = 2/5 × 750 = 300, Q = 3/8 × 800 = 300, dan R = 0,6 × 500 = 300, sehingga P, Q, dan R ketiganya sama besar."
+    },
     exp: "P = 2/5 × 750 = 300, Q = 3/8 × 800 = 300, dan R = 0,6 × 500 = 300, sehingga P, Q, dan R ketiganya sama besar.",
     image: null,
     boss: null
@@ -1062,6 +1419,13 @@
       "Q = 2 × P",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — P tidak sama dengan Q, karena prima antara 40 dan 60 ada 5, sedangkan antara 20 dan 40 ada 4.",
+      B: "Benar — bilangan prima antara 40 dan 60 ada 5 (41, 43, 47, 53, 59), sedangkan antara 20 dan 40 ada 4 (23, 29, 31, 37), sehingga P lebih besar dari Q.",
+      C: "Salah — P bukan dua kali Q, karena P = 5 dan Q = 4, bukan 8.",
+      D: "Salah — P tidak lebih kecil dari Q, karena P = 5 lebih besar dari Q = 4.",
+      E: "Salah — Q bukan dua kali P, karena Q = 4 lebih kecil dari P = 5."
+    },
     exp: "Bilangan prima antara 40 dan 60 ada 5 (41, 43, 47, 53, 59), sedangkan antara 20 dan 40 ada 4 (23, 29, 31, 37), sehingga P lebih besar dari Q.",
     image: null,
     boss: null
@@ -1082,6 +1446,13 @@
       "34 menit",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — 36 menit berarti pompa B hanya bekerja 21 menit setelah 15 menit bersama, mengisi 3.360 liter, padahal sisanya 3.600 liter.",
+      B: "Salah — 37 menit berarti pompa B hanya bekerja 22 menit, mengisi 3.520 liter, padahal sisanya 3.600 liter.",
+      C: "Salah — 40 menit berarti pompa B bekerja 25 menit, mengisi 4.000 liter, melebihi sisa 3.600 liter yang dibutuhkan.",
+      D: "Benar — kedua pompa bersama mengisi 400 liter/menit × 15 menit = 6.000 liter, sisa 3.600 liter diisi pompa B sendiri selama 22,5 menit, sehingga total waktunya 37 menit 30 detik.",
+      E: "Salah — 34 menit berarti pompa B hanya bekerja 19 menit, mengisi 3.040 liter, padahal sisanya 3.600 liter."
+    },
     exp: "Kedua pompa bersama mengisi 400 liter/menit × 15 menit = 6.000 liter, sisa 3.600 liter diisi pompa B sendiri selama 22,5 menit, sehingga total waktunya 37 menit 30 detik.",
     image: null,
     boss: null
@@ -1102,6 +1473,13 @@
       "16 tahun",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — usia anak 20 tahun berarti 4 tahun lalu 16 dan ayah 48, sehingga jumlah usia 5 tahun lagi menjadi 82, bukan 66.",
+      B: "Salah — usia anak 15 tahun berarti 4 tahun lalu 11 dan ayah 33, sehingga jumlah usia 5 tahun lagi menjadi 62, bukan 66.",
+      C: "Salah — usia anak 18 tahun berarti 4 tahun lalu 14 dan ayah 42, sehingga jumlah usia 5 tahun lagi menjadi 74, bukan 66.",
+      D: "Salah — usia anak 14 tahun berarti 4 tahun lalu 10 dan ayah 30, sehingga jumlah usia 5 tahun lagi menjadi 58, bukan 66.",
+      E: "Benar — misal usia anak sekarang x, maka usia ayah sekarang 3x − 8 (dari kondisi 4 tahun lalu), dan jumlah usia mereka 5 tahun lagi 66 berarti x + (3x − 8) = 56, sehingga x = 16 tahun."
+    },
     exp: "Misal usia anak sekarang x, maka usia ayah sekarang 3x − 8 (dari kondisi 4 tahun lalu), dan jumlah usia mereka 5 tahun lagi 66 berarti x + (3x − 8) = 56, sehingga x = 16 tahun.",
     image: null,
     boss: null
@@ -1122,6 +1500,13 @@
       "Rp350.000",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — Rp400.000 berarti modal dihitung Rp3.200.000, padahal modal total Rp3.250.000 termasuk biaya Rp250.000, sehingga untungnya Rp350.000.",
+      B: "Salah — Rp250.000 sama dengan biaya pengiriman dan karung saja, bukan keuntungan; keuntungan adalah hasil penjualan Rp3.600.000 dikurangi modal Rp3.250.000.",
+      C: "Salah — Rp450.000 berarti modal dihitung Rp3.150.000, padahal modal total Rp3.250.000 termasuk biaya Rp250.000, sehingga untungnya Rp350.000.",
+      D: "Salah — Rp300.000 berarti modal dihitung Rp3.300.000, padahal modal total Rp3.250.000, sehingga untungnya Rp350.000.",
+      E: "Benar — modal total Rp3.250.000 (termasuk biaya Rp250.000), sedangkan hasil penjualan 150 kg × Rp15.000 + 100 kg × Rp13.500 = Rp3.600.000, sehingga keuntungannya Rp350.000."
+    },
     exp: "Modal total Rp3.250.000 (termasuk biaya Rp250.000), sedangkan hasil penjualan 150 kg × Rp15.000 + 100 kg × Rp13.500 = Rp3.600.000, sehingga keuntungannya Rp350.000.",
     image: null,
     boss: null
@@ -1142,6 +1527,13 @@
       "Segi enam dengan anak panah ke bawah",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — setiap langkah bangun mendapat satu sisi tambahan (segitiga ke segiempat ke segilima) dan anak panah berputar 90° searah jarum jam (atas ke kanan ke bawah), sehingga lanjutannya adalah segi enam dengan anak panah ke kiri.",
+      B: "Salah — segi enam benar, tetapi anak panah ke kanan adalah arah pada langkah kedua, bukan langkah berikutnya yang seharusnya ke kiri.",
+      C: "Salah — segi lima adalah bangun pada langkah ketiga, bukan lanjutannya yang harus bersisi enam.",
+      D: "Salah — segi enam benar, tetapi anak panah ke atas adalah arah awal, bukan arah setelah berputar ke bawah lalu ke kiri.",
+      E: "Salah — segi enam benar, tetapi anak panah ke bawah adalah arah pada langkah ketiga, bukan langkah berikutnya yang seharusnya ke kiri."
+    },
     exp: "Setiap langkah bangun mendapat satu sisi tambahan (segitiga → segiempat → segilima) dan anak panah berputar 90° searah jarum jam (atas → kanan → bawah), sehingga lanjutannya adalah segi enam dengan anak panah ke kiri.",
     image: "figural-images/SKD-F01.svg",
     boss: null
@@ -1162,6 +1554,13 @@
       "Lingkaran dengan tiga perempat bagian hitam",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — daerah yang dihitamkan bertambah seperempat lingkaran setiap langkah (1/4 ke 1/2 ke 3/4), sehingga lanjutannya adalah lingkaran hitam penuh.",
+      B: "Salah — setengah bagian hitam adalah keadaan pada langkah kedua, bukan kelanjutan setelah tiga perempat hitam.",
+      C: "Salah — seperempat bagian hitam adalah keadaan awal, bukan kelanjutan setelah tiga perempat hitam.",
+      D: "Salah — lingkaran putih tanpa bagian hitam justru melawan pola pertambahan daerah hitam seperempat setiap langkah.",
+      E: "Salah — tiga perempat bagian hitam adalah keadaan pada langkah ketiga, bukan lanjutannya yang harus hitam penuh."
+    },
     exp: "Daerah yang dihitamkan bertambah seperempat lingkaran setiap langkah (1/4 → 1/2 → 3/4), sehingga lanjutannya adalah lingkaran hitam penuh.",
     image: "figural-images/SKD-F02.svg",
     boss: null
@@ -1182,6 +1581,13 @@
       "Segitiga dengan 3 bintang kecil di dalamnya",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — segi empat benar, tetapi 3 bintang adalah jumlah pada langkah ketiga, bukan lanjutannya yang harus 4 bintang.",
+      B: "Salah — 4 bintang benar, tetapi segitiga adalah bangun pada langkah ketiga; bentuknya harus bergantian menjadi segi empat.",
+      C: "Benar — bentuk bangun bergantian segitiga dan segiempat dan jumlah bintang naik satu setiap langkah (1 ke 2 ke 3), sehingga lanjutannya adalah segi empat dengan 4 bintang.",
+      D: "Salah — 4 bintang benar, tetapi segi lima tidak muncul dalam pola pergantian segitiga dan segiempat.",
+      E: "Salah — segitiga benar bentuknya pada langkah ketiga, tetapi 3 bintang adalah jumlah lama, bukan 4 bintang pada langkah berikutnya."
+    },
     exp: "Bentuk bangun bergantian segitiga–segiempat dan jumlah bintang naik satu setiap langkah (1 → 2 → 3), sehingga lanjutannya adalah segi empat dengan 4 bintang.",
     image: "figural-images/SKD-F03.svg",
     boss: null
@@ -1202,6 +1608,13 @@
       "Segi enam berisi 1 titik",
     ],
     k: "E",
+    expOpts: {
+      A: "Salah — segi enam benar, tetapi 2 titik tidak sesuai aturan titik bertambah satu; dari 0 ke 1 pada pasangan pertama, lanjutannya harus 1 titik.",
+      B: "Salah — segi tujuh berarti sisi bertambah dua dari segilima, padahal aturannya sisi bertambah satu menjadi segi enam.",
+      C: "Salah — segi lima adalah bangun ketiga yang belum diubah, bukan hasil setelah sisinya bertambah satu.",
+      D: "Salah — segi enam benar, tetapi tanpa titik mengabaikan aturan titik bertambah satu dari 0 menjadi 1.",
+      E: "Benar — pada pasangan pertama sisi bangun bertambah satu (segitiga ke segiempat) dan titik bertambah satu (0 ke 1), sehingga segilima berubah menjadi segi enam berisi 1 titik."
+    },
     exp: "Pada pasangan pertama sisi bangun bertambah satu (segitiga → segiempat) dan titik bertambah satu (0 → 1), sehingga segilima berubah menjadi segi enam berisi 1 titik.",
     image: "figural-images/SKD-F04.svg",
     boss: null
@@ -1222,6 +1635,13 @@
       "Anak panah hitam ke atas",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — anak panah hitam ke kanan adalah hasil sebelum putaran terakhir; aturannya warna berbalik dan anak panah berputar 90° searah jarum jam dari atas ke kanan.",
+      B: "Benar — aturannya adalah warna berbalik (putih ke hitam) dan anak panah berputar 90° searah jarum jam (atas ke kanan), sehingga anak panah putih ke bawah menjadi anak panah hitam ke kiri.",
+      C: "Salah — anak panah putih ke kanan tidak membalik warna menjadi hitam dan arahnya tidak mengikuti putaran 90° dari bawah ke kiri.",
+      D: "Salah — anak panah putih ke kiri benar arahnya, tetapi warnanya harus berbalik menjadi hitam.",
+      E: "Salah — anak panah hitam ke atas adalah arah awal sebelum berputar, bukan hasil putaran 90° searah jarum jam dari bawah."
+    },
     exp: "Aturannya adalah warna berbalik (putih → hitam) dan anak panah berputar 90° searah jarum jam (atas → kanan), sehingga anak panah putih ke bawah menjadi anak panah hitam ke kiri.",
     image: "figural-images/SKD-F05.svg",
     boss: null
@@ -1242,6 +1662,13 @@
       "Segi enam",
     ],
     k: "C",
+    expOpts: {
+      A: "Salah — segi tiga adalah hasil dari segi enam, bukan dari segi delapan; segi delapan harus menjadi setengahnya, yaitu segi empat.",
+      B: "Salah — segi delapan adalah bangun ketiga itu sendiri, bukan hasilnya setelah jumlah sisinya menjadi setengah.",
+      C: "Benar — segi enam menjadi segitiga karena jumlah sisinya menjadi setengah (6 ke 3), sehingga segi delapan menjadi segi empat (8 ke 4).",
+      D: "Salah — segi lima tidak mengikuti aturan jumlah sisi menjadi setengah; setengah dari 8 adalah 4, bukan 5.",
+      E: "Salah — segi enam tidak mengikuti aturan jumlah sisi menjadi setengah; setengah dari 8 adalah 4, bukan 6."
+    },
     exp: "Segi enam menjadi segitiga karena jumlah sisinya menjadi setengah (6 → 3), sehingga segi delapan menjadi segi empat (8 → 4).",
     image: "figural-images/SKD-F06.svg",
     boss: null
@@ -1262,6 +1689,13 @@
       "Segitiga berisi lima titik",
     ],
     k: "D",
+    expOpts: {
+      A: "Salah — lingkaran berisi lima titik salah bentuknya; baris ketiga berisi persegi, bukan lingkaran.",
+      B: "Salah — persegi berisi empat titik adalah kotak kedua baris ketiga, bukan kotak yang hilang yang harus berisi lima titik.",
+      C: "Salah — persegi berisi tiga titik adalah kotak pertama baris ketiga, bukan kotak yang hilang yang harus berisi lima titik.",
+      D: "Benar — pada setiap baris jumlah titik bertambah satu dari kiri ke kanan, dan baris ketiga berisi persegi (3 ke 4 titik), sehingga kotak yang hilang adalah persegi berisi lima titik.",
+      E: "Salah — segitiga berisi lima titik salah bentuknya; baris ketiga berisi persegi, bukan segitiga."
+    },
     exp: "Pada setiap baris jumlah titik bertambah satu dari kiri ke kanan, dan baris ketiga berisi persegi (3 → 4 titik), sehingga kotak yang hilang adalah persegi berisi lima titik.",
     image: "figural-images/SKD-F07.svg",
     boss: null
@@ -1282,6 +1716,13 @@
       "Persegi abu-abu",
     ],
     k: "B",
+    expOpts: {
+      A: "Salah — persegi hitam salah arsirannya; pada baris dan kolom itu persegi yang belum muncul adalah persegi putih.",
+      B: "Benar — pada setiap baris dan kolom, bentuk (lingkaran, persegi, segitiga) dan arsiran (putih, abu-abu, hitam) masing-masing muncul tepat satu kali, sehingga kotak yang hilang adalah persegi putih.",
+      C: "Salah — lingkaran putih salah bentuknya; bentuk yang belum muncul pada baris dan kolom itu adalah persegi, bukan lingkaran.",
+      D: "Salah — segitiga putih salah bentuknya; bentuk yang belum muncul pada baris dan kolom itu adalah persegi, bukan segitiga.",
+      E: "Salah — persegi abu-abu salah arsirannya; arsiran abu-abu sudah muncul pada baris dan kolom itu, yang belum muncul adalah putih."
+    },
     exp: "Pada setiap baris dan kolom, bentuk (lingkaran, persegi, segitiga) dan arsiran (putih, abu-abu, hitam) masing-masing muncul tepat satu kali, sehingga kotak yang hilang adalah persegi putih.",
     image: "figural-images/SKD-F08.svg",
     boss: null
@@ -1303,6 +1744,13 @@
       "Segitiga hitam dengan 12 bintang",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — aturannya adalah sisi berkurang satu (segi enam ke segilima), jumlah bintang menjadi dua kali lipat (2 ke 4), dan warnanya berbalik, sehingga segiempat putih dengan 3 bintang menjadi segitiga hitam dengan 6 bintang.",
+      B: "Salah — 3 bintang adalah jumlah awal, bukan hasil setelah jumlah bintang menjadi dua kali lipat menjadi 6.",
+      C: "Salah — segitiga putih tidak membalik warna menjadi hitam seperti yang terjadi pada pasangan pertama.",
+      D: "Salah — segiempat adalah bangun ketiga yang belum diubah, bukan hasil setelah sisinya berkurang satu menjadi segitiga.",
+      E: "Salah — 12 bintang berarti jumlah bintang dikali empat, padahal aturannya menjadi dua kali lipat dari 3 menjadi 6."
+    },
     exp: "Aturannya adalah sisi berkurang satu (segi enam → segilima), jumlah bintang menjadi dua kali lipat (2 → 4), dan warnanya berbalik, sehingga segiempat putih dengan 3 bintang menjadi segitiga hitam dengan 6 bintang.",
     image: "figural-images/SKD-F09.svg",
     boss: null
@@ -1324,6 +1772,13 @@
       "8 segitiga",
     ],
     k: "A",
+    expOpts: {
+      A: "Benar — pada setiap baris jumlah bangun menjadi dua kali lipat dari kiri ke kanan dan bentuknya bergilir (lingkaran ke segitiga ke segiempat ke lingkaran), sehingga baris ketiga 4 segiempat, 8 lingkaran, lalu 16 segitiga.",
+      B: "Salah — 12 segitiga tidak mengikuti pola jumlah yang menjadi dua kali lipat; setelah 8 lingkaran, lanjutannya adalah 16 segitiga.",
+      C: "Salah — 16 lingkaran salah bentuknya; bentuk pada kotak terakhir baris ketiga adalah segitiga, bukan lingkaran.",
+      D: "Salah — 16 segiempat salah bentuknya; bentuk pada kotak terakhir baris ketiga adalah segitiga, bukan segiempat.",
+      E: "Salah — 8 segitiga tidak mengikuti pola jumlah yang menjadi dua kali lipat; setelah 8 lingkaran, lanjutannya adalah 16 segitiga."
+    },
     exp: "Pada setiap baris jumlah bangun menjadi dua kali lipat dari kiri ke kanan dan bentuknya bergilir (lingkaran → segitiga → segiempat → lingkaran), sehingga baris ketiga 4 segiempat, 8 lingkaran, lalu 16 segitiga.",
     image: "figural-images/SKD-F10.svg",
     boss: null
@@ -1344,6 +1799,13 @@
       "Meminta petugas keamanan mengeluarkannya dari ruang antrean karena mengganggu warga lain.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 2 — menegaskan aturan nomor hangus memang benar, tetapi tanpa penjelasan dan tanpa solusi membuat warga yang sedang beribadah merasa diperlakukan tidak adil.",
+      B: "Skor 5 — meminta maaf dengan tenang, menjelaskan nomornya terlewat saat ia sedang beribadah, melayaninya pada giliran berikutnya tanpa nomor baru, dan mencatat kejadian itu agar pemanggilan nomor diperbaiki.",
+      C: "Skor 3 — melayaninya saat itu juga menyelesaikan masalahnya, tetapi menyela antrean dan mengorbankan warga lain yang sudah menunggu lama.",
+      D: "Skor 4 — meminta maaf, menjelaskan aturan, dan memberinya nomor baru yang diprioritaskan itu baik, tetapi tetap mengharuskannya mengambil nomor baru padahal kesalahannya bukan pada dirinya.",
+      E: "Skor 1 — meminta petugas keamanan mengeluarkannya justru memperkeruh keadaan dan melanggar hak warga atas pelayanan."
+    },
     exp: "Jawaban terbaik adalah meminta maaf dengan tenang, menjelaskan nomornya terlewat saat ia sedang beribadah, lalu melayaninya pada giliran berikutnya tanpa nomor baru dan mencatat kejadian itu agar pemanggilan nomor diperbaiki. Sikap ini menenangkan warga yang marah tanpa mengorbankan antrean warga lain, sekaligus memperbaiki sistem agar kesalahan yang sama tidak terulang.",
     image: null,
     boss: null,
@@ -1365,6 +1827,13 @@
       "Menyampaikan belasungkawa dengan tulus dan memeriksa kelengkapan berkasnya satu per satu, lalu memintanya menunggu di kursi prioritas yang nyaman sampai gilirannya tiba sambil sesekali memberi kabar tentang kemajuan antrean agar ia tidak merasa diabaikan, dan memastikan ia tidak perlu mengantre lagi dari awal.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — menyuruh warga yang berduka tenang dan menunggu tanpa penjelasan mengabaikan rasa dukanya dan urusannya yang harus selesai sore ini.",
+      B: "Skor 2 — langsung melayani warga yang berduka memang menolongnya, tetapi tanpa menjelaskan kepada warga lain akan memicu keberatan dan rasa tidak adil.",
+      C: "Skor 1 — meminta warga yang berduka pulang dan kembali besok sudah terlambat, karena pemakaman dilaksanakan sore ini.",
+      D: "Skor 5 — menyampaikan belasungkawa dengan tenang, menjelaskan bahwa kedua urusan sama-sama mendesak, memeriksa kelengkapan berkas keduanya, lalu melayani warga yang berduka pada giliran berikutnya sesuai aturan prioritas sambil memastikan giliran warga rujukan tetap terpantau.",
+      E: "Skor 4 — menyampaikan belasungkawa, memeriksa berkas, dan memintanya menunggu di kursi prioritas dengan kabar berkala itu empatik, tetapi tidak menyelesaikan urgensinya yang harus selesai hari ini."
+    },
     exp: "Jawaban terbaik adalah menyampaikan belasungkawa dengan tenang, mengakui kedua urusan sama-sama mendesak, memeriksa kelengkapan berkas keduanya, lalu melayani warga yang berduka pada giliran berikutnya sesuai aturan prioritas sambil memastikan giliran warga rujukan tetap terpantau. Cara ini menunjukkan empati tanpa melompati antrean secara sepihak dan tetap adil bagi warga lain yang juga mendesak.",
     image: null,
     boss: null,
@@ -1386,6 +1855,13 @@
       "Menjelaskan dengan bahasa yang mudah dipahami bahwa persetujuan seluruh ahli waris diperlukan, mengarahkan warga itu ke notaris untuk mengurus surat kuasa dari ahli waris di luar negeri, dan memberinya contoh format surat kuasa beserta daftar dokumen pendukung yang harus disiapkan.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menjelaskan dengan bahasa sederhana bahwa sertifikat harus dibalik nama ke para ahli waris lebih dulu, menunjukkan urutan pengurusannya, membantu menyiapkan daftar dokumen, dan mencatat permohonannya agar dapat dilanjutkan begitu persetujuan lengkap.",
+      B: "Skor 2 — menyuruh warga melengkapi persetujuan ahli waris memang benar arahnya, tetapi tanpa menjelaskan urutan pengurusannya warga tidak tahu harus mulai dari mana.",
+      C: "Skor 1 — memproses izin tanpa persetujuan ahli waris melanggar syarat yang sah dan dapat menimbulkan sengketa waris di kemudian hari.",
+      D: "Skor 1 — menolak permohonan dan menyuruhnya pulang tanpa penjelasan menutup jalan keluar bagi warga yang rumahnya sudah setengah jadi.",
+      E: "Skor 4 — menjelaskan perlunya persetujuan seluruh ahli waris, mengarahkan ke notaris untuk surat kuasa, dan memberi contoh format itu baik, tetapi tidak menunjukkan urutan balik nama sertifikat dan tidak mencatat permohonannya."
+    },
     exp: "Jawaban terbaik adalah menjelaskan dengan bahasa sederhana bahwa sertifikat harus dibalik nama ke para ahli waris lebih dulu, menunjukkan urutan pengurusannya, membantu menyiapkan daftar dokumen yang diperlukan, dan mencatat permohonannya agar dapat dilanjutkan begitu persetujuan lengkap. Sikap ini menegakkan syarat yang sah tanpa sekadar menolak, karena warga diberi jalan keluar yang jelas dan permohonannya tidak hilang.",
     image: null,
     boss: null,
@@ -1407,6 +1883,13 @@
       "Memproses surat itu tanpa dokumen apa pun karena kasihan pada anak itu.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — meminta maaf atas jawaban yang berbeda sebelumnya, menjelaskan syarat yang dapat diterima menurut aturan, membantu memverifikasi surat keterangan pengasuhan ke dinas sosial, dan memproses surat domisili anak itu dengan dokumen pengganti yang sah serta mencatat kasusnya agar tidak terulang.",
+      B: "Skor 1 — menolak pengurusan karena anak tidak memiliki kartu keluarga mengabaikan hak anak untuk bersekolah dan dokumen pengganti yang sah dari dinas sosial.",
+      C: "Skor 2 — menyuruh pengasuh mengurus kartu keluarga memang benar arahnya, tetapi tanpa menjelaskan caranya pengasuh yang sudah dua kali datang akan kembali buntu.",
+      D: "Skor 4 — menghubungi dinas sosial, memeriksa keaslian surat, menjelaskan dokumen pengganti, dan mendampingi pengasuh itu sangat baik, tetapi tidak meminta maaf atas jawaban petugas yang berbeda-beda dan tidak mencatat kasusnya agar tidak terulang.",
+      E: "Skor 1 — memproses surat tanpa dokumen apa pun melanggar prosedur, meski motivasinya kasihan pada anak itu."
+    },
     exp: "Jawaban terbaik adalah meminta maaf atas jawaban petugas yang berbeda-beda sebelumnya, menjelaskan syarat yang dapat diterima menurut aturan, membantu memverifikasi surat keterangan pengasuhan ke dinas sosial, dan memproses surat domisili anak itu dengan dokumen pengganti yang sah serta mencatat kasusnya agar tidak terulang. Cara ini melindungi hak anak untuk bersekolah dengan tetap berpegang pada dokumen pengganti yang sah, bukan memproses tanpa dokumen atau menolak mentah-mentah.",
     image: null,
     boss: null,
@@ -1428,6 +1911,13 @@
       "Menolak tawaran itu dengan sopan, menjelaskan bahwa semua warga dilayani sesuai urutan dan aturan, dan menyarankan bila ia ingin membantu maka bantuannya disalurkan lewat mekanisme resmi tanpa syarat apa pun.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — menerima tawaran karena ruang tunggu butuh pendingin berarti menukar fasilitas kantor dengan perlakuan istimewa bagi antrean perusahaan itu selama setahun.",
+      B: "Skor 2 — menerima tawaran sambil berjanji tidak mendahulukan antreannya tetap menerima pemberian dari pihak yang berkepentingan, dan janji itu sulit diawasi.",
+      C: "Skor 3 — menolak tawaran itu sudah benar, tetapi tanpa menjelaskan alasannya pengusaha itu tidak memahami bahwa pemberian bersyarat merusak keadilan layanan.",
+      D: "Skor 2 — menolak tawaran itu sudah benar, tetapi dengan kasar dan menuduhnya menyuap di depan warga lain justru merusak hubungan dan citra pelayanan.",
+      E: "Skor 5 — menolak tawaran itu dengan sopan, menjelaskan bahwa semua warga dilayani sesuai urutan dan aturan, dan menyarankan bila ia ingin membantu maka bantuannya disalurkan lewat mekanisme resmi tanpa syarat apa pun."
+    },
     exp: "Jawaban terbaik adalah menolak tawaran itu dengan sopan, menjelaskan bahwa semua warga dilayani sesuai urutan dan aturan, dan menyarankan bila ia ingin membantu maka bantuannya disalurkan lewat mekanisme resmi tanpa syarat apa pun. Pemberian untuk kantor sekalipun tidak boleh ditukar dengan perlakuan istimewa, karena hal itu merusak keadilan layanan dan termasuk gratifikasi berkedok bantuan.",
     image: null,
     boss: null,
@@ -1449,6 +1939,13 @@
       "Mengembalikan bingkisan itu melalui petugas keamanan keesokan harinya dalam keadaan utuh, dan meminta petugas keamanan menyampaikan bahwa bingkisan itu dikembalikan karena Anda tidak dapat menerimanya, tanpa menjelaskan sendiri alasannya kepada warga itu.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 1 — menerima bingkisan karena warga sudah pulang dan tidak akan tahu tetap menerima hadiah atas pelayanan, yang merusak kepercayaan publik.",
+      B: "Skor 5 — tidak menerima bingkisan itu, mengembalikannya melalui petugas keamanan keesokan harinya, menjelaskan kepada warga itu bahwa pelayanan tidak memerlukan imbalan, dan mencatat kejadian itu untuk dilaporkan bila diperlukan.",
+      C: "Skor 1 — menerima bingkisan lalu memberikannya kepada rekan kerja tetap berarti menerima hadiah, hanya memindahkan siapa yang menikmatinya.",
+      D: "Skor 2 — menolak bingkisan tetapi membiarkannya di meja keamanan tanpa penjelasan apa pun membuat warga tidak tahu penolakan itu dan bingkisan tidak kembali dengan jelas.",
+      E: "Skor 4 — mengembalikan bingkisan melalui petugas keamanan dalam keadaan utuh itu benar, tetapi tanpa menjelaskan sendiri alasannya kepada warga itu, warga tidak memahami bahwa pelayanan tidak memerlukan imbalan."
+    },
     exp: "Jawaban terbaik adalah tidak menerima bingkisan itu, mengembalikannya melalui petugas keamanan keesokan harinya, menjelaskan kepada warga itu bahwa pelayanan tidak memerlukan imbalan, dan mencatat kejadian itu untuk dilaporkan bila diperlukan. Menolak dengan jelas dan tercatat menunjukkan integritas, sebab menerima hadiah — apalagi diam-diam — dapat merusak kepercayaan publik terhadap pelayanan.",
     image: null,
     boss: null,
@@ -1470,6 +1967,13 @@
       "Memproses warga yang datang paling awal saja dan meminta sisanya menunggu di luar tanpa pendataan.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — menyuruh warga yang tidak tertampung pulang dan mendaftar ulang besok mengabaikan bahwa sebagian sudah mengambil cuti kerja dan kesalahan ada pada sistem.",
+      B: "Skor 2 — meminta warga bersabar memang menenangkan sesaat, tetapi tanpa kepastian kapan dilayani warga tetap gelisah dan merasa ditipu sistem.",
+      C: "Skor 5 — meminta maaf atas gangguan sistem itu, menjelaskan penyebabnya dengan jujur, melayani warga secara bertahap sesuai urutan kedatangan dengan nomor antrean manual yang tercatat, memberi perkiraan waktu tunggu, dan melaporkan gangguan itu agar kuota jadwal per jam diperbaiki.",
+      D: "Skor 4 — menjelaskan gangguan sistem dan melayani satu per satu sesuai urutan kedatangan dengan nomor manual itu baik, tetapi tanpa meminta maaf, tanpa perkiraan waktu tunggu, dan tanpa melaporkan gangguan agar kuotanya diperbaiki.",
+      E: "Skor 1 — memproses warga yang datang paling awal saja dan meminta sisanya menunggu di luar tanpa pendataan mengabaikan sebagian besar warga yang dirugikan sistem."
+    },
     exp: "Jawaban terbaik adalah meminta maaf atas gangguan sistem, menjelaskan penyebabnya dengan jujur, melayani warga secara bertahap sesuai urutan kedatangan dengan nomor antrean manual yang tercatat, memberi perkiraan waktu tunggu, dan melaporkan gangguan itu agar kuota jadwal per jam diperbaiki. Sikap ini menenangkan warga dengan kepastian dan solusi nyata, bukan sekadar meminta mereka bersabar, sekaligus memperbaiki akar masalahnya.",
     image: null,
     boss: null,
@@ -1491,6 +1995,13 @@
       "Meminta maaf, menjelaskan penyebab kesalahan itu, dan mengajukan perbaikan data ke pusat, lalu memintanya mengecek sendiri ke kantor minggu depan.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — menyuruh warga menunggu sampai verifikasi pusat selesai tanpa solusi sementara membiarkannya gagal melamar pekerjaan besok pagi.",
+      B: "Skor 2 — meminta maaf dan menjelaskan kesalahan berasal dari sistem pusat itu jujur, tetapi tanpa solusi apa pun warga tetap tidak bisa melamar besok.",
+      C: "Skor 1 — mencetak ulang dokumen dengan ejaan yang diperbaiki sendiri tanpa verifikasi pusat melanggar prosedur dan dapat menimbulkan masalah hukum.",
+      D: "Skor 5 — meminta maaf atas ketidaknyamanan yang berulang itu, menerbitkan surat keterangan sementara yang dibolehkan aturan sebagai pengganti dokumen yang sedang diperbaiki, mengajukan perbaikan data ke pusat hari itu juga, dan menghubunginya begitu dokumen yang benar selesai.",
+      E: "Skor 3 — meminta maaf, menjelaskan penyebabnya, dan mengajukan perbaikan ke pusat itu benar, tetapi memintanya mengecek sendiri minggu depan membebani warga dan tidak memberi solusi untuk lamarannya besok."
+    },
     exp: "Jawaban terbaik adalah meminta maaf atas ketidaknyamanan yang berulang, menerbitkan surat keterangan sementara yang dibolehkan aturan sebagai pengganti dokumen yang sedang diperbaiki, mengajukan perbaikan data ke pusat hari itu juga, dan menghubunginya begitu dokumen yang benar selesai. Solusi sementara yang sah ini menyelesaikan kebutuhan mendesak warga tanpa melanggar prosedur verifikasi pusat.",
     image: null,
     boss: null,
@@ -1512,6 +2023,13 @@
       "Menghubungi perwakilan ketiga pihak dan menjelaskan perbedaan daftar itu, lalu mengusulkan pertemuan untuk menyamakan kriteria.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — memakai daftar dari dinas sendiri dan mengabaikan dua pihak lain membuat bantuan tidak tepat sasaran dan merusak kerja sama tiga pihak.",
+      B: "Skor 2 — melaporkan perbedaan daftar ke atasan memang benar, tetapi menunggu arahan tanpa mencoba berkoordinasi membiarkan pembangunan tertunda.",
+      C: "Skor 5 — mengundang perwakilan ketiga pihak untuk duduk bersama, membandingkan kriteria masing-masing, menyepakati satu daftar penerima yang terverifikasi, dan membagi peran serta jadwal pembangunan yang disetujui bersama.",
+      D: "Skor 2 — mengirim surat berisi daftar versi sendiri dan meminta pihak lain menyesuaikan adalah keputusan sepihak yang tidak menyelesaikan perbedaan kriteria.",
+      E: "Skor 4 — menghubungi ketiga pihak, menjelaskan perbedaan daftar, dan mengusulkan pertemuan untuk menyamakan kriteria itu baik, tetapi belum menyepakati daftar terverifikasi dan pembagian peran serta jadwal."
+    },
     exp: "Jawaban terbaik adalah mengundang perwakilan ketiga pihak untuk duduk bersama, membandingkan kriteria masing-masing, menyepakati satu daftar penerima yang terverifikasi, dan membagi peran serta jadwal pembangunan yang disetujui bersama. Kolaborasi langsung seperti ini menyelesaikan akar perbedaan data, sehingga bantuan tepat sasaran dan pembangunan tidak tertunda karena masing-masing pihak memakai daftar sendiri.",
     image: null,
     boss: null,
@@ -1533,6 +2051,13 @@
       "Segera menghubungi unit perencanaan, menelusuri sumber selisih 60 nama itu bersama, menyepakati data terverifikasi yang dikirim tepat waktu, dan mencantumkan catatan selisih beserta rencana pemeriksaannya dalam laporan.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — mengirim laporan dengan data unit perencanaan agar tenggat terpenuhi tanpa memeriksa selisihnya berarti mengirim data yang belum tentu benar ke pemerintah pusat.",
+      B: "Skor 1 — mengirim laporan dengan data unit sendiri tanpa memberi tahu unit perencanaan adalah keputusan sepihak yang merusak kerja sama dan kebenaran data.",
+      C: "Skor 2 — menunda pengiriman sampai selisih selesai diperiksa memang menjaga kebenaran data, tetapi tenggat ke pusat terlewat dan laporan tidak sampai.",
+      D: "Skor 3 — menghubungi unit perencanaan dan membandingkan data itu baik, tetapi mengirim laporan tepat waktu dengan data yang belum terverifikasi bersama tetap berisiko menyesatkan pimpinan.",
+      E: "Skor 5 — segera menghubungi unit perencanaan, menelusuri sumber selisih 60 nama itu bersama, menyepakati data terverifikasi yang dikirim tepat waktu, dan mencantumkan catatan selisih beserta rencana pemeriksaannya dalam laporan."
+    },
     exp: "Jawaban terbaik adalah segera menghubungi unit perencanaan, menelusuri sumber selisih 60 nama itu bersama, menyepakati data terverifikasi yang dikirim tepat waktu, dan mencantumkan catatan selisih beserta rencana pemeriksaannya dalam laporan. Cara ini menjaga ketepatan tenggat tanpa mengorbankan kebenaran data, dan kejujuran tentang selisihnya dicatat secara terbuka.",
     image: null,
     boss: null,
@@ -1554,6 +2079,13 @@
       "Melaporkan rekan itu ke atasan sebagai pencuri ide tanpa berbicara dengannya lebih dulu.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 2 — membiarkannya demi menjaga suasana tim memang menghindari konflik, tetapi membiarkan gagasan bersama diakui sebagai gagasan satu orang.",
+      B: "Skor 5 — mengajak rekan itu bicara secara pribadi, menjelaskan dengan tenang bahwa gagasan itu lahir bersama, menyepakati agar ia mengoreksi penyampaiannya kepada atasan, dan mengusulkan agar gagasan tim selanjutnya dicatat atas nama tim.",
+      C: "Skor 1 — membalas dengan menyebarkan cerita bahwa rekan itu mencuri ide ke seluruh tim justru merusak suasana tim dan nama baik rekan itu.",
+      D: "Skor 4 — mengajak rekan bicara secara pribadi dan memintanya mengakui gagasan itu lahir bersama itu baik, tetapi tanpa kesepakatan tertulis tentang pencatatan gagasan tim ke depan, perebutan pengakuan dapat terulang.",
+      E: "Skor 2 — melaporkan rekan itu ke atasan sebagai pencuri ide tanpa berbicara dengannya lebih dulu adalah eskalasi yang merusak hubungan kerja."
+    },
     exp: "Jawaban terbaik adalah mengajak rekan itu bicara secara pribadi, menjelaskan dengan tenang bahwa gagasan itu lahir bersama, menyepakati agar ia mengoreksi penyampaiannya kepada atasan, dan mengusulkan agar gagasan tim selanjutnya dicatat atas nama tim. Menyelesaikan secara pribadi menjaga hubungan kerja, sementara kesepakatan pencatatan atas nama tim mencegah perebutan pengakuan terulang.",
     image: null,
     boss: null,
@@ -1575,6 +2107,13 @@
       "Memihak shift pagi karena Anda lebih sering bekerja di pagi hari.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 2 — mengusulkan pembagian tugas baru kepada atasan memang bergerak, tetapi tanpa mendengarkan penjelasan kedua shift pembagian itu tidak berdasar fakta.",
+      B: "Skor 4 — mempertemukan perwakilan kedua shift, mendengarkan keluhan masing-masing tanpa memihak, lalu meminta mereka menyusun sendiri pembagian tugas dan jadwal serah terima itu baik, tetapi tanpa menelusuri alur serah terima dan tanpa pemantauan, kesepakatan bisa tidak berjalan.",
+      C: "Skor 1 — membiarkan kedua shift menyelesaikan masalahnya sendiri membiarkan warga sore hari tetap tidak terlayani.",
+      D: "Skor 5 — mempertemukan perwakilan kedua shift, mendengarkan keluhan masing-masing, menelusuri alur serah terima berkas bersama, lalu menyepakati daftar serah terima tertulis antar shift dan memantau pelaksanaannya selama dua minggu.",
+      E: "Skor 1 — memihak shift pagi hanya karena lebih sering bekerja di pagi hari adalah sikap tidak adil yang memperkeruh konflik."
+    },
     exp: "Jawaban terbaik adalah mempertemukan perwakilan kedua shift, mendengarkan keluhan masing-masing, menelusuri alur serah terima berkas bersama, lalu menyepakati daftar serah terima tertulis antar shift dan memantau pelaksanaannya selama dua minggu. Mediasi berbasis fakta dan kesepakatan tertulis ini menyelesaikan akar konflik, bukan sekadar meminta kedua pihak berdamai tanpa tindak lanjut.",
     image: null,
     boss: null,
@@ -1596,6 +2135,13 @@
       "Membiarkannya karena atasan sudah meminta informasi itu belum disebarkan.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 2 — mengingatkan atasan tentang informasi lama yang sudah diberikan memang benar, tetapi tanpa menyiapkan apa pun warga tetap berisiko datang dengan berkas yang salah.",
+      B: "Skor 2 — memberi tahu rekan-rekan tentang perubahan itu secara diam-diam membantu mereka, tetapi melanggar arahan atasan agar informasi belum resmi itu tidak disebarkan.",
+      C: "Skor 5 — mengingatkan atasan bahwa rekan-rekan sudah memberi informasi lama kepada warga, mengusulkan agar pengumuman resmi dipercepat, dan menyiapkan rekan-rekan agar siap menjelaskan perubahan itu begitu diumumkan, tanpa menyebarkan informasi yang belum resmi ke warga.",
+      D: "Skor 1 — langsung memberi tahu warga tentang perubahan yang belum diumumkan melanggar arahan atasan dan dapat menimbulkan kebingungan bila aturannya berubah lagi.",
+      E: "Skor 1 — membiarkannya karena atasan meminta informasi belum disebarkan berarti membiarkan warga datang dengan berkas yang salah bulan depan."
+    },
     exp: "Jawaban terbaik adalah mengingatkan atasan bahwa rekan-rekan sudah memberi informasi lama kepada warga, mengusulkan agar pengumuman resmi dipercepat, dan menyiapkan rekan-rekan agar siap menjelaskan perubahan itu begitu diumumkan, tanpa menyebarkan informasi yang belum resmi ke warga. Sikap ini menjaga disiplin terhadap arahan atasan sekaligus mencegah warga datang dengan berkas yang salah.",
     image: null,
     boss: null,
@@ -1617,6 +2163,13 @@
       "Mengajak rekan itu berdiskusi, menghargai usahanya mengumpulkan kontak itu, mengusulkan agar daftar itu disimpan dalam basis kontak bersama tim dengan tetap mencantumkan namanya sebagai penyusun, dan menawarkan bantuan timbal balik bila ia membutuhkan kontak dari tim.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — membiarkannya karena daftar kontak dianggap hasil kerjanya sendiri membiarkan kegiatan tim tertunda setiap kali ia cuti.",
+      B: "Skor 4 — mengajak rekan bicara secara pribadi, menjelaskan dengan contoh nyata bahwa kegiatan tim tertunda saat ia cuti, lalu memintanya membagikan daftar kontak itu sudah baik, tetapi tanpa menghargai usahanya dan tanpa basis kontak bersama, ia bisa merasa dirampas.",
+      C: "Skor 2 — meminta rekan membagikan daftar kontaknya hanya saat ia cuti adalah solusi sementara yang tidak menghilangkan ketergantungan tim padanya.",
+      D: "Skor 1 — mengambil daftar kontak dari komputernya tanpa izin saat ia cuti adalah pelanggaran privasi dan kepercayaan rekan kerja.",
+      E: "Skor 5 — mengajak rekan itu berdiskusi, menghargai usahanya mengumpulkan kontak itu, mengusulkan agar daftar itu disimpan dalam basis kontak bersama tim dengan tetap mencantumkan namanya sebagai penyusun, dan menawarkan bantuan timbal balik bila ia membutuhkan kontak dari tim."
+    },
     exp: "Jawaban terbaik adalah mengajak rekan itu berdiskusi, menghargai usahanya mengumpulkan kontak itu, mengusulkan agar daftar itu disimpan dalam basis kontak bersama tim dengan tetap mencantumkan namanya sebagai penyusun, dan menawarkan bantuan timbal balik bila ia membutuhkan kontak dari tim. Pendekatan yang menghargai kontribusinya ini menghilangkan ketergantungan pada satu orang tanpa merampas pengakuannya.",
     image: null,
     boss: null,
@@ -1638,6 +2191,13 @@
       "Menjalankan program itu sendiri tanpa melibatkan komunitas disabilitas karena khawatir salah bersikap.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 4 — mempelajari kebutuhan penyandang disabilitas, menyiapkan bahan perkenalan, lalu menghubungi komunitas itu sudah baik, tetapi belum mengundang mereka berdiskusi tentang hambatan layanan yang mereka alami dan menyusun program bersama.",
+      B: "Skor 5 — mempelajari kebutuhan dasar penyandang disabilitas, menghubungi komunitas itu dengan sopan, mengundang mereka berdiskusi tentang hambatan layanan yang mereka alami, dan menyusun program bersama berdasarkan masukan mereka.",
+      C: "Skor 1 — menunda program sampai ada pegawai yang memahami kebutuhan disabilitas membiarkan layanan yang tidak ramah terus berjalan tanpa batas waktu.",
+      D: "Skor 2 — mengirim surat berisi rencana program dan meminta mereka menyetujuinya adalah pendekatan sepihak yang tidak melibatkan komunitas dalam menyusun program.",
+      E: "Skor 1 — menjalankan program sendiri tanpa melibatkan komunitas disabilitas justru mengulangi kesalahan yang dikhawatirkan, yaitu program berdasarkan asumsi kantor."
+    },
     exp: "Jawaban terbaik adalah mempelajari kebutuhan dasar penyandang disabilitas, menghubungi komunitas itu dengan sopan, mengundang mereka berdiskusi tentang hambatan layanan yang mereka alami, dan menyusun program bersama berdasarkan masukan mereka. Melibatkan langsung kelompok yang dilayani memastikan program benar-benar menjawab kebutuhan mereka, bukan sekadar asumsi kantor.",
     image: null,
     boss: null,
@@ -1659,6 +2219,13 @@
       "Meminta wartawan itu menunggu tanpa memberi data apa pun dan tanpa jadwal lanjutan yang jelas.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 4 — memberikan data resmi yang sudah final beserta penjelasan programnya secara lengkap itu baik, tetapi tanpa menyepakati wawancara lanjutan, kesempatan menjelaskan data terbaru setelah diverifikasi terlewat.",
+      B: "Skor 5 — menyambut kerja sama itu dengan baik, menjelaskan bahwa data yang belum final tidak dapat diberikan, memberikan data resmi yang sudah final beserta penjelasan programnya, dan menyepakati wawancara lanjutan begitu data terbaru selesai diverifikasi.",
+      C: "Skor 1 — memberikan data yang belum final karena wartawan berjanji menulis berita baik berarti menyebarkan data yang masih bisa berubah sebagai berita.",
+      D: "Skor 2 — menolak kerja sama sama sekali memang melindungi data, tetapi menghilangkan kesempatan publikasi program yang bermanfaat bagi warga.",
+      E: "Skor 2 — meminta wartawan menunggu tanpa memberi data apa pun dan tanpa jadwal lanjutan yang jelas membuat kerja sama menggantung dan hubungan dengan media memburuk."
+    },
     exp: "Jawaban terbaik adalah menyambut kerja sama itu dengan baik, menjelaskan bahwa data yang belum final tidak dapat diberikan, memberikan data resmi yang sudah final beserta penjelasan programnya, dan menyepakati wawancara lanjutan begitu data terbaru selesai diverifikasi. Sikap ini menjaga hubungan baik dengan media sekaligus melindungi keakuratan informasi publik, karena data yang masih bisa berubah tidak boleh disebar sebagai berita.",
     image: null,
     boss: null,
@@ -1680,6 +2247,13 @@
       "Ikut menolak permintaan itu dan menyuruh pegawai itu menyesuaikan diri dengan jadwal mayoritas.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — membiarkan keputusan mayoritas berarti membiarkan hak beribadah kelompok minoritas dikalahkan oleh suara terbanyak.",
+      B: "Skor 4 — mengusulkan agar pegawai itu berlatih sendiri dengan bahan yang sama dan tetap dilibatkan dalam gladi resik itu baik, tetapi memisahkannya dari latihan bersama bukan solusi yang setara.",
+      C: "Skor 5 — mengajak panitia dan pegawai itu berdiskusi dengan tenang, menjelaskan kebutuhan ibadah itu, dan menyepakati jadwal latihan baru yang memberi ruang bagi semua pegawai tanpa mengurangi persiapan acara.",
+      D: "Skor 2 — memaksa panitia mengubah jadwal tanpa mendengarkan alasan mereka memang membela pegawai minoritas, tetapi dengan cara yang memaksakan dan merusak musyawarah.",
+      E: "Skor 1 — ikut menolak permintaan itu dan menyuruh pegawai menyesuaikan diri dengan jadwal mayoritas mengabaikan hak beribadahnya."
+    },
     exp: "Jawaban terbaik adalah mengajak panitia dan pegawai itu berdiskusi dengan tenang, menjelaskan kebutuhan ibadah itu, dan menyepakati jadwal latihan baru yang memberi ruang bagi semua pegawai tanpa mengurangi persiapan acara. Musyawarah ini menunjukkan toleransi yang nyata: hak beribadah kelompok minoritas dihormati tanpa mengorbankan kepentingan acara bersama.",
     image: null,
     boss: null,
@@ -1701,6 +2275,13 @@
       "Ikut menuntut warga baru itu berhenti memakai bahasa daerahnya di grup.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menjelaskan dengan tenang bahwa bahasa daerah adalah bagian dari kekayaan budaya yang patut dihormati, mengusulkan agar pesan penting di grup ditulis dalam bahasa Indonesia agar dipahami semua orang, dan mengajak warga lama berkenalan dengan warga baru itu.",
+      B: "Skor 2 — meminta warga baru menulis dalam bahasa Indonesia memang menjaga komunikasi, tetapi tanpa menjelaskan alasannya kepada siapa pun warga baru tetap merasa disalahkan.",
+      C: "Skor 1 — membiarkan perdebatan karena dianggap urusan antar warga membiarkan warga baru tersinggung dan menarik diri dari kegiatan lingkungan.",
+      D: "Skor 3 — mengusulkan pesan penting ditulis dalam bahasa Indonesia itu benar, tetapi tanpa menjelaskan nilai keberagaman dan tanpa mengajak warga berkenalan, akar prasangkanya tidak tersentuh.",
+      E: "Skor 1 — ikut menuntut warga baru berhenti memakai bahasa daerahnya berarti ikut mengucilkan dan melanggar semangat keberagaman."
+    },
     exp: "Jawaban terbaik adalah menjelaskan dengan tenang bahwa bahasa daerah adalah bagian dari kekayaan budaya yang patut dihormati, mengusulkan agar pesan penting di grup ditulis dalam bahasa Indonesia agar dipahami semua orang, dan mengajak warga lama berkenalan dengan warga baru itu. Solusi ini menghormati keberagaman bahasa sekaligus menjaga komunikasi tetap inklusif, tanpa melarang atau mengucilkan siapa pun.",
     image: null,
     boss: null,
@@ -1722,6 +2303,13 @@
       "Mengajak warga membersihkan sungai bersama-sama pada hari yang disepakati, menjelaskan bahwa sungai yang bersih melindungi rumah semua warga dari luapan air, dan memberi contoh dengan ikut bekerja langsung sejak pagi hingga sungai bersih kembali, serta mencatat warga yang hadir untuk kegiatan berikutnya.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — membiarkan sungai tercemar karena warga tidak mau bekerja sama berarti menyerah pada masalah yang meluap ke rumah warga setiap hujan deras.",
+      B: "Skor 2 — menuntut warga pembuang sampah dihukum lebih dulu memang menegakkan aturan, tetapi menghukum dulu justru membuat mereka makin menolak ikut kerja bakti.",
+      C: "Skor 5 — mengajak semua warga membersihkan sungai bersama tanpa menyalahkan siapa pun, menjelaskan bahwa sungai yang bersih melindungi rumah semua warga, memberi contoh dengan ikut bekerja langsung, dan menyepakati aturan bersama tentang pembuangan sampah ke depan.",
+      D: "Skor 2 — membersihkan sungai sendiri memang cepat selesai, tetapi tanpa mengajak warga, pencemaran akan terulang karena perilaku membuang sampah tidak berubah.",
+      E: "Skor 4 — mengajak warga membersihkan sungai bersama, menjelaskan manfaatnya, memberi contoh dengan ikut bekerja, dan mencatat kehadiran itu sangat baik, tetapi tanpa menyepakati aturan bersama tentang pembuangan sampah ke depan, pencemaran dapat terulang."
+    },
     exp: "Jawaban terbaik adalah mengajak semua warga membersihkan sungai bersama tanpa menyalahkan siapa pun, menjelaskan bahwa sungai yang bersih melindungi rumah semua warga, memberi contoh dengan ikut bekerja langsung, dan menyepakati aturan bersama tentang pembuangan sampah ke depan. Gotong royong tanpa menyalahkan lebih efektif menggerakkan warga daripada menghukum dulu, dan aturan bersama mencegah pencemaran terulang.",
     image: null,
     boss: null,
@@ -1743,6 +2331,13 @@
       "Membiarkan kedua kelompok bekerja dengan caranya masing-masing tanpa dikoordinasikan.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 2 — memihak kelompok warga muda karena cara modern lebih cepat mengabaikan pengalaman warga tua dan membuat satu kelompok merasa dikalahkan.",
+      B: "Skor 4 — mengajak kedua kelompok berdiskusi, mendengarkan alasan masing-masing, lalu meminta mereka menyepakati sendiri cara yang dipakai itu baik, tetapi tanpa usulan penggabungan, kesepakatan bisa berlarut tanpa jalan keluar.",
+      C: "Skor 2 — memutuskan sendiri cara yang dipakai memang cepat, tetapi tanpa mendengarkan kedua kelompok keputusan itu akan ditolak salah satu pihak.",
+      D: "Skor 5 — mengajak kedua kelompok berdiskusi, menghargai pengalaman warga tua dan kecepatan cara warga muda, mengusulkan pembagian tugas yang menggabungkan keduanya, dan menyepakati jadwal serta pembagian biaya bersama.",
+      E: "Skor 1 — membiarkan kedua kelompok bekerja dengan caranya masing-masing tanpa dikoordinasikan membuat perbaikan balai berjalan ganda dan tidak selesai."
+    },
     exp: "Jawaban terbaik adalah mengajak kedua kelompok berdiskusi, menghargai pengalaman warga tua dan kecepatan cara warga muda, mengusulkan pembagian tugas yang menggabungkan keduanya, dan menyepakati jadwal serta pembagian biaya bersama. Menggabungkan kelebihan kedua cara menyelesaikan perbedaan tanpa ada pihak yang merasa dikalahkan, sehingga perbaikan balai segera berjalan.",
     image: null,
     boss: null,
@@ -1764,6 +2359,13 @@
       "Meminta tokoh adat menunjuk orang lain untuk memimpin upacara itu tanpa penjelasan.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 1 — menolak permintaan memimpin upacara adat karena belum memahami tata caranya dianggap menghina masyarakat setempat yang sangat menghormati sesepuh.",
+      B: "Skor 5 — menerima permintaan itu dengan hormat, meminta pendampingan sesepuh dan tokoh adat untuk mempelajari tata cara upacara itu, dan mengikuti upacara dengan sungguh-sungguh sebagai bentuk penghormatan kepada masyarakat setempat.",
+      C: "Skor 3 — menerima permintaan dan mempelajari tata cara dari buku serta catatan itu niatnya baik, tetapi tanpa pendampingan sesepuh atau tokoh adat, risiko kesalahan dalam upacara tetap besar.",
+      D: "Skor 1 — memimpin upacara dengan cara sendiri tanpa mempelajari tata caranya adalah bentuk tidak menghormati adat masyarakat setempat.",
+      E: "Skor 2 — meminta tokoh adat menunjuk orang lain tanpa penjelasan memang menghindari kesalahan, tetapi tanpa penjelasan penolakan itu dapat dianggap menghina masyarakat."
+    },
     exp: "Jawaban terbaik adalah menerima permintaan itu dengan hormat, meminta pendampingan sesepuh dan tokoh adat untuk mempelajari tata cara upacara itu, dan mengikuti upacara dengan sungguh-sungguh sebagai bentuk penghormatan kepada masyarakat setempat. Sikap ini menunjukkan adaptasi terhadap budaya setempat: menghormati tradisi sambil belajar dengan benar, bukan menolak karena takut salah atau memimpin dengan cara sendiri.",
     image: null,
     boss: null,
@@ -1785,6 +2387,13 @@
       "Mengkritik hari pantang itu di depan warga sebagai kebiasaan yang menghambat pelayanan.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — menutup loket pada hari pantang tanpa memberi tahu warga dan tanpa persetujuan atasan adalah keputusan sepihak yang merugikan warga dan melanggar jalur resmi.",
+      B: "Skor 1 — mengabaikan hari pantang dan tetap menjalankan loket seperti biasa tanpa penyesuaian berarti tidak menghormati adat yang dipegang masyarakat setempat.",
+      C: "Skor 5 — mempelajari makna hari pantang itu dengan menghormati adat setempat, mengusulkan penyesuaian jadwal layanan kepada atasan agar pelayanan tetap berjalan pada hari lain, dan mengumumkan jadwal itu dengan jelas kepada warga sambil tetap melayani urusan yang benar-benar mendesak.",
+      D: "Skor 3 — menghormati hari pantang dan mengumumkan penyesuaian jadwal kepada warga itu baik, tetapi tanpa mengusulkannya kepada atasan lebih dulu, penyesuaian itu tidak memiliki dasar resmi.",
+      E: "Skor 1 — mengkritik hari pantang di depan warga sebagai kebiasaan yang menghambat pelayanan justru merusak hubungan dengan masyarakat setempat."
+    },
     exp: "Jawaban terbaik adalah mempelajari makna hari pantang itu dengan menghormati adat setempat, mengusulkan penyesuaian jadwal layanan kepada atasan agar pelayanan tetap berjalan pada hari lain, dan mengumumkan jadwal itu dengan jelas kepada warga sambil tetap melayani urusan yang benar-benar mendesak. Cara ini menghormati adat tanpa menghentikan layanan, karena penyesuaian diusulkan lewat jalur resmi dan diumumkan terbuka.",
     image: null,
     boss: null,
@@ -1806,6 +2415,13 @@
       "Memfasilitasi musyawarah warga dengan tenang dan mendengarkan keberatan kedua belah pihak secara bergiliran, mencatat semua masukan yang disampaikan, lalu menyerahkan keputusan sepenuhnya kepada panitia pembangunan untuk ditindaklanjuti.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — membiarkan panitia membangun menara karena sudah direncanakan mengabaikan keberatan warga dan membiarkan perdebatan memanas.",
+      B: "Skor 2 — meminta kedua belah pihak menyampaikan pendapat memang membuka ruang bicara, tetapi tanpa penjelasan ahli dan tanpa mencari jalan tengah, perdebatan tidak menemukan solusi.",
+      C: "Skor 1 — memihak warga yang menolak dan mengusir panitia pembangunan justru mengganti pemaksaan satu pihak dengan pemaksaan pihak lain.",
+      D: "Skor 5 — memfasilitasi musyawarah warga dengan tenang, mengundang pihak yang memahami dampak menara itu untuk menjelaskan faktanya, mendengarkan keberatan kedua belah pihak, dan mengupayakan lokasi alternatif yang disepakati bersama.",
+      E: "Skor 3 — memfasilitasi musyawarah dan mendengarkan keberatan kedua belah pihak secara bergiliran itu baik, tetapi menyerahkan keputusan sepenuhnya kepada panitia pembangunan berarti warga tidak ikut menentukan jalan tengahnya."
+    },
     exp: "Jawaban terbaik adalah memfasilitasi musyawarah warga dengan tenang, mengundang pihak yang memahami dampak menara itu untuk menjelaskan faktanya, mendengarkan keberatan kedua belah pihak, dan mengupayakan lokasi alternatif yang disepakati bersama. Keputusan berbasis fakta dan musyawarah ini meredakan konflik, karena kekhawatiran warga dijawab dengan penjelasan ahli dan jalan tengah, bukan dipaksakan salah satu pihak.",
     image: null,
     boss: null,
@@ -1827,6 +2443,13 @@
       "Membantu pegawai senior mengaktifkan autentikasi alternatif yang resmi langkah demi langkah dan mendampinginya sampai ia berhasil masuk ke sistem, tanpa memeriksa pilihan resmi lain yang tersedia dan tanpa mengusulkan panduan bagi pegawai lain yang ponselnya juga lama.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — mempelajari pilihan autentikasi resmi yang tersedia, seperti kode cadangan atau autentikasi lewat pesan singkat, membantu pegawai senior mengaktifkannya langkah demi langkah, dan mengusulkan kepada petugas teknologi informasi agar disiapkan panduan bagi pegawai dengan ponsel lama.",
+      B: "Skor 1 — membiarkan pegawai senior tertunda karena aturan berlaku untuk semua orang mengabaikan bahwa ada pilihan autentikasi resmi lain yang bisa dipakai.",
+      C: "Skor 1 — meminjamkan akun yang sudah masuk ke sistem kepada pegawai senior melanggar keamanan akun dan dapat disalahgunakan.",
+      D: "Skor 2 — meminta petugas teknologi informasi menyelesaikan masalah itu memang benar arahnya, tetapi tanpa mempelajari atau membantu apa pun, pegawai senior tetap tertunda.",
+      E: "Skor 4 — membantu pegawai senior mengaktifkan autentikasi alternatif yang resmi langkah demi langkah dan mendampinginya sampai berhasil itu sangat baik, tetapi tanpa memeriksa pilihan resmi lain dan tanpa mengusulkan panduan, pegawai lain dengan ponsel lama akan mengalami masalah yang sama."
+    },
     exp: "Jawaban terbaik adalah mempelajari pilihan autentikasi resmi yang tersedia, seperti kode cadangan atau autentikasi lewat pesan singkat, membantu pegawai senior mengaktifkannya langkah demi langkah, dan mengusulkan kepada petugas teknologi informasi agar disiapkan panduan bagi pegawai dengan ponsel lama. Sikap ini menyelesaikan masalah dengan cara yang sah dan menolong rekan beradaptasi, sekaligus mencegah pegawai lain dengan ponsel lama mengalami hal yang sama.",
     image: null,
     boss: null,
@@ -1848,6 +2471,13 @@
       "Membiarkan berkas itu tidak terbaca dan berharap tidak ada yang mencarinya.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 1 — menghapus berkas yang tidak terbaca agar migrasi selesai tepat waktu berisiko menghilangkan arsip penting yang isinya belum diketahui.",
+      B: "Skor 5 — mengambil sampel berkas yang tidak terbaca untuk memeriksa isinya, mendata berkas yang bermasalah beserta perkiraan isinya, melaporkan temuan itu kepada atasan, dan mengusulkan jadwal pemeriksaan bertahap agar tidak ada arsip penting yang hilang.",
+      C: "Skor 3 — mengambil beberapa berkas secara acak dan memeriksa isinya lalu melaporkannya itu baik, tetapi tanpa mendata seluruh berkas yang bermasalah dan tanpa mengusulkan jadwal pemeriksaan bertahap, arsip penting masih bisa hilang.",
+      D: "Skor 2 — membuka berkas satu per satu sendiri memang teliti, tetapi tanpa memberi tahu siapa pun, atasan tidak tahu masalahnya dan tenggat migrasi tidak terkelola.",
+      E: "Skor 1 — membiarkan berkas tidak terbaca dan berharap tidak ada yang mencarinya adalah sikap pasif yang berisiko menghilangkan arsip penting."
+    },
     exp: "Jawaban terbaik adalah mengambil sampel berkas yang tidak terbaca untuk memeriksa isinya, mendata berkas yang bermasalah beserta perkiraan isinya, melaporkan temuan itu kepada atasan, dan mengusulkan jadwal pemeriksaan bertahap agar tidak ada arsip penting yang hilang. Menghapus berkas yang belum diketahui isinya berisiko menghilangkan arsip penting, sehingga pemeriksaan bertahap yang terdokumentasi adalah cara yang bertanggung jawab.",
     image: null,
     boss: null,
@@ -1869,6 +2499,13 @@
       "Memeriksa dan memperbaiki nomor peraturan serta data yang salah itu, tetapi tanpa mengusulkan aturan pemeriksaan untuk draf berikutnya.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menahan pengiriman surat itu, memeriksa nomor peraturan dan data yang dikutip ke sumber resmi, memperbaiki kesalahan itu bersama rekan, dan mengusulkan agar setiap draf yang dibuat dengan bantuan aplikasi diperiksa kebenarannya sebelum dikirim.",
+      B: "Skor 1 — membiarkan surat dikirim apa adanya karena tenggat hari ini berarti surat resmi diterbitkan dengan nomor peraturan yang tidak ada dan data yang salah.",
+      C: "Skor 2 — meminta rekan memperbaiki suratnya sendiri memang benar arahnya, tetapi tanpa memeriksa isinya bersama-sama, kesalahan lain bisa lolos.",
+      D: "Skor 2 — mengirim surat tetapi menghapus nomor peraturan yang salah tanpa memeriksa data lainnya berarti data jumlah penerima bantuan yang salah tetap terkirim.",
+      E: "Skor 4 — memeriksa dan memperbaiki nomor peraturan serta data yang salah itu sangat baik, tetapi tanpa mengusulkan aturan pemeriksaan untuk draf berikutnya, kesalahan yang sama dapat terulang."
+    },
     exp: "Jawaban terbaik adalah menahan pengiriman surat itu, memeriksa nomor peraturan dan data yang dikutip ke sumber resmi, memperbaiki kesalahan itu bersama rekan, dan mengusulkan agar setiap draf yang dibuat dengan bantuan aplikasi diperiksa kebenarannya sebelum dikirim. Hasil aplikasi kecerdasan buatan dapat mengandung halusinasi, sehingga verifikasi ke sumber resmi wajib dilakukan sebelum surat resmi diterbitkan.",
     image: null,
     boss: null,
@@ -1890,6 +2527,13 @@
       "Menjelaskan dengan sopan bahwa dokumen pribadi tidak boleh dikirim lewat pesan pribadi karena berisiko disalahgunakan, mengarahkannya ke kanal resmi kantor, menghapus salinan dokumen itu dari pesan Anda, dan mencatat kejadian itu untuk dilaporkan bila diperlukan.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — mengabaikan pesan tanpa penjelasan membiarkan warga menunggu dan tidak menyelesaikan risiko dokumen pribadinya yang sudah terkirim lewat pesan pribadi.",
+      B: "Skor 4 — mengarahkan warga ke kanal resmi kantor, menjelaskan risiko pengiriman dokumen pribadi lewat pesan pribadi, dan memberinya alamat kanal resmi beserta jam layanan itu baik, tetapi tanpa menghapus salinan dokumen dari pesan sendiri dan tanpa mencatat kejadian itu.",
+      C: "Skor 1 — memproses pengurusan lewat pesan pribadi berarti menerima dokumen pribadi lewat kanal yang tidak aman dan melanggar batas layanan resmi.",
+      D: "Skor 1 — membalas pesan dengan hasil pengurusan agar warga tidak mendesak berarti melayani lewat kanal pribadi yang tidak tercatat dan tidak aman.",
+      E: "Skor 5 — menjelaskan dengan sopan bahwa dokumen pribadi tidak boleh dikirim lewat pesan pribadi karena berisiko disalahgunakan, mengarahkannya ke kanal resmi kantor, menghapus salinan dokumen itu dari pesan Anda, dan mencatat kejadian itu untuk dilaporkan bila diperlukan."
+    },
     exp: "Jawaban terbaik adalah menjelaskan dengan sopan bahwa dokumen pribadi tidak boleh dikirim lewat pesan pribadi karena berisiko disalahgunakan, mengarahkannya ke kanal resmi kantor, menghapus salinan dokumen itu dari pesan Anda, dan mencatat kejadian itu untuk dilaporkan bila diperlukan. Sikap ini melindungi data pribadi warga sekaligus menjaga batas antara akun pribadi dan layanan resmi.",
     image: null,
     boss: null,
@@ -1911,6 +2555,13 @@
       "Meminta petugas teknologi informasi segera menyembunyikan nama warga dari dasbor tanpa menjelaskan risiko terbukanya data pribadi itu kepada rekan-rekan dan tanpa mengusulkan agar data agregat tetap dimanfaatkan untuk memantau layanan.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — memanfaatkan dasbor untuk melihat data pribadi warga yang dikenal adalah penyalahgunaan data warga demi kepentingan pribadi.",
+      B: "Skor 2 — mengusulkan dasbor ditutup sepenuhnya memang melindungi data, tetapi menghilangkan manfaat pemantauan layanan yang sebenarnya bisa dipertahankan lewat data agregat.",
+      C: "Skor 1 — membiarkan dasbor apa adanya karena rekan menganggapnya bermanfaat berarti membiarkan nama dan jenis layanan warga terlihat siapa pun yang membuka dasbor.",
+      D: "Skor 5 — menjelaskan risiko terbukanya data pribadi warga itu kepada rekan-rekan, mengusulkan agar dasbor hanya menampilkan data agregat tanpa nama, dan tetap memanfaatkan data agregat itu untuk memantau serta meningkatkan layanan.",
+      E: "Skor 3 — meminta petugas teknologi informasi segera menyembunyikan nama warga itu benar, tetapi tanpa menjelaskan risiko kepada rekan-rekan dan tanpa mengusulkan data agregat tetap dimanfaatkan, rekan tidak memahami alasannya."
+    },
     exp: "Jawaban terbaik adalah menjelaskan risiko terbukanya data pribadi warga itu kepada rekan-rekan, mengusulkan agar dasbor hanya menampilkan data agregat tanpa nama, dan tetap memanfaatkan data agregat itu untuk memantau serta meningkatkan layanan. Transparansi layanan tidak boleh mengorbankan kerahasiaan data warga, dan data agregat sudah cukup untuk memantau kinerja.",
     image: null,
     boss: null,
@@ -1932,6 +2583,13 @@
       "Membiarkan layanan pengaduan daring itu sepi karena warga memang lebih suka datang langsung.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — menutup layanan pengaduan daring karena sepi berarti menghilangkan jalur pengaduan bagi warga yang takut dikenali saat mengadu pungutan liar.",
+      B: "Skor 2 — memberikan alamat layanan pengaduan daring tanpa menjelaskan fitur kerahasiaannya tidak menjawab ketakutan warga bahwa identitas mereka diketahui.",
+      C: "Skor 5 — menjelaskan kepada warga bahwa layanan itu menyediakan pilihan pengaduan tanpa identitas, menjamin kerahasiaan pelapor sesuai aturan, mendampingi warga yang pertama kali menggunakannya, dan menyampaikan masukan warga tentang layanan itu kepada atasan untuk perbaikan.",
+      D: "Skor 4 — menjelaskan fitur pengaduan tanpa identitas, mendampingi warga yang pertama kali menggunakannya, memastikan laporan terkirim, dan membagikan panduan tertulis itu sangat baik, tetapi tanpa menyampaikan masukan warga kepada atasan, layanan tidak diperbaiki.",
+      E: "Skor 1 — membiarkan layanan pengaduan daring sepi karena warga lebih suka datang langsung berarti membiarkan warga yang takut melapor tidak punya jalur aman."
+    },
     exp: "Jawaban terbaik adalah menjelaskan kepada warga bahwa layanan itu menyediakan pilihan pengaduan tanpa identitas, menjamin kerahasiaan pelapor sesuai aturan, mendampingi warga yang pertama kali menggunakannya, dan menyampaikan masukan warga tentang layanan itu kepada atasan untuk perbaikan. Kepercayaan warga tumbuh bila kerahasiaan dijamin dan mereka didampingi, bukan sekadar diberi alamat layanan.",
     image: null,
     boss: null,
@@ -1953,6 +2611,13 @@
       "Mengajaknya bicara dengan tenang agar ia tidak malu, mengajarinya memakai komputer dari dasar secara bertahap, membagi tugas sementara agar tenggat tim tetap terpenuhi, dan membuatkan panduan sederhana bergambar yang dapat ia pelajari sendiri.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — melaporkan rekan ke atasan karena ia menyalin pekerjaan orang lain tanpa mengajarinya lebih dulu adalah tindakan yang mempermalukan tanpa menyelesaikan akar masalahnya.",
+      B: "Skor 2 — mengerjakan tugasnya agar tenggat tim terpenuhi memang menyelamatkan tenggat, tetapi tanpa mengajarinya memakai komputer, ia akan tetap bergantung pada orang lain.",
+      C: "Skor 1 — membiarkannya belajar sendiri karena memakai komputer dianggap tanggung jawab masing-masing berarti membiarkan ia terus menyalin pekerjaan dan membuat kesalahan.",
+      D: "Skor 3 — mengajarinya memakai komputer langkah demi langkah dari dasar itu baik, tetapi tanpa membagi tugas sementara dan tanpa menjelaskan kepada tim tentang kesulitannya, tenggat tim tetap terancam dan rekan lain tetap kesal.",
+      E: "Skor 5 — mengajaknya bicara dengan tenang agar ia tidak malu, mengajarinya memakai komputer dari dasar secara bertahap, membagi tugas sementara agar tenggat tim tetap terpenuhi, dan membuatkan panduan sederhana bergambar yang dapat ia pelajari sendiri."
+    },
     exp: "Jawaban terbaik adalah mengajaknya bicara dengan tenang agar ia tidak malu, mengajarinya memakai komputer dari dasar secara bertahap, membagi tugas sementara agar tenggat tim tetap terpenuhi, dan membuatkan panduan sederhana bergambar yang dapat ia pelajari sendiri. Membantu rekan yang gagap teknologi dengan sabar dan terstruktur menyelesaikan akar masalahnya, sehingga ia mandiri dan tidak lagi menyalin pekerjaan orang lain.",
     image: null,
     boss: null,
@@ -1974,6 +2639,13 @@
       "Mengajaknya berdiskusi dengan tenang, mengajarinya cara memeriksa pekerjaannya sendiri dengan daftar periksa sederhana, mendampinginya pada awalnya, lalu melepaskannya secara bertahap sambil tetap memantau hasilnya.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — menolak membantunya sama sekali dan menyuruhnya mengurus sendiri kesalahannya adalah sikap yang memutuskan kerja sama tanpa membangun kemandiriannya.",
+      B: "Skor 2 — memeriksa pekerjaannya hanya bila ia memintanya memang meringankan bebannya sesekali, tetapi tanpa mengajarinya cara memeriksa sendiri, ketergantungan itu tidak hilang.",
+      C: "Skor 2 — terus memeriksa seluruh pekerjaannya memang mencegah kesalahan, tetapi pekerjaan Anda sendiri terbengkalai dan rekan itu tidak pernah belajar memeriksa sendiri.",
+      D: "Skor 4 — mengajarinya daftar periksa sederhana, menjelaskan setiap butir dengan contoh nyata dari kesalahan yang sering ia lakukan, dan memintanya memakai daftar itu setiap kali itu sangat baik, tetapi tanpa diskusi tenang, pendampingan awal, dan pemantauan bertahap, ia bisa enggan memakai daftar itu.",
+      E: "Skor 5 — mengajaknya berdiskusi dengan tenang, mengajarinya cara memeriksa pekerjaannya sendiri dengan daftar periksa sederhana, mendampinginya pada awalnya, lalu melepaskannya secara bertahap sambil tetap memantau hasilnya."
+    },
     exp: "Jawaban terbaik adalah mengajaknya berdiskusi dengan tenang, mengajarinya cara memeriksa pekerjaannya sendiri dengan daftar periksa sederhana, mendampinginya pada awalnya, lalu melepaskannya secara bertahap sambil tetap memantau hasilnya. Cara ini membangun kemandirian rekan tanpa membiarkan kesalahan berulang, dan membebaskan waktu Anda yang selama ini habis untuk memeriksa pekerjaannya.",
     image: null,
     boss: null,
@@ -1995,6 +2667,13 @@
       "Memperbaiki angka itu diam-diam pada laporan berikutnya tanpa memberi tahu siapa pun.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — membiarkan kesalahan karena tidak ada yang menyadarinya dan dana sudah dicairkan berarti membiarkan pencairan dana didasarkan pada jumlah penerima yang salah.",
+      B: "Skor 3 — memberi tahu atasan tentang kesalahan itu memang jujur, tetapi meminta atasan yang menyelesaikannya dengan pusat berarti tidak mengambil tanggung jawab atas koreksinya.",
+      C: "Skor 5 — segera melaporkan kesalahan itu kepada atasan dengan jujur, menjelaskan penyebabnya, mengusulkan koreksi resmi kepada pemerintah pusat beserta data yang benar, dan mencatat langkah perbaikan agar kesalahan serupa tidak terulang.",
+      D: "Skor 4 — melaporkan kesalahan kepada atasan dengan jujur, menyerahkan data yang benar beserta lembar kerja aslinya, dan bersedia bertanggung jawab itu sangat baik, tetapi tanpa mengusulkan koreksi resmi ke pusat dan tanpa mencatat langkah perbaikan, dana yang salah cair tidak terkoreksi secara resmi.",
+      E: "Skor 1 — memperbaiki angka diam-diam pada laporan berikutnya tanpa memberi tahu siapa pun berarti menyembunyikan kesalahan yang sudah dipakai sebagai dasar pencairan dana."
+    },
     exp: "Jawaban terbaik adalah segera melaporkan kesalahan itu kepada atasan dengan jujur, menjelaskan penyebabnya, mengusulkan koreksi resmi kepada pemerintah pusat beserta data yang benar, dan mencatat langkah perbaikan agar kesalahan serupa tidak terulang. Kejujuran dan koreksi resmi melindungi penyaluran dana bantuan, sebab membiarkan kesalahan yang sudah dipakai sebagai dasar pencairan akan merugikan negara dan warga.",
     image: null,
     boss: null,
@@ -2016,6 +2695,13 @@
       "Menghapus catatan itu dan menambahkan angka keberhasilan yang tidak benar agar program itu terlihat lebih baik.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menolak permintaan itu dengan sopan, menjelaskan bahwa laporan harus menyajikan data apa adanya, menyajikan kegagalan itu beserta perbaikan yang sudah dilakukan dan rencana tindak lanjutnya, serta mendokumentasikan permintaan itu sesuai prosedur.",
+      B: "Skor 1 — menghapus catatan kegagalan karena atasan yang memerintahkan berarti ikut memalsukan laporan yang menjadi dasar evaluasi dan anggaran tahun depan.",
+      C: "Skor 4 — menolak menghapus catatan kegagalan, menyajikan data apa adanya, dan mencantumkan perbaikan yang sudah dilakukan itu sangat baik, tetapi tanpa mendokumentasikan permintaan atasan sesuai prosedur, tidak ada jejak resmi atas tekanan itu.",
+      D: "Skor 1 — membiarkan laporan tanpa catatan kegagalan tetapi tanpa mengubah angka dan tanpa memberi tahu siapa pun tetap menyembunyikan kegagalan dari evaluasi.",
+      E: "Skor 1 — menghapus catatan kegagalan dan menambahkan angka keberhasilan yang tidak benar adalah pemalsuan laporan yang paling merusak."
+    },
     exp: "Jawaban terbaik adalah menolak permintaan itu dengan sopan, menjelaskan bahwa laporan harus menyajikan data apa adanya, menyajikan kegagalan itu beserta perbaikan yang sudah dilakukan dan rencana tindak lanjutnya, serta mendokumentasikan permintaan itu sesuai prosedur. Integritas laporan lebih penting daripada kesan baik di depan pimpinan, karena laporan yang tidak jujur akan menyesatkan evaluasi dan anggaran tahun depan.",
     image: null,
     boss: null,
@@ -2037,6 +2723,13 @@
       "Menjelaskan gangguan sistem itu kepada warga dan memintanya menunggu, tetapi tanpa menyampaikan situasi itu kepada atasan dan tanpa mengusulkan penjadwalan ulang.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menjelaskan gangguan sistem itu kepada warga dengan jujur beserta perkiraan waktunya, menyampaikan kepada atasan bahwa Anda sudah berjanji kepada warga, mengusulkan penjadwalan ulang laporan internal, dan mengerjakan keduanya secara berurutan dengan memberi kabar kepada warga.",
+      B: "Skor 1 — meninggalkan warga dan mengerjakan laporan internal karena perintah atasan berarti mengingkari janji kepada warga yang sudah menunggu sejak pagi.",
+      C: "Skor 1 — meminta warga pulang dan kembali besok tanpa kepastian berarti janjinya hari ini diingkari, padahal ia butuh surat itu untuk melamar besok.",
+      D: "Skor 1 — mencetak surat dengan cara yang tidak sesuai prosedur agar janji terpenuhi berarti melanggar prosedur demi menepati janji.",
+      E: "Skor 3 — menjelaskan gangguan sistem kepada warga dan memintanya menunggu itu jujur, tetapi tanpa menyampaikan situasi itu kepada atasan dan tanpa mengusulkan penjadwalan ulang, benturan tugas tidak terselesaikan."
+    },
     exp: "Jawaban terbaik adalah menjelaskan gangguan sistem itu kepada warga dengan jujur beserta perkiraan waktunya, menyampaikan kepada atasan bahwa Anda sudah berjanji kepada warga, mengusulkan penjadwalan ulang laporan internal, dan mengerjakan keduanya secara berurutan dengan memberi kabar kepada warga. Sikap ini menjaga janji kepada warga sekaligus menyelesaikan tugas atasan, dengan komunikasi terbuka kepada kedua pihak.",
     image: null,
     boss: null,
@@ -2058,6 +2751,13 @@
       "Menolak tugas laporan itu karena Anda harus fokus pada ujian sertifikasi Anda.",
     ],
     k: "C",
+    expOpts: {
+      A: "Skor 1 — menerima tugas tetapi mengerjakannya seadanya agar tetap bisa belajar berarti laporan tahunan dikerjakan asal-asalan dan ujian pun terganggu.",
+      B: "Skor 2 — mengerjakan laporan sendiri sampai selesai memang bertanggung jawab, tetapi tanpa memberi tahu atasan tentang benturan jadwal, tidak ada yang tahu Anda menanggung dua beban sekaligus.",
+      C: "Skor 5 — menyampaikan benturan jadwal itu kepada atasan, mengusulkan pembagian tugas laporan dengan rekan lain yang Anda dampingi, menyusun jadwal belajar dan kerja yang realistis, dan memastikan laporan tetap selesai tepat waktu.",
+      D: "Skor 3 — memberi tahu atasan tentang benturan jadwal secara terbuka itu jujur, tetapi hanya meminta perpanjangan tenggat laporan tanpa menawarkan pembagian tugas berarti beban tetap menumpuk pada Anda.",
+      E: "Skor 1 — menolak tugas laporan karena harus fokus pada ujian berarti menolak tanggung jawab yang dilimpahkan tanpa mencari jalan keluar."
+    },
     exp: "Jawaban terbaik adalah menyampaikan benturan jadwal itu kepada atasan, mengusulkan pembagian tugas laporan dengan rekan lain yang Anda dampingi, menyusun jadwal belajar dan kerja yang realistis, dan memastikan laporan tetap selesai tepat waktu. Mengkomunikasikan benturan dan menawarkan solusi pembagian tugas menunjukkan komitmen pada pekerjaan sekaligus pada pengembangan diri, tanpa mengorbankan salah satunya.",
     image: null,
     boss: null,
@@ -2079,6 +2779,13 @@
       "Memberikan sebagian daftar itu saja agar ia tidak kecewa dan bantuan tetap tersalurkan.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — memberikan daftar nama dan alamat warga penerima bantuan kepada tim sukses calon kepala daerah berarti menyerahkan data pribadi warga untuk kepentingan kampanye.",
+      B: "Skor 4 — menolak memberikan daftar itu dengan tegas namun sopan dan menjelaskan data pribadi dilindungi aturan itu sangat baik, tetapi tanpa menawarkan penyaluran bantuan lewat mekanisme resmi, niat baik donatur itu tidak tersalurkan.",
+      C: "Skor 2 — meminta orang itu mengurus permintaannya ke atasan tanpa menjelaskan alasan penolakan berarti melempar tanggung jawab tanpa melindungi data warga.",
+      D: "Skor 5 — menolak memberikan daftar nama dan alamat warga itu, menjelaskan bahwa data pribadi warga dilindungi, dan menawarkan agar bantuannya disalurkan melalui mekanisme resmi kantor tanpa membuka data pribadi warga.",
+      E: "Skor 1 — memberikan sebagian daftar saja tetap membocorkan data pribadi warga dan bantuan tetap berisiko dipakai untuk kampanye."
+    },
     exp: "Jawaban terbaik adalah menolak memberikan daftar nama dan alamat warga itu, menjelaskan bahwa data pribadi warga dilindungi, dan menawarkan agar bantuannya disalurkan melalui mekanisme resmi kantor tanpa membuka data pribadi warga. Data penerima bantuan tidak boleh diserahkan kepada tim sukses calon kepala daerah, karena dapat disalahgunakan untuk kampanye, sedangkan penyaluran lewat mekanisme resmi tetap memungkinkan bantuan sampai.",
     image: null,
     boss: null,
@@ -2100,6 +2807,13 @@
       "Membocorkan kabar itu kepada rekan Anda karena ia rekan dekat dan berjanji merahasiakannya.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menjaga kerahasiaan informasi itu, menjelaskan dengan tenang bahwa Anda tidak dapat membocorkan informasi yang belum diumumkan, dan menyarankan agar ia menyiapkan diri secara umum serta menunggu pengumuman resmi.",
+      B: "Skor 4 — menolak membocorkan informasi mutasi dengan tegas dan menjelaskan informasi yang belum diumumkan tidak boleh disebarkan itu sangat baik, tetapi memintanya tidak bertanya lagi terasa kaku dan tanpa saran persiapan yang menenangkan.",
+      C: "Skor 1 — memberi petunjuk samar tentang kabar mutasi tetap membocorkan rahasia jabatan, hanya dengan cara yang tidak langsung.",
+      D: "Skor 2 — menyuruh rekan bertanya langsung kepada atasan tanpa penjelasan apa pun memang tidak membocorkan informasi, tetapi tidak menjelaskan mengapa Anda tidak bisa membantunya.",
+      E: "Skor 1 — membocorkan kabar mutasi kepada rekan dekat karena ia berjanji merahasiakannya tetap melanggar etika profesi tentang rahasia jabatan."
+    },
     exp: "Jawaban terbaik adalah menjaga kerahasiaan informasi itu, menjelaskan dengan tenang bahwa Anda tidak dapat membocorkan informasi yang belum diumumkan, dan menyarankan agar ia menyiapkan diri secara umum serta menunggu pengumuman resmi. Informasi jabatan yang didengar secara tidak sengaja tetap rahasia jabatan, dan membocorkannya — meski kepada rekan dekat — melanggar etika profesi.",
     image: null,
     boss: null,
@@ -2121,6 +2835,13 @@
       "Memeriksa peraturan pengarsipan terbaru itu dengan teliti, memberi tahu rekan-rekan dan atasan tentang perbedaan itu beserta dasar aturannya, dan mengusulkan agar materi pelatihan diperbarui sesuai peraturan yang berlaku.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — menerapkan cara dari pelatihan juga agar tidak berbeda dengan rekan berarti ikut memakai cara pengarsipan yang sudah bertentangan dengan peraturan terbaru.",
+      B: "Skor 1 — membiarkan rekan menerapkan cara pelatihan karena pelatihan resmi berarti membiarkan kesalahan pengarsipan meluas di kantor.",
+      C: "Skor 2 — menerapkan peraturan terbaru sendiri memang benar, tetapi tanpa memberi tahu rekan yang sudah memakai cara lama, mereka tetap salah mengarsip.",
+      D: "Skor 3 — memberi tahu rekan tentang perbedaan itu memang benar, tetapi tanpa memeriksa dasar aturannya dan tanpa mengusulkan pembaruan materi pelatihan, koreksinya lemah dan tidak tuntas.",
+      E: "Skor 5 — memeriksa peraturan pengarsipan terbaru itu dengan teliti, memberi tahu rekan-rekan dan atasan tentang perbedaan itu beserta dasar aturannya, dan mengusulkan agar materi pelatihan diperbarui sesuai peraturan yang berlaku."
+    },
     exp: "Jawaban terbaik adalah memeriksa peraturan pengarsipan terbaru itu dengan teliti, memberi tahu rekan-rekan dan atasan tentang perbedaan itu beserta dasar aturannya, dan mengusulkan agar materi pelatihan diperbarui sesuai peraturan yang berlaku. Peraturan terbaru mengalahkan materi pelatihan yang sudah kedaluwarsa, dan memberitahu rekan serta mengusulkan pembaruan mencegah kesalahan pengarsipan meluas.",
     image: null,
     boss: null,
@@ -2142,6 +2863,13 @@
       "Menolak ajakan itu dengan hormat, menjelaskan bahwa Anda tetap setia pada Pancasila, menjaga silaturahmi dengan mentor Anda tanpa mengikuti kajiannya, dan melaporkan ajakan itu melalui jalur resmi bila ajakan itu terus dilakukan.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 1 — bergabung dengan kelompok kajian karena menghormati jasa mentor berarti mengikuti ajaran bahwa Pancasila bertentangan dengan agama dan tidak perlu ditaati.",
+      B: "Skor 2 — menghadiri kajian sesekali agar mentor tidak tersinggung memang menjaga hubungan, tetapi tetap memberi dukungan pada kajian yang menolak Pancasila.",
+      C: "Skor 2 — menolak ajakan tetapi memutuskan hubungan dengan mentor secara sepihak tanpa penjelasan memang menjaga prinsip, tetapi merusak silaturahmi tanpa perlu.",
+      D: "Skor 4 — menolak ajakan dengan hormat, menjelaskan tetap setia pada Pancasila, dan menyampaikan penolakan dengan bahasa yang baik itu sangat baik, tetapi tanpa menjaga silaturahmi dan tanpa melaporkan bila ajakan terus dilakukan, penyebarannya tidak terhenti.",
+      E: "Skor 5 — menolak ajakan itu dengan hormat, menjelaskan bahwa Anda tetap setia pada Pancasila, menjaga silaturahmi dengan mentor Anda tanpa mengikuti kajiannya, dan melaporkan ajakan itu melalui jalur resmi bila ajakan itu terus dilakukan."
+    },
     exp: "Jawaban terbaik adalah menolak ajakan itu dengan hormat, menjelaskan bahwa Anda tetap setia pada Pancasila, menjaga silaturahmi dengan mentor Anda tanpa mengikuti kajiannya, dan melaporkan ajakan itu melalui jalur resmi bila ajakan itu terus dilakukan. Jasa mentor tidak membenarkan ajakan yang bertentangan dengan Pancasila, dan penolakan yang santun menjaga hubungan tanpa mengorbankan prinsip.",
     image: null,
     boss: null,
@@ -2163,6 +2891,13 @@
       "Menolak menandatangani petisi itu dan mengingatkan rekan itu secara pribadi dengan bahasa yang sopan bahwa petisi itu bertentangan dengan nilai toleransi, serta memintanya mempertimbangkan kembali ajakan tersebut sebelum menyebarkannya lebih luas kepada pegawai lain.",
     ],
     k: "A",
+    expOpts: {
+      A: "Skor 5 — menolak menandatangani petisi itu, menjelaskan dengan tenang bahwa petisi itu bertentangan dengan nilai Pancasila dan toleransi, dan meminta agar petisi itu tidak lagi disebarkan di grup kantor serta melaporkannya bila terus disebarkan.",
+      B: "Skor 2 — menolak menandatangani petisi itu memang benar, tetapi membiarkannya terus disebarkan di grup kantor berarti kelompok yang menjadi sasaran tetap dirugikan.",
+      C: "Skor 1 — menandatangani petisi agar terlihat kompak berarti ikut menolak keberadaan kelompok agama tertentu demi diterima tim.",
+      D: "Skor 1 — membiarkan petisi beredar tanpa menanggapi karena takut dianggap tidak kompak berarti membiarkan ujaran intoleran menyebar di grup kantor.",
+      E: "Skor 3 — menolak menandatangani petisi dan mengingatkan rekan secara pribadi dengan bahasa sopan itu baik, tetapi tanpa meminta penyebarannya dihentikan dan tanpa laporan bila berlanjut, petisi dapat terus menyebar."
+    },
     exp: "Jawaban terbaik adalah menolak menandatangani petisi itu, menjelaskan dengan tenang bahwa petisi itu bertentangan dengan nilai Pancasila dan toleransi, dan meminta agar petisi itu tidak lagi disebarkan di grup kantor serta melaporkannya bila terus disebarkan. Menolak secara tegas sekaligus meminta penyebarannya dihentikan melindungi kelompok yang menjadi sasaran dan menjaga grup kantor tetap netral.",
     image: null,
     boss: null,
@@ -2184,6 +2919,13 @@
       "Tetap melayani warga itu sesuai aturan dan urutan antrean, menenangkan kelompok itu dengan menjelaskan bahwa pelayanan diberikan kepada semua warga tanpa membedakan keyakinan, dan melaporkan kejadian itu kepada atasan serta meminta bantuan pengamanan bila diperlukan.",
     ],
     k: "E",
+    expOpts: {
+      A: "Skor 3 — tetap melayani warga itu sesuai aturan memang benar, tetapi tanpa menjelaskan kepada kelompok itu dan tanpa melaporkan kejadian itu, ancaman mereka tidak tertangani.",
+      B: "Skor 2 — melayani warga itu secara diam-diam di ruangan lain memang menolongnya, tetapi tanpa menjelaskan apa pun kepada kelompok itu, mereka tidak belajar bahwa pelayanan tidak membedakan keyakinan.",
+      C: "Skor 1 — menuruti desakan kelompok dan menolak melayani warga tersebut berarti pelayanan publik tunduk pada ancaman kelompok.",
+      D: "Skor 2 — meminta warga yang hendak dilayani pulang dan kembali di hari lain memang meredakan suasana, tetapi mengorbankan hak warga itu atas pelayanan.",
+      E: "Skor 5 — tetap melayani warga itu sesuai aturan dan urutan antrean, menenangkan kelompok itu dengan menjelaskan bahwa pelayanan diberikan kepada semua warga tanpa membedakan keyakinan, dan melaporkan kejadian itu kepada atasan serta meminta bantuan pengamanan bila diperlukan."
+    },
     exp: "Jawaban terbaik adalah tetap melayani warga itu sesuai aturan dan urutan antrean, menenangkan kelompok itu dengan menjelaskan bahwa pelayanan diberikan kepada semua warga tanpa membedakan keyakinan, dan melaporkan kejadian itu kepada atasan serta meminta bantuan pengamanan bila diperlukan. Pelayanan publik tidak boleh tunduk pada ancaman kelompok, dan pelaporan menjaga keselamatan warga yang dilayani maupun petugas.",
     image: null,
     boss: null,
@@ -2205,6 +2947,13 @@
       "Mengingatkan anggota grup itu secara pribadi tetapi tidak melakukan apa pun bila ajakan itu terus berlanjut.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 4 — menolak ajakan itu di grup dengan tegas, mengingatkan bahwa merusak rumah adalah kekerasan yang melanggar hukum, dan mengajak warga tidak ikut terprovokasi itu sangat baik, tetapi tanpa melaporkan rencana itu kepada ketua lingkungan dan aparat keamanan, aksi yang sudah direncanakan waktunya bisa tetap terjadi.",
+      B: "Skor 5 — menolak ajakan itu secara tegas di grup, menjelaskan bahwa perusakan rumah adalah tindakan kekerasan yang melanggar hukum, segera melaporkan rencana itu kepada ketua lingkungan dan aparat keamanan, dan mengingatkan warga agar tidak terprovokasi.",
+      C: "Skor 1 — ikut mendukung ajakan merusak rumah keluarga yang berbeda keyakinan berarti ikut merencanakan kekerasan.",
+      D: "Skor 1 — membiarkan ajakan itu karena takut menjadi sasaran berikutnya berarti membiarkan rencana kekerasan yang sudah dibicarakan waktunya berjalan.",
+      E: "Skor 2 — mengingatkan anggota grup secara pribadi memang menolak ajakan itu, tetapi tanpa melakukan apa pun bila ajakan terus berlanjut, rencana perusakan tidak dicegah."
+    },
     exp: "Jawaban terbaik adalah menolak ajakan itu secara tegas di grup, menjelaskan bahwa perusakan rumah adalah tindakan kekerasan yang melanggar hukum, segera melaporkan rencana itu kepada ketua lingkungan dan aparat keamanan, dan mengingatkan warga agar tidak terprovokasi. Menolak dan melaporkan segera mencegah kekerasan terjadi, sebab ajakan yang dibiarkan dapat berubah menjadi aksi nyata yang sudah direncanakan waktunya.",
     image: null,
     boss: null,
@@ -2226,6 +2975,13 @@
       "Memfasilitasi diskusi warga dengan tenang agar semua warga dapat menyampaikan pendapatnya secara bergiliran, mencatat setiap usulan yang muncul, dan menjaga suasana musyawarah tetap kondusif sampai semua pihak merasa didengarkan, serta menutup musyawarah dengan rangkuman seluruh pendapat yang disampaikan.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — menolak usul musyawarah mufakat dan memaksa pemilihan tetap dengan pemungutan suara tanpa diskusi berarti menolak aspirasi yang sah dan sejalan dengan Pancasila.",
+      B: "Skor 2 — mendukung usul itu sepenuhnya tanpa mendengarkan warga yang menolaknya memang menghargai pengusul, tetapi mengabaikan warga lain yang keberatan.",
+      C: "Skor 1 — membiarkan perdebatan karena dianggap urusan warga membiarkan konflik memanas tanpa ada yang menengahi.",
+      D: "Skor 5 — menghargai usul itu sebagai aspirasi yang sah, menjelaskan bahwa musyawarah mufakat adalah nilai yang sejalan dengan Pancasila, memfasilitasi diskusi agar semua warga dapat menyampaikan pendapatnya, dan menyepakati mekanisme pemilihan bersama melalui musyawarah.",
+      E: "Skor 4 — memfasilitasi diskusi warga dengan tenang, mencatat setiap usulan, dan menjaga suasana musyawarah tetap kondusif itu sangat baik, tetapi tanpa menjelaskan musyawarah sejalan dengan Pancasila dan tanpa menyepakati mekanisme pemilihan bersama, musyawarah berakhir tanpa keputusan."
+    },
     exp: "Jawaban terbaik adalah menghargai usul itu sebagai aspirasi yang sah, menjelaskan bahwa musyawarah mufakat adalah nilai yang sejalan dengan Pancasila, memfasilitasi diskusi agar semua warga dapat menyampaikan pendapatnya, dan menyepakati mekanisme pemilihan bersama melalui musyawarah. Musyawarah mufakat adalah cara yang sah dan selaras dengan Pancasila, sehingga usul itu layak dibahas bersama, bukan ditolak mentah-mentah sebagai tidak demokratis.",
     image: null,
     boss: null,
@@ -2247,6 +3003,13 @@
       "Membiarkan rekan-rekan itu menekan rekan yang berbeda pilihan itu karena Anda tidak ingin terlibat.",
     ],
     k: "D",
+    expOpts: {
+      A: "Skor 1 — ikut mengusulkan agar rekan itu dilaporkan karena dianggap tidak loyal berarti menghukum perbedaan pilihan politik yang sah di luar jam kerja.",
+      B: "Skor 3 — mengingatkan rekan-rekan agar menghormati pilihan politik rekan itu memang benar, tetapi tanpa menjelaskan batas antara hak politik di luar jam kerja dan netralitas di jam kerja, rekan lain tetap bingung.",
+      C: "Skor 2 — meminta rekan itu berhenti berkampanye agar suasana kantor tenang memang meredakan ketegangan, tetapi membatasi hak politiknya di luar jam kerja.",
+      D: "Skor 5 — mengingatkan rekan-rekan bahwa setiap warga negara berhak memiliki pilihan politik yang berbeda selama tidak bertentangan dengan Pancasila, menjelaskan bahwa kegiatan politik di luar jam kerja adalah haknya, dan mengajak rekan-rekan menghormati perbedaan itu selama ia tetap netral dan profesional di jam kerja.",
+      E: "Skor 1 — membiarkan rekan-rekan menekan rekan yang berbeda pilihan karena tidak ingin terlibat berarti membiarkan intimidasi atas perbedaan politik yang sah."
+    },
     exp: "Jawaban terbaik adalah mengingatkan rekan-rekan bahwa setiap warga negara berhak memiliki pilihan politik yang berbeda selama tidak bertentangan dengan Pancasila, menjelaskan bahwa kegiatan politik di luar jam kerja adalah haknya, dan mengajak rekan-rekan menghormati perbedaan itu selama ia tetap netral dan profesional di jam kerja. Perbedaan pilihan partai bukan ketidakloyalan, dan yang dijaga adalah netralitas di jam kerja, bukan keseragaman pilihan politik.",
     image: null,
     boss: null,
@@ -2268,6 +3031,13 @@
       "Membiarkannya karena unit Anda membutuhkan rekan itu dan atasan sudah memintanya dijaga.",
     ],
     k: "B",
+    expOpts: {
+      A: "Skor 2 — mengumpulkan bukti dan melaporkannya kepada atasan memang benar, tetapi tanpa melindungi pegawai baru yang sudah terpengaruh dan melapor ke atasan yang sama yang meminta pelaku dijaga, laporan itu berisiko tidak ditindaklanjuti.",
+      B: "Skor 5 — mengumpulkan bukti penyebaran ajaran itu dengan hati-hati, melaporkannya melalui jalur resmi kepada pimpinan yang berwenang atau aparat yang menangani, menjaga kerahasiaan identitas pelapor, dan mendampingi pegawai baru itu agar memahami nilai Pancasila dengan benar.",
+      C: "Skor 2 — menegur rekan itu secara pribadi tetapi tidak melaporkannya karena takut unit lumpuh berarti membiarkan penyebaran paham anti-Pancasila berlanjut demi alasan operasional.",
+      D: "Skor 1 — melaporkan rekan itu kepada atasan yang sama yang memintanya dijaga, tanpa bukti yang jelas, adalah laporan yang lemah dan ke jalur yang salah.",
+      E: "Skor 1 — membiarkannya karena unit membutuhkan rekan itu dan atasan sudah memintanya dijaga berarti mengorbankan nilai Pancasila demi kelancaran operasional."
+    },
     exp: "Jawaban terbaik adalah mengumpulkan bukti penyebaran ajaran itu dengan hati-hati, melaporkannya melalui jalur resmi kepada pimpinan yang berwenang atau aparat yang menangani, menjaga kerahasiaan identitas pelapor, dan mendampingi pegawai baru itu agar memahami nilai Pancasila dengan benar. Melapor lewat jalur resmi yang benar — bukan kepada atasan yang memintanya dijaga — melindungi pelapor dan pegawai baru, meski pelaku dibutuhkan unit, karena penyebaran paham anti-Pancasila tidak boleh dibiarkan demi alasan operasional.",
     image: null,
     boss: null,

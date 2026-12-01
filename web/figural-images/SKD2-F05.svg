@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<rect x="0" y="0" width="720" height="480" fill="#ffffff"/>
+<polygon points="140,92 181.6,164 98.4,164" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="127" cy="140" r="5" fill="#1b2a5e"/><circle cx="153" cy="140" r="5" fill="#1b2a5e"/>
+<text x="265" y="168" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">:</text>
+<rect x="350.4" y="100.4" width="79.2" height="79.2" fill="#16324f" stroke="#16324f" stroke-width="3"/><circle cx="377" cy="140" r="5" fill="white"/><circle cx="403" cy="140" r="5" fill="white"/>
+<text x="560" y="272" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">::</text>
+<polygon points="140,312 185.7,345.2 168.2,398.8 111.8,398.8 94.3,345.2" fill="white" stroke="#16324f" stroke-width="3" stroke-linejoin="round"/><circle cx="127" cy="354" r="5" fill="#1b2a5e"/><circle cx="153" cy="354" r="5" fill="#1b2a5e"/><circle cx="140" cy="372" r="5" fill="#1b2a5e"/>
+<text x="265" y="388" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#16324f" text-anchor="middle">:</text>
+<rect x="328" y="298" width="124" height="124" fill="none" stroke="#16324f" stroke-width="3" stroke-dasharray="8 6" rx="6"/><text x="390" y="388" font-family="Arial, sans-serif" font-size="84" font-weight="bold" fill="#16324f" text-anchor="middle">?</text>
+</svg>
