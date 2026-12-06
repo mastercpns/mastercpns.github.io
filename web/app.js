@@ -494,6 +494,10 @@
   var MC_DEVICE_ID_KEY = 'mc_device_id';
   var mcTrialLocked = false;
   var mcUpgradeMode = false;
+  /* MAINTENANCE (Bos, 2026-12-06): true bila flag maintenance di server
+     menyala. Default MATI — banner hanya tampil saat flag dinyalakan
+     (ketika APK di-update) dan dicabut lagi setelah semuanya live. */
+  var mcMaintenanceOn = false;
   var mcTrialTimer = null;
   var mcTrialTick = 0;
   /* Status bayar di layar terkunci (cermin mcReg, tapi memakai email
@@ -764,8 +768,11 @@
     mcLock.payStatus = 'none';
     mcLockStopPayPoll();
     mcLockClearProof();
+    /* Kode DISKON50 sudah diisi (strategi jualan, Bos 2026-12-06) —
+       pengguna tinggal ketuk "Pakai Kode"; harga baru berubah setelah
+       server memvalidasi kode (mcLockApplyPromo). */
     var promo = document.getElementById('lock-promo');
-    if (promo) promo.value = '';
+    if (promo) promo.value = 'DISKON50';
     mcLockUpdatePriceUI();
     mcLockUpdateStatusUI();
     mcSetMsg(document.getElementById('lock-msg'), '', '');
@@ -804,6 +811,10 @@
     if (regBtn) regBtn.style.display = mcUpgradeMode ? 'none' : '';
     var waitNote = document.getElementById('reg-upgrade-wait-note');
     if (waitNote) waitNote.style.display = mcUpgradeMode ? 'block' : 'none';
+    /* Tombol kembali ke layar Trial Habis: hanya saat Daftar dibuka
+       dari layar terkunci (mode upgrade + trial terkunci). */
+    var backBtn = document.getElementById('btn-reg-back-locked');
+    if (backBtn) backBtn.style.display = (mcUpgradeMode && mcTrialLocked) ? 'block' : 'none';
     if (mcUpgradeMode) mcSwitchAuthTab('register');
   }
   /* Email untuk alur bayar: di mode upgrade pakai email sesi yang sedang
@@ -819,7 +830,15 @@
     if (em) em.value = Auth.session.email || '';
     mcUpdateUpgradeModeUI();
     showScreen('auth');
-    mcSetMsg(document.getElementById('reg-msg'), 'Akun trial \u2014 bayar Rp59.000 untuk lanjut tanpa batas waktu. Progresmu tetap tersimpan.', 'info');
+    mcSetMsg(document.getElementById('reg-msg'), 'Akun trial \u2014 lanjut tanpa batas waktu. Pakai kode DISKON50, cukup bayar Rp29.500 (harga normal Rp59.000). Progresmu tetap tersimpan.', 'info');
+  }
+  /* Kembali dari layar Daftar ke layar Trial Habis (hanya ada saat
+     Daftar dibuka dari layar terkunci): matikan mode upgrade, lalu
+     tampilkan lagi layar terkunci. Sesi tetap ada, tidak logout. */
+  function mcLockedBackFromAuth() {
+    mcUpgradeMode = false;
+    mcUpdateUpgradeModeUI();
+    showScreen('trial-locked');
   }
   /* Buka Lupa Password dari Profil (ganti kata sandi): email akun sudah
      terisi otomatis. TIDAK ada endpoint ganti password langsung — dipakai
@@ -949,6 +968,23 @@
     document.body.classList.add('auth-locked');
     showScreen('auth');
   }
+  /* MAINTENANCE — banner merah di paling atas (Bos, 2026-12-06).
+     Hanya pemberitahuan: tidak memblokir belajar, tidak mengunci apa
+     pun. Gagal baca server (offline/error) = banner tetap seperti
+     semula (default sembunyi). */
+  function mcUpdateMaintenanceUI(on) {
+    mcMaintenanceOn = on === true;
+    var b = document.getElementById('maintenance-banner');
+    if (b) b.style.display = mcMaintenanceOn ? 'block' : 'none';
+  }
+  /* Cek flag maintenance lewat endpoint publik /api/packages (tanpa
+     login) — supaya banner juga tampil di layar Daftar untuk pengguna
+     yang belum masuk. Dipanggil sekali saat aplikasi dibuka. */
+  function mcCheckMaintenance() {
+    mcApi('/api/packages', 'GET').then(function (d) {
+      if (d && typeof d.maintenance === 'boolean') mcUpdateMaintenanceUI(d.maintenance);
+    }).catch(function () { /* abaikan: banner tetap sembunyi */ });
+  }
   /* Verifikasi token diam-diam bila online. HANYA kode AKUN_DIHAPUS
      yang mengeluarkan pengguna (akunnya dihapus admin karena tidak ada
      pembayaran yang valid): sesi lokal dihapus, kembali ke layar login
@@ -971,6 +1007,9 @@
         if (typeof d.trialExpiresAt !== 'undefined') Auth.session.trialExpiresAt = d.trialExpiresAt || null;
         mcSaveSession(Auth.session);
         mcUpdateTrialUI();
+        /* Flag maintenance ikut dibaca di sini (pengguna login) — cek
+           berkala trial (tiap 60 dtk) ikut memperbaruinya. */
+        if (typeof d.maintenance === 'boolean') mcUpdateMaintenanceUI(d.maintenance);
       }
     }).catch(function (err) {
       if (err && err.code === 'AKUN_DIHAPUS') {
@@ -996,6 +1035,9 @@
     mcSwitchAuthTab('login');
     mcUpdatePriceUI();
     mcUpdateRegisterUI();
+    /* Cek maintenance sekali saat dibuka — berlaku untuk semua pengguna
+       (belum masuk / trial / berbayar). */
+    mcCheckMaintenance();
     if (Auth.session) { mcEnterApp(); mcVerifySession(); }
     else { mcShowAuth(); }
   }
@@ -1021,6 +1063,9 @@
     on('lock-proof', 'change', function (e) { mcLockHandleProofFile(e.target.files && e.target.files[0]); });
     on('btn-lock-check-pay', 'click', function () { mcLockCheckPayment(true, false); });
     on('btn-trial-locked-logout', 'click', mcDoLogout);
+    /* Layar Trial Habis -> layar Daftar (mode upgrade) dan kembali. */
+    on('btn-lock-go-register', 'click', mcShowPayUpgrade);
+    on('btn-reg-back-locked', 'click', mcLockedBackFromAuth);
     on('btn-promo', 'click', mcApplyPromo);
     on('btn-declare', 'click', mcDeclarePayment);
     on('reg-proof', 'change', function (e) { mcHandleProofFile(e.target.files && e.target.files[0]); });
@@ -1059,6 +1104,7 @@
     trial: function () { return !!(Auth.session && Auth.session.trial); },
     trialExpiresAt: function () { return (Auth.session && Auth.session.trialExpiresAt) || null; },
     trialLocked: function () { return mcTrialLocked; },
+    maintenance: function () { return mcMaintenanceOn; },
     deviceId: mcGetDeviceId
   };
 
@@ -2730,8 +2776,12 @@
        (ganti kata sandi) — kalau tidak, pengguna login diarahkan ke Beranda. */
     if (Auth.isLoggedIn() && (name === 'auth' || (name === 'forgot' && !mcForgotFromProfile)) && !mcUpgradeMode) name = 'home';
     /* Saat trial terkunci, semua navigasi tetap di layar terkunci
-       sampai bayar + terkonfirmasi (dibuka lewat mcTrialUpgrade). */
-    if (mcTrialLocked && name !== 'trial-locked') name = 'trial-locked';
+       sampai bayar + terkonfirmasi (dibuka lewat mcTrialUpgrade).
+       PENGECUALIAN SEMPIT (strategi jualan, Bos 2026-12-06): layar
+       Daftar BOLEH dibuka dari layar terkunci lewat tombol "Lihat Cara
+       Daftar" (mode upgrade) — di sana hanya ada alur bayar, tidak ada
+       konten belajar, jadi kunci belajar tetap terjaga. */
+    if (mcTrialLocked && name !== 'trial-locked' && !(mcUpgradeMode && name === 'auth')) name = 'trial-locked';
     if (name !== 'auth' && mcUpgradeMode) { mcUpgradeMode = false; mcUpdateUpgradeModeUI(); }
     state.screen = name;
     document.querySelectorAll('.screen').forEach(function (el) { el.classList.remove('active'); });
