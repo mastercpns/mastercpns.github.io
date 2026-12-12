@@ -599,13 +599,13 @@
       "Menertawakan isi pesan itu bersama teman",
       "Tidak menyebarkannya dan mengingatkan anggota grup untuk memeriksa kebenarannya"
     ],
-    k: "A",
+    k: "E",
     expOpts: {
-      A: "Benar, karena rantai adalah simbol sila ke-2 Pancasila (Kemanusiaan yang Adil dan Beradab).",
-      B: "Salah, karena mengabaikan masalah tanpa peduli dampaknya bukan sikap bela negara; berita harus diperiksa kebenarannya dan tidak disebarkan bila belum terverifikasi.",
-      C: "Salah, karena membalas kabar bohong dengan ujaran yang sama kerasnya justru memperkeruh keadaan, bukan menghentikan kabar bohong.",
-      D: "Salah, karena jawaban yang benar adalah \"Menyebarkan pesan itu agar semua orang waspada\"; opsi ini menyatakan \"Menertawakan isi pesan itu bersama teman\", yang tidak sesuai dengan fakta tersebut.",
-      E: "Salah, karena jawaban yang benar adalah \"Menyebarkan pesan itu agar semua orang waspada\"; opsi ini menyatakan \"Tidak menyebarkannya dan mengingatkan anggota grup untuk memeriksa kebenarannya\", yang tidak sesuai dengan fakta tersebut."
+      A: "Salah, karena menyebarkan pesan yang belum jelas kebenarannya justru ikut menyebarkan kabar bohong dan dapat memecah persatuan antar-suku bangsa.",
+      B: "Salah, karena mengabaikan pesan yang menyudutkan suku bangsa bukan sikap peduli; nasionalisme menuntut kita ikut menjaga persatuan, bukan diam saja.",
+      C: "Salah, karena membalas dengan ujaran yang sama kerasnya justru memperkeruh keadaan dan menambah perpecahan, bukan menghentikannya.",
+      D: "Salah, karena menertawakan isi pesan tidak menyelesaikan masalah dan tidak menunjukkan kepedulian terhadap persatuan bangsa.",
+      E: "Benar, karena nasionalisme berarti menjaga persatuan: tidak menyebarkan kabar yang belum terverifikasi dan mengingatkan anggota grup untuk memeriksa kebenarannya terlebih dahulu."
     },
     image: null,
     boss: null
