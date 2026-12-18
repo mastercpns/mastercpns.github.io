@@ -28,7 +28,7 @@
                                             -> {ok, token, email, packages:["TIU"]}
        POST /api/trial/start {email, password, deviceId}
                                             -> {ok, token, email, packages, trial:true, trialExpiresAt}
-                                              (trial gratis 1 hari; satu trial per email & per device)
+                                              (trial gratis 3 hari; satu trial per email & per device)
        POST /api/trial/upgrade {token}     -> {ok, trial:false}
                                               (trial yang sudah bayar jadi berbayar, tanpa login ulang)
        POST /api/login {email, password}   -> {ok, token, email, packages, trial, trialExpiresAt}
@@ -48,7 +48,7 @@
      AKUN_DIHAPUS = akun dihapus admin karena tidak ada pembayaran yang
      valid. Pesannya DIKUNCI: "Akun kamu dihapus. Kalau mau pakai aplikasi
      ini, bayar dulu lalu daftar dari awal."
-     TRIAL_HABIS = masa trial 1 hari habis. Aplikasi TIDAK auto-logout:
+     TRIAL_HABIS = masa trial 3 hari habis. Aplikasi TIDAK auto-logout:
      tampilkan LAYAR TERKUNCI "bayar untuk lanjut" (sesi tetap ada,
      akun tidak dihapus, progres tetap tersimpan); setelah bayar +
      terkonfirmasi, aplikasi langsung terbuka lagi tanpa login ulang.
@@ -73,8 +73,8 @@
     'KODE_RESET_SALAH': 'Kode reset salah. Periksa lagi kodenya.',
     'SESI_TIDAK_VALID': 'Sesi sudah tidak berlaku. Silakan masuk lagi.',
     'AKUN_DIHAPUS': 'Akun kamu dihapus. Kalau mau pakai aplikasi ini, bayar dulu lalu daftar dari awal.',
-    'TRIAL_SUDAH_DIGUNAKAN': 'Email ini sudah pernah memakai trial gratis 1 hari. Bayar Rp59.000 untuk lanjut.',
-    'TRIAL_PERANGKAT_SUDAH_DIGUNAKAN': 'Perangkat ini sudah pernah memakai trial gratis 1 hari. Coba dengan perangkat lain, atau bayar Rp59.000 untuk lanjut.',
+    'TRIAL_SUDAH_DIGUNAKAN': 'Email ini sudah pernah memakai trial gratis 3 hari. Bayar Rp59.000 untuk lanjut.',
+    'TRIAL_PERANGKAT_SUDAH_DIGUNAKAN': 'Perangkat ini sudah pernah memakai trial gratis 3 hari. Coba dengan perangkat lain, atau bayar Rp59.000 untuk lanjut.',
     'DEVICE_ID_DIBUTUHKAN': 'Tidak dapat membuat ID perangkat. Coba lagi.',
     'TRIAL_HABIS': 'Trial kamu habis \u2014 bayar Rp59.000 untuk lanjut. Progresmu tetap tersimpan.'
   };
@@ -462,14 +462,14 @@
     }).then(function () { mcSetBusy('btn-register', false); });
   }
   /* ================================================================
-     TRIAL GRATIS 1 HARI (dikunci Bos 2026-11-28)
+     TRIAL GRATIS 3 HARI (dikunci Bos 2026-11-28)
      ----------------------------------------------------------------
-     - Tombol "Coba Gratis 1 Hari" di tab Daftar, di BAWAH kotak
+     - Tombol "Coba Gratis 3 Hari" di tab Daftar, di BAWAH kotak
        pembayaran, TERPISAH dari tombol Daftar dan SELALU AKTIF
        (tidak menunggu status bayar). Memakai email + password yang
        sudah diisi di form Daftar; daftar akun trial ke server, lalu
        langsung masuk aplikasi.
-     - Trial = AKSES PENUH 24 jam sejak daftar (semua jalur, level,
+     - Trial = AKSES PENUH 3 hari sejak daftar (semua jalur, level,
        bos, materi, simulasi CAT, Simulasi SKD + Ranking SKD).
      - Satu trial per email DAN satu trial per perangkat. Device ID:
        ID acak yang menetap, dibuat saat pertama jalan, disimpan di
@@ -528,7 +528,7 @@
     if (!mcValidEmail(email)) { mcSetMsg(document.getElementById('trial-msg'), 'Masukkan alamat email yang benar, contoh: nama@gmail.com', 'error'); return; }
     if (pass.length < 6) { mcSetMsg(document.getElementById('trial-msg'), 'Password minimal 6 karakter.', 'error'); return; }
     if (pass !== pass2) { mcSetMsg(document.getElementById('trial-msg'), 'Konfirmasi password tidak sama.', 'error'); return; }
-    mcSetMsg(document.getElementById('trial-msg'), 'Mendaftarkan trial gratis 1 hari...', 'info');
+    mcSetMsg(document.getElementById('trial-msg'), 'Mendaftarkan trial gratis 3 hari...', 'info');
     mcSetBusy('btn-trial-start', true);
     mcApi('/api/trial/start', 'POST', { email: email, password: pass, deviceId: mcGetDeviceId() }).then(function (d) {
       Auth.session = { email: d.email || email, token: d.token, packages: d.packages || ['TIU'], trial: d.trial === true, trialExpiresAt: d.trialExpiresAt || null };
@@ -542,7 +542,7 @@
   /* Teks sisa waktu trial (tampilan saja — tidak mengunci). */
   function mcTrialRemainingText() {
     var exp = Auth.session && Auth.session.trialExpiresAt ? Date.parse(Auth.session.trialExpiresAt) : 0;
-    if (!exp || isNaN(exp)) return 'Trial Gratis \u2014 akses penuh 1 hari.';
+    if (!exp || isNaN(exp)) return 'Trial Gratis \u2014 akses penuh 3 hari.';
     var ms = exp - Date.now();
     if (ms <= 0) return 'Trial habis \u2014 sambungkan internet, lalu bayar untuk lanjut.';
     var h = Math.floor(ms / 3600000), m = Math.floor((ms % 3600000) / 60000);
@@ -1868,7 +1868,7 @@
     rankingLockedReturn = ret || 'mastery';
     var t = $('ranking-locked-text');
     if (t) t.textContent = (rankingLockedKind === 'tryout' ? 'Ranking Try Out' : 'Ranking SKD ' + (rankingLockedKind === 'skd' ? '1' : rankingLockedKind.slice(3))) +
-      ' hanya bisa dilihat oleh pengguna berbayar (Rp59.000 sekali bayar untuk selamanya). Akun trial gratis 1 hari tetap bisa mengerjakan ujian — dan skormu tetap tercatat serta dihitung dalam peringkat nasional — tapi daftar peringkatnya baru bisa dilihat setelah kamu beralih ke akun berbayar.';
+      ' hanya bisa dilihat oleh pengguna berbayar (Rp59.000 sekali bayar untuk selamanya). Akun trial gratis 3 hari tetap bisa mengerjakan ujian — dan skormu tetap tercatat serta dihitung dalam peringkat nasional — tapi daftar peringkatnya baru bisa dilihat setelah kamu beralih ke akun berbayar.';
     showScreen('ranking-locked');
   }
   /* Ranking SKD per paket (Bos 2026-12-01, dikunci): tiap paket punya
